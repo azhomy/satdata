@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. It&rsquo;s given that the total mass, in kilograms, of&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"r\"><mi>r</mi></math> identical objects is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"t\"><mi>t</mi></math>. To obtain the expression <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"146 r\"><mn>146</mn><mi>r</mi></math>,&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"r\"><mi>r</mi></math> is multiplied by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"146\"><mn>146</mn></math>. Therefore, to find the total mass, in kilograms, of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"146 r\"><mn>146</mn><mi>r</mi></math> of these objects, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"t\"><mi>t</mi></math> must also be multiplied by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"146\"><mn>146</mn></math>. The result of multiplying&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"t\"><mi>t</mi></math> by&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"146\"><mn>146</mn></math> is the expression <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"146 t\"><mn>146</mn><mi>t</mi></math>. Therefore, the total mass, in kilograms, of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"146 r\"><mn>146</mn><mi>r</mi></math> of these objects, is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"146 t\"><mn>146</mn><mi>t</mi></math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual errors.</p>\n<p>Choice C is incorrect and may result from conceptual errors.</p>",
+    "stem": "<p style=\"text-align: left;\">The total mass, in kilograms, of <math alttext=\"r\"><mi>r</mi>\n</math> identical objects is <math alttext=\"t\"><mi>t</mi>\n</math>. Which expression represents the total mass, in kilograms, of <math alttext=\"146 r\"><mrow>\n\t<mn>146</mn>\n\t<mi>r</mi>\n</mrow>\n</math> of these objects?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"146 minus t\"><mrow><mn>146</mn></mrow><mo>-</mo><mi>t</mi></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"146 plus t\"><mrow><mn>146</mn></mrow><mo>+</mo><mi>t</mi></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"StartFraction t Over 146 EndFraction\"><mrow>\n\t<mfrac>\n\t\t<mi>t</mi>\n\t\t<mn>146</mn>\n\t</mfrac>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"146 t\"><mrow>\n\t<mn>146</mn>\n\t<mi>t</mi>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "1d945139",
+  "skill_cd": "Q.A.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Ratios, rates, proportional relationships, and units",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": false
+}

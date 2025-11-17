@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is punctuation use between a main clause and a participial phrase. This choice correctly uses a comma to mark the boundary between the main clause (&ldquo;Epicurus&hellip;&lsquo;soul&rsquo;&rdquo;) and the participial phrase (&ldquo;positing&hellip;absence&rdquo;) that provides additional information about how Epicurus defined pleasure. </p><p>Choice B is incorrect because a colon can&rsquo;t be used in this way to join a main clause and a participial phrase. Choice C is incorrect because a semicolon can&rsquo;t be used in this way to join a main clause and a participial phrase. Choice D is incorrect because it results in a rhetorically unacceptable sentence fragment beginning with &ldquo;positing.&rdquo; </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In ancient Greece, an Epicurean was a follower of Epicurus, a philosopher whose beliefs revolved around the pursuit of pleasure. Epicurus defined pleasure as &ldquo;the absence of pain in the body and of trouble in the <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> that all life&rsquo;s virtues derived from this absence.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>soul,&rdquo; positing</p>"
+      },
+      {
+        "content": "<p>soul&rdquo;: positing&nbsp;</p>"
+      },
+      {
+        "content": "<p>soul&rdquo;; positing</p>"
+      },
+      {
+        "content": "<p>soul.&rdquo; Positing&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "fe41f258",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 4,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

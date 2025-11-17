@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. It&rsquo;s given that the number <math alttext=\"y\"><mi>y</mi>\n</math> is <math alttext=\"84\"><mn>84</mn>\n</math> less than the number <math alttext=\"x\"><mi>x</mi>\n</math>. A number that's <math alttext=\"84\"><mn>84</mn>\n</math> less than the number <math alttext=\"x\"><mi>x</mi>\n</math> is equivalent to <math alttext=\"84\"><mn>84</mn>\n</math> subtracted from the number <math alttext=\"x\"><mi>x</mi>\n</math>, or <math alttext=\"x minus 84\"><mrow>\n\t<mi>x</mi>\n\t<mo>-</mo>\n\t<mn>84</mn>\n</mrow>\n</math>. Therefore, the equation <math alttext=\"y equals x minus 84\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mi>x</mi>\n\t\t<mo>-</mo>\n\t\t<mn>84</mn>\n\t</mrow>\n</mrow>\n</math> represents the relationship between <math alttext=\"x\"><mi>x</mi>\n</math> and <math alttext=\"y\"><mi>y</mi>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual errors.</p>",
+    "stem": "<p>The number <math alttext=\"y\"><mi>y</mi>\n</math> is <math alttext=\"84\"><mn>84</mn>\n</math> less than the number <math alttext=\"x\"><mi>x</mi>\n</math>. Which equation represents the relationship between <math alttext=\"x\"><mi>x</mi>\n</math> and <math alttext=\"y\"><mi>y</mi>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"y equals x plus 84\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mi>x</mi>\n\t\t<mo>+</mo>\n\t\t<mn>84</mn>\n\t</mrow>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"y equals one eighty fourth x\"><mi>y</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mn>84</mn></mrow></mfrac><mi>x</mi></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"y equals 84 x\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>84</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"y equals x minus 84\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mi>x</mi>\n\t\t<mo>-</mo>\n\t\t<mn>84</mn>\n\t</mrow>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "0eae6be1",
+  "skill_cd": "H.B.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Linear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": false
+}

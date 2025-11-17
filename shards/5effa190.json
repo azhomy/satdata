@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion about recycling plastics. In this context, &ldquo;inadequate&rdquo; means not satisfactory. The text indicates that the mechanical plastic-recycling process affects the environment and causes &ldquo;the loss of material quality.&rdquo; The text contrasts that with Chazovachii&rsquo;s chemical plastic-recycling process, which is cleaner and produces a desirable product. The text&rsquo;s emphasis on the negative aspects of mechanical recycling suggests that it is inadequate in terms of environmental impact and the quality of the material the process yields. </p><p>Choice A is incorrect because in this context &ldquo;resilient&rdquo; would mean able to withstand difficulty and the text does not characterize the plastic-recycling process as having this quality or describe any difficulties that these processes might need to overcome. Choice C is incorrect because in this context &ldquo;dynamic&rdquo; would mean constantly changing. Although the text suggests that there have been changes in the field of recycling, as is the case with the advent of Chazovachii&rsquo;s chemical recycling process, there is nothing to suggest that the mechanical process itself has changed or is prone to change. Choice D is incorrect because in this context &ldquo;satisfactory&rdquo; would mean acceptable but not perfect. The text mentions only shortcomings of the mechanical process (environmental effects and lower material quality), so the text more strongly supports a negative view of this process and provides no evidence that it would be considered satisfactory. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>The process of mechanically recycling plastics is often considered <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> because of the environmental impact and the loss of material quality that often occurs. But chemist Takunda Chazovachii has helped develop a cleaner process of chemical recycling that converts superabsorbent polymers from diapers into a desirable reusable adhesive.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>resilient</p>"
+      },
+      {
+        "content": "<p>inadequate</p>"
+      },
+      {
+        "content": "<p>dynamic</p>"
+      },
+      {
+        "content": "<p>satisfactory</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "5effa190",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 3,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is punctuation use between sentences. In this choice, the period is used correctly to mark the boundary between one sentence (\"What&hellip;vapor\") and another (\"With&hellip;point\").</p><p>Choice B is incorrect because it results in a run-on sentence. The sentences (\"What&hellip;vapor\" and \"with&hellip;point\") are fused without punctuation and/or a conjunction. Choice C is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to mark the boundary between sentences. Choice D is incorrect. Without a comma preceding it, the conjunction \"and\" can&rsquo;t be used in this way to join sentences.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Increasing the heat on an uncovered boiling pot of water does not increase the temperature of the water. What increases is the rate at which the water turns to <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> a pressure cooker pot, though, an airtight seal traps the vapor in the pot, creating pressure that allows the temperature of the water to increase past its boiling point.&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>vapor<span data-ssml-say-as=\"characters\">.</span> With</p>"
+      },
+      {
+        "content": "<p>vapor with</p>"
+      },
+      {
+        "content": "<p>vapor<span data-ssml-say-as=\"characters\">,</span> with</p>"
+      },
+      {
+        "content": "<p>vapor and with</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "36868920",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 5,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

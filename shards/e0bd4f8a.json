@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. \"Then\" logically signals that the event described in this sentence&mdash;lawmakers&rsquo; 2017 declaration of Alaska Highway Day&mdash;is part of a chronological sequence of events, occurring after the decades-long period in which the soldiers&rsquo; contribution was overlooked.</p><p>Choice A is incorrect because \"lastly\" illogically signals that this sentence presents the last of a series of points or reasons. Instead, it describes a later event occurring in a chronological sequence of events. Choice C is incorrect because \"similarly\" illogically signals that the information in this sentence is similar to the previous information about the soldiers&rsquo; contribution being overlooked for decades. Instead, it describes an event occurring after that decades-long period. Choice D is incorrect because \"for example\" illogically signals that this sentence provides an example illustrating the previous information about the soldiers&rsquo; contribution being overlooked for decades. Instead, it describes an event occurring after that decades-long period.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>In 1942, the 1,500-mile Alaska Highway was constructed in under nine months, largely due to the skilled work of nearly 4,000 African American soldiers from US Army engineering regiments. The soldiers&rsquo; contribution was overlooked for decades. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> in 2017, lawmakers declared October 25 a day of recognition&mdash;&ldquo;Alaska Highway Day&rdquo;&mdash;for the troops who helped build this critical roadway.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Lastly,</p>"
+      },
+      {
+        "content": "<p>Then,</p>"
+      },
+      {
+        "content": "<p>Similarly,</p>"
+      },
+      {
+        "content": "<p>For example,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "e0bd4f8a",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 3,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

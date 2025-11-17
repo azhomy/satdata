@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. It&rsquo;s given that there are <math alttext=\"20\"><mn>20</mn>\n</math> buttons in a bag and <math alttext=\"8\"><mn>8</mn>\n</math> of the buttons are white. If one button from the bag is selected at random, the probability of selecting a white button is the number of white buttons in the bag divided by the total number of buttons in the bag. Therefore, if one button from the bag is selected at random, the probability of selecting a white button is <math alttext=\"eight twentieths\"><mfrac><mn>8</mn><mn>20</mn></mfrac></math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This is the probability of selecting an orange button from the bag.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the probability of selecting a brown button from the bag.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is the probability of selecting a button that isn't white from the bag.</p>",
+    "stem": "<p style=\"text-align: left;\">There are <math alttext=\"20\"><mn>20</mn>\n</math> buttons in a bag: <math alttext=\"8\"><mn>8</mn>\n</math> white buttons, <math alttext=\"2\"><mn>2</mn>\n</math> orange buttons, and <math alttext=\"10\"><mn>10</mn>\n</math> brown buttons. If one of these buttons is selected at random, what is the probability of selecting a white button?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"two twentieths\"><mfrac><mn>2</mn><mn>20</mn></mfrac></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"eight twentieths\"><mfrac><mn>8</mn><mn>20</mn></mfrac></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"StartFraction 10 Over 20 EndFraction\"><mfrac><mn>10</mn><mn>20</mn></mfrac></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"StartFraction 12 Over 20 EndFraction\"><mfrac><mn>12</mn><mn>20</mn></mfrac></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "4e527894",
+  "skill_cd": "Q.E.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Probability and conditional probability",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

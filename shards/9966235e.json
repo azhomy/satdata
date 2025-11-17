@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is correct. The volume of a cube can be found by using the formula <math alttext=\"upper V equals s cubed\"><mi>V</mi><mo>=</mo><msup><mi>s</mi><mn>3</mn></msup></math>, where <math alttext=\"upper V\"><mi>V</mi>\n</math> is the volume and <math alttext=\"s\"><mi>s</mi>\n</math> is the edge length of the cube. Therefore, the volume of the given cube is <math alttext=\"upper V equals 68 cubed\"><mi>V</mi><mo>=</mo><msup><mn>68</mn><mn>3</mn></msup></math>, or <math alttext=\"314,432\"><mn>314,432</mn>\n</math> cubic inches. The volume of a sphere can be found by using the formula <math alttext=\"upper V equals four thirds pi r cubed\"><mi>V</mi><mo>=</mo><mfrac><mn>4</mn><mn>3</mn></mfrac><mi>π</mi><msup><mi>r</mi><mn>3</mn></msup></math> , where <math alttext=\"upper V\"><mi>V</mi>\n</math> is the volume and <math alttext=\"r\"><mi>r</mi>\n</math> is the radius of the sphere. Therefore, the volume of the given sphere is <math alttext=\"upper V equals four thirds pi left parenthesis 34 right parenthesis cubed\"><mi>V</mi><mo>=</mo><mfrac><mn>4</mn><mn>3</mn></mfrac><mi>π</mi><msup><mfenced><mn>34</mn></mfenced><mn>3</mn></msup></math>, or approximately <math alttext=\"164,636\"><mn>164,636</mn>\n</math> cubic inches. The volume of the space in the cube not taken up by the sphere is the difference between the volume of the cube and volume of the sphere. Subtracting the approximate volume of the sphere from the volume of the cube gives <math alttext=\"314,432 minus 164,636 equals 149,796\"><mn>314,432</mn><mo>-</mo><mn>164,636</mn><mo>=</mo><mn>149,796</mn></math>&nbsp;cubic inches.</p>\n<p>Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">A cube has an edge length of <math alttext=\"68\"><mn>68</mn>\n</math> inches. A solid sphere with a radius of <math alttext=\"34\"><mn>34</mn>\n</math> inches is inside the cube, such that the sphere touches the center of each face of the cube. To the nearest cubic inch, what is the volume of the space in the cube <span style=\"text-decoration: underline;\">not</span> taken up by the sphere?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"149,796\"><mn>149,796</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"164,500\"><mn>164,500</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"190,955\"><mn>190,955</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"310,800\"><mn>310,800</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "9966235e",
+  "skill_cd": "S.A.",
+  "score_band_range_cd": 6,
+  "skill_desc": "Area and volume",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is end-of-sentence punctuation. This choice correctly uses a period to punctuate a declarative sentence (\"For example...neighborhood\").</p><p>Choice A is incorrect. It&rsquo;s unconventional to use a question mark in this way to punctuate a declarative sentence. Choice C is incorrect. The structure requires a declarative clause at the end of the sentence that states where Soto saw the steel panels, not an incomplete interrogative clause that asks a direct question, such as \"would Soto see in her neighborhood.\" Choice D is incorrect. The structure requires a period and a declarative clause at the end of the sentence that states where Soto saw the steel panels, not an incomplete interrogative clause asking a direct question, such as \"would Soto see in her neighborhood?\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In her large-scale sculpture<em> Casa-Isla</em>, artist Edra Soto included references to her childhood in Puerto Rico. For example, the sculpture&rsquo;s steel panels have a crisscrossing pattern inspired by the iron gates <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Soto would see in her neighborhood?</p>"
+      },
+      {
+        "content": "<p>Soto would see in her neighborhood.</p>"
+      },
+      {
+        "content": "<p>would Soto see in her neighborhood.</p>"
+      },
+      {
+        "content": "<p>would Soto see in her neighborhood?</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "02871a0d",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 3,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

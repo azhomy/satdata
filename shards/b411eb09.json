@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it most logically and precisely completes the text&rsquo;s discussion of studies of altitude&rsquo;s effect on blood chemistry. In this context, &ldquo;paucity of&rdquo; means lack of. In describing the inspiration behind Al-Sweedan and Alhaj&rsquo;s research, the text uses the word &ldquo;though&rdquo; to suggest a contrasting relationship between two types of studies: those examining the effect on blood chemistry of living at a high altitude and those examining the effect on blood chemistry of living in locations below sea level. This contrasting relationship and the text&rsquo;s use of the word &ldquo;many&rdquo; provide context suggesting that there are few, if any, examples of the second type of study, whereas there are numerous examples of the first type. </p><p>Choice A is incorrect because it wouldn&rsquo;t make sense in context for there to be a &ldquo;quarrel about,&rdquo; or open disagreement about, studies of the effect on blood chemistry of living in locations below sea level. The text&rsquo;s use of the words &ldquo;though&rdquo; and &ldquo;many&rdquo; suggests a contrasting relationship in terms of amount between two types of studies: those examining the effect on blood chemistry of living at a high altitude and those examining the effect on blood chemistry of living in locations below sea level. There&rsquo;s nothing in the text to suggest that the contrast between the two types of studies involves the extent to which researchers broadly agree or disagree about the contents of either type. Choice C is incorrect because it wouldn&rsquo;t make sense in context for there to be a &ldquo;profusion of,&rdquo; or great abundance of, studies of the effect on blood chemistry of living in locations below sea level. The text&rsquo;s use of the words &ldquo;though&rdquo; and &ldquo;many&rdquo; suggests a contrasting relationship in terms of amount between two types of studies: those examining the effect on blood chemistry of living at a high altitude and those examining the effect on blood chemistry of living in locations below sea level. Rather than logically completing this contrast, &ldquo;profusion of&rdquo; would indicate that the two types of studies are similar in terms of amount, with many examples existing of both types. Choice D is incorrect because it wouldn&rsquo;t make sense in context for there to be a &ldquo;verisimilitude in,&rdquo; or appearance of truth in, studies of the effect on blood chemistry of living in locations below sea level. The text&rsquo;s use of the words &ldquo;though&rdquo; and &ldquo;many&rdquo; suggests a contrasting relationship in terms of amount between two types of studies: those examining the effect on blood chemistry of living at a high altitude and those examining the effect on blood chemistry of living in locations below sea level. There&rsquo;s nothing in the text to suggest that the contrast between the two types of studies involves the extent to which either type of study presents an appearance of truth. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>New and interesting research conducted by Suleiman A. Al-Sweedan and Moath Alhaj is inspired by their observation that though there have been many studies of the effect of high altitude on blood chemistry, there is a <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> studies of the effect on blood chemistry of living in locations below sea level, such as the California towns of Salton City and Seeley.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>quarrel about</p>"
+      },
+      {
+        "content": "<p>paucity of</p>"
+      },
+      {
+        "content": "<p>profusion of</p>"
+      },
+      {
+        "content": "<p>verisimilitude in</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "b411eb09",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 7,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

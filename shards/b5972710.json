@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. \"In contrast\" logically signals that the information in this sentence&mdash;that Jordan has yet to officially ratify the treaty&mdash;contrasts with the previous information about Niger having already ratified the treaty.</p><p>Choice B is incorrect because \"specifically\" illogically signals that the information in this sentence specifies or elaborates on the previous information about Niger ratifying the treaty. Instead, the sentence changes subjects from Niger to Jordan, presenting contrasting information about Jordan&rsquo;s treaty status. Choice C is incorrect because \"for example\" illogically signals that the information in this sentence exemplifies the previous information about Niger ratifying the treaty. Instead, the sentence explains that Jordan has yet to ratify the treaty. Choice D is incorrect because \"similarly\" illogically signals that the information in this sentence is similar to the previous information about Niger ratifying the treaty. Instead, the sentence presents contrasting information that Jordan has yet to ratify the treaty.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Niger ratified the Outer Space Treaty, an international agreement with over 100 signing nations that acts as the foundation for the laws of space, on February 1, 1967. Jordan, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> has yet to officially ratify the treaty; it only signed it.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>in contrast,</p>"
+      },
+      {
+        "content": "<p>specifically,</p>"
+      },
+      {
+        "content": "<p>for example,</p>"
+      },
+      {
+        "content": "<p>similarly,</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "b5972710",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 3,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

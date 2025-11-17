@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is the punctuation of items in a series. The comma after &ldquo;themselves&rdquo; is used conventionally to separate the first item (&ldquo;they can clone themselves&rdquo;) and the second item (&ldquo;enter a dormant state in times of drought&rdquo;) in the series of things mosses can do.&nbsp;</p><p>Choice A is incorrect because a semicolon can&rsquo;t be used in this way to separate items in a simple series such as this. Choice C is incorrect because it results in a rhetorically unacceptable sentence fragment beginning with &ldquo;And enter.&rdquo; Choice D is incorrect because it fails to use appropriate punctuation to separate the first and second items in the series. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Robin Wall Kimmerer of the Citizen Potawatomi Nation is a bryologist, a plant scientist who specializes in mosses. To Kimmerer, mosses are Earth&rsquo;s most adaptable plants: they can clone <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> enter a dormant state in times of drought, and grow in areas that don&rsquo;t have soil.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>themselves;</p>"
+      },
+      {
+        "content": "<p>themselves,</p>"
+      },
+      {
+        "content": "<p>themselves. And</p>"
+      },
+      {
+        "content": "<p>themselves</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "577b09fa",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 3,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. \"More often\" logically signals that the claim in this sentence&mdash;that new via ferratas favor recreation over utility&mdash;explains a difference between the new \"sporting activity\" routes and the older \"mode of travel\" routes. In so doing, it emphasizes and reinforces the previous claim (\"modern via ferratas are rarely designed to simply reach a summit\").</p><p>Choice A is incorrect because \"additionally\" illogically signals that this sentence&rsquo;s claim about new via ferratas adds a new, separate point to the previous claim (\"modern via ferratas are rarely designed to simply reach a summit\"). Instead, the second claim&mdash;that new routes favor recreation over utility&mdash;emphasizes and reinforces the previous one. Choice B is incorrect because \"on the other hand\" illogically signals that this sentence&rsquo;s claim about new via ferratas contrasts with or opposes the previous claim (\"modern via ferratas are rarely designed to simply reach a summit\").  Instead, the second claim&mdash;that new routes favor recreation over utility&mdash;emphasizes and reinforces the previous one. Choice D is incorrect because \"nonetheless\" illogically signals that this sentence&rsquo;s claim about new via ferratas is true despite the previous claim (\"modern via ferratas are rarely designed to simply reach a summit\"). Instead, the second claim&mdash;that new routes favor recreation over utility&mdash;emphasizes and reinforces the previous one.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Mountain climbing routes that incorporate metal rungs and cables are known as via ferratas, from the Italian phrase for &ldquo;iron path.&rdquo; As climbing these routes has shifted from a mode of travel to a sporting activity, modern via ferratas are rarely designed to simply reach a summit. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> new routes favor recreation over utility, aiming to provide a challenging climb or showcase dramatic scenery.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Additionally,</p>"
+      },
+      {
+        "content": "<p>On the other hand,</p>"
+      },
+      {
+        "content": "<p>More often,</p>"
+      },
+      {
+        "content": "<p>Nonetheless,</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "4b7a84b0",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 6,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

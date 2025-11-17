@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer because it most effectively uses data from the table to complete the statement about the depth at which the highest number of tools made from clamshells that Neanderthals collected from the beach was found. The table presents the depths at which Neanderthal clamshell tools were found, and, for each depth, the number of those tools made from clamshells that washed up on the beach and the number made from clamshells harvested from the seafloor. The table indicates that the highest number made from clamshells collected from the beach was 99 and that these tools were found at a depth of 3&ndash;4 meters. </p><p>Choice A is incorrect because the table indicates that 18 tools made from clamshells collected from the beach were found at a depth of 5&ndash;6 meters, which is fewer than the 99 tools found at a depth of 3&ndash;4 meters. Choice B is incorrect because the table indicates that 2 tools made from clamshells collected from the beach were found at a depth of 4&ndash;5 meters, which is fewer than the 99 tools found at a depth of 3&ndash;4 meters. Choice D is incorrect because the table indicates that 1 tool made from clamshells collected from the beach was found at a depth of 6&ndash;7 meters, which is fewer than the 99 tools found at a depth of 3&ndash;4 meters. </p>",
+    "stem": "<p>Which choice most effectively uses data from the table to complete the text?</p>",
+    "stimulus": "<p><figure class=\"table\"><table class=\"gdr\"><caption style=\"caption-side: top;\"><p style=\"text-align: center;\">Number and Origin of Clamshell Tools Found at Different Depths below the Surface in Neanderthal Cave</p></caption><thead><tr><th scope=\"col\" style=\"text-align: center; vertical-align: bottom;\">Depth of tools found below surface in cave (meters)</th><th scope=\"col\" style=\"text-align: center; vertical-align: bottom;\">Clamshells that Neanderthals collected from the beach</th><th scope=\"col\" style=\"text-align: center; vertical-align: bottom;\">Clamshells that Neanderthals harvested from the seafloor</th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align: center;\">2&ndash;3</th><td style=\"text-align: center;\">7</td><td style=\"text-align: center;\">0</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">3&ndash;4</th><td style=\"text-align: center;\">99</td><td style=\"text-align: center;\">33</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">4&ndash;5</th><td style=\"text-align: center;\">2</td><td style=\"text-align: center;\">0</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">5&ndash;6</th><td style=\"text-align: center;\">18</td><td style=\"text-align: center;\">7</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">6&ndash;7</th><td style=\"text-align: center;\">1</td><td style=\"text-align: center;\">0</td></tr></tbody></table></figure></p>\n<p>Two kinds of clamshell tools used by Neanderthals were dug up in a cave on the western coast of Italy. Archaeologist Paola Villa and her colleagues studied the tools and determined that Neanderthals either collected clams that had washed onto the beach or harvested clams from the seafloor and then sharpened the shells to make tools. The highest number of tools made from clamshells that were collected from the beach was found at a depth of <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>5&ndash;6 meters below the surface.</p>"
+      },
+      {
+        "content": "<p>4&ndash;5 meters below the surface.&nbsp;</p>"
+      },
+      {
+        "content": "<p>3&ndash;4 meters below the surface.</p>"
+      },
+      {
+        "content": "<p>6&ndash;7 meters below the surface.</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "af125459",
+  "skill_cd": "COE",
+  "score_band_range_cd": 3,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

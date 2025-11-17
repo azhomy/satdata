@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. It&rsquo;s given that a veterinarian recommends that each day the rabbit should eat <math alttext=\"25\"><mn>25</mn>\n</math> calories per pound of the rabbit&rsquo;s weight, plus an additional <math alttext=\"11\"><mn>11</mn>\n</math> calories. If the rabbit&rsquo;s weight is <math alttext=\"x\"><mi>x</mi>\n</math> pounds, then multiplying <math alttext=\"25\"><mn>25</mn>\n</math> calories per pound by the rabbit&rsquo;s weight, <math alttext=\"x\"><mi>x</mi>\n</math> pounds, yields <math alttext=\"25 x\"><mrow>\n\t<mn>25</mn>\n\t<mi>x</mi>\n</mrow>\n</math> calories. Adding the additional <math alttext=\"11\"><mn>11</mn>\n</math> calories that the rabbit should eat each day yields <math alttext=\"25 x plus 11\"><mrow>\n\t<mrow>\n\t\t<mn>25</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>+</mo>\n\t<mn>11</mn>\n</mrow>\n</math> calories. It&rsquo;s given that <math alttext=\"c\"><mi>c</mi>\n</math> is the total number of calories the veterinarian recommends the rabbit should eat each day if the rabbit&rsquo;s weight is <math alttext=\"x\"><mi>x</mi>\n</math> pounds. Therefore, this situation can be represented by the equation <math alttext=\"c equals 25 x plus 11\"><mrow>\n\t<mi>c</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>25</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>11</mn>\n\t</mrow>\n</mrow>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This equation represents a situation where a veterinarian recommends that each day the rabbit should eat <math alttext=\"25\"><mn>25</mn>\n</math> calories per pound of the rabbit&rsquo;s weight.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This equation represents a situation where a veterinarian recommends that each day the rabbit should eat <math alttext=\"25 plus 11\"><mn>25</mn><mo>+</mo><mn>11</mn></math>, or <math alttext=\"36\"><mn>36</mn>\n</math>, calories per pound of the rabbit&rsquo;s weight.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This equation represents a situation where a veterinarian recommends that each day the rabbit should eat <math alttext=\"11\"><mn>11</mn>\n</math> calories per pound of the rabbit&rsquo;s weight, plus an additional <math alttext=\"25\"><mn>25</mn>\n</math> calories.</p>",
+    "stem": "<p style=\"text-align: left;\">A veterinarian recommends that each day a certain rabbit should eat <math alttext=\"25\"><mn>25</mn>\n</math> calories per pound of the rabbit&rsquo;s weight, plus an additional <math alttext=\"11\"><mn>11</mn>\n</math> calories. Which equation represents this situation, where <math alttext=\"c\"><mi>c</mi>\n</math> is the total number of calories the veterinarian recommends the rabbit should eat each day if the rabbit&rsquo;s weight is <math alttext=\"x\"><mi>x</mi>\n</math> pounds?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"c equals 25 x\"><mrow>\n\t<mi>c</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>25</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"c equals 36 x\"><mrow>\n\t<mi>c</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>36</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"c equals 11 x plus 25\"><mrow>\n\t<mi>c</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>11</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>25</mn>\n\t</mrow>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"c equals 25 x plus 11\"><mrow>\n\t<mi>c</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>25</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>11</mn>\n\t</mrow>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "520c8177",
+  "skill_cd": "H.B.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Linear functions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

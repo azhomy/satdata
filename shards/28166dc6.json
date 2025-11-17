@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is subject-verb agreement. The plural verb \"are\" agrees in number with the plural compound subject \"the trefoil knot and the figure-eight knot.\" The two types of knots joined by \"and\" function as a plural subject and thus require a plural verb.</p><p>Choice A is incorrect because the singular verb \"was\" doesn&rsquo;t agree in number with the plural compound subject \"the trefoil knot and the figure-eight knot.\" Choice C is incorrect because the singular verb \"has been\" doesn&rsquo;t agree in number with the plural compound subject \"the trefoil knot and the figure-eight knot.\" Choice D is incorrect because the singular verb \"is\" doesn&rsquo;t agree in number with the plural compound subject \"the trefoil knot and the figure-eight knot.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In knot theory (the mathematical study of curved, closed loops), knots are characterized by their crossing numbers&mdash;that is, the number of times the knotted thread crosses over itself. The trefoil knot and the figure-eight knot, each with a crossing number below five, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> among the simplest possible knots with the fewest number of crossings.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>was</p>"
+      },
+      {
+        "content": "<p>are</p>"
+      },
+      {
+        "content": "<p>has been</p>"
+      },
+      {
+        "content": "<p>is</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "28166dc6",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 5,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It's given that the ratio <math alttext=\"x\"><mi>x</mi>\n</math> to <math alttext=\"y\"><mi>y</mi>\n</math> is equivalent to the ratio <math alttext=\"12\"><mn>12</mn>\n</math> to <math alttext=\"t\"><mi>t</mi>\n</math>. This can be represented by <math alttext=\"StartFraction x Over y EndFraction equals StartFraction 12 Over t EndFraction\"><mfrac><mi>x</mi><mi>y</mi></mfrac><mo>=</mo><mfrac><mn>12</mn><mi>t</mi></mfrac></math>. Substituting <math alttext=\"156\"><mn>156</mn>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> in this equation yields <math alttext=\"StartFraction 156 Over y EndFraction equals StartFraction 12 Over t EndFraction\"><mfrac><mn>156</mn><mi>y</mi></mfrac><mo>=</mo><mfrac><mn>12</mn><mi>t</mi></mfrac></math>. This can be rewritten as <math alttext=\"12 y equals 156 t\"><mn>12</mn><mi>y</mi><mo>=</mo><mn>156</mn><mi>t</mi></math>. Dividing both sides of this equation by <math alttext=\"12\"><mn>12</mn>\n</math> yields <math alttext=\"y equals 13 t\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>13</mn>\n\t\t<mi>t</mi>\n\t</mrow>\n</mrow>\n</math>. Therefore, when <math alttext=\"x equals 156\"><mrow>\n\t<mi>x</mi>\n\t<mo>=</mo>\n\t<mn>156</mn>\n</mrow>\n</math>, the value of <math alttext=\"y\"><mi>y</mi>\n</math> in terms of <math alttext=\"t\"><mi>t</mi>\n</math> is <math alttext=\"13 t\"><mrow>\n\t<mn>13</mn>\n\t<mi>t</mi>\n</mrow>\n</math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p>The ratio <math alttext=\"x\"><mi>x</mi>\n</math> to <math alttext=\"y\"><mi>y</mi>\n</math> is equivalent to the ratio <math alttext=\"12\"><mn>12</mn>\n</math> to <math alttext=\"t\"><mi>t</mi>\n</math>. When <math alttext=\"x equals 156\"><mrow>\n\t<mi>x</mi>\n\t<mo>=</mo>\n\t<mn>156</mn>\n</mrow>\n</math>, what is the value of <math alttext=\"y\"><mi>y</mi>\n</math> in terms of <math alttext=\"t\"><mi>t</mi>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"13 t\"><mrow>\n\t<mn>13</mn>\n\t<mi>t</mi>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"12 t\"><mrow>\n\t<mn>12</mn>\n\t<mi>t</mi>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"144 t\"><mrow>\n\t<mn>144</mn>\n\t<mi>t</mi>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"168 t\"><mrow>\n\t<mn>168</mn>\n\t<mi>t</mi>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "763e6769",
+  "skill_cd": "Q.A.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Ratios, rates, proportional relationships, and units",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

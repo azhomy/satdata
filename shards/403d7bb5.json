@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The word &ldquo;falling&rdquo; occurs in the middle of a clause and isn&rsquo;t part of a supplement, so we don&rsquo;t need any punctuation after it. We can see this more clearly if we simplify the rest of the sentence: &ldquo;The reason seeds appear to float while falling is that their plumes enhance drag.&rdquo;&nbsp;. </p><p>Choice A is incorrect. This doesn&rsquo;t complete the text in a way that conforms to the conventions of Standard English. The word &ldquo;falling&rdquo; occurs in the middle of a clause and isn&rsquo;t part of a supplement, so we don&rsquo;t need any punctuation after it. We can see this more clearly if we simplify the sentence: &ldquo;The reason seeds appear to float while falling is that their plumes enhance drag.&rdquo;&nbsp;. Choice B is incorrect. This doesn&rsquo;t complete the text in a way that conforms to the conventions of Standard English. The word &ldquo;falling&rdquo; occurs in the middle of a clause and isn&rsquo;t part of a supplement, so we don&rsquo;t need any punctuation after it. We can see this more clearly if we simplify the sentence: &ldquo;The reason seeds appear to float while falling is that their plumes enhance drag.&rdquo;&nbsp;. Choice C is incorrect. This doesn&rsquo;t complete the text in a way that conforms to the conventions of Standard English. The word &ldquo;falling&rdquo; occurs in the middle of a clause and isn&rsquo;t part of a supplement, so we don&rsquo;t need any punctuation after it. We can see this more clearly if we simplify the sentence: &ldquo;The reason seeds appear to float while falling is that their plumes enhance drag.&rdquo;&nbsp;. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>According to Naomi Nakayama of the University of Edinburgh, the reason seeds from a dying dandelion appear to float in the air while <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> is that their porous plumes enhance drag, allowing the seeds to stay airborne long enough for the wind to disperse them throughout the surrounding area.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>falling,</p>"
+      },
+      {
+        "content": "<p>falling:</p>"
+      },
+      {
+        "content": "<p>falling;</p>"
+      },
+      {
+        "content": "<p>falling</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "403d7bb5",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 4,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

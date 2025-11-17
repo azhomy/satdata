@@ -1,0 +1,23 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"27\"><mn>27</mn>\n</math>. Multiplying both sides of the given equation by <math alttext=\"3\"><mn>3</mn>\n</math> yields&nbsp;<math alttext=\"3 left parenthesis 6 plus x right parenthesis equals 3 left parenthesis 9 right parenthesis\"><mn>3</mn><mfenced><mrow><mn>6</mn><mo>+</mo><mi>x</mi></mrow></mfenced><mo>=</mo><mn>3</mn><mfenced><mn>9</mn></mfenced></math>, or&nbsp;<math alttext=\"18 plus 3 x equals 27\"><mn>18</mn><mo>+</mo><mn>3</mn><mi>x</mi><mo>=</mo><mn>27</mn></math>. Therefore, the value of&nbsp;<math alttext=\"18 plus 3 x\"><mn>18</mn><mo>+</mo><mn>3</mn><mi>x</mi></math> is <math alttext=\"27\"><mn>27</mn>\n</math>.</p>",
+    "stem": "<p>If <math alttext=\"6 plus x equals 9\"><mn>6</mn><mo>+</mo><mi>x</mi><mo>=</mo><mn>9</mn></math>, what is the value of <math alttext=\"18 plus 3 x\"><mn>18</mn><mo>+</mo><mn>3</mn><mi>x</mi></math>?</p>",
+    "type": "spr",
+    "answerOptions": [],
+    "correct_answer": [
+      "27"
+    ]
+  },
+  "questionId": "3c4ce699",
+  "skill_cd": "H.A.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Linear equations in one variable",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": false
+}

@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It's given that the area of a square is <math alttext=\"64\"><mn>64</mn>\n</math> square inches. The area <math alttext=\"upper A\"><mi>A</mi>\n</math>, in square inches, of a square is given by the formula <math alttext=\"upper A equals s squared\"><mi>A</mi><mo>=</mo><msup><mi>s</mi><mn>2</mn></msup></math>, where <math alttext=\"s\"><mi>s</mi>\n</math> is the side length, in inches, of the square. Substituting <math alttext=\"64\"><mn>64</mn>\n</math> for <math alttext=\"upper A\"><mi>A</mi>\n</math> in this formula yields <math alttext=\"64 equals s squared\"><mn>64</mn><mo>=</mo><msup><mi>s</mi><mn>2</mn></msup></math>. Taking the positive square root of both sides of this equation yields <math alttext=\"8 equals s\"><mn>8</mn><mo>=</mo><mi>s</mi></math>. Thus, the side length, in inches, of this square is <math alttext=\"8\"><mn>8</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the area, in square inches, of the square, not the side length, in inches, of the square.</p>\n<p>Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">The area of a square is <math alttext=\"64\"><mn>64</mn>\n</math> square inches. What is the side length, in inches, of this square?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"8\"><mn>8</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"16\"><mn>16</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"64\"><mn>64</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"128\"><mn>128</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "59cb654c",
+  "skill_cd": "S.A.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Area and volume",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": true
+}

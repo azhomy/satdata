@@ -1,0 +1,23 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"17\"><mn>17</mn>\n</math>. If one value is multiplied by a number, then the other value must be multiplied by the same number in order to maintain the same ratio. It&rsquo;s given that <math alttext=\"j\"><mi>j</mi>\n</math> is multiplied by <math alttext=\"17\"><mn>17</mn>\n</math>. Therefore, in order to maintain the same ratio, <math alttext=\"k\"><mi>k</mi>\n</math> must also be multiplied by <math alttext=\"17\"><mn>17</mn>\n</math>.</p>",
+    "stem": "<p style=\"text-align: left;\">For the values <math alttext=\"j\"><mi>j</mi>\n</math> and <math alttext=\"k\"><mi>k</mi>\n</math>, the ratio of <math alttext=\"j\"><mi>j</mi>\n</math> to <math alttext=\"k\"><mi>k</mi>\n</math> is <math alttext=\"11\"><mn>11</mn>\n</math> to <math alttext=\"12\"><mn>12</mn>\n</math>. If <math alttext=\"j\"><mi>j</mi>\n</math> is multiplied by <math alttext=\"17\"><mn>17</mn>\n</math>, what is <math alttext=\"k\"><mi>k</mi>\n</math> multiplied by in order to maintain the same ratio?</p>",
+    "type": "spr",
+    "answerOptions": [],
+    "correct_answer": [
+      "17"
+    ]
+  },
+  "questionId": "61b87506",
+  "skill_cd": "Q.A.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Ratios, rates, proportional relationships, and units",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

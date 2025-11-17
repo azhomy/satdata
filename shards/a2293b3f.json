@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is punctuation use between a subject and a verb. When, as in this case, a subject (\"the strings inside the instrument\") is immediately followed by a main verb (\"are plucked\"), no punctuation is needed.</p><p>Choice A is incorrect because no punctuation is needed between the subject and the verb. Choice C is incorrect because no punctuation is needed between the subject and the verb. Choice D is incorrect because no punctuation is needed between the subject and the verb.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>A harpsichord may look just like a piano, but the difference between the two instruments is easy to hear. When a harpsichord&rsquo;s keys are pressed, the strings inside the <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> are plucked, not struck.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>instrument:</p>"
+      },
+      {
+        "content": "<p>instrument</p>"
+      },
+      {
+        "content": "<p>instrument&mdash;</p>"
+      },
+      {
+        "content": "<p>instrument,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "a2293b3f",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 2,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

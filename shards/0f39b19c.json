@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is punctuation use between sentences. In this choice, the period is used correctly to mark the boundary between one sentence (&ldquo;Defying&hellip;fast&rdquo;) and another sentence that begins with a supplementary phrase (&ldquo;During&hellip;Olympics&rdquo;). </p><p>Choice A is incorrect. When a dash is present in a sentence (&ldquo;ran&mdash;fast&rdquo;), it&rsquo;s not conventional to use another dash (&ldquo;fast&mdash;during&rdquo;) to mark the boundary between sentences because it creates a potentially confusing sentence. In this context, a period, semicolon, or colon would be clear and more conventional. Choice B is incorrect because it results in a run-on sentence. The sentences (&ldquo;Defying&hellip;fast&rdquo;) and (&ldquo;during&hellip;Olympics&rdquo;) are fused without punctuation and/or a conjunction. Choice C is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to mark the boundary between sentences. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>After a spate of illnesses as a child, Wilma Rudolph was told she might never walk again. Defying all odds, Rudolph didn&rsquo;t just walk, she <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the 1960 Summer Olympics in Rome, she won both the 100- and 200-meter dashes and clinched first place for her team in the 4x100-meter relay, becoming the first US woman to win three gold medals in a single Olympics. </p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>ran&mdash;fast&mdash;during</p>"
+      },
+      {
+        "content": "<p>ran&mdash;fast during</p>"
+      },
+      {
+        "content": "<p>ran&mdash;fast, during</p>"
+      },
+      {
+        "content": "<p>ran&mdash;fast. During</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "0f39b19c",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 4,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

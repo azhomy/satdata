@@ -1,0 +1,23 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"52\"><mn>52</mn>\n</math>. It's given that <math alttext=\"13\"><mn>13</mn>\n</math> is <math alttext=\"p percent sign\"><mi>p</mi><mo>%</mo></math> of <math alttext=\"25\"><mn>25</mn>\n</math>. It follows that <math alttext=\"StartFraction 13 Over 25 EndFraction equals StartFraction p Over 100 EndFraction\"><mrow>\n\t<mfrac>\n\t\t<mn>13</mn>\n\t\t<mn>25</mn>\n\t</mfrac>\n\t<mo>=</mo>\n\t<mfrac>\n\t\t\t<mi>p</mi>\n\t\t\t<mn>100</mn>\n\t\t</mfrac>\n</mrow>\n</math>. Multiplying both sides of this equation by <math alttext=\"100\"><mn>100</mn>\n</math> gives <math alttext=\"52 equals p\"><mrow>\n\t<mn>52</mn>\n\t<mo>=</mo>\n\t<mi>p</mi>\n</mrow>\n</math>. Therefore, the value of <math alttext=\"p\"><mi>p</mi>\n</math> is <math alttext=\"52\"><mn>52</mn>\n</math>.</p>",
+    "stem": "<p style=\"text-align: left;\"><math alttext=\"13\"><mn>13</mn>\n</math> is&nbsp;<math alttext=\"p percent sign\"><mi>p</mi><mo>%</mo></math> of <math alttext=\"25\"><mn>25</mn>\n</math>. What is the value of <math alttext=\"p\"><mi>p</mi>\n</math>?</p>",
+    "type": "spr",
+    "answerOptions": [],
+    "correct_answer": [
+      "52"
+    ]
+  },
+  "questionId": "e9f4521a",
+  "skill_cd": "Q.B.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Percentages",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

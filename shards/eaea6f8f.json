@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer because it describes how the underlined portion of the sentence functions in the text as a whole. The text begins by discussing ordinary soap bubbles, objects that usually exist for less than a minute before popping due to either evaporation or gravity-induced drainage. The text then goes on to mention work by researchers Aymeric Roux and colleagues, who have discovered how to increase the longevity of bubbles by altering their chemical composition. Finally, the underlined portion of the text describes how this process works: since the bubble contains both water and glycerol, it can draw water molecules from the surrounding air to replace those lost to evaporation. Therefore, the underlined portion of the sentence describes the effects of a process devised by researchers that increases the longevity of an object described in the text.</p><p>Choice B is incorrect because the circumstance that prompted the research is discussed in the first sentence of the text, not the underlined portion. Choice C is incorrect because the underlined portion of the text does not address why soap bubbles must eventually rupture. Rather, it explains how the longevity of soap bubbles can be extended. Choice D is incorrect because the underlined portion of the text does not mention any future experiments.</p>",
+    "stem": "<p>Which choice best states the purpose of the underlined portion in the text as a whole?</p>",
+    "stimulus": "<p>Ordinary soap bubbles usually exist for a minute or less before popping due to either a rupture forced by gravity-induced drainage or the evaporation of the liquid from which the bubble is composed. But physicist Aymeric Roux and colleagues discovered ways to mitigate these factors, resulting in bubbles that can last for a year or more. For example, glycerol tends to adhere to water molecules, so <span role=\"region\" aria-label=\"Referenced Content\"><u>a bubble with a shell that contains both water and glycerol is able to draw additional water molecules from the surrounding air and thereby compensate for evaporation.</u></span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>It describes the effects of a process devised by researchers that increases the longevity of an object discussed in the text.</p>"
+      },
+      {
+        "content": "<p>It details the circumstances that prompted the research discussed in the text.</p>"
+      },
+      {
+        "content": "<p>It presents a reason why the phenomenon discussed in the text that the researchers wanted to avoid will inevitably occur.</p>"
+      },
+      {
+        "content": "<p>It mentions a method discussed in the text that researchers intend to test in future experiments.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "eaea6f8f",
+  "skill_cd": "TSP",
+  "score_band_range_cd": 3,
+  "skill_desc": "Text Structure and Purpose",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The text says that crab burrowing in the pannes enables plants to grow there again. It also says that crab burrowing at the edges of the marsh speeds up marsh loss. This suggests that burrowing crabs can either help or hurt marshes, depending on where they&rsquo;re located. </p><p>Choice A is incorrect. This inference isn&rsquo;t supported. The text never discusses pannes of different sizes. Choice C is incorrect. This inference isn&rsquo;t supported. The text never suggests that crabs do more burrowing in the pannes (the areas with standing water) than they do at the edges. Rather, the text says that the burrowing that happens in the pannes is beneficial, while the burrowing that happens at the edges is harmful. Choice D is incorrect. This inference isn&rsquo;t supported. The text never discusses the intensity of crab burrowing, nor does it discuss the size of the panne relative to the size of the marsh. </p>",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>Tides can deposit large quantities of dead vegetation within a salt marsh, smothering healthy plants and leaving a salt panne&mdash;a depression devoid of plants that tends to trap standing water&mdash;in the marsh&rsquo;s interior. Ecologist Kathryn Beheshti and colleagues found that burrowing crabs living within these pannes improve drainage by loosening the soil, leading the pannes to shrink as marsh plants move back in. At salt marsh edges, however, crab-induced soil loosening can promote marsh loss by accelerating erosion, suggesting that the burrowing action of crabs <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> &nbsp; &nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>can be beneficial to marshes with small pannes but can be harmful to marshes with large pannes.</p>"
+      },
+      {
+        "content": "<p>may promote increases in marsh plants or decreases in marsh plants, depending on the crabs&rsquo; location.</p>"
+      },
+      {
+        "content": "<p>tends to be more heavily concentrated in areas of marsh interiors with standing water than at marsh edges.</p>"
+      },
+      {
+        "content": "<p>varies in intensity depending on the size of the panne relative to the size of the surrounding marsh.</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "d1539546",
+  "skill_cd": "INF",
+  "score_band_range_cd": 6,
+  "skill_desc": "Inferences",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

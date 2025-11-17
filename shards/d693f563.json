@@ -1,0 +1,23 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"56\"><mn>56</mn>\n</math>. It&rsquo;s given that Cedric had <math alttext=\"35\"><mn>35</mn>\n</math> plants in his garden last year and that the number of plants in Cedric's garden this year is <math alttext=\"60 percent sign\"><mn>60</mn><mo>%</mo></math> greater than the number of plants in his garden last year. It follows that the number of plants in Cedric&rsquo;s garden this year is <math alttext=\"35\"><mn>35</mn>\n</math> plus <math alttext=\"60 percent sign\"><mn>60</mn><mo>%</mo></math> of <math alttext=\"35\"><mn>35</mn>\n</math>, which is equal to <math alttext=\"35 plus 35 left parenthesis StartFraction 60 Over 100 EndFraction right parenthesis\"><mn>35</mn><mo>+</mo><mn>35</mn><mfenced><mfrac><mn>60</mn><mn>100</mn></mfrac></mfenced></math>, or <math alttext=\"35 plus 35 left parenthesis 0.6 right parenthesis\"><mn>35</mn><mo>+</mo><mn>35</mn><mfenced><mn>0.6</mn></mfenced></math>. This expression is equivalent to <math alttext=\"35 plus 21\"><mn>35</mn><mo>+</mo><mn>21</mn></math>, or <math alttext=\"56\"><mn>56</mn>\n</math>. Therefore, Cedric has <math alttext=\"56\"><mn>56</mn>\n</math> plants in his garden this year.</p>",
+    "stem": "<p>Last year, Cedric had <math alttext=\"35\"><mn>35</mn>\n</math> plants in his garden. This year, the number of plants in Cedric&rsquo;s garden is <math alttext=\"60 percent sign\"><mn>60</mn>\n<mo>%</mo></math> greater than the number of plants in his garden last year. How many plants does Cedric have in his garden this year?</p>",
+    "type": "spr",
+    "answerOptions": [],
+    "correct_answer": [
+      "56"
+    ]
+  },
+  "questionId": "d693f563",
+  "skill_cd": "Q.B.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Percentages",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is correct. It&rsquo;s given that the employee takes <math alttext=\"1.5\"><mn>1.5</mn></math> minutes to prepare a sandwich. Multiplying <math alttext=\"1.5\"><mn>1.5</mn></math> by the number of sandwiches, <math alttext=\"x\"><mi>x</mi></math>, yields <math alttext=\"1.5 x\"><mn>1.5</mn><mi>x</mi></math>, the amount of time the employee spends preparing <math alttext=\"x\"><mi>x</mi></math> sandwiches. It&rsquo;s also given that the employee takes <math alttext=\"1.9\"><mn>1.9</mn></math> minutes to prepare a salad. Multiplying <math alttext=\"1.9\"><mn>1.9</mn></math> by the number of salads, <math alttext=\"y\"><mi>y</mi></math>, yields <math alttext=\"1.9 y\"><mn>1.9</mn><mi>y</mi></math>, the amount of time the employee spends preparing <math alttext=\"y\"><mi>y</mi></math> salads. It follows that the total amount of time, in minutes, the employee spends preparing <math alttext=\"x\"><mi>x</mi></math> sandwiches and <math alttext=\"y\"><mi>y</mi></math> salads is&nbsp;<math alttext=\"1.5 x plus 1.9 y\"><mn>1.5</mn><mi>x</mi><mo>+</mo><mn>1.9</mn><mi>y</mi></math>. It's given that the employee spends a total of&nbsp;<math alttext=\"46.1\"><mn>46.1</mn></math> minutes preparing <math alttext=\"x\"><mi>x</mi></math> sandwiches and <math alttext=\"y\"><mi>y</mi></math> salads. Thus, the equation&nbsp;<math alttext=\"1.5 x plus 1.9 y equals 46.1\"><mn>1.5</mn><mi>x</mi><mo>+</mo><mn>1.9</mn><mi>y</mi><mo>=</mo><mn>46.1</mn></math> represents this situation.</p>\n<p>Choice A is incorrect. This equation represents a situation where it takes the employee <math alttext=\"1.9\"><mn>1.9</mn></math> minutes, rather than <math alttext=\"1.5\"><mn>1.5</mn></math> minutes, to prepare a sandwich and <math alttext=\"1.5\"><mn>1.5</mn></math> minutes, rather than <math alttext=\"1.9\"><mn>1.9</mn></math> minutes, to prepare a salad.</p>\n<p>Choice C is incorrect. This equation represents a situation where it takes the employee <math alttext=\"1\"><mn>1</mn></math> minute, rather than <math alttext=\"1.5\"><mn>1.5</mn></math> minutes, to prepare a sandwich and <math alttext=\"1\"><mn>1</mn></math> minute, rather than <math alttext=\"1.9\"><mn>1.9</mn></math> minutes, to prepare a salad.</p>\n<p>Choice D is incorrect. This equation represents a situation where it takes the employee <math alttext=\"30.7\"><mn>30.7</mn></math> minutes, rather than <math alttext=\"1.5\"><mn>1.5</mn></math> minutes, to prepare a sandwich and <math alttext=\"24.3\"><mn>24.3</mn></math> minutes, rather than <math alttext=\"1.9\"><mn>1.9</mn></math> minutes, to prepare a salad.</p>",
+    "stem": "<p style=\"text-align: left;\">An employee at a restaurant prepares sandwiches and salads. It takes the employee <math alttext=\"1.5\"><mn>1.5</mn>\n</math> minutes to prepare a sandwich and <math alttext=\"1.9\"><mn>1.9</mn>\n</math> minutes to prepare a salad. The employee spends a total of <math alttext=\"46.1\"><mn>46.1</mn>\n</math> minutes preparing <math alttext=\"x\"><mi>x</mi>\n</math> sandwiches and <math alttext=\"y\"><mi>y</mi>\n</math> salads. Which equation represents this situation?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"1.9 x plus 1.5 y equals 46.1\"><mn>1.9</mn><mi>x</mi><mo>+</mo><mn>1.5</mn><mi>y</mi><mo>=</mo><mn>46.1</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"1.5 x plus 1.9 y equals 46.1\"><mn>1.5</mn><mi>x</mi><mo>+</mo><mn>1.9</mn><mi>y</mi><mo>=</mo><mn>46.1</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"x plus y equals 46.1\"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>46.1</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"30.7 x plus 24.3 y equals 46.1\"><mn>30.7</mn><mi>x</mi><mo>+</mo><mn>24.3</mn><mi>y</mi><mo>=</mo><mn>46.1</mn></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "b450ab03",
+  "skill_cd": "H.C.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Linear equations in two variables",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

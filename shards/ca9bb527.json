@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. It's given by the second equation in the system that <math alttext=\"y equals 19\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mn>19</mn>\n</mrow>\n</math>. Substituting <math alttext=\"19\"><mn>19</mn>\n</math> for <math alttext=\"y\"><mi>y</mi>\n</math> in the first equation yields <math alttext=\"19 equals 4 x minus 9\"><mrow>\n\t<mn>19</mn>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>4</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>-</mo>\n\t\t<mn>9</mn>\n\t</mrow>\n</mrow>\n</math>. Adding <math alttext=\"9\"><mn>9</mn>\n</math> to both sides of this equation yields <math alttext=\"28 equals 4 x\"><mrow>\n\t<mn>28</mn>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>4</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n</mrow>\n</math>. Dividing both sides of this equation by <math alttext=\"4\"><mn>4</mn>\n</math> yields <math alttext=\"7 equals x\"><mrow>\n\t<mn>7</mn>\n\t<mo>=</mo>\n\t<mi>x</mi>\n</mrow>\n</math>. Therefore, since <math alttext=\"x equals 7\"><mrow>\n\t<mi>x</mi>\n\t<mo>=</mo>\n\t<mn>7</mn>\n</mrow>\n</math> and <math alttext=\"y equals 19\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mn>19</mn>\n</mrow>\n</math>, the solution <math alttext=\"left parenthesis x comma y right parenthesis\"><mfenced><mrow><mi>x</mi><mo>,</mo><mi>y</mi></mrow></mfenced></math> to the given system of equations is <math alttext=\"left parenthesis 7 comma 19 right parenthesis\"><mfenced><mrow><mn>7</mn><mo>,</mo><mn>19</mn></mrow></mfenced></math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"y equals 4 x minus 9\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>4</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>-</mo>\n\t\t<mn>9</mn>\n\t</mrow>\n</mrow>\n</math><br /><math alttext=\"y equals 19\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mn>19</mn>\n</mrow>\n</math></p>\n<p style=\"text-align: left;\">What is the solution <math alttext=\"left parenthesis x comma y right parenthesis\"><mfenced><mrow><mi>x</mi><mo>,</mo><mi>y</mi></mrow></mfenced></math>&nbsp;to the given system of equations?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"left parenthesis 4 comma 19 right parenthesis\"><mfenced><mrow><mrow><mn>4</mn></mrow><mo>,</mo><mrow><mn>19</mn></mrow></mrow></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"left parenthesis 7 comma 19 right parenthesis\"><mfenced><mrow><mrow><mn>7</mn></mrow><mo>,</mo><mrow><mn>19</mn></mrow></mrow></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"left parenthesis 19 comma 4 right parenthesis\"><mfenced><mrow><mrow><mn>19</mn></mrow><mo>,</mo><mrow><mn>4</mn></mrow></mrow></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"left parenthesis 19 comma 7 right parenthesis\"><mfenced><mrow><mrow><mn>19</mn></mrow><mo>,</mo><mrow><mn>7</mn></mrow></mrow></mfenced></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "ca9bb527",
+  "skill_cd": "H.D.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Systems of two linear equations in two variables",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

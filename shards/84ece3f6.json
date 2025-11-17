@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer because as used in the text, &ldquo;assumed&rdquo; most nearly means acquired, or came to possess. The text portrays a character named Drowne carving a figure out of wood. At first &ldquo;irregular and misty,&rdquo; or haphazard and indistinct, the figure&rsquo;s outline gradually showed &ldquo;distincter grace and beauty&rdquo; until the general design of the carved object &ldquo;was now obvious to the common eye,&rdquo; or plainly recognizable to anyone. In other words, as Drowne continued to carve, the wooden object came to possess, or acquired, greater precision, changing from an indistinct outline or shape into a graceful, beautiful, and clearly recognizable form. </p><p>Choice B is incorrect. Although in some contexts &ldquo;assumed&rdquo; can mean acknowledged, or recognized, it doesn&rsquo;t have that meaning in this context because an inanimate object like the wooden figure can&rsquo;t acknowledge its own precision. Choice C is incorrect because there&rsquo;s nothing in the text to suggest that the wooden figure merely imitated, or mimicked, precision. Rather, the text suggests that as Drowne carved his wooden figure, it gradually became more precise. Choice D is incorrect. Although in some contexts &ldquo;assumed&rdquo; can mean speculated, or supposed based on incomplete information, it doesn&rsquo;t have that meaning in this context because an inanimate object like the wooden figure can&rsquo;t speculate about its own precision. </p>",
+    "stem": "<p>As used in the text, what does the word &ldquo;assumed&rdquo; most nearly mean?</p>",
+    "stimulus": "<p>The following text is adapted from Nathaniel Hawthorne&rsquo;s 1844 short story &ldquo;Drowne&rsquo;s Wooden Image.&rdquo; Drowne, a young man, is carving a wooden figure to decorate the front of a ship.</p>\n<p style=\"padding-left:1em\">Day by day, the work <span role=\"region\" aria-label=\"Referenced Content\"><u>assumed</u></span> greater precision, and settled its irregular and misty outline into distincter grace and beauty. The general design was now obvious to the common eye.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Acquired</p>"
+      },
+      {
+        "content": "<p>Acknowledged</p>"
+      },
+      {
+        "content": "<p>Imitated</p>"
+      },
+      {
+        "content": "<p>Speculated</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "84ece3f6",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 4,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

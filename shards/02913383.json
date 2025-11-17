@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is subject-verb agreement. The singular verb \"creates\" agrees in number with the singular subject \"technique.\"</p><p>Choice A is incorrect because the plural verb \"create\" doesn&rsquo;t agree in number with the singular subject \"technique.\" Choice B is incorrect because the plural verb \"are creating\" doesn&rsquo;t agree in number with the singular subject \"technique.\" Choice C is incorrect because the plural verb \"have created\" doesn&rsquo;t agree in number with the singular subject \"technique.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>&ldquo;He was just the man for such a place, and it was just the place for such a man.&rdquo; This line is from Frederick Douglass&rsquo;s autobiography <em>Narrative of the Life of Frederick Douglass</em> (1845). It&rsquo;s an example of antimetabole, a writing technique that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> emphasis by repeating a statement in a reversed order.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>create</p>"
+      },
+      {
+        "content": "<p>are creating</p>"
+      },
+      {
+        "content": "<p>have created</p>"
+      },
+      {
+        "content": "<p>creates</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "02913383",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 2,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

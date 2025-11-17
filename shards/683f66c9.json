@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because in context, sharing \"similarities with\" means having some resemblance to. The text establishes a comparison between two groups of mammals, stating that although they aren&rsquo;t closely related, hedgehog tenrecs and true hedgehogs play similar roles in their habitats, a circumstance that has resulted in the independent development of some of the same physical traits. This context supports the idea that hedgehog tenrecs resemble, or share basic similarities with, true hedgehogs in some respects.</p><p>Choice A is incorrect because the text doesn&rsquo;t suggest that hedgehog tenrecs are \"examples of,\" or representative of, true hedgehogs. The text states that despite some shared physical traits, the two groups of mammals aren&rsquo;t closely related; therefore, hedgehog tenrecs can&rsquo;t be examples of true hedgehogs. Choice B is incorrect because in this context, \"concerns about\" would mean worries about or interests in. The text focuses on the various physical traits that hedgehog tenrecs and true hedgehogs share. There&rsquo;s nothing in the text to suggest why hedgehog tenrecs would be worried about true hedgehogs, or why they would be interested in them. Choice C is incorrect because in this context, \"indications of\" would mean evidence of. By listing a set of traits that hedgehog tenrecs share with true hedgehogs, the text establishes a comparison between the two groups of mammals, and saying that the traits shared within one group of mammals provide evidence of another group of mammals wouldn&rsquo;t be an effective way to establish the similarities between the two groups.</p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Though not closely related, the hedgehog tenrecs of Madagascar share basic <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> true hedgehogs, including protective spines, pointed snouts, and small body size&mdash;traits the two groups of mammals independently developed in response to equivalent roles in their respective habitats.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>examples of</p>"
+      },
+      {
+        "content": "<p>concerns about</p>"
+      },
+      {
+        "content": "<p>indications of</p>"
+      },
+      {
+        "content": "<p>similarities with</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "683f66c9",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 3,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

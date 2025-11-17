@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer because it gives the age for the fossil discovered by Wang and colleagues that is directly supported by the text. According to the text, Xin Wang and colleagues discovered a 164-million-year-old plant fossil. This plant fossil included a flower bud, which the researchers believe provides evidence that flowering plants emerged in the Jurassic period, which falls between 145 million and 201 million years ago. </p><p>Choice A is incorrect because the text states that Wang and colleagues discovered a 164-million-year-old flowering plant fossil in China, not one that is 150 million years old. Although 150 million years ago would fall within the Jurassic period, according to the text it isn&rsquo;t the age of the discovered fossil. Choice B is incorrect because the text states that Wang and colleagues discovered a 164-million-year-old flowering plant fossil in China, not one that is 145 million years old. Although 145 million years ago would fall at the end of the Jurassic period, according to the text it isn&rsquo;t the age of the discovered fossil. Choice D is incorrect because the text states that Wang and colleagues discovered a 164-million-year-old flowering plant fossil in China, not one that is 201 million years old. Although 201 million years ago would fall at the beginning of the Jurassic period, according to the text it isn&rsquo;t the age of the discovered fossil. </p>",
+    "stem": "<p>According to the text, how old was the fossil that Wang and colleagues discovered?</p>",
+    "stimulus": "<p>Xin Wang and colleagues have discovered the earliest known example of a flower bud in a 164-million-year-old plant fossil in China. The researchers have named the new species <em>Florigerminis jurassica. </em>They believe that the discovery pushes the emergence of flowering plants, or angiosperms, back to the Jurassic period, which occurred between 145 million and 201 million years ago.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>150 million years old</p>"
+      },
+      {
+        "content": "<p>145 million years old</p>"
+      },
+      {
+        "content": "<p>164 million years old</p>"
+      },
+      {
+        "content": "<p>201 million years old</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "04bcb7a9",
+  "skill_cd": "CID",
+  "score_band_range_cd": 2,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

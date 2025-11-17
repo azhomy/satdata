@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It's given that the sum of a number <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"7\"><mn>7</mn></math> is twice as large as a number <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y\"><mi>y</mi></math>. This can be described by the equation <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x plus 7 equals 2 y\"><mi>x</mi><mo>+</mo><mn>7</mn><mo>=</mo><mn>2</mn><mi>y</mi></math>. It&rsquo;s also given that the number <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y\"><mi>y</mi></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3\"><mn>3</mn></math> less than the number <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math>. This can be described by the equation <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y equals x minus 3\"><mi>y</mi><mo>=</mo><mi>x</mi><mo>-</mo><mn>3</mn></math>. Therefore, the system consisting of the equations <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x plus 7 equals 2 y\"><mi>x</mi><mo>+</mo><mn>7</mn><mo>=</mo><mn>2</mn><mi>y</mi></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y equals x minus 3\"><mi>y</mi><mo>=</mo><mi>x</mi><mo>-</mo><mn>3</mn></math> describes this situation.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. The equation <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y equals 3 minus x\"><mi>y</mi><mo>=</mo><mn>3</mn><mo>-</mo><mi>x</mi></math> describes a situation where the number <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y\"><mi>y</mi></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math> less than <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3\"><mn>3</mn></math>.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. The equation <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2 left parenthesis x plus 7 right parenthesis equals y\"><mn>2</mn><mfenced><mrow><mi>x</mi><mo>+</mo><mn>7</mn></mrow></mfenced><mo>=</mo><mi>y</mi></math> describes a situation where the number <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y\"><mi>y</mi></math> is twice the sum of a number <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"7\"><mn>7</mn></math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. The equation <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2 left parenthesis x plus 7 right parenthesis equals y\"><mn>2</mn><mfenced><mrow><mi>x</mi><mo>+</mo><mn>7</mn></mrow></mfenced><mo>=</mo><mi>y</mi></math> describes a situation where the number <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y\"><mi>y</mi></math> is twice the sum of a number <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"7\"><mn>7</mn></math>, and the equation <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y equals 3 minus x\"><mi>y</mi><mo>=</mo><mn>3</mn><mo>-</mo><mi>x</mi></math> describes a situation where a number <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y\"><mi>y</mi></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math> less than <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3\"><mn>3</mn></math>.</p>",
+    "stem": "<p style=\"text-align: left;\">The sum of a number <math alttext=\"x\"><mi>x</mi>\n</math> and <math alttext=\"7\"><mn>7</mn>\n</math> is twice as large as a number <math alttext=\"y\"><mi>y</mi>\n</math>. The number <math alttext=\"y\"><mi>y</mi>\n</math> is <math alttext=\"3\"><mn>3</mn>\n</math> less than the number <math alttext=\"x\"><mi>x</mi>\n</math>. Which system of equations describes this situation?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"x plus 7 equals 2 y\"><mi>x</mi><mo>+</mo><mrow><mn>7</mn></mrow><mo>=</mo><mn>2</mn><mi>y</mi></math></p>\n<p><math alttext=\"y equals x minus 3\"><mi>y</mi><mo>=</mo><mi>x</mi><mo>-</mo><mrow><mn>3</mn></mrow></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"x plus 7 equals 2 y\"><mi>x</mi><mo>+</mo><mrow><mn>7</mn></mrow><mo>=</mo><mn>2</mn><mi>y</mi></math></p>\n<p><math alttext=\"y equals 3 minus x\"><mi>y</mi><mo>=</mo><mrow><mn>3</mn></mrow><mo>-</mo><mi>x</mi></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"2 left parenthesis x plus 7 right parenthesis equals y\"><mn>2</mn><mfenced><mrow><mi>x</mi><mo>+</mo><mrow><mn>7</mn></mrow></mrow></mfenced><mo>=</mo><mi>y</mi></math></p>\n<p><math alttext=\"y equals x minus 3\"><mi>y</mi><mo>=</mo><mi>x</mi><mo>-</mo><mrow><mn>3</mn></mrow></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"2 left parenthesis x plus 7 right parenthesis equals y\"><mn>2</mn><mfenced><mrow><mi>x</mi><mo>+</mo><mrow><mn>7</mn></mrow></mrow></mfenced><mo>=</mo><mi>y</mi></math></p>\n<p><math alttext=\"y equals 3 minus x\"><mi>y</mi><mo>=</mo><mrow><mn>3</mn></mrow><mo>-</mo><mi>x</mi></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "6e50ce28",
+  "skill_cd": "H.D.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Systems of two linear equations in two variables",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": false
+}

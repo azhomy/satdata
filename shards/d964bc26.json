@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. Adding <math alttext=\"57\"><mn>57</mn>\n</math> to each side of the given equation yields <math alttext=\"y equals p x plus 57\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mi>p</mi>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>57</mn>\n</mrow>\n</mrow>\n</math>. Therefore, the equation <math alttext=\"y equals p x plus 57\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mi>p</mi>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>57</mn>\n</mrow>\n</mrow>\n</math> correctly expresses <math alttext=\"y\"><mi>y</mi>\n</math> in terms of <math alttext=\"p\"><mi>p</mi>\n</math> and <math alttext=\"x\"><mi>x</mi>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual errors.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"y minus 57 equals p x\"><mrow>\n\t<mrow>\n\t\t<mi>y</mi>\n\t\t<mo>-</mo>\n\t\t<mn>57</mn>\n\t</mrow>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mi>p</mi>\n\t\t<mi>x</mi>\n\t</mrow>\n</mrow>\n</math></p>\n<p style=\"text-align: left;\">The given equation relates the positive numbers <math alttext=\"p\"><mi>p</mi>\n</math>, <math alttext=\"x\"><mi>x</mi>\n</math>, and <math alttext=\"y\"><mi>y</mi>\n</math>. Which equation correctly expresses <math alttext=\"y\"><mi>y</mi>\n</math> in terms of <math alttext=\"p\"><mi>p</mi>\n</math> and <math alttext=\"x\"><mi>x</mi>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"y equals 57 x plus p\"><mi>y</mi><mo>=</mo><mrow><mn>57</mn></mrow><mi>x</mi><mo>+</mo><mi>p</mi></math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"y equals p x plus 57\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mi>p</mi>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>57</mn>\n\t</mrow>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"y equals 57 p x\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>57</mn>\n\t\t<mi>p</mi>\n\t\t<mi>x</mi>\n\t</mrow>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"y equals StartFraction p x Over 57 EndFraction\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mfrac>\n\t\t\t<mrow>\n\t\t\t\t<mi>p</mi>\n\t\t\t\t<mi>x</mi>\n\t\t\t</mrow>\n\t\t\t<mn>57</mn>\n\t\t</mfrac>\n\t</mrow>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "d964bc26",
+  "skill_cd": "P.B.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Nonlinear equations in one variable and systems of equations in two variables ",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

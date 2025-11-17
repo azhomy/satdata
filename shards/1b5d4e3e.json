@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer because it best describes how the underlined sentence functions in the text as a whole. The text begins with a question: have penguins always been unable to fly? The underlined sentence then presents an answer that has been offered by researchers, indicating that Theresa Cole and her team believe that penguins were once able to fly but lost that ability long ago as they began living in the sea. The text then describes the research that led to that answer. Thus, the function of the underlined sentence is to provide an answer to the question in the previous sentence.</p><p>Choice A is incorrect because none of the terms used in the sentence that follows are defined in the underlined sentence; no definitions are given at all. Instead, the sentence presents Theresa Cole and her team&rsquo;s answer to the earlier question about penguins&rsquo; ability to fly. Choice B is incorrect because there is no contradiction between the underlined sentence and the sentence that follows since both convey that at some point penguins underwent adaptations that limited their ability to fly and helped them swim and live in the sea. Instead of contradicting later information, the underlined sentence presents an answer to the earlier question about penguins&rsquo; ability to fly. Choice D is incorrect because the question in the previous sentence is about penguins&rsquo; ability to fly and the underlined sentence presents Theresa Cole and her team&rsquo;s answer to that question based on their research into penguin flight, which is described in the rest of the text.</p>",
+    "stem": "<p>Which choice best describes the function of the underlined sentence in the text as a whole?</p>",
+    "stimulus": "<p>Were penguins always flightless? <span style=\"text-decoration: underline;\" role=\"region\" aria-label=\"Referenced Content\">Theresa Cole and her team argue that penguins could fly at some point, but that they lost that ability more than 60 million years ago as they adapted to marine life.</span> After examining various penguin fossils and genetic information, the researchers concluded that over time penguins developed underwater vision, blood oxygenation, and bone density better suited for swimming than flying. Thus, environmental conditions might have driven penguins to change from flyers to swimmers.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>It defines a scientific term used in the sentence that follows.</p>"
+      },
+      {
+        "content": "<p>It contradicts a description in the sentence that follows.</p>"
+      },
+      {
+        "content": "<p>It provides an answer to the question in the previous sentence.</p>"
+      },
+      {
+        "content": "<p>It notes that the question in the previous sentence has not been researched.</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "1b5d4e3e",
+  "skill_cd": "TSP",
+  "score_band_range_cd": 3,
+  "skill_desc": "Text Structure and Purpose",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

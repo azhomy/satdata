@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use of plural and possessive nouns. The plural nouns &ldquo;stories&rdquo; and &ldquo;immigrants&rdquo; correctly indicate that the memoir tells multiple stories of multiple immigrants. </p><p>Choice A is incorrect because the context requires the plural noun &ldquo;stories,&rdquo; not the singular possessive noun &ldquo;story&rsquo;s.&rdquo; Choice B is incorrect because the context requires the plural nouns &ldquo;stories&rdquo; and &ldquo;immigrants,&rdquo; not the singular possessive noun &ldquo;story&rsquo;s&rdquo; and the plural possessive noun &ldquo;immigrants&rsquo;.&rdquo; Choice D is incorrect because the context requires the plural nouns &ldquo;stories&rdquo; and &ldquo;immigrants,&rdquo; not the plural possessive noun &ldquo;stories&rsquo;&rdquo; and the singular possessive noun &ldquo;immigrant&rsquo;s.&rdquo; </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In his groundbreaking book <em>Bengali Harlem and the Lost Histories of South Asian America</em>, Vivek Bald uses newspaper articles, census records, ships&rsquo; logs, and memoirs to tell the <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> who made New York City their home in the early twentieth century.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>story&rsquo;s of the South Asian immigrants</p>"
+      },
+      {
+        "content": "<p>story&rsquo;s of the South Asian immigrants&rsquo;</p>"
+      },
+      {
+        "content": "<p>stories of the South Asian immigrants</p>"
+      },
+      {
+        "content": "<p>stories&rsquo; of the South Asian immigrant&rsquo;s</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "775f3eb9",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 3,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The text repeatedly claims that true self-knowledge can&rsquo;t possibly be achieved, and this rhetorical question emphasizes that point. </p><p>Choice B is incorrect. The underlined question doesn&rsquo;t do this. The text never expresses doubts about the value of self-knowledge&mdash;rather, the text expresses doubts about the possibility of achieving self-knowledge. Choice C is incorrect. The underlined question doesn&rsquo;t do this. The text doesn&rsquo;t provide directions for how to achieve self-knowledge&mdash;rather, it claims that true self-knowledge is impossible to achieve. Choice D is incorrect. The underlined question doesn&rsquo;t do this. The text doesn&rsquo;t ever define self-knowledge, and popularity isn&rsquo;t mentioned in the text at all. </p>",
+    "stem": "<p>Which choice best describes the function of the underlined question in the text as a whole?</p>",
+    "stimulus": "<p>The following text is adapted from Oscar Wilde&rsquo;s 1897 nonfiction work <em>De Profundis</em>.&nbsp;</p>\n<blockquote>\n<p>People whose desire is solely for self-realisation never know where they are going. They can&rsquo;t know. In one sense of the word it is of course necessary to know oneself: that is the first achievement of knowledge. But to recognise that the soul of a man is unknowable, is the ultimate achievement of wisdom. The final mystery is oneself. When one has weighed the sun in the balance, and measured the steps of the moon, and mapped out the seven heavens star by star, there still remains oneself. <span role=\"region\" aria-label=\"Referenced Content\"><u>Who can calculate the orbit of his own soul?</u></span></p>\n</blockquote>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>It reinforces the text&rsquo;s skepticism about the possibility of truly achieving self-knowledge.</p>"
+      },
+      {
+        "content": "<p>It speculates that some readers will share the doubts expressed in the text about the value of self-knowledge.</p>"
+      },
+      {
+        "content": "<p>It cautions readers that the text&rsquo;s directions for how to achieve self-knowledge are hard to follow.</p>"
+      },
+      {
+        "content": "<p>It concedes that the definition of self-knowledge advanced in the text is unpopular.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "a68239ed",
+  "skill_cd": "TSP",
+  "score_band_range_cd": 3,
+  "skill_desc": "Text Structure and Purpose",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

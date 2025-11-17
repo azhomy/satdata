@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. Since each choice has a term of <math alttext=\"3 x squared\"><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup></math>, which can be written as <math alttext=\"left parenthesis 3 x right parenthesis left parenthesis x right parenthesis\"><mfenced><mrow><mn>3</mn><mi>x</mi></mrow></mfenced><mfenced><mi>x</mi></mfenced></math>, and each choice has a term of <math alttext=\"14 b\"><mn>14</mn><mi>b</mi></math>, which can be written as <math alttext=\"left parenthesis 7 right parenthesis left parenthesis 2 b right parenthesis\"><mfenced><mn>7</mn></mfenced><mfenced><mrow><mn>2</mn><mi>b</mi></mrow></mfenced></math>, the expression that has a factor of <math alttext=\"x plus 2 b\"><mi>x</mi><mo>+</mo><mn>2</mn><mi>b</mi></math>, where <math alttext=\"b\"><mi>b</mi>\n</math> is a positive integer constant, can be represented as <math alttext=\"left parenthesis 3 x plus 7 right parenthesis left parenthesis x plus 2 b right parenthesis\"><mfenced><mrow><mn>3</mn><mi>x</mi><mo>+</mo><mn>7</mn></mrow></mfenced><mfenced><mrow><mi>x</mi><mo>+</mo><mn>2</mn><mi>b</mi></mrow></mfenced></math>. Using the distributive property of multiplication, this expression is equivalent to <math alttext=\"3 x left parenthesis x plus 2 b right parenthesis plus 7 left parenthesis x plus 2 b right parenthesis\"><mn>3</mn><mi>x</mi><mfenced><mrow><mi>x</mi><mo>+</mo><mn>2</mn><mi>b</mi></mrow></mfenced><mo>+</mo><mn>7</mn><mfenced><mrow><mi>x</mi><mo>+</mo><mn>2</mn><mi>b</mi></mrow></mfenced></math>, or <math alttext=\"3 x squared plus 6 x b plus 7 x plus 14 b\"><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>6</mn><mi>x</mi><mi>b</mi><mo>+</mo><mn>7</mn><mi>x</mi><mo>+</mo><mn>14</mn><mi>b</mi></math>. Combining the <em>x</em>-terms in this expression yields <math alttext=\"3 x squared plus left parenthesis 7 plus 6 b right parenthesis x plus 14 b\"><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mfenced><mrow><mn>7</mn><mo>+</mo><mn>6</mn><mi>b</mi></mrow></mfenced><mi>x</mi><mo>+</mo><mn>14</mn><mi>b</mi></math>. It follows that the coefficient of the&nbsp;<em>x</em>-term is equal to&nbsp;<math alttext=\"7 plus 6 b\"><mn>7</mn><mo>+</mo><mn>6</mn><mi>b</mi></math>. Thus, from the given choices,&nbsp;<math alttext=\"7 plus 6 b\"><mn>7</mn><mo>+</mo><mn>6</mn><mi>b</mi></math> must be equal to <math alttext=\"7\"><mn>7</mn>\n</math>, <math alttext=\"28\"><mn>28</mn>\n</math>, <math alttext=\"42\"><mn>42</mn>\n</math>, or <math alttext=\"49\"><mn>49</mn>\n</math>. Therefore,&nbsp;<math alttext=\"6 b\"><mn>6</mn><mi>b</mi></math> must be equal to <math alttext=\"0\"><mn>0</mn>\n</math>, <math alttext=\"21\"><mn>21</mn>\n</math>, <math alttext=\"35\"><mn>35</mn>\n</math>, or <math alttext=\"42\"><mn>42</mn>\n</math>, respectively, and <math alttext=\"b\"><mi>b</mi>\n</math> must be equal to&nbsp;<math alttext=\"StartFraction 0 Over 6 EndFraction\"><mfrac><mn>0</mn><mn>6</mn></mfrac></math>,&nbsp;<math alttext=\"StartFraction 21 Over 6 EndFraction\"><mfrac><mn>21</mn><mn>6</mn></mfrac></math>,&nbsp;<math alttext=\"StartFraction 35 Over 6 EndFraction\"><mfrac><mn>35</mn><mn>6</mn></mfrac></math>, or&nbsp;<math alttext=\"StartFraction 42 Over 6 EndFraction\"><mfrac><mn>42</mn><mn>6</mn></mfrac></math>, respectively. Of these four values of <math alttext=\"b\"><mi>b</mi>\n</math>, only <math alttext=\"StartFraction 42 Over 6 EndFraction\"><mfrac><mn>42</mn><mn>6</mn></mfrac></math>, or <math alttext=\"7\"><mn>7</mn>\n</math>, is a positive integer. It follows that <math alttext=\"7 plus 6 b\"><mn>7</mn><mo>+</mo><mn>6</mn><mi>b</mi></math> must be equal to <math alttext=\"49\"><mn>49</mn>\n</math> because this is the only choice for which the value of <math alttext=\"b\"><mi>b</mi>\n</math> is a positive integer constant. Therefore, the expression that has a factor of <math alttext=\"x plus 2 b\"><mi>x</mi><mo>+</mo><mn>2</mn><mi>b</mi></math> is&nbsp;<math alttext=\"3 x squared plus 49 x plus 14 b\"><mn>3</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>49</mn><mi>x</mi><mo>+</mo><mn>14</mn><mi>b</mi></math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. If this expression&nbsp;has a factor of&nbsp;<math alttext=\"x plus 2 b\"><mi>x</mi><mo>+</mo><mn>2</mn><mi>b</mi></math>, then the value of <math alttext=\"b\"><mi>b</mi>\n</math> is <math alttext=\"0\"><mn>0</mn>\n</math>, which isn't positive.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. If this expression has a factor of <math alttext=\"x plus 2 b\"><mi>x</mi><mo>+</mo><mn>2</mn><mi>b</mi></math>, then the value of <math alttext=\"b\"><mi>b</mi>\n</math> is <math alttext=\"StartFraction 21 Over 6 EndFraction\"><mfrac><mn>21</mn><mn>6</mn></mfrac></math>, which isn't an integer.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. If this expression&nbsp;has a factor of <math alttext=\"x plus 2 b\"><mi>x</mi><mo>+</mo><mn>2</mn><mi>b</mi></math>, then the value of <math alttext=\"b\"><mi>b</mi>\n</math> is <math alttext=\"StartFraction 35 Over 6 EndFraction\"><mfrac>\n<mn>35</mn>\n<mn>6</mn>\n</mfrac>\n</math>, which isn't an integer.</p>",
+    "stem": "<p style=\"text-align: left;\">Which of the following expressions has a factor of <math alttext=\"x plus 2 b\"><mi>x</mi><mo>+</mo><mn>2</mn><mi>b</mi></math>, where <math alttext=\"b\"><mi>b</mi>\n</math> is a positive integer constant?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"3 x squared plus 7 x plus 14 b\"><mrow>\n\t<mrow>\n\t\t<mn>3</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>+</mo>\n\t<mrow>\n\t\t<mn>7</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>+</mo>\n\t<mrow>\n\t\t<mn>14</mn>\n\t\t<mi>b</mi>\n\t</mrow>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"3 x squared plus 28 x plus 14 b\"><mrow>\n\t<mrow>\n\t\t<mn>3</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>+</mo>\n\t<mrow>\n\t\t<mn>28</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>+</mo>\n\t<mrow>\n\t\t<mn>14</mn>\n\t\t<mi>b</mi>\n\t</mrow>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"3 x squared plus 42 x plus 14 b\"><mrow>\n\t<mrow>\n\t\t<mn>3</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>+</mo>\n\t<mrow>\n\t\t<mn>42</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>+</mo>\n\t<mrow>\n\t\t<mn>14</mn>\n\t\t<mi>b</mi>\n\t</mrow>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"3 x squared plus 49 x plus 14 b\"><mrow>\n\t<mrow>\n\t\t<mn>3</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>+</mo>\n\t<mrow>\n\t\t<mn>49</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>+</mo>\n\t<mrow>\n\t\t<mn>14</mn>\n\t\t<mi>b</mi>\n\t</mrow>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "e51bf5b1",
+  "skill_cd": "P.A.",
+  "score_band_range_cd": 7,
+  "skill_desc": "Equivalent expressions",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. \"In addition\" logically signals that the claim in this sentence&mdash;that the Inca of South America may have used quipus to record more complex information&mdash;is an additional point related to the previous statement about the Inca using quipus to record countable information.</p><p>Choice A is incorrect because \"as a result\" illogically signals that the claim in the sentence is a consequence or result of the previous statement about the Inca using quipus to record countable information. Instead, the possibility that the Inca used quipus to record more complex information is an additional point about how the quipus were used. Choice B is incorrect because \"in other words\" illogically signals that the claim in the sentence is merely a paraphrase or restatement of the previous statement about the Inca using quipus to record countable information. Instead, the possibility that the Inca used quipus to record more complex information is an additional point about how the quipus were used. Choice D is incorrect because \"for example\" illogically signals that the claim in the sentence exemplifies the previous statement about the Inca using quipus to record countable information. Instead, the possibility that the Inca used quipus to record more complex information is an additional point about how the quipus were used.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>The Inca of South America used intricately knotted string devices called quipus to record countable information, like population data and payments. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> they may have used quipus to record more complex information, like stories and myths, according to researchers.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>As a result,</p>"
+      },
+      {
+        "content": "<p>In other words,</p>"
+      },
+      {
+        "content": "<p>In addition,</p>"
+      },
+      {
+        "content": "<p>For example,</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "d9dad012",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 5,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

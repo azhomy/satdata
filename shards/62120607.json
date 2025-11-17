@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is punctuation use between a main clause and a supplementary phrase. This choice correctly uses a comma to mark the boundary between the main clause (&ldquo;the portraits...quilts&rdquo;) and the supplementary noun phrase (&ldquo;the stitching...fabric&rdquo;) that provides a further description of how the portraits can be identified as quilts. </p><p>Choice A is incorrect. A comma and the conjunction &ldquo;and&rdquo; can&rsquo;t be used in this way to join a main clause and a supplementary noun phrase. Choice C is incorrect because a semicolon can&rsquo;t be used in this way to join a main clause and a supplementary noun phrase. Choice D is incorrect because it results in a rhetorically unacceptable sentence fragment beginning with &ldquo;the stitching.&rdquo; </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>From afar, African American fiber artist Bisa Butler&rsquo;s portraits look like paintings, their depictions of human faces, bodies, and clothing so intricate that it seems only a fine brush could have rendered them. When viewed up close, however, the portraits reveal themselves to be <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> stitching barely visible among the thousands of pieces of printed, microcut fabric.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>quilts, and the</p>"
+      },
+      {
+        "content": "<p>quilts, the</p>"
+      },
+      {
+        "content": "<p>quilts; the</p>"
+      },
+      {
+        "content": "<p>quilts. The</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "62120607",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

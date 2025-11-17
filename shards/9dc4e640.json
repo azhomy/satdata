@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer because \"that said\" logically signals that the information that follows&mdash;that the crystals of microcrystalline minerals can be seen with a microscope&mdash;is an exception to the previous information about the crystalline structure of minerals not being visible under a microscope.</p><p>Choice A is incorrect because \"thus\" illogically signals that the information that follows is a direct result or consequence of the fact that the crystals of microcrystalline minerals aren&rsquo;t visible to the naked eye. Instead, the fact that they can be seen under a microscope is an exception to the previous information about crystalline minerals. Choice B is incorrect because \"for example\" illogically signals that the information that follows exemplifies the fact that the crystals of microcrystalline minerals aren&rsquo;t visible to the naked eye. Instead, the fact that they can be seen under a microscope is an exception to the previous information about crystalline minerals. Choice D is incorrect because \"similarly\" illogically signals that the information that follows is similar or comparable to the fact that the crystals of microcrystalline minerals aren&rsquo;t visible to the naked eye. Instead, the fact that they can be seen under a microscope is an exception to the previous information about crystalline minerals.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>The mineral mtorolite is most commonly found in Zimbabwe. Mtorolite is cryptocrystalline, meaning that its crystalline structure is so fine that the individual crystals cannot be distinguished by the naked eye or even under a microscope. The crystals in microcrystalline minerals are also not visible to the naked eye; <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> they can usually be seen under a microscope.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>thus,</p>"
+      },
+      {
+        "content": "<p>for example,</p>"
+      },
+      {
+        "content": "<p>that said,</p>"
+      },
+      {
+        "content": "<p>similarly,</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "9dc4e640",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 6,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. \"That&hellip;[rain] back onto Mars&rsquo;s surface\" is a relative clause that describes the \"bits of molten rock.\" Forming the clause requires a conjugated, finite verb, and this is the only choice that provides that.</p><p>Choice A is incorrect. \"To rain\" is an infinitive and can&rsquo;t serve as the main verb of a clause. A conjugated verb is needed here to form the main verb of the relative clause \"that&hellip;[rain] back onto Mars&rsquo;s surface,\" which describes the \"bits of molten rock.\" Choice B is incorrect. \"Raining\" is a present participle and, on its own, can&rsquo;t serve as the main verb of a clause. A conjugated verb is needed here to form the main verb of the relative clause \"that&hellip;[rain] back onto Mars&rsquo;s surface,\" which describes the \"bits of molten rock.\" Choice C is incorrect. \"Having rained\" is a perfect participle and can&rsquo;t serve as the main verb of a clause. A conjugated verb is needed here to form the main verb of the relative clause \"that&hellip;[rain] back onto Mars&rsquo;s surface,\" which describes the \"bits of molten rock.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Planetary scientist Briony Horgan and her colleagues have determined that as much as 25 percent of the sand on Mars is composed of impact spherules. These spherical bits of glass form when asteroids collide with the planet, ejecting bits of molten rock into the atmosphere that, after cooling and solidifying into glass, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> back onto Mars&rsquo;s surface.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>to rain</p>"
+      },
+      {
+        "content": "<p>raining</p>"
+      },
+      {
+        "content": "<p>having rained</p>"
+      },
+      {
+        "content": "<p>rain</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "de3dd17d",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 7,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is punctuation between a main clause and a supplementary noun phrase. This choice correctly uses a comma to mark the boundary between the main clause (&ldquo;scholar&hellip;materialism&rdquo;) and the supplementary noun phrase (&ldquo;an apt assessment&rdquo;) that describes Waid&rsquo;s observation about how <em>The House of Mirth</em> depicts the upper classes of New York society. </p><p>Choice A is incorrect because a semicolon and the conjunction &ldquo;and&rdquo; can&rsquo;t be used in this way to mark the boundary between a main clause and a supplementary noun phrase. Choice B is incorrect. Joining the main clause (&ldquo;scholar&hellip;materialism&rdquo;) and the following noun phrase with the conjunction &ldquo;and&rdquo; results in a confusing and illogical sentence that suggests that the novel depicts the upper classes of New York society as &ldquo;an apt assessment,&rdquo; which doesn&rsquo;t make sense in this context. Choice D is incorrect because it fails to mark the boundary between the main clause and the supplementary noun phrase with appropriate punctuation. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In her analysis of Edith Wharton&rsquo;s <em>The House of Mirth </em>(1905), scholar Candace Waid observes that the novel depicts the upper classes of New York society as &ldquo;consumed by the appetite of a soulless <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> an apt assessment given that <em>The House of Mirth </em>is set during the Gilded Age, a period marked by rapid industrialization, economic greed, and widening wealth disparities.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>materialism&rdquo;; and</p>"
+      },
+      {
+        "content": "<p>materialism&rdquo; and&nbsp;</p>"
+      },
+      {
+        "content": "<p>materialism,&rdquo;</p>"
+      },
+      {
+        "content": "<p>materialism&rdquo;</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "3ed5ebb4",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 4,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

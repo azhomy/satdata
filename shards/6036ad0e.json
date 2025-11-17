@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. \"Later\" logically signals that the information in the sentence&mdash;that in 2017 Gomez created a platform for others to share stories about their immigration experiences&mdash;occurs later in a chronological series of events than the previous information about Gomez winning his first storytelling competition in 2014.</p><p>Choice A is incorrect because \"instead\" illogically signals that Gomez created a platform for others to share stories about their immigration experiences as an alternative to winning his first storytelling competition. Rather, Gomez created the platform later&mdash;in a chronological series of events&mdash;than when he won the competition. Choice B is incorrect because \"for example\" illogically signals that the information about Gomez creating a platform for others to share stories exemplifies his winning his first storytelling competition. Rather, Gomez created the platform later&mdash;in a chronological series of events&mdash;than when he won the competition. Choice D is incorrect because \"in other words\" illogically signals that the information about Gomez creating a platform for others to share stories is merely a paraphrase or restatement of the previous information about Gomez winning his first storytelling competition. Rather, Gomez created the platform later&mdash;in a chronological series of events&mdash;than when he won the competition.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>In 2014, Nestor Gomez won his first-ever storytelling competition, relating a tale about his life as a Guatemalan immigrant living in Chicago. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> in 2017, Gomez created the show <em>80 Minutes Around the World</em> as a platform for others to share stories about their immigration experiences.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Instead,</p>"
+      },
+      {
+        "content": "<p>For example,</p>"
+      },
+      {
+        "content": "<p>Later,</p>"
+      },
+      {
+        "content": "<p>In other words,</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "6036ad0e",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 2,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

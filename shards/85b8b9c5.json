@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the coordination of main clauses within a sentence. This choice correctly uses a comma and a coordinating conjunction (\"but\") to join the first main clause (\"Leibniz...century\") and the second main clause (\"these ingenious...calculators\").</p><p>Choice A is incorrect because it results in a run-on sentence. The two main clauses are fused without punctuation and/or a conjunction. Choice B is incorrect because it results in a comma splice. Without a conjunction following it, a comma can&rsquo;t be used in this way to join two main clauses. Choice D is incorrect because joining the two main clauses in this way with the subordinating conjunction \"that\" results in an ungrammatical and illogical sentence.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Many mechanical calculators were powered by a notched cylinder mechanism called the Leibniz wheel. Leibniz wheel calculators were popular in the first half of the twentieth <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> these ingenious devices were eventually replaced by electronic calculators.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>century</p>"
+      },
+      {
+        "content": "<p>century<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "content": "<p>century<span data-ssml-say-as=\"characters\">,</span> but</p>"
+      },
+      {
+        "content": "<p>century that</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "85b8b9c5",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 3,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

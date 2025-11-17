@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use of possessive determiners. The singular possessive determiner \"its\" agrees in number with the singular subject \"the Tajik Republic\" and thus indicates that the other republics were its peers.</p><p>Choice A is incorrect because the plural possessive determiner \"their\" doesn&rsquo;t agree in number with the singular subject \"the Tajik Republic.\" Choice B is incorrect because \"they&rsquo;re\" is the contraction for \"they are,\" not a possessive determiner. Choice D is incorrect because \"it&rsquo;s\" is the contraction for \"it is\" or \"it has,\" not a possessive determiner.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The present-day city of Dushanbe, Tajikistan, was for years the capital of the Tajik Autonomous Soviet Socialist Republic, one of many nominally autonomous republics within the Soviet Union. Like <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> peer autonomous Soviet socialist republics, the Tajik Republic was established along ethnolinguistic lines: most of the republic&rsquo;s residents spoke Persian.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>their</p>"
+      },
+      {
+        "content": "<p>they&rsquo;re</p>"
+      },
+      {
+        "content": "<p>its</p>"
+      },
+      {
+        "content": "<p>it&rsquo;s</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "872a002e",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 6,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

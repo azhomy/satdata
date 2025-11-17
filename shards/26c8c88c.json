@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. This choice uses a comma to correctly separate the dependent clause \"although&hellip;asteroids\" from the independent clause \"several hundred have been&hellip;Mars.\"</p><p>Choice A is incorrect. This choice results in a sentence fragment. \"Although&hellip;asteroids\" is a dependent clause. It can&rsquo;t stand on its own as a sentence, which means it can&rsquo;t end in a period. Choice C is incorrect. This choice results in a punctuation error. \"Although&hellip;asteroids\" is a dependent clause and can&rsquo;t be joined to the independent clause \"several hundred have been&hellip;Mars\" with a semicolon. A semicolon can only join two independent clauses. Choice D is incorrect. This choice creates a punctuation error. A colon can only come after an independent clause, but \"although&hellip;asteroids\" is a dependent clause.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>About 70,000 meteorites have been found on Earth. Although most meteorites are fragments of <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> hundred have been identified as being from the Moon or Mars.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>asteroids. Several</p>"
+      },
+      {
+        "content": "<p>asteroids, several</p>"
+      },
+      {
+        "content": "<p>asteroids; several</p>"
+      },
+      {
+        "content": "<p>asteroids: several</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "26c8c88c",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 1,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The first sentence claims that the number of sunspots can vary greatly. To support this claim, the next two sentences compare two examples: one time when there were 180 sunspots and one time when there were only 2 sunspots. So the transition &ldquo;by comparison&rdquo; fits perfectly. </p><p>Choice A is incorrect. This choice uses a transition that indicates a restatement of the same idea, which doesn&rsquo;t make sense here. This sentence doesn&rsquo;t restate the first example&mdash;it describes a totally different example. Choice B is incorrect. This choice uses a transition that indicates the addition of a similar idea, which doesn&rsquo;t make sense here. This sentence describes a second example that is very different from the first example. Choice C is incorrect. This choice uses a cause-and-effect transition, which doesn&rsquo;t make sense here. The first example didn&rsquo;t result in the second example. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>The number of dark spots that appear on the Sun, known as sunspots, can vary greatly. For example, there were about 180 sunspots in November 2001. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> there were only about 2 sunspots in December 2008.</p>\n<p>&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>&nbsp;In other words,</p>"
+      },
+      {
+        "content": "<p>Similarly,</p>"
+      },
+      {
+        "content": "<p>Therefore,</p>"
+      },
+      {
+        "content": "<p>By comparison,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "1c36e3e1",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 1,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

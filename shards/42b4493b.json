@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. The sum of the measures of the interior angles of a triangle is <math alttext=\"180\"><mn>180</mn>\n</math> degrees. Since the triangle is a right triangle, it has one angle that measures <math alttext=\"90\"><mn>90</mn>\n</math> degrees. Therefore, the sum of the measures, in degrees, of the remaining two angles is <math alttext=\"180 minus 90\"><mn>180</mn><mo>-</mo><mn>90</mn></math>, or <math alttext=\"90\"><mn>90</mn>\n</math>. It&rsquo;s given that the measure of one of the acute angles in the triangle is <math alttext=\"51\"><mn>51</mn>\n</math> degrees. Therefore, the measure, in degrees, of the other acute angle is <math alttext=\"90 minus 51\"><mn>90</mn><mo>-</mo><mn>51</mn></math>, or <math alttext=\"39\"><mn>39</mn>\n</math>.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice D is incorrect. This is the measure, in degrees, of the acute angle whose measure is given.</p>",
+    "stem": "<p style=\"text-align: left;\">In a right triangle, the measure of one of the acute angles is <math alttext=\"51 degree\"><mrow><mn>51</mn></mrow><mo>&#176;</mo></math>. What is the measure, in degrees, of the other acute angle?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"6\"><mn>6</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"39\"><mn>39</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"49\"><mn>49</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"51\"><mn>51</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "42b4493b",
+  "skill_cd": "S.B.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Lines, angles, and triangles",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": true
+}

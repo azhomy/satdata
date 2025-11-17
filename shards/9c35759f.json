@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because it most logically completes the text&rsquo;s discussion of Jemisin&rsquo;s writing. In this context, &ldquo;conform to&rdquo; means to act in accordance with something. The text suggests that in her science fiction writing, Jemisin&rsquo;s willingness to go against expectations and not use plots and themes that seem to follow a formula reflects how she treats the standard practices of the genre. This context conveys that Jemisin chooses not to act in accordance with those conventions. </p><p>Choice A is incorrect. In this context, &ldquo;question&rdquo; would mean doubt or object to. The text indicates that Jemisin is willing to go against expectations and not use formulaic plots and themes in her science fiction writing, suggesting that she may actually object to those conventions of the genre, not that she chooses not to question them.&nbsp;Choice B is incorrect because the text indicates that in her science fiction writing, Jemisin is willing to go against expectations and not use formulaic plots and themes. Rather than suggesting that Jemisin chooses not to &ldquo;react to,&rdquo; or act in response to, the standard practices of the genre, this context suggests that she is acting in response to such conventions by deliberately avoiding them. Choice C is incorrect. In this context, &ldquo;perceive&rdquo; would mean become aware of or understand. The text indicates that in her science fiction writing, Jemisin is willing to go against expectations and not use formulaic plots and themes. This context conveys that Jemisin is aware of and deliberately avoids those conventions of the genre, not that she chooses not to be aware of them. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Novelist N. K. Jemisin declines to <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the conventions of the science fiction genre in which she writes, and she has suggested that her readers appreciate her work precisely because of this willingness to thwart expectations and avoid formulaic plots and themes.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>question</p>"
+      },
+      {
+        "content": "<p>react to</p>"
+      },
+      {
+        "content": "<p>perceive</p>"
+      },
+      {
+        "content": "<p>conform to</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "9c35759f",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 4,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

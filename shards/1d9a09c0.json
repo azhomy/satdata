@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it most accurately describes the main purpose of the text. The text describes how the narrator watches people working out at a gym through a window near a bus stop. The narrator says that \"there ain&rsquo;t nothing funnier\" than watching people try to work out on the stair climber machine. Thus, the main purpose of the text is to describe an activity that the narrator finds amusing.</p><p>Choice A is incorrect because the text isn&rsquo;t about the narrator beginning middle school. The text describes how the narrator finds people working out at a gym amusing and makes no mention of school life. Choice C is incorrect because the text doesn&rsquo;t mention any problems that the narrator currently has or has overcome. It just describes how the narrator finds watching people work out amusing. Choice D is incorrect because the narrator invents the made-up movie mentioned in the text. The text doesn&rsquo;t indicate that the narrator has seen a movie in a theater. The focus of the text is on the narrator watching people at the gym, not watching a movie.</p>",
+    "stem": "<p>Which choice best states the main purpose of the text?</p>",
+    "stimulus": "<p>The following text is adapted from Jason Reynolds&rsquo;s 2016 novel <em>Ghost</em>. The narrator, who is in middle school, is at a bus stop.</p>\n<blockquote>\n<p>I just go there [to the bus stop] to look at the people working out. See, the gym across the street has this big window&mdash;like the whole wall is a window&mdash;and they have those machines that make you feel like you walking up steps and so everybody just be facing the bus stop, looking all crazy like they&rsquo;re about to pass out. And trust me, there ain&rsquo;t nothing funnier than that. So I check that out for a little while like it&rsquo;s some kind of movie: <em>The About to Pass Out Show</em>, starring stair-stepper person one through ten.</p>\n</blockquote>\n<p style=\"text-align: right;\"><span class=\"dap_copyright\">&copy;2016 by Jason Reynolds</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>To give a reason why the narrator is excited to start middle school</p>"
+      },
+      {
+        "content": "<p>To describe an activity that the narrator finds amusing</p>"
+      },
+      {
+        "content": "<p>To explain a problem that the narrator has overcome</p>"
+      },
+      {
+        "content": "<p>To discuss a movie that the narrator saw in a theater</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "1d9a09c0",
+  "skill_cd": "TSP",
+  "score_band_range_cd": 3,
+  "skill_desc": "Text Structure and Purpose",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

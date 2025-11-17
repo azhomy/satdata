@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because it most logically completes the text&rsquo;s discussion of manul cats. The text states that manul cats live in \"out-of-the-way parts of Asia\" (citing the famously remote Mount Everest as an example) and indicates that it is difficult to research the cats because of the location of their habitats. By emphasizing that the habitats are remote in relation to humans, the text conveys that being \"distant from,\" or far from, large groups of humans makes manul cats challenging to study.</p><p>Choice A is incorrect because saying that the habitats of manul cats are \"full of large populations of humans\" would indicate that the cats cohabitate with many humans, which would directly contradict the text&rsquo;s claim that the cats live in \"out-of-the-way\" areas. Choice B is incorrect because the missing words describe an aspect of manul cats&rsquo; habitats, or the areas where they live, and it wouldn&rsquo;t make sense to say that areas could be \"drawn to,\" or attracted by, large groups of humans. Choice C is incorrect. In this context, \"responsible for\" would mean either having an obligation to care for something or being the cause of something, and it wouldn&rsquo;t make sense to say that the habitats of manul cats (the areas where the cats live) would need to care for humans or that the habitats somehow created large human populations.</p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Manul cats are small, shy felines. They live mostly alone in out-of-the-way parts of Asia, such as on Mount Everest. These cats have been difficult to research because their habitats are so <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> large populations of humans.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>full of</p>"
+      },
+      {
+        "content": "<p>drawn to</p>"
+      },
+      {
+        "content": "<p>responsible for</p>"
+      },
+      {
+        "content": "<p>distant from</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "afd2a9eb",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 2,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

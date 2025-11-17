@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because. This quotation specifically describes a \"sense of detachment from ordinary day,\" which matches the claim&rsquo;s focus on \"escape from everyday life.\"</p><p>Choice A is incorrect. While this quotation describes new opportunities associated with Whiting&rsquo;s experience, it doesn&rsquo;t frame these opportunities as \"an escape,\" and it doesn&rsquo;t directly compare Whiting&rsquo;s journey with \"everyday life.\" Choice B is incorrect. While this quotation includes a positive characterization of Whiting&rsquo;s journey, it doesn&rsquo;t specifically address the idea of an \"escape from everyday life,\" which is the focus of the claim. Choice C is incorrect. This quotation focuses on where the journey begins, not on how it feels like an \"escape from everyday life.\"</p>",
+    "stem": "<p>Which quotation from&nbsp;<em>The Land of Enchantment</em> most effectively illustrates the claim?</p>",
+    "stimulus": "<p><em>The Land of Enchantment</em> is a 1906 travel book by Lilian Whiting. In the book, which describes the experience of traveling through the southwestern United States by train, Whiting reflects on the escape from everyday life that such a journey provides: <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span>&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>&ldquo;The opportunities and advantages already offered and constantly increasing are greater than would at first be considered possible.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;The social and the picturesque charm of the long journey is singularly enhanced by the leisurely stops made for refreshment.&rdquo;&nbsp;</p>"
+      },
+      {
+        "content": "<p>&ldquo;The real journey begins, of course, at Chicago, and as these trains leave in the evening the traveller fares forth in the seclusion of his berth.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;One experiences a certain sense of detachment from ordinary day and daylight duties that is exhilarating.&rdquo;&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "5fb6ed10",
+  "skill_cd": "COE",
+  "score_band_range_cd": 4,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

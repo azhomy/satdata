@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. It's given that there are <math alttext=\"250\"><mn>250</mn>\n</math> trees in a park and of these trees, <math alttext=\"6 percent sign\"><mn>6</mn><mo>%</mo></math> are birch trees. The number of birch trees in the park can be calculated by multiplying the number of trees in the park by <math alttext=\"StartFraction 6 Over 100 EndFraction\"><mfrac><mn>6</mn><mn>100</mn></mfrac></math>. Therefore, the number of birch trees in the park is <math alttext=\"250 left parenthesis StartFraction 6 Over 100 EndFraction right parenthesis\"><mn>250</mn><mfenced><mfrac><mn>6</mn><mn>100</mn></mfrac></mfenced></math>, or <math alttext=\"15\"><mn>15</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This is the percentage of trees in the park that are birch trees, not the number of birch trees in the park.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is <math alttext=\"30 percent sign\"><mn>30</mn><mo>%</mo></math>, not <math alttext=\"6 percent sign\"><mn>6</mn><mo>%</mo></math>, of <math alttext=\"250\"><mn>250</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">There are <math alttext=\"250\"><mn>250</mn>\n</math> trees in a park. Of these trees, <math alttext=\"6 percent sign\"><mn>6</mn><mo>%</mo></math> are birch trees. How many birch trees are in the park?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"6\"><mn>6</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"15\"><mn>15</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"75\"><mn>75</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"244\"><mn>244</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "284303f1",
+  "skill_cd": "Q.B.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Percentages",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

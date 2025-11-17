@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is correct. Subtracting <math alttext=\"12\"><mn>12</mn>\n</math> from both sides of the given equation yields&nbsp;<math alttext=\"k equals 324\"><mi>k</mi><mo>=</mo><mn>324</mn></math>. Therefore, the solution to the given equation is <math alttext=\"324\"><mn>324</mn>\n</math>.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"k plus 12 equals 336\"><mrow>\n\t<mrow>\n\t\t<mi>k</mi>\n\t\t<mo>+</mo>\n\t\t<mn>12</mn>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>336</mn>\n</mrow>\n</math></p>\n<p>What is the solution to the given equation?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"28\"><mn>28</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"324\"><mn>324</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"348\"><mn>348</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"4,032\"><mn>4,032</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "c841e8e8",
+  "skill_cd": "H.A.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Linear equations in one variable",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

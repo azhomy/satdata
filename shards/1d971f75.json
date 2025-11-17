@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. There&rsquo;s only one photographer (Adams), and the photos are his, so the singular possessive \"photographer&rsquo;s\" is correct. There&rsquo;s more than one photo, and nothing belongs to the photos, so the simple plural \"photos\" is correct.</p><p>Choice A is incorrect. This choice uses the singular possessive \"photo&rsquo;s,\" which isn&rsquo;t correct. There&rsquo;s more than one photo, and they don&rsquo;t possess anything, so the noun should be the simple plural \"photos.\" Choice B is incorrect. This choice uses the simple plural \"photographers\" and the singular possessive \"photo&rsquo;s,\" which aren&rsquo;t correct. There&rsquo;s only one photographer (Adams) and there&rsquo;s more than one photo. Choice D is incorrect. This choice uses the simple plural \"photographers,\" which isn&rsquo;t correct. There&rsquo;s only one photographer (Adams).</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Photographer Ansel Adams&rsquo;s landscape portraits are iconic pieces of American art. However, many of the <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> of landscapes were intended not as art but as marketing; a concessions company at Yosemite National Park had hired Adams to take pictures of the park for restaurant menus and brochures.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>photographer&rsquo;s early photo&rsquo;s</p>"
+      },
+      {
+        "content": "<p>photographers early photo&rsquo;s</p>"
+      },
+      {
+        "content": "<p>photographer&rsquo;s early photos</p>"
+      },
+      {
+        "content": "<p>photographers early photos</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "1d971f75",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 2,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

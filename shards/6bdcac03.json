@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. Since the square of a real number is never negative, the given equation isn't true for any real value of <math alttext=\"x\"><mi>x</mi>\n</math>. Therefore, the given equation has zero distinct real solutions.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"x squared equals negative 841\"><mrow>\n\t<msup>\n\t\t<mi>x</mi>\n\t\t<mn>2</mn>\n\t</msup>\n\t<mo>=</mo>\n\t<mo>-</mo><mn>841</mn>\n</mrow>\n</math></p>\n<p style=\"text-align: left;\">How many distinct real solutions does the given equation have?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Exactly one</p>"
+      },
+      {
+        "content": "<p>Exactly two</p>"
+      },
+      {
+        "content": "<p>Infinitely many</p>"
+      },
+      {
+        "content": "<p>Zero</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "6bdcac03",
+  "skill_cd": "P.B.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Nonlinear equations in one variable and systems of equations in two variables ",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

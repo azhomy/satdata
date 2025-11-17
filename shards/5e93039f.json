@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. \"Still\" logically signals that the information in this sentence about Old Faithful&rsquo;s thriving bacteria species is true despite the previous claim that conditions at the geyser seem as if they would be inhospitable to life.</p><p>Choice A is incorrect because \"thus\" illogically signals that the information in this sentence is a result or consequence of the previous claim about Old Faithful&rsquo;s seemingly inhospitable conditions. Instead, this information about the geyser&rsquo;s many thriving bacteria species is true despite the previous claim. Choice B is incorrect because \"specifically\" illogically signals that the information in this sentence provides specific, precise details elaborating on the previous claim about Old Faithful&rsquo;s seemingly inhospitable conditions. Instead, this information about the geyser&rsquo;s many thriving bacteria species is true despite the previous claim. Choice D is incorrect because \"in other words\" illogically signals that the information in this sentence serves as a paraphrase or restatement of the previous claim about Old Faithful&rsquo;s seemingly inhospitable conditions. Instead, this information about the geyser&rsquo;s many thriving bacteria species is true despite the previous claim.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Roughly once an hour, a torrent of boiling water shoots up 100 feet or more from Yellowstone&rsquo;s Old Faithful geyser before plunging back to the surface&mdash;a cycle seemingly inhospitable to life. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> as microbiologist Eric Boyd attests, &ldquo;the geyser is&hellip;almost like a cradle for biodiversity,&rdquo; home to numerous bacteria species that thrive in its sulfurous waters.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Thus,</p>"
+      },
+      {
+        "content": "<p>Specifically,</p>"
+      },
+      {
+        "content": "<p>Still,</p>"
+      },
+      {
+        "content": "<p>In other words,</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "5e93039f",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 5,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

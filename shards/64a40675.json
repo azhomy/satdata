@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is punctuation use between a verb and its object. No punctuation is needed between the verb \"preferred\" and its object \"the sound of a bent bell over that of a straight one.\" The object helps complete the idea of the verb&mdash;in this case, it explains what type of sound Gillespie preferred&mdash;and any punctuation between the two results in an ungrammatical sentence.</p><p>Choice A is incorrect because no punctuation is needed between the verb and its object. Choice C is incorrect because no punctuation is needed between the verb and its object. Choice D is incorrect because no punctuation is needed between the verb and its object.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In 1953, a fellow performer tripped on legendary jazz musician Dizzy Gillespie&rsquo;s trumpet, bending its bell upward. When Gillespie tested the damaged instrument, he realized that he <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> sound of a bent bell over that of a straight one.&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>preferred; the</p>"
+      },
+      {
+        "content": "<p>preferred the</p>"
+      },
+      {
+        "content": "<p>preferred, the</p>"
+      },
+      {
+        "content": "<p>preferred. The</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "64a40675",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 2,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

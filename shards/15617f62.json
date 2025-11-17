@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice C is correct. It&rsquo;s given that the population density of Worthington is <math alttext=\"290\"><mn>290</mn>\n</math> people per square mile and Worthington has a population of <math alttext=\"92,800\"><mn>92,800</mn>\n</math> people. Therefore, the area of Worthington is <math alttext=\"92,800 people left parenthesis StartFraction 1 square mile Over 290 people EndFraction right parenthesis\"><mn>92,800</mn><mo>&#160;</mo><mtext>people</mtext><mfenced><mfrac><mrow><mn>1</mn><mo>&#160;</mo><mtext>square</mtext><mo>&#160;</mo><mtext>mile</mtext></mrow><mrow><mn>290</mn><mo>&#160;</mo><mtext>people</mtext></mrow></mfrac></mfenced></math>, which is equivalent to <math alttext=\"StartFraction 92,800 square miles Over 290 EndFraction\"><mfrac><mrow><mn>92,800</mn><mo>&#160;</mo><mtext>square</mtext><mo>&#160;</mo><mtext>miles</mtext></mrow><mn>290</mn></mfrac></math>, or <math alttext=\"320\"><mn>320</mn>\n</math> square miles.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">The population density of Worthington is <math alttext=\"290\"><mn>290</mn>\n</math> people per square mile. Worthington has a population of <math alttext=\"92,800\"><mn>92,800</mn>\n</math> people. What is the area, in square miles, of Worthington?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"102,400\"><mn>102,400</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"93,090\"><mn>93,090</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"320\"><mn>320</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"32\"><mn>32</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "15617f62",
+  "skill_cd": "Q.A.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Ratios, rates, proportional relationships, and units",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

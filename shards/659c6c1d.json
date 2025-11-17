@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The narrator says that, at first, they thought Bill asked regularly about other seafarers because he wanted their company, but eventually they realized that Bill actually wanted to avoid them. </p><p>Choice A is incorrect. This isn&rsquo;t the reason the text gives for why Bill regularly asks about &ldquo;seafaring men.&rdquo; The narrator says that, at first, they thought Bill asked regularly about other seafarers because he wanted their company, but eventually they realized that Bill wanted to avoid them. Choice B is incorrect. This isn&rsquo;t the reason the text gives for why Bill regularly asks about &ldquo;seafaring men.&rdquo; The narrator says that, at first, they thought Bill asked regularly about other seafarers because he wanted their company, but eventually they realized that Bill wanted to avoid them. Choice C is incorrect. This isn&rsquo;t the reason the text gives for why Bill regularly asks about &ldquo;seafaring men.&rdquo; The narrator says that, at first, they thought Bill asked regularly about other seafarers because he wanted their company, but eventually they realized that Bill wanted to avoid them. </p>",
+    "stem": "<p>According to the text, why does Bill regularly ask about &ldquo;seafaring men&rdquo;?</p>",
+    "stimulus": "<p>The following text is adapted from Robert Louis Stevenson&rsquo;s 1883 novel <em>Treasure Island</em>. Bill is a sailor staying at the Admiral Benbow, an inn run by the narrator&rsquo;s parents.</p>\n<p>Every day when [Bill] came back from his stroll he would ask if any seafaring men had gone by along the road. At first we thought it was the want of company of his own kind that made him ask this question, but at last we began to see he was desirous to avoid them. When a seaman did [stay] at the Admiral Benbow (as now and then some did) he would look in at him through the curtained door before he entered the parlour; and he was always sure to be as silent as a mouse when any such was present.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>He&rsquo;s hoping to find an old friend and fellow sailor.</p>"
+      },
+      {
+        "content": "<p>He&rsquo;s trying to secure a job as part of the crew on a new ship.</p>"
+      },
+      {
+        "content": "<p>He isn&rsquo;t sure that other guests at the inn will be welcoming of sailors.</p>"
+      },
+      {
+        "content": "<p>He doesn&rsquo;t want to encounter any other sailor unexpectedly.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "659c6c1d",
+  "skill_cd": "CID",
+  "score_band_range_cd": 4,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

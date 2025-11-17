@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is the use of verb forms within a sentence. The nonfinite present participle \"including\" is correctly used to form a supplementary element that interrupts the main clause \"These extensive changes&hellip;reflected the poet&rsquo;s evolving literary perspective and experience of the US Civil War.\" This supplementary element, offset by commas after \"changes\" and \"material,\" provides examples of the changes Whitman made to <em>Leaves of Grass</em>.</p><p>Choice B is incorrect because it results in an ungrammatical sentence. The finite modal verb \"would include\" can&rsquo;t be used in this way to form a supplementary element within the main clause. Choice C is incorrect because it results in an ungrammatical sentence. The finite past tense verb \"included\" can&rsquo;t be used in this way to form a supplementary element within the main clause. Choice D is incorrect because it results in an ungrammatical sentence. The finite present tense verb \"include\" can&rsquo;t be used in this way to form a supplementary element within the main clause.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Walt Whitman&rsquo;s <em>Leaves of Grass</em> first appeared in <span data-ssml-say-as=\"date\">1855</span> as a slim collection of twelve poems, but Whitman would revise and expand it substantially over the next four decades. These extensive <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the addition of hundreds of new poems, the removal of some existing ones, and the insertion of prefatory material, reflected the poet&rsquo;s evolving literary perspective and experience of the US Civil War.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>changes<span data-ssml-say-as=\"characters\">,</span> including</p>"
+      },
+      {
+        "content": "<p>changes would include</p>"
+      },
+      {
+        "content": "<p>changes included</p>"
+      },
+      {
+        "content": "<p>changes<span data-ssml-say-as=\"characters\">,</span> include</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "f768090a",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 7,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

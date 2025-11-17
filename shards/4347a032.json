@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice C is correct. It's given that <math alttext=\"3\"><mn>3</mn>\n</math> teaspoons is equivalent to <math alttext=\"1\"><mn>1</mn>\n</math> tablespoon. Therefore, <math alttext=\"44\"><mn>44</mn>\n</math> tablespoons is equivalent to <math alttext=\"left parenthesis 44 tablespoons right parenthesis left parenthesis StartFraction 3 teaspoons Over 1 tablespoon EndFraction right parenthesis\"><mfenced><mrow><mn>44</mn><mo>&#160;</mo><mtext>tablespoons</mtext></mrow></mfenced><mfenced><mfrac><mrow><mn>3</mn><mo>&#160;</mo><mtext>teaspoons</mtext></mrow><mrow><mn>1</mn><mo>&#160;</mo><mtext>tablespoon</mtext></mrow></mfrac></mfenced></math>, or <math alttext=\"132\"><mn>132</mn>\n</math> teaspoons.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This is equivalent to approximately <math alttext=\"15.66\"><mn>15.66</mn>\n</math> tablespoons, not <math alttext=\"44\"><mn>44</mn>\n</math> tablespoons.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is equivalent to approximately <math alttext=\"29.33\"><mn>29.33</mn>\n</math> tablespoons, not <math alttext=\"44\"><mn>44</mn>\n</math> tablespoons.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is equivalent to approximately <math alttext=\"58.66\"><mn>58.66</mn>\n</math> tablespoons, not <math alttext=\"44\"><mn>44</mn>\n</math> tablespoons.</p>",
+    "stem": "<p style=\"text-align: left;\">How many <span style=\"text-decoration: underline;\">teaspoons</span> are equivalent to <math alttext=\"44\"><mn>44</mn>\n</math> tablespoons? <math alttext=\"left parenthesis 3 teaspoons  equals 1 tablespoon right parenthesis\"><mfenced><mrow><mn>3</mn><mo>&#160;</mo><mtext>teaspoons</mtext><mo>=</mo><mn>1</mn><mo>&#160;</mo><mtext>tablespoon</mtext></mrow></mfenced></math></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"47\"><mn>47</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"88\"><mn>88</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"132\"><mn>132</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"176\"><mn>176</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "4347a032",
+  "skill_cd": "Q.A.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Ratios, rates, proportional relationships, and units",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

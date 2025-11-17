@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The passage tells us that attendees at Johnson&rsquo;s get-togethers \"would read and discuss one another&rsquo;s work.\" This suggests that the gatherings could provide an opportunity for Johnson to get feedback on her plays. Notice how the text foreshadows this conclusion by the mention of Johnson learning \"what other people thought of her plays.\"</p><p>Choice A is incorrect. The passage doesn&rsquo;t mention theater companies attending the get-togethers, so there is no basis for this inference. Choice C is incorrect. The passage doesn&rsquo;t mention learning about plays from other cities, so there is no basis for this inference. Choice D is incorrect. The passage doesn&rsquo;t mention Johnson using the get-togethers as inspiration for future plays, so there is no basis for this inference.</p>",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>Georgia Douglas Johnson wrote many plays in the 1920s and 1930s. At the time, professional theater companies rarely put on plays by Black women, so few of Johnson&rsquo;s plays made it to the stage. Only a small number of her plays were published in her lifetime. But that doesn&rsquo;t mean that Johnson never learned what other people thought of her plays. Johnson hosted weekly get-togethers for fellow Black writers and artists in her Washington, D.C., home. Attendees would read and discuss one another&rsquo;s work, including Johnson&rsquo;s own. These gatherings could therefore serve as <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>an occasion for professional theater companies to put on plays.&nbsp;</p>"
+      },
+      {
+        "content": "<p>an opportunity for Johnson to get feedback on her plays.&nbsp;</p>"
+      },
+      {
+        "content": "<p>a way for Johnson to learn about plays that were produced in other cities.</p>"
+      },
+      {
+        "content": "<p>subject matter for future plays by Johnson.&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "7a895def",
+  "skill_cd": "INF",
+  "score_band_range_cd": 2,
+  "skill_desc": "Inferences",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

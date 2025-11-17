@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is punctuation between a subject and a verb. When, as in this case, a subject (&ldquo;her 2019 novel <em>Gingerbread</em>&rdquo;) is immediately followed by a verb (&ldquo;offers&rdquo;), no punctuation is needed. </p><p>Choice A is incorrect because no punctuation is needed between the subject and the verb. Choice B is incorrect because no punctuation is needed between the subject and the verb. Choice D is incorrect because no punctuation is needed between the subject and the verb. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In crafting her fantasy fiction, Nigerian-born British author Helen Oyeyemi has drawn inspiration from the classic nineteenth-century fairy tales of the Brothers Grimm. Her 2014 novel <em>Boy, Snow, Bird</em>, for instance, is a complex retelling of the story of Snow White, while her 2019 novel <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> offers a delicious twist on the classic tale of Hansel and Gretel. </p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><em>&shy;&shy;Gingerbread</em>&mdash;</p>"
+      },
+      {
+        "content": "<p><em>&shy;&shy;Gingerbread,</em></p>"
+      },
+      {
+        "content": "<p><em>Gingerbread</em></p>"
+      },
+      {
+        "content": "<p><em>&shy;&shy;Gingerbread:</em></p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "2fd05c15",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 6,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

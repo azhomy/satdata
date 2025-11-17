@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. &ldquo;In addition&rdquo; logically signals that the detail in this sentence&mdash;that Coleridge-Taylor included traditional African music in his classical compositions&mdash;adds to the information in the previous sentence. Specifically, the previous sentence indicates one way in which Coleridge-Taylor emphasized his mixed-race ancestry, and the claim that follows indicates a second, additional way. </p><p>Choice B is incorrect because &ldquo;actually&rdquo; illogically signals that the detail in this sentence is surprising in light of the information in the previous sentence. Instead, the detail adds to the information, indicating a second, additional way in which Coleridge-Taylor emphasized his mixed-race ancestry. Choice C is incorrect because &ldquo;however&rdquo; illogically signals that the detail in this sentence contrasts with the information in the previous sentence. Instead, the detail adds to the information, indicating a second, additional way in which Coleridge-Taylor emphasized his mixed-race ancestry. Choice D is incorrect because &ldquo;regardless&rdquo; illogically signals that the detail in this sentence is true despite the information in the previous sentence. Instead, the detail adds to the information, indicating a second, additional way in which Coleridge-Taylor emphasized his mixed-race ancestry. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Samuel Coleridge-Taylor was a prominent classical music composer from England who toured the US three times in the early 1900s. The child of a West African father and an English mother, Coleridge-Taylor emphasized his mixed-race ancestry. For example, he referred to himself as Anglo-African. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> he incorporated the sounds of traditional African music into his classical music compositions.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>In addition,</p>"
+      },
+      {
+        "content": "<p>Actually,</p>"
+      },
+      {
+        "content": "<p>However,</p>"
+      },
+      {
+        "content": "<p>Regardless,</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "660d50dc",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 3,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

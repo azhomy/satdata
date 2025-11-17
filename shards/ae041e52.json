@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is correct. When a square is inscribed in a circle, a diagonal of the square is a diameter of the circle. It's given that a square is inscribed in a circle and the length of a radius of the circle is <math alttext=\"StartFraction 20 StartRoot 2 EndRoot Over 2 EndFraction\"><mfrac><mrow><mn>20</mn><msqrt><mn>2</mn></msqrt></mrow><mn>2</mn></mfrac></math> inches. Therefore, the length of a diameter of the circle is <math alttext=\"2 left parenthesis StartFraction 20 StartRoot 2 EndRoot Over 2 EndFraction right parenthesis\"><mn>2</mn><mfenced><mfrac><mrow><mn>20</mn><msqrt><mn>2</mn></msqrt></mrow><mn>2</mn></mfrac></mfenced></math> inches, or&nbsp;<math alttext=\"20 StartRoot 2 EndRoot\"><mn>20</mn><msqrt><mn>2</mn></msqrt></math> inches. It follows that the length of a diagonal of the square is <math alttext=\"20 StartRoot 2 EndRoot\"><mn>20</mn><msqrt><mn>2</mn></msqrt></math> inches. A diagonal of a square separates the square into two right triangles in which the legs are the sides of the square and the hypotenuse is a diagonal. Since a square has <math alttext=\"4\"><mn>4</mn>\n</math> congruent sides, each of these two right triangles has congruent legs and a hypotenuse of length <math alttext=\"20 StartRoot 2 EndRoot\"><mn>20</mn><msqrt><mn>2</mn></msqrt></math> inches. Since each of these two right triangles has congruent legs, they are both <math alttext=\"45\"><mn>45</mn>\n</math>-<math alttext=\"45\"><mn>45</mn>\n</math>-<math alttext=\"90\"><mn>90</mn>\n</math> triangles. In a <math alttext=\"45\"><mn>45</mn>\n</math>-<math alttext=\"45\"><mn>45</mn>\n</math>-<math alttext=\"90\"><mn>90</mn>\n</math> triangle, the length of the hypotenuse is <math alttext=\"StartRoot 2 EndRoot\"><msqrt><mn>2</mn></msqrt></math> times the length of a leg. Let <math alttext=\"s\"><mi>s</mi>\n</math> represent the length of a leg of one of these <math alttext=\"45\"><mn>45</mn>\n</math>-<math alttext=\"45\"><mn>45</mn>\n</math>-<math alttext=\"90\"><mn>90</mn>\n</math> triangles. It follows that <math alttext=\"20 StartRoot 2 EndRoot equals StartRoot 2 EndRoot left parenthesis s right parenthesis\"><mn>20</mn><msqrt><mn>2</mn></msqrt><mo>=</mo><msqrt><mn>2</mn></msqrt><mfenced><mi>s</mi></mfenced></math>. Dividing both sides of this equation by <math alttext=\"StartRoot 2 EndRoot\"><msqrt><mn>2</mn></msqrt></math> yields <math alttext=\"20 equals s\"><mn>20</mn><mo>=</mo><mi>s</mi></math>. Therefore, the length of a leg of one of these <math alttext=\"45\"><mn>45</mn>\n</math>-<math alttext=\"45\"><mn>45</mn>\n</math>-<math alttext=\"90\"><mn>90</mn>\n</math> triangles is <math alttext=\"20\"><mn>20</mn>\n</math> inches. Since the legs of these two <math alttext=\"45\"><mn>45</mn>\n</math>-<math alttext=\"45\"><mn>45</mn>\n</math>-<math alttext=\"90\"><mn>90</mn>\n</math> triangles are the sides of the square, it follows that the side length of the square is <math alttext=\"20\"><mn>20</mn>\n</math> inches.</p>\n<p>Choice B is incorrect. This is the length of a radius, in inches, of the circle.</p>\n<p>Choice C is incorrect. This is the length of a diameter, in inches, of the circle.</p>\n<p>Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">A square is inscribed in a circle. The radius of the circle is <math alttext=\"StartFraction 20 StartRoot 2 EndRoot Over 2 EndFraction\"><mfrac><mrow><mrow><mn>20</mn></mrow><msqrt><mn>2</mn></msqrt></mrow><mn>2</mn></mfrac></math> inches. What is the side length, in inches, of the square?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"20\"><mn>20</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"StartFraction 20 StartRoot 2 EndRoot Over 2 EndFraction\"><mfrac><mrow><mrow><mn>20</mn></mrow><msqrt><mn>2</mn></msqrt></mrow><mn>2</mn></mfrac></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"20 StartRoot 2 EndRoot\"><mrow><mn>20</mn></mrow><msqrt><mn>2</mn></msqrt></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"40\"><mn>40</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "ae041e52",
+  "skill_cd": "S.C.",
+  "score_band_range_cd": 7,
+  "skill_desc": "Right triangles and trigonometry",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": true
+}

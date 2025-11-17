@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. Since <math alttext=\"x\"><mi>x</mi>\n</math> represents the number of <math alttext=\"1\"><mn>1</mn>\n</math>-point questions and <math alttext=\"y\"><mi>y</mi>\n</math> represents the number of <math alttext=\"3\"><mn>3</mn>\n</math>-point questions, the assignment is worth a total of <math alttext=\"1 dot x plus 3 dot y\"><mn>1</mn><mo>&#183;</mo><mi>x</mi><mo>+</mo><mn>3</mn><mo>&#183;</mo><mi>y</mi></math>, or&nbsp;<math alttext=\"x plus 3 y\"><mi>x</mi><mo>+</mo><mn>3</mn><mi>y</mi></math>, points. Since the assignment is worth <math alttext=\"70\"><mn>70</mn>\n</math> points, the equation <math alttext=\"x plus 3 y equals 70\"><mi>x</mi><mo>+</mo><mn>3</mn><mi>y</mi><mo>=</mo><mn>70</mn></math> represents this situation.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual errors.</p>",
+    "stem": "<p style=\"text-align: left;\">A teacher is creating an assignment worth <math alttext=\"70\"><mn>70</mn>\n</math> points. The assignment will consist of questions worth <math alttext=\"1\"><mn>1</mn>\n</math> point and questions worth <math alttext=\"3\"><mn>3</mn>\n</math> points. Which equation represents this situation, where <math alttext=\"x\"><mi>x</mi>\n</math> represents the number of <math alttext=\"1\"><mn>1</mn>\n</math>-point questions and <math alttext=\"y\"><mi>y</mi>\n</math> represents the number of <math alttext=\"3\"><mn>3</mn>\n</math>-point questions?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"4 x y equals 70\"><mrow>\n\t<mrow>\n\t\t<mn>4</mn>\n\t\t<mi>x</mi>\n\t\t<mi>y</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>70</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"4 left parenthesis x plus y right parenthesis equals 70\"><mn>4</mn><mfenced><mrow><mi>x</mi><mo>+</mo><mi>y</mi></mrow></mfenced><mo>=</mo><mn>70</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"3 x plus y equals 70\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>3</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mi>y</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>70</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"x plus 3 y equals 70\"><mrow>\n\t<mrow>\n\t\t<mi>x</mi>\n\t\t<mo>+</mo>\n\t\t<mrow>\n\t\t\t<mn>3</mn>\n\t\t\t<mi>y</mi>\n\t\t</mrow>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>70</mn>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "029c2dc2",
+  "skill_cd": "H.C.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Linear equations in two variables",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": false
+}

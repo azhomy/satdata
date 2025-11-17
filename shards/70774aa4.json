@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. It&rsquo;s given that <math alttext=\"5 x equals 20\"><mn>5</mn><mi>x</mi><mo>=</mo><mn>20</mn></math>. Multiplying both sides of this equation by <math alttext=\"3\"><mn>3</mn>\n</math> yields <math alttext=\"15 x equals 60\"><mn>15</mn><mi>x</mi><mo>=</mo><mn>60</mn></math>. Therefore, the value of <math alttext=\"15 x\"><mn>15</mn><mi>x</mi></math> is <math alttext=\"60\"><mn>60</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual errors.</p>",
+    "stem": "<p style=\"text-align: left;\">If <math alttext=\"5 x equals 20\"><mrow>\n\t<mrow>\n\t\t<mn>5</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>20</mn>\n</mrow>\n</math>, what is the value of <math alttext=\"15 x\"><mrow>\n\t<mn>15</mn>\n\t<mi>x</mi>\n</mrow>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"7\"><mn>7</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"12\"><mn>12</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"23\"><mn>23</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"60\"><mn>60</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "70774aa4",
+  "skill_cd": "H.A.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Linear equations in one variable",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

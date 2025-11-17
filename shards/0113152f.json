@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. This quotation draws a direct connection between the use of buttons and Kelly&rsquo;s stylish female relatives.</p><p>Choice A is incorrect. This choice mentions Kelly&rsquo;s use of buttons, but it doesn&rsquo;t connect that design choice to the influence of women in Kelly&rsquo;s family. Choice B is incorrect. This choice discusses how other designers were inspired by Kelly, which doesn&rsquo;t provide evidence that Kelly was inspired by his family. Choice D is incorrect. While this choice does refer to fashionable women in Kelly&rsquo;s family, it doesn&rsquo;t connect their influence to Kelly&rsquo;s use of buttons.</p>",
+    "stem": "<p>Which quotation from a work by a historian would be the most effective evidence for the student to include in support of this claim?</p>",
+    "stimulus": "<p>American fashion designer Patrick Kelly was known for his love of colorful buttons. Many of his signature dresses feature bold assortments of buttons throughout the garment. In a paper, a fashion design student claims that Kelly&rsquo;s use of buttons as decoration was inspired by his childhood observations of the styles and actions of the women in his family.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>&ldquo;Although some of the assortments of buttons appear to be mismatched pieces scattered randomly throughout Kelly&rsquo;s dresses, his most famous designs feature carefully crafted patterns of matching buttons.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;Many of Kelly&rsquo;s contemporaries were inspired by his designs to incorporate buttons, as well as zippers and snaps, as decorative items in their work.&rdquo;&nbsp;</p>"
+      },
+      {
+        "content": "<p>&ldquo;Kelly&rsquo;s grandmother, who would repair clothing when he was a child, frequently added mismatched buttons to the clothes to draw attention away from any flaws in the garments.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;Kelly was destined to be a designer from a young age: he learned how to sew clothing from his aunt Bertha, and his love of drawing was developed by his mother.&rdquo;</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "0113152f",
+  "skill_cd": "COE",
+  "score_band_range_cd": 2,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

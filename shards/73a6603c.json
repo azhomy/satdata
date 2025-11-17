@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is punctuation use between sentences. In this choice, the period is used correctly to mark the boundary between the first sentence (&ldquo;On&hellip;temperature&rdquo;) and the second sentence (&ldquo;Adding&hellip;effect&rdquo;). The gerund phrase beginning with &ldquo;adding&rdquo; is the subject of the second sentence, and the verb phrase &ldquo;helps combat this effect&rdquo; describes what adding a light-colored covering can do.&nbsp;</p><p>Choice A is incorrect because a semicolon can&rsquo;t be used in this way to join the sentence &ldquo;On...temperature&rdquo; and the supplementary phrases that follow. Doing so leaves the verb phrase &ldquo;helps combat&rdquo; without a subject and thus results in a grammatically unconventional sentence. Choice B is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to mark the boundary between sentences. Choice D is incorrect. This choice results in a confusing and illogical sentence that suggests that adding a light-colored covering to an existing dark roof raises the temperature of the surrounding air. Furthermore, it creates ambiguity by leaving the verb phrase &ldquo;helps combat&rdquo; without a subject (so it isn&rsquo;t clear what helps combat the effect). </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>On sunny days, dark rooftops absorb solar energy and convert it to unwanted heat, raising the surrounding air <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> a light-colored covering to an existing dark roof, either by attaching prefabricated reflective sheets or spraying on a paint-like coating, helps combat this effect.&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>temperature; by adding</p>"
+      },
+      {
+        "content": "<p>temperature, adding</p>"
+      },
+      {
+        "content": "<p>temperature. Adding</p>"
+      },
+      {
+        "content": "<p>temperature by adding</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "73a6603c",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 6,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

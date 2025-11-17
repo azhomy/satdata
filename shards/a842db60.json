@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The last sentence states that the linocut process &ldquo;supported her [Catlett&rsquo;s] aim to unite Black women through her art.&rdquo; </p><p>Choice A is incorrect. The text briefly describes the linocut printing process but doesn&rsquo;t discuss the availability of the materials used in the process. Choice C is incorrect. The text says that the linocut process &ldquo;enabled Catlett&rsquo;s work to reach a wide audience,&rdquo; but that doesn&rsquo;t mean that linocuts made her &ldquo;commercially successful.&rdquo; In other words, we don&rsquo;t know how much money she made off her linocuts&mdash;we only know that more people were able to see her work. Choice D is incorrect. The text says that Catlett depicted Black women in her linocuts, but not that she was one of the first Black artists to use linocut printing. </p>",
+    "stem": "<p>According to the text, what is significant about Catlett&rsquo;s use of linocut printing?</p>",
+    "stimulus": "<p>To make her art more widely available, graphic artist Elizabeth Catlett turned to linocuts. In linocut printing, an artist carves an image into a sheet of linoleum to create a stamp that is used to mass-produce prints. In the linocut series <em>The Black Woman </em>(1946&ndash;1947), Catlett depicts the everyday experiences of Black women alongside the achievements of well-known Black women. This pairing invites the viewer to draw connections among the women. The linocut process enabled Catlett&rsquo;s work to reach a wide audience and supported her aim to unite Black women through her art.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Linocut printing involved using materials that were readily available to Catlett.&nbsp;</p>"
+      },
+      {
+        "content": "<p>Linocut printing helped Catlett use art to connect people, especially Black women.</p>"
+      },
+      {
+        "content": "<p>Catlett became commercially successful once she started using linocut printing.&nbsp;</p>"
+      },
+      {
+        "content": "<p>Catlett was one of the first Black artists to use linocut printing.</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "a842db60",
+  "skill_cd": "CID",
+  "score_band_range_cd": 2,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

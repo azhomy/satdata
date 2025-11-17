@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. \"Additionally\" logically signals that guard cells&rsquo; role in regulating water loss is an additional function of these specialized plant cells that is separate from the function of regulating carbon dioxide intake.</p><p>Choice B is incorrect because \"previously\" illogically signals that the activity described in this sentence occurs earlier in a chronological sequence of events than the regulation of carbon dioxide intake described in the previous sentence. Instead, regulating water loss is an additional function of guard cells that is separate from the function of regulating carbon dioxide intake. Choice C is incorrect because \"in conclusion\" illogically signals that the description of guard cells&rsquo; role in regulating water loss concludes or summarizes the information about guard cells provided in the previous sentences. Instead, regulating water loss is one of the two distinct functions of guard cells described in the text. Choice D is incorrect because \"instead\" illogically signals that the activity described in this sentence happens in place of the activity of regulating carbon dioxide intake described in the previous sentence. Rather, regulating water loss is an additional function of guard cells.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Guard cells are specialized cells that are part of a plant&rsquo;s pores. These cells help regulate the amount of carbon dioxide a plant takes in. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> they help regulate a plant&rsquo;s water loss.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Additionally,</p>"
+      },
+      {
+        "content": "<p>Previously,</p>"
+      },
+      {
+        "content": "<p>In conclusion,</p>"
+      },
+      {
+        "content": "<p>Instead,</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "290a5d77",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 3,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is punctuation use between sentences. In this choice, the period after &ldquo;essays&rdquo; is used correctly to mark the boundary between one sentence (&ldquo;American&hellip;essays&rdquo;) and another (&ldquo;praising&hellip;Morrison&rdquo;). The participial phrase beginning with &ldquo;Praising&rdquo; modifies the subject of the second sentence, &ldquo;writer Robert Antoni.&rdquo; </p><p>Choice A is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to mark the boundary between sentences. Choice B is incorrect. Without a comma preceding it, the conjunction &ldquo;and&rdquo; can&rsquo;t be used in this way to join sentences. Choice C is incorrect because it results in a run-on sentence. The sentences (&ldquo;American&hellip;essays&rdquo; and &ldquo;Praising&hellip;Morrison&rdquo;) are fused without punctuation and/or a conjunction. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?&nbsp;</p>",
+    "stimulus": "<p>American writer Edwidge Danticat, who emigrated from Haiti in 1981, has won acclaim for her powerful short stories, novels, and <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> her lyrical yet unflinching depictions of her native country&rsquo;s turbulent history, writer Robert Antoni has compared Danticat to Nobel Prize&ndash;winning novelist Toni Morrison. </p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>essays, praising</p>"
+      },
+      {
+        "content": "<p>essays and praising</p>"
+      },
+      {
+        "content": "<p>essays praising</p>"
+      },
+      {
+        "content": "<p>essays. Praising</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "b15724fc",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 6,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

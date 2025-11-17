@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer because it most accurately describes how the underlined sentence functions in the text as a whole. The underlined sentence establishes a difference between Uncle Katsuhisa and the narrator&rsquo;s father by describing Uncle Katsuhisa as \"loud\" and the narrator&rsquo;s father as \"quiet.\" The text then elaborates on that contrast, describing some ways Uncle Katsuhisa is very noisy even when he isn&rsquo;t speaking.</p><p>Choice A is incorrect because the text doesn&rsquo;t indicate what kinds of topics Uncle Katsuhisa enjoys discussing, only that he is loud even when he isn&rsquo;t speaking. Choice B is incorrect because the text never indicates how Uncle Katsuhisa feels about meeting new people, only how loud he is. Choice D is incorrect because the text never describes a conversation occurring between any people; it refers to talking only when stating that Uncle Katsuhisa is loud even when he isn&rsquo;t speaking.</p>",
+    "stem": "<p>Which choice best describes the function of the underlined sentence?</p>",
+    "stimulus": "<p>The following text is adapted from Cynthia Kadohata&rsquo;s 2004 novel <em>Kira-Kira</em>.</p>\n<blockquote>\n<p><span style=\"text-decoration: underline;\" role=\"region\" aria-label=\"Referenced Content\">[Uncle Katsuhisa] was as loud as my father was quiet.</span> Even when he wasn&rsquo;t talking, he made a lot of noise, clearing his throat and sniffing and tapping his fingers.</p>\n</blockquote>\n<p style=\"text-align: right;\"><span class=\"dap_copyright\">&copy;2004 by Cynthia Kadohata</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>It lists the kinds of topics Uncle Katsuhisa enjoys discussing.</p>"
+      },
+      {
+        "content": "<p>It suggests that Uncle Katsuhisa dislikes meeting new people.</p>"
+      },
+      {
+        "content": "<p>It contrasts Uncle Katsuhisa with the narrator&rsquo;s father.</p>"
+      },
+      {
+        "content": "<p>It describes a conversation between the narrator and the narrator&rsquo;s father.&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "c502943e",
+  "skill_cd": "TSP",
+  "score_band_range_cd": 2,
+  "skill_desc": "Text Structure and Purpose",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

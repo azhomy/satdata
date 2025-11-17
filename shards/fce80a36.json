@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. \"Speculate\" means \"to form a theory or guess without any clear evidence.\" This makes sense because, due to the lack of \"clear evidence,\" the archaeologists can only guess how the <em>pessoi</em> set might have come to be there.</p><p>Choice B is incorrect. \"Dismiss\" can mean \"send away\" or \"treat as unworthy of consideration.\" The text implies that the archaeologists are trying to figure out the truth&mdash;they wouldn&rsquo;t \"dismiss\" what really happened. Choice C is incorrect. \"Expand on\" means \"give more details about,\" but there aren&rsquo;t any details to give. Without any \"clear evidence,\" the archaeologists can&rsquo;t give any more details. Choice D is incorrect. \"Catalog\" means \"carefully record\" or \"make a list of.\" However, there&rsquo;s no \"clear evidence,\" so there&rsquo;s no real information to \"catalog.\"</p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>In 2008 a complete set of ancient <em>pessoi </em>(glass game pieces) was uncovered from beneath a paving stone in modern-day Israel. Due to their small size, <em>pessoi</em> were easily misplaced, making a whole set a rare find. This has led some experts to suggest that the set may have been buried intentionally; however, without clear evidence, archaeologists are left to <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> what happened.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>speculate about</p>"
+      },
+      {
+        "content": "<p>dismiss</p>"
+      },
+      {
+        "content": "<p>expand on</p>"
+      },
+      {
+        "content": "<p>catalog</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "fce80a36",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 4,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

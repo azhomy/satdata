@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is correct. It's given that <math alttext=\"g left parenthesis x right parenthesis equals x squared plus 9\"><mi>g</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>9</mn></math>. Substituting <math alttext=\"25\"><mn>25</mn>\n</math> for <math alttext=\"g left parenthesis x right parenthesis\"><mi>g</mi><mfenced><mi>x</mi></mfenced></math> in this equation yields <math alttext=\"25 equals x squared plus 9\"><mn>25</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>9</mn></math>. Subtracting <math alttext=\"9\"><mn>9</mn>\n</math> from both sides of this equation yields <math alttext=\"16 equals x squared\"><mn>16</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math>. Taking the square root of each side of this equation yields <math alttext=\"x equals plus or minus 4\"><mi>x</mi><mo>=</mo><mo>±</mo><mn>4</mn></math>. It follows that <math alttext=\"g left parenthesis x right parenthesis equals 25\"><mi>g</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>25</mn></math> when the value of <math alttext=\"x\"><mi>x</mi>\n</math> is <math alttext=\"4\"><mn>4</mn>\n</math> or <math alttext=\"negative 4\"><mo>-</mo><mn>4</mn>\n</math>. Only <math alttext=\"4\"><mn>4</mn>\n</math> is listed among the choices.</p>\n<p>Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p>The function <math alttext=\"g\"><mi>g</mi>\n</math> is defined by <math alttext=\"g left parenthesis x right parenthesis equals x squared plus 9\"><mi>g</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mn>9</mn></mrow></math>. For which value of <math alttext=\"x\"><mi>x</mi>\n</math> is <math alttext=\"g left parenthesis x right parenthesis equals 25\"><mi>g</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mrow><mn>25</mn></mrow></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"4\"><mn>4</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"5\"><mn>5</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"9\"><mn>9</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"13\"><mn>13</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "3ea87153",
+  "skill_cd": "P.C.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Nonlinear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

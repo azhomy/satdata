@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. It best describes the main idea of the text. The text starts by saying that historians of the Black Power movement are too reliant on openly ideological works, which were written mostly by men, as sources. The text then describes Farmer&rsquo;s research: she has shown that including other kinds of sources leads to a better understanding of the Black Power movement and the role Black women played in it.</p><p>Choice B is incorrect. This doesn&rsquo;t describe the main idea of the text. In fact, it conflicts with the text. The text says that historians have relied on \"essays and other explicitly ideological works,\" which suggests that they <em>have</em> studied at least some of the intellectual dimensions of the Black Power movement. Choice C is incorrect. This doesn&rsquo;t describe the main idea of the text. The text never mentions how other historians of the Black Power movement view Farmer&rsquo;s use of unconventional sources. In fact, the text itself argues in favor of Farmer&rsquo;s research, claiming that it has led to a \"much better understanding of the movement.\" Choice D is incorrect. This doesn&rsquo;t describe the main idea of the text. The text never mentions what any figures in the Black Power movement thought about women&rsquo;s roles in the movement.</p>",
+    "stem": "<p>Which choice best describes the main idea of the text?</p>",
+    "stimulus": "<p>Many intellectual histories of the Black Power movement of the 1960s and 1970s rely heavily on essays and other explicitly ideological works as primary sources, a tendency that can overrepresent the perspectives of a small number of thinkers, most of whom were male. Historian Ashley D. Farmer has shown that expanding the array of primary sources to encompass more types of print material&mdash;including political cartoons, advertisements, and artwork&mdash;leads to a much better understanding of the movement and the crucial and diverse roles that Black women played in shaping it.&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Farmer&rsquo;s methods and research have enriched the historical understanding of the Black Power movement and Black women&rsquo;s contributions to it.</p>"
+      },
+      {
+        "content": "<p>Before Farmer&rsquo;s research, historians had largely ignored the intellectual dimensions of the Black Power movement.&nbsp;</p>"
+      },
+      {
+        "content": "<p>Other historians of the Black Power movement have criticized Farmer&rsquo;s use of unconventional primary sources.&nbsp;</p>"
+      },
+      {
+        "content": "<p>The figures in the Black Power movement whom historians tend to cite would have agreed with Farmer&rsquo;s conclusions about women&rsquo;s roles in the movement.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "f8befe75",
+  "skill_cd": "CID",
+  "score_band_range_cd": 5,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

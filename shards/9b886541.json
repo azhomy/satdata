@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is correct. It's given that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3 x minus 8 equals 7\"><mn>3</mn><mi>x</mi><mo>-</mo><mn>8</mn><mo>=</mo><mn>7</mn></math>. Adding&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"8\"><mn>8</mn></math> to both sides of this equation yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3 x equals 15\"><mn>3</mn><mi>x</mi><mo>=</mo><mn>15</mn></math>. Adding <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"8\"><mn>8</mn></math> to both sides of this equation yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3 x plus 8 equals 23\"><mn>3</mn><mi>x</mi><mo>+</mo><mn>8</mn><mo>=</mo><mn>23</mn></math>. Therefore, the value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3 x plus 8\"><mn>3</mn><mi>x</mi><mo>+</mo><mn>8</mn></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"23\"><mn>23</mn></math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is the value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math>, not <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3 x plus 8\"><mn>3</mn><mi>x</mi><mo>+</mo><mn>8</mn></math>.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\"><span style=\"font-weight: 400;\">If <math alttext=\"3 x minus 8 equals 7\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>3</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>-</mo>\n\t\t<mn>8</mn>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>7</mn>\n</mrow>\n</math>, what is the value of <math alttext=\"3 x plus 8\"><mrow>\n\t<mrow>\n\t\t<mn>3</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>+</mo>\n\t<mn>8</mn>\n</mrow>\n</math>?</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><span style=\"font-weight: 400;\"><math alttext=\"negative 1\"><mo>-</mo><mn>1</mn>\n</math></span></p>"
+      },
+      {
+        "content": "<p><span style=\"font-weight: 400;\"><math alttext=\"5\"><mn>5</mn>\n</math></span></p>"
+      },
+      {
+        "content": "<p><span style=\"font-weight: 400;\"><math alttext=\"13\"><mn>13</mn>\n</math></span></p>"
+      },
+      {
+        "content": "<p><span style=\"font-weight: 400;\"><math alttext=\"23\"><mn>23</mn>\n</math></span></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "9b886541",
+  "skill_cd": "H.A.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Linear equations in one variable",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": false
+}

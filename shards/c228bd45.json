@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer because it describes something that is true of Mother, as presented in the text. The text indicates that in addition to other activities, Mother writes stories for her children while they are at school and makes up &ldquo;funny pieces of poetry&rdquo; for certain occasions.&nbsp;</p><p>Choice A is incorrect because the text suggests that Mother prefers to spend her time with her children and doesn&rsquo;t sit at home hoping that ladies will visit her. Choice B is incorrect because the text says only that Mother makes up poetry for the children&rsquo;s birthdays, not that she likes birthdays more than other special occasions.&nbsp;Choice D is incorrect because the text doesn&rsquo;t suggest that Mother prefers reading to her children over the other activities she does with them, such as playing with them and writing stories and poems for them.&nbsp;</p>",
+    "stem": "<p>According to the text, what is true about Mother?</p>",
+    "stimulus": "<p>The following text is adapted from Edith Nesbit&rsquo;s 1906 novel <em>The Railway Children</em>.</p>\n\n<p style=\"padding-left: 1em;\">Mother did not spend all her time in paying dull [visits] to dull ladies, and sitting dully at home waiting for dull ladies to pay [visits] to her. She was almost always there, ready to play with the children, and read to them, and help them to do their home-lessons. Besides this she used to write stories for them while they were at school, and read them aloud after tea, and she always made up funny pieces of poetry for their birthdays and for other great occasions.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>She wishes that more ladies would visit her.</p>"
+      },
+      {
+        "content": "<p>Birthdays are her favorite special occasion.&nbsp;</p>"
+      },
+      {
+        "content": "<p>She creates stories and poems for her children.</p>"
+      },
+      {
+        "content": "<p>Reading to her children is her favorite activity.&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "c228bd45",
+  "skill_cd": "CID",
+  "score_band_range_cd": 3,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

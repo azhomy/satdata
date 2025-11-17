@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. &ldquo;This quality&rdquo; refers to Gatsby&rsquo;s &ldquo;resourcefulness of movement,&rdquo; which is described as a characteristic or trait of his.&nbsp;</p><p>Choice A is incorrect. This isn&rsquo;t what &ldquo;quality&rdquo; means in this context. Here, &ldquo;this quality&rdquo; refers to Gatsby&rsquo;s &ldquo;resourcefulness of movement,&rdquo; which is described as a characteristic or trait of his. &ldquo;Standard&rdquo; is a synonym for a different definition of &ldquo;quality&rdquo;: the degree of excellence of something.&nbsp;Choice B is incorrect. This isn&rsquo;t what &ldquo;quality&rdquo; means in this context. Here, &ldquo;this quality&rdquo; refers to Gatsby&rsquo;s &ldquo;resourcefulness of movement,&rdquo; which is described as a characteristic or trait of his. &ldquo;Prestige&rdquo; would suggest a high status or an admirable reputation, which doesn&rsquo;t match that description. Choice D is incorrect. This isn&rsquo;t what &ldquo;quality&rdquo; means in this context. Here, &ldquo;this quality&rdquo; refers to Gatsby&rsquo;s &ldquo;resourcefulness of movement,&rdquo; which is described as a characteristic or trait of his. &ldquo;Accomplishment&rdquo; would suggest an achievement, which doesn&rsquo;t match that description. &nbsp;&nbsp;</p>",
+    "stem": "<p>As used in the text, what does the word &ldquo;quality&rdquo; most nearly mean?</p>",
+    "stimulus": "<p>The following text is from F. Scott Fitzgerald&rsquo;s 1925 novel&nbsp;<em>The Great Gatsby</em>.</p>\n<blockquote>\n<p>[Jay Gatsby] was balancing himself on the dashboard of his car with that resourcefulness of movement that is so peculiarly American&mdash;that comes, I suppose, with the absence of lifting work in youth and, even more, with the formless grace of our nervous, sporadic games. This <span role=\"region\" aria-label=\"Referenced Content\"><u>quality</u></span> was continually breaking through his punctilious manner in the shape of restlessness.</p>\n</blockquote>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Standard</p>"
+      },
+      {
+        "content": "<p>Prestige</p>"
+      },
+      {
+        "content": "<p>Characteristic</p>"
+      },
+      {
+        "content": "<p>Accomplishment</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "9aa44886",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 4,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

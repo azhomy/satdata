@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer because it most accurately states the main purpose of the text. In the first part of the text, the speaker addresses Paul Laurence Dunbar&rsquo;s ability to understand people (he has &ldquo;read the hearts and souls of men&rdquo; and written of their &ldquo;joy and mirth&rdquo;). In the second part of the text, the speaker describes Dunbar&rsquo;s thorough understanding of the natural world (he has read &ldquo;the language of the flowers&rdquo; and engaged with &ldquo;the little brook&rdquo;). Thus, the text mainly praises Dunbar for being especially perceptive about people and nature.&nbsp;</p><p>Choice B is incorrect because the speaker describes Dunbar as having read the &ldquo;hearts and souls of men&rdquo; and the &ldquo;language of flowers&rdquo; to convey Dunbar&rsquo;s ability to comprehend people and nature, not to suggest that Dunbar has literally read any of these things or has read a great deal about them. Choice C is incorrect because the text notes how well Dunbar has made sense of the topics he&rsquo;s written about but doesn&rsquo;t address any specific parts of Dunbar&rsquo;s writing process beyond the suggestion that he used a pen. Choice D is incorrect because the text focuses on Dunbar&rsquo;s understanding of people and nature as expressed in his writing. Nothing in the text suggests that the speaker is recalling a particular afternoon actually spent in nature with Dunbar; even if there had been a shared experience, the text isn&rsquo;t focused on reminiscing. </p>",
+    "stem": "<p>Which choice best states the main purpose of the text?</p>",
+    "stimulus": "<p>The following text is from Maggie Pogue Johnson&rsquo;s 1910 poem &ldquo;Poet of Our Race.&rdquo; In this poem, the speaker is addressing Paul Laurence Dunbar, a Black author.</p><p style='padding-left: 1em;'>Thou, with stroke of mighty pen,<br>&emsp;Hast told of joy and mirth,<br>And read the hearts and souls of men<br>&emsp;As cradled from their birth.</p><p style='padding-left: 1em;'>The language of the flowers,<br>&emsp;Thou hast read them all,<br>And e&rsquo;en the little brook<br>&emsp;Responded to thy call.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>To praise a certain writer for being especially perceptive regarding people and nature</p>"
+      },
+      {
+        "content": "<p>To establish that a certain writer has read extensively about a variety of topics</p>"
+      },
+      {
+        "content": "<p>To call attention to a certain writer&rsquo;s careful and elaborately detailed writing process</p>"
+      },
+      {
+        "content": "<p>To recount fond memories of an afternoon spent in nature with a certain writer</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "5eda42a3",
+  "skill_cd": "CID",
+  "score_band_range_cd": 6,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

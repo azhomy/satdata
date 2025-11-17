@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice C is correct. It&rsquo;s given that in the equation <math alttext=\"d equals 16 t\"><mrow>\n\t<mi>d</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>16</mn>\n\t\t<mi>t</mi>\n\t</mrow>\n</mrow>\n</math>, <math alttext=\"d\"><mi>d</mi>\n</math> represents the distance, in inches, and <math alttext=\"t\"><mi>t</mi>\n</math> represents the number of seconds since an object started moving. In this equation, <math alttext=\"t\"><mi>t</mi>\n</math> is being multiplied by <math alttext=\"16\"><mn>16</mn>\n</math>. This means that the object&rsquo;s distance increases by <math alttext=\"16\"><mn>16</mn>\n</math> inches each second. Therefore, the best interpretation of <math alttext=\"16\"><mn>16</mn>\n</math> in this context is that the object is moving at a rate of <math alttext=\"16\"><mn>16</mn>\n</math> inches per second.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is the best interpretation of <math alttext=\"16 t\"><mrow>\n\t<mn>16</mn>\n\t<mi>t</mi>\n</mrow>\n</math>, rather than <math alttext=\"16\"><mn>16</mn>\n</math>, in this context.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual errors.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"d equals 16 t\"><mrow>\n\t<mi>d</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>16</mn>\n\t\t<mi>t</mi>\n\t</mrow>\n</mrow>\n</math></p>\n<p style=\"text-align: left;\">The given equation represents the distance <math alttext=\"d\"><mi>d</mi>\n</math>, in inches, where <math alttext=\"t\"><mi>t</mi>\n</math> represents the number of seconds since an object started moving. Which of the following is the best interpretation of <math alttext=\"16\"><mn>16</mn>\n</math> in this context?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p style=\"text-align: left;\">The object moved a total of <math alttext=\"16\"><mn>16</mn>\n</math> inches.</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The object moved a total of <math alttext=\"16 t\"><mrow>\n\t<mn>16</mn>\n\t<mi>t</mi>\n</mrow>\n</math> inches.</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The object is moving at a rate of <math alttext=\"16\"><mn>16</mn>\n</math> inches per second.</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The object is moving at a rate of <math alttext=\"one sixteenth\"><mfrac>\n\t<mn>1</mn>\n\t<mn>16</mn>\n</mfrac>\n</math> inches per second.</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "6863c7ce",
+  "skill_cd": "H.B.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Linear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

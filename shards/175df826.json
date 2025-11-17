@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use of verb forms within a sentence. Relative clauses, such as the one beginning with \"how,\" require a finite (tensed) verb, a verb that can function as the main verb of a clause. This choice correctly supplies the clause with the finite past tense verb \"served.\"</p><p>Choice A is incorrect because it results in an ungrammatical sentence. The nonfinite participle \"serving\" doesn&rsquo;t supply the clause with a finite verb. Choice B is incorrect because it results in an ungrammatical sentence. The nonfinite participle \"having served\" doesn&rsquo;t supply the clause with a finite verb. Choice D is incorrect because it results in an ungrammatical sentence. The nonfinite to-infinitive \"to serve\" doesn&rsquo;t supply the clause with a finite verb.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In the 2011 documentary <em>The Barber of Birmingham</em>, civil rights activist James Armstrong recounts how his barbershop in Birmingham, Alabama, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> as a political hub for members of the Black community during the 1950s.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>serving</p>"
+      },
+      {
+        "content": "<p>having served</p>"
+      },
+      {
+        "content": "<p>served</p>"
+      },
+      {
+        "content": "<p>to serve</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "175df826",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 2,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

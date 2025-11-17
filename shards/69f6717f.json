@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is correct. It&rsquo;s given that the sample is in the shape of a cube with edge lengths of <math alttext=\"0.9\"><mn>0.9</mn>\n</math> meters. Therefore, the volume of the sample is <math alttext=\"0.90 cubed\"><msup><mn>0.90</mn><mn>3</mn></msup></math>, or <math alttext=\"0.729\"><mn>0.729</mn>\n</math>, cubic meters. It&rsquo;s also given that the sample has a density of <math alttext=\"807\"><mn>807</mn>\n</math> kilograms per <math alttext=\"1\"><mn>1</mn>\n</math> cubic meter. Therefore, the mass of this sample is <math alttext=\"0.729 cubic meters left parenthesis StartFraction 807 kilograms Over 1 cubic meter EndFraction right parenthesis\"><mn>0.729</mn><mtext>&nbsp;cubic&nbsp;meters</mtext><mfenced><mfrac><mrow><mn>807</mn><mtext>&nbsp;kilograms</mtext></mrow><mrow><mn>1</mn><mtext>&nbsp;cubic&nbsp;meter</mtext></mrow></mfrac></mfenced></math>, or <math alttext=\"588.303\"><mn>588.303</mn>\n</math> kilograms. Rounding this mass to the nearest whole number gives <math alttext=\"588\"><mn>588</mn>\n</math> kilograms. Therefore, to the nearest whole number, the mass, in kilograms, of this sample is <math alttext=\"588\"><mn>588</mn>\n</math>.</p>\n<p>Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C&nbsp;is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice D&nbsp;is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">A sample of oak has a density of <math alttext=\"807\"><mn>807</mn>\n</math><cite>&nbsp;</cite>kilograms per cubic meter. The sample is in the shape of a cube, where each edge has a length of <math alttext=\"0.90\"><mn>0.90</mn></math><cite>&nbsp;</cite>meters. To the nearest whole number, what is the mass, in kilograms, of this sample?&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"588\"><mn>588</mn>\n</math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"726\"><mn>726</mn>\n</math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"897\"><mn>897</mn>\n</math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"1,107\"><mn>1,107</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "69f6717f",
+  "skill_cd": "Q.A.",
+  "score_band_range_cd": 6,
+  "skill_desc": "Ratios, rates, proportional relationships, and units",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

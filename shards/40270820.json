@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because it most accurately describes the overall structure of the text. The text begins by mentioning Catherine L. Cardel&uacute;s, \"a researcher who studies canopy soil.\" The text then provides information about her chosen research topic: the formation of canopy soil in tree branches, the role of canopy soil in preserving a healthy water cycle in rainforests, and Cardel&uacute;s&rsquo;s specific interest in \"the canopy soils in large choib&aacute; trees in rainforests in Costa Rica.\" Thus, the text introduces a researcher and then gives information about what she researches.</p><p>Choice A is incorrect because the text doesn&rsquo;t mention any disagreement between researchers, nor does it describe how such a disagreement was resolved. Choice B is incorrect because the text doesn&rsquo;t present an idea that Cardel&uacute;s disagrees with; rather, it describes her research interests and the significance of canopy soil. Choice C is incorrect because the text doesn&rsquo;t compare the sizes of different types of trees over time. While the text mentions \"large choib&aacute; trees,\" it doesn&rsquo;t compare them to any other tree type or discuss changes in tree size over several years.</p>",
+    "stem": "<p>Which choice best describes the text&rsquo;s overall structure?</p>",
+    "stimulus": "<p>Catherine L. Cardel&uacute;s is a researcher who studies canopy soil. Canopy soil is formed in a tree&rsquo;s branches (its canopy) when dead leaves and other falling things collect. This material breaks down, becoming canopy soil. Canopy soil helps preserve a healthy water cycle (how water moves through the environment) in rainforests. This benefit is one reason Cardel&uacute;s is interested in the canopy soils in large choib&aacute; trees in rainforests in Costa Rica.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>It explains a disagreement between researchers and how it was resolved.</p>"
+      },
+      {
+        "content": "<p>It presents an idea and mentions a researcher who disagrees with that idea.</p>"
+      },
+      {
+        "content": "<p>It compares the sizes of two types of trees over several years.</p>"
+      },
+      {
+        "content": "<p>It introduces a researcher and gives information about what she researches.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "40270820",
+  "skill_cd": "TSP",
+  "score_band_range_cd": 2,
+  "skill_desc": "Text Structure and Purpose",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

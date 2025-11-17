@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer because it most accurately describes how the underlined phrase functions in the text as a whole. The text states that the wax produced by Liu and colleagues&rsquo; reactor can be turned into a surfactant. The underlined phrase, which is set off with parentheses, then provides a definition for the term \"surfactant,\" explaining that it&rsquo;s a chemical compound that can be used as a detergent. Thus, the underlined portion of the text functions to clarify the meaning of a scientific term.</p><p>Choice B is incorrect. Though the text as a whole focuses broadly on an environmental concern, the underlined phrase does not; it simply indicates what a surfactant is. Choice C is incorrect. Though the text as a whole focuses on a scientific discovery (Liu and colleagues&rsquo; solution to the problem of plastic recycling), the underlined phrase does not explain its significance; it simply defines a scientific term used in the discussion. Choice D is incorrect. Though the text as a whole includes discussion of the result found by Liu and colleagues, the underlined phrase does not discuss it; it simply defines a scientific term used in the discussion. Additionally, at no point in the text is it mentioned that the team was confused.</p>",
+    "stem": "<p>Which choice best states the function of the underlined portion of the text?</p>",
+    "stimulus": "<p>The majority of plastics today wind up in landfills or are, at best, recycled into materials that have a very limited range of applications. To address this problem, chemist Guoliang Liu and colleagues designed a reactor that melts polyethylene and polypropylene&mdash;two widely used plastics&mdash;into a wax. The wax can then be transformed into a surfactant (<span style=\"text-decoration: underline;\" role=\"region\" aria-label=\"Referenced Content\">a chemical compound usable as a detergent</span>). With this promising new method, plastic waste could be turned into a range of useful cleaning products.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>It clarifies the meaning of a scientific term.</p>"
+      },
+      {
+        "content": "<p>It describes an environmental concern.</p>"
+      },
+      {
+        "content": "<p>It explains the significance of a scientific discovery.</p>"
+      },
+      {
+        "content": "<p>It identifies a result that confused the team.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "d2a90d4f",
+  "skill_cd": "TSP",
+  "score_band_range_cd": 2,
+  "skill_desc": "Text Structure and Purpose",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

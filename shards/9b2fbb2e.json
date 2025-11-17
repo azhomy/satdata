@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer because it most logically completes the text&rsquo;s discussion about how, for Schoenemann, a damaged trilobite fossil was informative. In context, &ldquo;offered&rdquo; means provided or gave. The text suggests that although it may seem counterintuitive, a broken fossilized trilobite allowed Schoenemann to observe more details of the trilobite&rsquo;s eye than an intact fossilized trilobite would. This context conveys the idea that a damaged fossil offered, or provided, fresh insight into the structure of a trilobite&rsquo;s eye. </p><p>Choice A is incorrect&nbsp;because &ldquo;resolved&rdquo; means determined or figured out, which wouldn&rsquo;t make sense in this context. The text focuses on how Schoenemann was able to get more information from a broken fossil than an intact one. Although the damaged fossil may have allowed her to determine certain information, as an inanimate object the fossil isn&rsquo;t capable of resolving anything. Choice B is incorrect because saying that the broken part of a trilobite fossil &ldquo;adjusted,&rdquo; or changed or modified, fresh insight wouldn&rsquo;t make sense in this context. The text focuses on how Schoenemann was able to get more information from a broken fossil than an intact one. This context suggests that the fossil offered fresh insight, or understanding, not that it adjusted fresh insight.&nbsp;Choice D is incorrect because &ldquo;directed&rdquo; means managed or instructed, which wouldn&rsquo;t make sense in this context. The text focuses on how Schoenemann was able to get more information from a broken fossil than an intact one. This context suggests that the fossil offered fresh insight, or understanding, not that it directed fresh insight. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Logically, a damaged fossil should provide less information than an intact one, but for paleontologist Brigitte Schoenemann, a broken area on a fossilized trilobite (a crustacean-like creature) <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> fresh insight, allowing her to view the inner structure of the organism&rsquo;s eye.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>resolved</p>"
+      },
+      {
+        "content": "<p>adjusted</p>"
+      },
+      {
+        "content": "<p>offered</p>"
+      },
+      {
+        "content": "<p>directed</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "9b2fbb2e",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 3,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

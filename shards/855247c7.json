@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. \"Specifically\" logically signals that the information about Pleasant&rsquo;s 1866 lawsuit provides specific, precise details elaborating on the previous point that Pleasant successfully challenged discrimination in California.</p><p>Choice A is incorrect because \"for this reason\" illogically signals that Pleasant&rsquo;s 1866 lawsuit was a result of her successful challenge to discrimination in California. Instead, this sentence provides specific details elaborating on her challenge to discrimination in the state. Choice B is incorrect because \"then\" illogically signals that Pleasant&rsquo;s 1866 lawsuit was subsequent to or resulted from her successful challenge to discrimination in California. Instead, this sentence provides specific, precise details elaborating on how she challenged discrimination in the state. Choice C is incorrect because \"in addition\" illogically signals that the information about Pleasant&rsquo;s 1866 lawsuit is merely additional to the previous point that Pleasant successfully challenged discrimination in California. Instead, this sentence provides specific details elaborating on how she did so.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Mary Ellen Pleasant, a successful entrepreneur during the gold rush era, earned the moniker &ldquo;Mother of Human Rights in California&rdquo; after successfully challenging discrimination in the state. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> in 1866, she sued a streetcar company for denying her and other Black riders service, a suit she eventually won when the California Supreme Court declared it illegal for carriers to exclude passengers based on race.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>For this reason,</p>"
+      },
+      {
+        "content": "<p>Then,</p>"
+      },
+      {
+        "content": "<p>In addition,</p>"
+      },
+      {
+        "content": "<p>Specifically,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "855247c7",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 5,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

@@ -1,0 +1,23 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"27\"><mn>27</mn>\n</math>. It&rsquo;s given that <math alttext=\"6 percent sign\"><mn>6</mn><mo>%</mo></math> of the <math alttext=\"450\"><mn>450</mn>\n</math> tiles in a box are black. Therefore, the number of black tiles in the box can be calculated by multiplying the number of tiles in the box by <math alttext=\"StartFraction 6 Over 100 EndFraction\"><mfrac><mn>6</mn><mn>100</mn></mfrac></math>, which is equivalent to <math alttext=\"450 left parenthesis StartFraction 6 Over 100 EndFraction right parenthesis\"><mn>450</mn><mfenced><mfrac><mn>6</mn><mn>100</mn></mfrac></mfenced></math>, or <math alttext=\"27\"><mn>27</mn>\n</math>.</p>",
+    "stem": "<p style=\"text-align: left;\">There are <math alttext=\"450\"><mn>450</mn>\n</math> tiles in a box. Of these tiles, <math alttext=\"6 percent sign\"><mn>6</mn><mo>%</mo></math> are black. How many black tiles are in the box?</p>",
+    "type": "spr",
+    "answerOptions": [],
+    "correct_answer": [
+      "27"
+    ]
+  },
+  "questionId": "dccdb20c",
+  "skill_cd": "Q.B.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Percentages",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer because it illustrates the student&rsquo;s claim about some historians viewing Lumumba primarily as a symbol. This quotation argues that Lumumba &ldquo;warrants&rdquo; (or deserves) &ldquo;scholarly attention&rdquo; as a symbol and not for his &ldquo;practical accomplishments&rdquo;&mdash;that is, his actions as prime minister&mdash;which &ldquo;can be passed over quickly,&rdquo; or dismissed as being of comparatively little importance. Thus, the quotation expresses the view that the student criticizes some historians for holding. </p><p>Choice A is incorrect. Although this quotation touches on the difficulty of evaluating Lumumba&rsquo;s legacy, it doesn&rsquo;t address how historians of modern African politics view him as a symbol. Choice B is incorrect. While this quotation mentions Lumumba&rsquo;s political beliefs, it doesn&rsquo;t discuss historians viewing him as a symbol. Choice D is incorrect. This quotation touches on Lumumba&rsquo;s vision for his country, but it doesn&rsquo;t discuss historians viewing him as a symbol. </p>",
+    "stem": "<p>Which quotation from a work by a historian would best illustrate the student&rsquo;s claim?</p>",
+    "stimulus": "<p>In a research paper, a student criticizes some historians of modern African politics, claiming that they have evaluated Patrice Lumumba, the first prime minister of what is now the Democratic Republic of the Congo, primarily as a symbol rather than in terms of his actions. </p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>&ldquo;Lumumba is a difficult figure to evaluate due to the starkly conflicting opinions he inspired during his life and continues to inspire today.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;The available information makes it clear that Lumumba&rsquo;s political beliefs and values were largely consistent throughout his career.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;Lumumba&rsquo;s practical accomplishments can be passed over quickly; it is mainly as the personification of Congolese independence that he warrants scholarly attention.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;Many questions remain about Lumumba&rsquo;s ultimate vision for an independent Congo; without new evidence coming to light, these questions are likely to remain unanswered.&rdquo;</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "3f4ab688",
+  "skill_cd": "COE",
+  "score_band_range_cd": 6,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The expression &ldquo;reconcile to&rdquo; means &ldquo;to cause (a person) to accept something difficult or disagreeable.&rdquo; The text suggests that John wants his mother to accept his desire to travel, even though she doesn&rsquo;t like that idea. </p><p>Choice B is incorrect. This doesn&rsquo;t make sense. John doesn&rsquo;t want his mother to apologize for his own desire to travel&mdash;he wants her to accept his desire to travel. Choice C is incorrect. The text doesn&rsquo;t suggest that John wants his mother to match his desire to travel. Rather, he wants her to accept his desire to travel even though she doesn&rsquo;t like it. Choice D is incorrect. This is tempting, because it seems to pick up on the idea of people &ldquo;reconciling&rdquo; after a fight, but it actually doesn&rsquo;t make sense. The text never suggests that John&rsquo;s mother was &ldquo;united with&rdquo; the idea of him traveling in the past&mdash;if anything, it seems like she&rsquo;s always been against it. Besides, it would be strange to say that a person &ldquo;reunites with&rdquo; a notion. </p>",
+    "stem": "<p>As used in the text, what does the phrase &ldquo;reconcile his mother to&rdquo; most nearly mean?</p>",
+    "stimulus": "<p>The following text is adapted from Zora Neale Hurston&rsquo;s 1921 short story &ldquo;John Redding Goes to Sea.&rdquo; John wants to travel far beyond the village where he lives near his mother, Matty.</p>\n<blockquote>\n<p>[John] had on several occasions attempted to <span role=\"region\" aria-label=\"Referenced Content\"><u>reconcile his mother to</u></span> the notion, but found it a difficult task. Matty always took refuge in self-pity and tears. Her son&rsquo;s desires were incomprehensible to her, that was all.</p>\n</blockquote>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Get his mother to accept</p>"
+      },
+      {
+        "content": "<p>Get his mother to apologize for</p>"
+      },
+      {
+        "content": "<p>Get his mother to match</p>"
+      },
+      {
+        "content": "<p>Get his mother to reunite with</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "62a18353",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 5,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

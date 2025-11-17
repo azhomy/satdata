@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is subject-verb agreement. The plural verb \"fascinate\" agrees in number with the plural subject \"musings.\"</p><p>Choice B is incorrect because the singular verb \"has fascinated\" doesn&rsquo;t agree in number with the plural subject \"musings.\" Choice C is incorrect because the singular verb \"fascinates\" doesn&rsquo;t agree in number with the plural subject \"musings.\" Choice D is incorrect because the singular verb \"is fascinating\" doesn&rsquo;t agree in number with the plural subject \"musings.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In the list &ldquo;Adorable Things&rdquo; from Sei Shōnagon&rsquo;s&nbsp;<em>Pillow Book</em>, the author delights in baby sparrows, a face drawn on a melon, and a young courtier in ceremonial garb. So shrewd an observer is Shōnagon, a lady-in-waiting to Empress Teishi, that her book&rsquo;s musings on tenth-century Japanese courtly life <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> readers a thousand years later.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>fascinate</p>"
+      },
+      {
+        "content": "<p>has fascinated</p>"
+      },
+      {
+        "content": "<p>fascinates</p>"
+      },
+      {
+        "content": "<p>is fascinating</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "f10b7ce4",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 7,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

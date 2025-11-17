@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The text describes Favela&rsquo;s approach to sculpture, and then describes the lowrider car that he depicted in 2017. </p><p>Choice A is incorrect. This isn&rsquo;t what the text says. The Petersen Automotive Museum is located in Los Angeles, but Favela&rsquo;s artwork isn&rsquo;t a painting, and it doesn&rsquo;t depict L.A. Choice C is incorrect. This isn&rsquo;t what the text says. Favela makes sculptures similar to pi&ntilde;atas, not paintings of them. Choice D is incorrect. This isn&rsquo;t what the text says. Jesse Valadez owned the lowrider car that Favela depicted in sculpture. </p>",
+    "stem": "<p>According to the text, which piece of Favela&rsquo;s art was on display in the Petersen Automotive Museum in 2017?</p>",
+    "stimulus": "<p>Artist Justin Favela explained that he wanted to reclaim the importance of the pi&ntilde;ata as a symbol in Latinx culture. To do so, he created numerous sculptures from strips of tissue paper, which is similar to the material used to create pi&ntilde;atas. In 2017, Favela created an impressive life-size pi&ntilde;ata-like sculpture of the Gypsy Rose lowrider car, which was displayed at the Petersen Automotive Museum in Los Angeles, California. The Gypsy Rose lowrider was famously driven by Jesse Valadez, an early president of the Los Angeles Imperials Car Club.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>A painting of Los Angeles</p>"
+      },
+      {
+        "content": "<p>A sculpture of a lowrider car</p>"
+      },
+      {
+        "content": "<p>A painting of a pi&ntilde;ata</p>"
+      },
+      {
+        "content": "<p>A sculpture of Jesse Valadez</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "89961e26",
+  "skill_cd": "CID",
+  "score_band_range_cd": 1,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is correct. In an equilateral triangle, all three sides have the same length. It&rsquo;s given that in triangle <math alttext=\"upper A upper B upper C\"><mrow>\n\t<mi>A</mi>\n\t<mi>B</mi>\n\t<mi>C</mi>\n</mrow>\n</math>, <math alttext=\"upper A upper B equals 4,680 millimeters\"><mi>A</mi><mi>B</mi><mo>=</mo><mn>4,680</mn><mo>&#160;</mo><mtext>mm</mtext></math> and <math alttext=\"upper B upper C equals 4,680 millimeters\"><mi>B</mi><mi>C</mi><mo>=</mo><mn>4,680</mn><mo>&#160;</mo><mtext>mm</mtext></math>. Therefore, if <math alttext=\"upper A upper C equals 4,680 millimeters\"><mi>A</mi><mi>C</mi><mo>=</mo><mn>4,680</mn><mo>&#160;</mo><mtext>mm</mtext></math>, then all three sides of triangle <math alttext=\"upper A upper B upper C\"><mrow>\n\t<mi>A</mi>\n\t<mi>B</mi>\n\t<mi>C</mi>\n</mrow>\n</math> have the same length, so triangle <math alttext=\"upper A upper B upper C\"><mrow>\n\t<mi>A</mi>\n\t<mi>B</mi>\n\t<mi>C</mi>\n</mrow>\n</math> is equilateral. Therefore, <math alttext=\"upper A upper C equals 4,680 millimeters\"><mi>A</mi><mi>C</mi><mo>=</mo><mn>4,680</mn><mo>&#160;</mo><mtext>mm</mtext></math> is sufficient to prove that triangle <math alttext=\"upper A upper B upper C\"><mrow>\n\t<mi>A</mi>\n\t<mi>B</mi>\n\t<mi>C</mi>\n</mrow>\n</math> is equilateral.</p>\n<p>Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">In triangle <math alttext=\"upper A upper B upper C\"><mrow>\n\t<mi>A</mi>\n\t<mi>B</mi>\n\t<mi>C</mi>\n</mrow>\n</math>, <math alttext=\"upper A upper B equals 4,680 millimeters left parenthesis mm right parenthesis\"><mi>A</mi><mi>B</mi><mo>=</mo><mrow><mn>4,680</mn></mrow><mo>&#160;</mo><mtext>millimeters</mtext><mo>&#160;</mo><mfenced><mtext>mm</mtext></mfenced></math> and <math alttext=\"upper B upper C equals 4,680 mm\"><mi>B</mi><mi>C</mi><mo>=</mo><mrow><mn>4,680</mn></mrow><mo>&#160;</mo><mtext>mm</mtext></math>. Which statement is sufficient to prove that triangle <math alttext=\"upper A upper B upper C\"><mrow>\n\t<mi>A</mi>\n\t<mi>B</mi>\n\t<mi>C</mi>\n</mrow>\n</math> is equilateral?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"upper A upper C equals 4,680 mm\"><mi>A</mi><mi>C</mi><mo>=</mo><mrow><mn>4,680</mn></mrow><mo>&#160;</mo><mtext>mm</mtext></math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"upper A upper C equals 468 mm\"><mi>A</mi><mi>C</mi><mo>=</mo><mrow><mn>468</mn></mrow><mo>&#160;</mo><mtext>mm</mtext></math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"upper A upper C equals 46.8 mm\"><mi>A</mi><mi>C</mi><mo>=</mo><mrow><mn>46.8</mn></mrow><mo>&#160;</mo><mtext>mm</mtext></math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"upper A upper C equals 4.68 mm\"><mi>A</mi><mi>C</mi><mo>=</mo><mrow><mn>4.68</mn></mrow><mo>&#160;</mo><mtext>mm</mtext></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "739f1bbc",
+  "skill_cd": "S.B.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Lines, angles, and triangles",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": true
+}

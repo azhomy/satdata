@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is subject-verb agreement. The singular verb \"was\" agrees in number with the singular subject \"amplifying.\" Gerunds such as \"amplifying\" are always singular.</p><p>Choice A is incorrect because the plural verb \"were\" doesn&rsquo;t agree in number with the singular subject \"amplifying.\" Choice B is incorrect because the plural verb \"have been\" doesn&rsquo;t agree in number with the singular subject \"amplifying.\" Choice C is incorrect because the plural verb \"are\" doesn&rsquo;t agree in number with the singular subject \"amplifying.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>During the American Civil War, Thomas Morris Chester braved the front lines as a war correspondent for the <em>Philadelphia Press</em>. Amplifying the voices and experiences of Black soldiers <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> of particular importance to Chester, who later became an activist and lawyer during the postwar Reconstruction period.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>were</p>"
+      },
+      {
+        "content": "<p>have been</p>"
+      },
+      {
+        "content": "<p>are</p>"
+      },
+      {
+        "content": "<p>was</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "c91ef0f0",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 6,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

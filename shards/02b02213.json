@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. The perimeter of a figure is equal to the sum of the measurements of the sides of the figure. It&rsquo;s given that the rectangle has a length of <math alttext=\"4\"><mn>4</mn>\n</math> inches and a width of <math alttext=\"9\"><mn>9</mn>\n</math> inches. Since a rectangle has <math alttext=\"4\"><mn>4</mn>\n</math> sides, of which opposite sides are parallel and equal, it follows that the rectangle has two sides with a length of <math alttext=\"4\"><mn>4</mn>\n</math> inches and two sides with a width of <math alttext=\"9\"><mn>9</mn>\n</math> inches. Therefore, the perimeter of this rectangle is <math alttext=\"4 plus 4 plus 9 plus 9\"><mn>4</mn><mo>+</mo><mn>4</mn><mo>+</mo><mn>9</mn><mo>+</mo><mn>9</mn></math>, or <math alttext=\"26\"><mn>26</mn>\n</math> inches.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This is the sum, in inches, of the length and the width of the rectangle.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is the sum, in inches, of the two lengths and the width of the rectangle.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the sum, in inches, of the length and the two widths of the rectangle.</p>",
+    "stem": "<p style=\"text-align: left;\">What is the perimeter, in inches, of a rectangle with a length of <math alttext=\"4\"><mn>4</mn>\n</math> inches and a width of <math alttext=\"9\"><mn>9</mn>\n</math> inches?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"13\"><mn>13</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"17\"><mn>17</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"22\"><mn>22</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"26\"><mn>26</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "02b02213",
+  "skill_cd": "S.A.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Area and volume",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": true
+}

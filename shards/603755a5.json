@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. &ldquo;That is&hellip;field&rdquo; is an essential supplement, so we should not use punctuation to separate it from &ldquo;scuba diving club.&rdquo;&nbsp;. </p><p>Choice B is incorrect. This choice creates a punctuation error. &ldquo;That is&hellip;field&rdquo; is an essential supplement, so we should not use a comma (or any kind of punctuation) to separate it from &ldquo;scuba diving club.&rdquo;&nbsp;. Choice C is incorrect. This choice creates a punctuation error. &ldquo;That is&hellip;field&rdquo; is an essential supplement, so we should not use a dash (or any kind of punctuation) to separate it from &ldquo;scuba diving club.&rdquo;&nbsp;. Choice D is incorrect. This choice creates a run-on sentence. It makes &ldquo;that is&hellip;United States&rdquo; into an awkward independent clause, but it also makes &ldquo;that has&hellip;field&rdquo; into its own awkward independent clause without the correct punctuation separating it.&nbsp;</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In 1959, marine biologist Dr. Albert Jones founded the Underwater Adventure Seekers, a scuba diving <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> that is the oldest club for Black divers in the United States and that has helped thousands of diving enthusiasts become certified in the field.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>club</p>"
+      },
+      {
+        "content": "<p>club,</p>"
+      },
+      {
+        "content": "<p>club&mdash;</p>"
+      },
+      {
+        "content": "<p>club, and</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "603755a5",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 3,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. This sentence is a statement: &ldquo;Moskowitz was hired by a soda company to determine how much artificial sweetener most people prefer in a diet drink.&rdquo; So a period is the most appropriate punctuation mark. &nbsp;</p><p>Choice A is incorrect. This doesn&rsquo;t complete the text in a way that conforms to the conventions of Standard English. This sentence is not a question&mdash;it&rsquo;s a statement. So a question mark is not the appropriate punctuation.&nbsp;Choice B is incorrect. This doesn&rsquo;t complete the text in a way that conforms to the conventions of Standard English. We already have the verbs &ldquo;was hired&hellip;to determine&rdquo; in this sentence. The verb &ldquo;do&rdquo; is not needed and results in a confusing, ungrammatical sentence.&nbsp;Choice C is incorrect. This doesn&rsquo;t complete the text in a way that conforms to the conventions of Standard English. This sentence is not a question&mdash;it&rsquo;s a statement. So a question mark is not the appropriate punctuation.&nbsp;</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Psychophysicist Howard Moskowitz was hired by a soda company to determine how much artificial sweetener <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> After conducting consumer taste tests, he found that no such ideal existed: participants expressed a wide range of preferences for different blends of sweetener, carbonization, and flavoring.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>do most people prefer in a diet drink?&nbsp;</p>"
+      },
+      {
+        "content": "<p>do most people prefer in a diet drink.</p>"
+      },
+      {
+        "content": "<p>most people prefer in a diet drink?</p>"
+      },
+      {
+        "content": "<p>most people prefer in a diet drink.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "aab78b25",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 3,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer because it most accurately states the main idea of the text. According to the text, Eugene Wigner hypothesized that a crystal could exist that would be composed of electrons and have a honeycomb-like shape. The text goes on to say that the existence of the Wigner crystal remained unconfirmed until Feng Wang and colleagues were able to make an impression of one using two semiconductors and an ultrathin sheet of graphene. Thus, the main idea is that researchers have obtained the most definitive evidence to date of the existence of the Wigner crystal. </p><p>Choice B is incorrect because the text focuses on one kind of crystal&mdash;the Wigner crystal&mdash; and doesn&rsquo;t discuss crystalline structures in general. And although the text conveys that Wang and colleagues figured out a way to capture an image of a Wigner crystal, it doesn&rsquo;t address the idea of applying this approach to other types of crystals. Choice C is incorrect because the text describes in general the process Wang and colleagues followed to obtain an impression of the Wigner crystal; it doesn&rsquo;t address the relative importance of each component in that process.&nbsp;Choice D is incorrect because the text doesn&rsquo;t state that researchers had a hard time getting an impression of the Wigner crystal because of its honeycomb structure. Nothing in the text indicates why it took so long to prove the existence of this crystal or take an impression of it. </p>",
+    "stem": "<p>Which choice best states the main idea of the text?</p>",
+    "stimulus": "<p>In 1934 physicist Eugene Wigner posited the existence of a crystal consisting entirely of electrons in a honeycomb-like structure. The so-called Wigner crystal remained largely conjecture, however, until Feng Wang and colleagues announced in 2021 that they had captured an image of one. The researchers trapped electrons between two semiconductors and then cooled the apparatus, causing the electrons to settle into a crystalline structure. By inserting an ultrathin sheet of graphene above the crystal, the researchers obtained an impression&mdash;the first visual confirmation of the Wigner crystal.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Researchers have obtained the most definitive evidence to date of the existence of the Wigner crystal.</p>"
+      },
+      {
+        "content": "<p>Researchers have identified an innovative new method for working with unusual crystalline structures.</p>"
+      },
+      {
+        "content": "<p>Graphene is the most important of the components required to capture an image of a Wigner crystal.</p>"
+      },
+      {
+        "content": "<p>&nbsp;It&rsquo;s difficult to acquire an image of a Wigner crystal because of the crystal&rsquo;s honeycomb structure.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "66c47028",
+  "skill_cd": "CID",
+  "score_band_range_cd": 5,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

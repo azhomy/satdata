@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. &ldquo;Nevertheless&rdquo; logically signals that the information in this sentence&mdash;that the spacesuits Suttirat Larlarb designed for the film <em>Sunshine</em> were made in standard sizes in a factory&mdash;presents a notable exception to Larlarb&rsquo;s typical approach of custom-fitting garments to actors, which is described in the previous sentence.&nbsp;</p><p>Choice B is incorrect because &ldquo;thus&rdquo; illogically signals that the information in this sentence is a result or consequence of the previous information about Larlarb&rsquo;s typical approach of custom-fitting garments to actors. Instead, it presents a notable exception to Larlarb&rsquo;s typical approach. Choice C is incorrect because &ldquo;likewise&rdquo; illogically signals that the information in this sentence is similar to the previous information about Larlarb&rsquo;s typical approach of custom-fitting garments to actors. Instead, it presents a notable exception to Larlarb&rsquo;s typical approach. Choice D is incorrect because &ldquo;moreover&rdquo; illogically signals that the information in this sentence merely adds to the previous information about Larlarb&rsquo;s typical approach of custom-fitting garments to actors. Instead, it presents a notable exception to Larlarb&rsquo;s typical approach.&nbsp;</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>When designing costumes for film, American artist Suttirat Larlarb typically custom fits the garments to each actor. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> for the film <em>Sunshine</em>, in which astronauts must reignite a dying Sun, she designed a golden spacesuit and had a factory reproduce it in a few standard sizes; lacking a tailor-made quality, the final creations reflected the ungainliness of actual spacesuits.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Nevertheless,</p>"
+      },
+      {
+        "content": "<p>Thus,</p>"
+      },
+      {
+        "content": "<p>Likewise,</p>"
+      },
+      {
+        "content": "<p>Moreover,</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "fc95a352",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 7,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

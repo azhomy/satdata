@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is the use of verbs to express tense. In this choice, the present tense verb &ldquo;fly&rdquo; is consistent with the other present tense verb ( &ldquo;journey&rdquo;) used to describe the butterflies&rsquo; yearly migration. Together, these simple present tense verbs correctly indicate that the migration is a current, yearly occurrence. </p><p>Choice A is incorrect. The simple past tense verb &ldquo;flew&rdquo; isn&rsquo;t consistent with the other present tense verb used to describe the butterflies&rsquo; yearly migration. Choice B is incorrect. The past progressive tense verb &ldquo;were flying&rdquo; isn&rsquo;t consistent with the other present tense verb used to describe the butterflies&rsquo; yearly migration. Choice C is incorrect. The past perfect tense verb &ldquo;had flown&rdquo; isn&rsquo;t consistent with the other present tense verb used to describe the butterflies&rsquo; yearly migration. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Each year in the fall, when the weather starts to cool in the northern hemisphere, millions of North American monarch butterflies journey south. Searching for food and warmer habitats, they <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> thousands of miles&mdash;from as far north as Canada all the way down to Mexico&mdash;on this annual migration.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>flew</p>"
+      },
+      {
+        "content": "<p>were flying</p>"
+      },
+      {
+        "content": "<p>had flown</p>"
+      },
+      {
+        "content": "<p>fly</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "f40ca576",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 3,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

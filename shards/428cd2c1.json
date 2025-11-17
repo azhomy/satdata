@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because it most logically completes the text&rsquo;s discussion of the helmets found in Denmark. In this context, &ldquo;justify&rdquo; means confirm or give reasons for. The text indicates that scholars have long been skeptical about the supposed Viking origin of two helmets found in Denmark. The radiocarbon dating of the helmets conducted by Vandkilde and colleagues demonstrates that the helmets date from the Nordic Bronze Age, making the helmets too old to have belonged to Vikings. This context supports the idea that the scholars&rsquo; skepticism is justified. </p><p>Choice A is incorrect because &ldquo;anticipate&rdquo; means expect or come before, neither of which would make sense in context. The text indicates that scholars have long been skeptical of the idea that the helmets belonged to Vikings. Because the skepticism has existed for a long time, Vandkilde and colleagues&rsquo; research couldn&rsquo;t be said to anticipate it. Instead, the radiocarbon dating results justify or confirm the scholar&rsquo;s skepticism. Choice B is incorrect because &ldquo;inspect&rdquo; means examine or review, which wouldn&rsquo;t make sense in this context. Research findings are inanimate and therefore unable to inspect scholars&rsquo; skepticism. The text focuses on the origin of two helmets, which some people believe belonged to Vikings. Vandkilde and colleagues found that the helmets are from the Nordic Bronze Age and therefore much older than the Vikings. This context suggests that the researchers&rsquo; findings justify, not inspect, the scholars&rsquo; skepticism. Choice C is incorrect because &ldquo;reveal&rdquo; means uncover or report, which wouldn&rsquo;t make sense in context. The text focuses on the origin of two helmets, which some people believe belonged to Vikings. Vandkilde and colleagues tested the helmets and found that they date to the Nordic Bronze Age and therefore are much older than the Vikings. This context suggests that the researchers&rsquo; findings confirm or justify the scholars&rsquo; skepticism, which was already known so didn&rsquo;t need to be revealed. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Some people have speculated that two helmets with attached horns discovered in Denmark in 1942 belonged to Vikings, but scholars have long been skeptical. Archaeologist Helle Vandkilde and colleagues recently provided radiocarbon dates for the helmets, and their findings <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> scholars&rsquo; skepticism: the helmets date to the Nordic Bronze Age, centuries before the Vikings existed.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>anticipate</p>"
+      },
+      {
+        "content": "<p>inspect</p>"
+      },
+      {
+        "content": "<p>reveal</p>"
+      },
+      {
+        "content": "<p>justify</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "428cd2c1",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 3,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

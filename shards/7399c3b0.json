@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. Adding <math alttext=\"53\"><mn>53</mn>\n</math> to each side of the given equation yields <math alttext=\"k squared equals 144\"><mrow>\n\t<msup>\n\t\t<mi>k</mi>\n\t\t<mn>2</mn>\n\t</msup>\n\t<mo>=</mo>\n\t<mn>144</mn>\n</mrow>\n</math>. Taking the square root of each side of this equation yields <math alttext=\"k equals plus or minus 12\"><mi>k</mi><mo>=</mo><mo>&#177;</mo><mn>12</mn></math>. Therefore, the positive solution to the given equation is <math alttext=\"12\"><mn>12</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This is the positive solution to the equation <math alttext=\"k squared minus 53 equals 20,683\"><mrow>\n\t<mrow>\n\t\t<msup>\n\t\t\t<mi>k</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t\t<mo>-</mo>\n\t\t<mn>53</mn>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>20,683</mn>\n</mrow>\n</math>, not <math alttext=\"k squared minus 53 equals 91\"><mrow>\n\t<mrow>\n\t\t<msup>\n\t\t\t<mi>k</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t\t<mo>-</mo>\n\t\t<mn>53</mn>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>91</mn>\n</mrow>\n</math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is the positive solution to the equation <math alttext=\"k squared minus 53 equals 5,131\"><mrow>\n\t<mrow>\n\t\t<msup>\n\t\t\t<mi>k</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t\t<mo>-</mo>\n\t\t<mn>53</mn>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>5,131</mn>\n</mrow>\n</math>, not <math alttext=\"k squared minus 53 equals 91\"><mrow>\n\t<mrow>\n\t\t<msup>\n\t\t\t<mi>k</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t\t<mo>-</mo>\n\t\t<mn>53</mn>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>91</mn>\n</mrow>\n</math>.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the positive solution to the equation <math alttext=\"k squared minus 53 equals 1,391\"><mrow>\n\t<mrow>\n\t\t<msup>\n\t\t\t<mi>k</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t\t<mo>-</mo>\n\t\t<mn>53</mn>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>1,391</mn>\n</mrow>\n</math>, not <math alttext=\"k squared minus 53 equals 91\"><mrow>\n\t<mrow>\n\t\t<msup>\n\t\t\t<mi>k</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t\t<mo>-</mo>\n\t\t<mn>53</mn>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>91</mn>\n</mrow>\n</math>.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"k squared minus 53 equals 91\"><mrow>\n\t<mrow>\n\t\t<msup>\n\t\t\t<mi>k</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t\t<mo>-</mo>\n\t\t<mn>53</mn>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>91</mn>\n</mrow>\n</math></p>\n<p style=\"text-align: left;\">What is the positive solution to the given equation?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"144\"><mn>144</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"72\"><mn>72</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"38\"><mn>38</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"12\"><mn>12</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "7399c3b0",
+  "skill_cd": "P.B.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Nonlinear equations in one variable and systems of equations in two variables ",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. By indicating that Taylor&rsquo;s book was the only Civil War memoir published by a Black woman, this sentence emphasizes the uniqueness, or one-of-a-kind nature, of Taylor&rsquo;s accomplishment. </p><p>Choice A is incorrect. While the sentence describes some of Taylor&rsquo;s accomplishments, it doesn&rsquo;t emphasize the uniqueness of them. Choice B is incorrect. While the sentence describes some of Taylor&rsquo;s accomplishments, it doesn&rsquo;t emphasize that they were unique. Choice C is incorrect. While the sentence provides information about Taylor&rsquo;s book, it doesn&rsquo;t emphasize what made the book unique. </p>",
+    "stem": "<p>The student wants to emphasize the uniqueness of Taylor&rsquo;s accomplishment. Which choice most effectively uses relevant information from the notes to accomplish this goal?</p>",
+    "stimulus": "<p>While researching a topic, a student has taken the following notes:</p>\n<ul>\n<li>In the midst of the US Civil War, Susie Taylor escaped slavery and fled to Union-army-occupied St. Simons Island off the Georgia coast.</li>\n<li>She began working for an all-Black army regiment as a nurse and teacher.</li>\n<li>In 1902, she published a book about the time she spent with the regiment.</li>\n<li>Her book was the only Civil War memoir to be published by a Black woman.</li>\n<li>It is still available to readers in print and online.</li>\n</ul>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Taylor fled to St. Simons Island, which was then occupied by the Union army, for whom she began working.</p>"
+      },
+      {
+        "content": "<p>After escaping slavery, Taylor began working for an all-Black army regiment as a nurse and teacher.</p>"
+      },
+      {
+        "content": "<p>The book Taylor wrote about the time she spent with the regiment is still available to readers in print and online.</p>"
+      },
+      {
+        "content": "<p>Taylor was the only Black woman to publish a Civil War memoir.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "2bf05ae9",
+  "skill_cd": "SYN",
+  "score_band_range_cd": 5,
+  "skill_desc": "Rhetorical Synthesis",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

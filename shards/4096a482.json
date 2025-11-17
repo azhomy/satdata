@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It's given that based on a random sample from a population, the estimated mean value for a certain variable for the population is <math alttext=\"20.5\"><mn>20.5</mn></math>, with an associated margin of error of <math alttext=\"1\"><mn>1</mn>\n</math>. This means that it is plausible that the actual mean value of the variable for the population is between&nbsp;<math alttext=\"20.5 minus 1\"><mn>20.5</mn><mo>-</mo><mn>1</mn></math> and&nbsp;<math alttext=\"20.5 plus 1\"><mn>20.5</mn><mo>+</mo><mn>1</mn></math>. Therefore, the most appropriate conclusion is that it is plausible that the actual mean value of the variable for the population is between <math alttext=\"19.5\"><mn>19.5</mn></math>&nbsp;and <math alttext=\"21.5\"><mn>21.5</mn></math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. The estimated mean value and associated margin of error describe only plausible values, not all the possible values, for the actual mean value of the variable, so this is not an appropriate conclusion.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. The estimated mean value and associated margin of error describe only plausible values for the actual mean value of the variable, not all the possible values of the variable, so this is not an appropriate conclusion.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. Since <math alttext=\"20.5\"><mn>20.5</mn></math>&nbsp;is the estimated mean value of the variable based on a random sample, the actual mean value of the variable may not be exactly <math alttext=\"20.5\"><mn>20.5</mn></math>. Therefore, this is not an appropriate conclusion.</p>",
+    "stem": "<p style=\"text-align: left;\">Based on a random sample from a population, a researcher estimated that the mean value of a certain variable for the population is <math alttext=\"20.5\"><mn>20.5</mn>\n</math>, with an associated margin of error of <math alttext=\"1\"><mn>1</mn>\n</math>. Which of the following is the most appropriate conclusion?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p style=\"text-align: left;\">It is plausible that the actual mean value of the variable for the population is between <math alttext=\"19.5\"><mn>19.5</mn>\n</math> and <math alttext=\"21.5\"><mn>21.5</mn>\n</math>.</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">It is not possible that the mean value of the variable for the population is less than <math alttext=\"19.5\"><mn>19.5</mn>\n</math> or greater than <math alttext=\"21.5\"><mn>21.5</mn>\n</math>.</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">Every value of the variable in the population is between <math alttext=\"19.5\"><mn>19.5</mn>\n</math> and <math alttext=\"21.5\"><mn>21.5</mn>\n</math>.</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The mean value of the variable for the population is <math alttext=\"20.5\"><mn>20.5</mn>\n</math>.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "4096a482",
+  "skill_cd": "Q.F.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Inference from sample statistics and margin of error ",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

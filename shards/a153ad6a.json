@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the coordination of main clauses within a sentence. This choice correctly uses a semicolon to join the first main clause (\"One&hellip;(BEC)\") and the second main clause (\"Dutch&hellip;halt\").</p><p>Choice A is incorrect because it results in a comma splice. Without a conjunction following it, a comma can&rsquo;t be used in this way to join two main clauses. Choice B is incorrect because it results in a run-on sentence. Without a comma preceding it, a conjunction can&rsquo;t be used in this way to join two main clauses. Choice D is incorrect because it results in a run-on sentence. The two main clauses are fused without punctuation and/or a conjunction.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>While light is known as one of the fastest-moving substances, it slows down when passing through some types of matter. One such type of matter is a form of cooled, condensed gas called a Bose-Einstein condensate <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Dutch physicist Lene Hau famously used a BEC to slow a beam of light to a complete halt.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>(BEC),</p>"
+      },
+      {
+        "content": "<p>(BEC) and</p>"
+      },
+      {
+        "content": "<p>(BEC);</p>"
+      },
+      {
+        "content": "<p>(BEC)</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "a153ad6a",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 5,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

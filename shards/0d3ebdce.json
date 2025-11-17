@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. &ldquo;Next&rdquo; logically signals that the action described in this sentence&mdash;Konkoly recording participants&rsquo; eye movements&mdash;is the next step in Konkoly&rsquo;s experiment. </p><p>Choice A is incorrect because &ldquo;specifically&rdquo; illogically signals that this sentence specifies or elaborates on an aspect of the action described in the previous sentence. Instead, it describes the next step in Konkoly&rsquo;s experiment. Choice C is incorrect because &ldquo;for instance&rdquo; illogically signals that the action described in this sentence is an example of the action described in the previous sentence. Instead, it is the next step in Konkoly&rsquo;s experiment. Choice D is incorrect because &ldquo;in sum&rdquo; illogically signals that this sentence summarizes or concludes the action described in the previous sentence. Instead, it describes the next step in Konkoly&rsquo;s experiment. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Neuroscientist Karen Konkoly wanted to determine whether individuals can understand and respond to questions during REM sleep. She first taught volunteers eye movements they would use to respond to basic math problems while asleep (a single left-right eye movement indicated the number one). <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> she attached electrodes to the volunteers&rsquo; faces to record their eye movements during sleep.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Specifically,</p>"
+      },
+      {
+        "content": "<p>Next,</p>"
+      },
+      {
+        "content": "<p>For instance,</p>"
+      },
+      {
+        "content": "<p>In sum,&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "0d3ebdce",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 3,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

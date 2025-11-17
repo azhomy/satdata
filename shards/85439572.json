@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. Armijo believes that using more heliostats will speed up the roasting process, and this finding shows that with 50 heliostats&mdash;more than the number of heliostats already used&mdash;the roasting time is indeed reduced. </p><p>Choice A is incorrect. The evenness of temperature in the roasting drum doesn&rsquo;t tell us about the speed of the roasting process, which is what Armijo&rsquo;s hypothesis is concerned with. Choice C is incorrect. Armijo&rsquo;s hypothesis is focused on the speed of the roasting process, not the flavor of the resulting roasted chiles. Choice D is incorrect. Though Armijo&rsquo;s hypothesis mentions a benefit of solar-roasting green chiles (easier peeling), it doesn&rsquo;t address the speed of the roasting process. </p>",
+    "stem": "<p>Which finding, if true, would most directly support Armijo&rsquo;s hypothesis?</p>",
+    "stimulus": "<p>Roasted green chiles are a popular ingredient in Southwestern cuisine, but the traditional roasting method of burning propane is not environmentally friendly. To see if solar power could provide a better alternative, engineer Kenneth Armijo and his team roasted batches of green chiles using between 38 and 42 heliostats, which are devices that concentrate sunlight. The team was successful in reaching the same roasting temperature used in traditional propane roasting, but they found that propane yielded faster results. While the fastest solar-roasted green chiles took six minutes, batches using propane took only four. Armijo hypothesizes that they can reduce the roasting time for solar-roasted green chiles by using more heliostats.&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>The temperature inside the roasting drum is distributed more evenly when roasting green chiles with solar power than with propane.</p>"
+      },
+      {
+        "content": "<p>Attempts to roast green chiles using 50 heliostats yields results in fewer than six minutes.</p>"
+      },
+      {
+        "content": "<p>Green chile connoisseurs prefer the flavor of solar-roasted green chiles over the flavor of propane-roasted green chiles.</p>"
+      },
+      {
+        "content": "<p>The skins of solar-roasted green chiles are easier to peel than the skins of propane-roasted green chiles.</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "85439572",
+  "skill_cd": "COE",
+  "score_band_range_cd": 3,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

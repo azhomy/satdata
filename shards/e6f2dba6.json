@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is the use of verb forms within a sentence. A main clause requires a finite (tensed) verb to perform the action of the subject (in this case, \"yellow\"), and this choice supplies the present tense verb \"is considered\" to indicate that yellow is considered a complementary color to blue in modern color theory.</p><p>Choice B is incorrect because it results in an ungrammatical sentence. The nonfinite participle \"having been considered\" doesn&rsquo;t supply the main clause with a finite verb. Choice C is incorrect because it results in an ungrammatical sentence. The nonfinite to-infinitive \"to be considered\" doesn&rsquo;t supply the main clause with a finite verb. Choice D is incorrect because it results in an ungrammatical sentence. The nonfinite participle \"being considered\" doesn&rsquo;t supply the main clause with a finite verb.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>According to the traditional RYB (red-yellow-blue) color model, yellow is a complementary color to purple. However, yellow <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> considered complementary to blue in modern color theory.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>is</p>"
+      },
+      {
+        "content": "<p>having been</p>"
+      },
+      {
+        "content": "<p>to be</p>"
+      },
+      {
+        "content": "<p>being</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "e6f2dba6",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 2,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. \"Specifically\" logically signals that the information in this sentence&mdash;that Molina and Rowland&rsquo;s research laid the foundation for a later treaty&mdash;provides specific, precise details elaborating on the previous sentence&rsquo;s more general claim about the influence of the research.</p><p>Choice A is incorrect because \"regardless\" illogically signals that the information in this sentence is true despite the previous sentence&rsquo;s claim about the influence of Molina and Rowland&rsquo;s research. Instead, this information&mdash;that the research laid the foundation for a later treaty&mdash;provides specific details elaborating on the previous claim. Choice C is incorrect because \"however\" illogically signals that the information in this sentence contrasts with the previous sentence&rsquo;s claim about the influence of Molina and Rowland&rsquo;s research. Instead, this information&mdash;that the research laid the foundation for a later treaty&mdash;provides specific details elaborating on the previous claim. Choice D is incorrect because \"earlier\" illogically signals that the information in this sentence occurred at a time before Molina and Rowland&rsquo;s research influenced the fight against CFCs. Instead, this information&mdash;that the research laid the foundation for a later treaty&mdash;provides specific details elaborating on the previous claim about the research&rsquo;s influence.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>In 1974, Mexican chemist Mario Molina and US chemist <span data-ssml-sub-alias=\"F\">F.</span> Sherwood Rowland discovered that chemicals called CFCs were harmful to the ozone layer. Their research was extremely influential in the fight against CFCs. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> it laid the foundation for a 1987 treaty that phased out the use of CFCs across the globe.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Regardless,</p>"
+      },
+      {
+        "content": "<p>Specifically,</p>"
+      },
+      {
+        "content": "<p>However,</p>"
+      },
+      {
+        "content": "<p>Earlier,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "0f9ed134",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 4,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

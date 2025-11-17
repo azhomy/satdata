@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is correct. The perimeter, <math alttext=\"upper P\"><mi>P</mi>\n</math>, of a square can be found using the formula <math alttext=\"upper P equals 4 s\"><mrow>\n\t<mi>P</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>4</mn>\n\t\t<mi>s</mi>\n\t</mrow>\n</mrow>\n</math>, where <math alttext=\"s\"><mi>s</mi>\n</math> is the length of each side of the square. It's given that square X has a side length of <math alttext=\"12\"><mn>12</mn>\n</math> centimeters. Substituting <math alttext=\"12\"><mn>12</mn>\n</math> for <math alttext=\"s\"><mi>s</mi>\n</math> in the formula for the perimeter of a square yields <math alttext=\"upper P equals 4 left parenthesis 12 right parenthesis\"><mi>P</mi><mo>=</mo><mn>4</mn><mfenced><mn>12</mn></mfenced></math>, or <math alttext=\"upper P equals 48\"><mrow>\n\t<mi>P</mi>\n\t<mo>=</mo>\n\t<mn>48</mn>\n</mrow>\n</math>. Therefore, the perimeter of square X is <math alttext=\"48\"><mn>48</mn>\n</math> centimeters. It&rsquo;s also given that the perimeter of square Y is <math alttext=\"2\"><mn>2</mn>\n</math> times the perimeter of square X. Therefore, the perimeter of square Y is <math alttext=\"2 left parenthesis 48 right parenthesis\"><mn>2</mn><mfenced><mn>48</mn></mfenced></math>, or <math alttext=\"96\"><mn>96</mn>\n</math>, centimeters. Substituting <math alttext=\"96\"><mn>96</mn>\n</math> for <math alttext=\"upper P\"><mi>P</mi>\n</math> in the formula <math alttext=\"upper P equals 4 s\"><mi>P</mi><mo>=</mo><mn>4</mn><mi>s</mi></math> gives <math alttext=\"96 equals 4 s\"><mn>96</mn><mo>=</mo><mn>4</mn><mi>s</mi></math>. Dividing both sides of this equation by <math alttext=\"4\"><mn>4</mn>\n</math> gives <math alttext=\"24 equals s\"><mrow>\n\t<mn>24</mn>\n\t<mo>=</mo>\n\t<mi>s</mi>\n</mrow>\n</math>. Therefore, the length of one side of square Y is <math alttext=\"24\"><mn>24</mn>\n</math> centimeters.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">Square X has a side length of <math alttext=\"12\"><mn>12</mn>\n</math> centimeters. The perimeter of square Y is <math alttext=\"2\"><mn>2</mn>\n</math> times the perimeter of square X. What is the length, in centimeters, of one side of square Y?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"6\"><mn>6</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"10\"><mn>10</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"14\"><mn>14</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"24\"><mn>24</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "1f0b582e",
+  "skill_cd": "S.A.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Area and volume",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": true
+}

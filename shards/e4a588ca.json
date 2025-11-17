@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. It&rsquo;s given that the function <math alttext=\"f\"><mi>f</mi>\n</math> is defined by <math alttext=\"f left parenthesis x right parenthesis equals one half left parenthesis x plus 6 right parenthesis\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mfenced><mrow><mi>x</mi><mo>+</mo><mn>6</mn></mrow></mfenced></math>. Substituting <math alttext=\"4\"><mn>4</mn>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> in the given function yields <math alttext=\"f left parenthesis 4 right parenthesis equals one half left parenthesis 4 plus 6 right parenthesis\"><mi>f</mi><mfenced><mn>4</mn></mfenced><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mfenced><mrow><mn>4</mn><mo>+</mo><mn>6</mn></mrow></mfenced></math>,&nbsp;or <math alttext=\"f left parenthesis 4 right parenthesis equals 5\"><mi>f</mi><mfenced><mn>4</mn></mfenced><mo>=</mo><mn>5</mn></math>. Therefore, the value of <math alttext=\"f left parenthesis 4 right parenthesis\"><mi>f</mi><mfenced><mn>4</mn></mfenced></math> is <math alttext=\"5\"><mn>5</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This is the value of <math alttext=\"2 left parenthesis 4 plus 6 right parenthesis\"><mn>2</mn><mfenced><mrow><mn>4</mn><mo>+</mo><mn>6</mn></mrow></mfenced></math>, not <math alttext=\"one half left parenthesis 4 plus 6 right parenthesis\"><mfrac><mn>1</mn><mn>2</mn></mfrac><mfenced><mrow><mn>4</mn><mo>+</mo><mn>6</mn></mrow></mfenced></math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is the value of <math alttext=\"2 plus left parenthesis 4 plus 6 right parenthesis\"><mn>2</mn><mo>+</mo><mfenced><mrow><mn>4</mn><mo>+</mo><mn>6</mn></mrow></mfenced></math>, not <math alttext=\"one half left parenthesis 4 plus 6 right parenthesis\"><mfrac><mn>1</mn><mn>2</mn></mfrac><mfenced><mrow><mn>4</mn><mo>+</mo><mn>6</mn></mrow></mfenced></math>.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the value of <math alttext=\"4 plus 6\"><mn>4</mn><mo>+</mo><mn>6</mn></math>, not <math alttext=\"one half left parenthesis 4 plus 6 right parenthesis\"><mfrac><mn>1</mn><mn>2</mn></mfrac><mfenced><mrow><mn>4</mn><mo>+</mo><mn>6</mn></mrow></mfenced></math>.</p>",
+    "stem": "<p style=\"text-align: left;\">The function <math alttext=\"f\"><mi>f</mi>\n</math> is defined by&nbsp;<math alttext=\"f left parenthesis x right parenthesis equals one half left parenthesis x plus 6 right parenthesis\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mfenced><mrow><mi>x</mi><mo>+</mo><mrow><mn>6</mn></mrow></mrow></mfenced></math>. What is the value of&nbsp;<math alttext=\"f left parenthesis 4 right parenthesis\"><mi>f</mi><mfenced><mrow><mn>4</mn></mrow></mfenced></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"20\"><mn>20</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"12\"><mn>12</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"10\"><mn>10</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"5\"><mn>5</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "e4a588ca",
+  "skill_cd": "H.B.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Linear functions",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

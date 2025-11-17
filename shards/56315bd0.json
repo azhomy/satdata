@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is subject-verb agreement. The singular verb \"powers\" agrees in number with the singular subject \"an artificial intelligence.\"</p><p>Choice A is incorrect because the plural verb \"have been powering\" doesn&rsquo;t agree in number with the singular subject \"an artificial intelligence.\" Choice B is incorrect because the plural verb \"power\" doesn&rsquo;t agree in number with the singular subject \"an artificial intelligence.\" Choice D is incorrect because the plural verb \"are powering\" doesn&rsquo;t agree in number with the singular subject \"an artificial intelligence.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Solarpunk is an art movement that imagines renewable energy&ndash;powered technology infused complementarily into nature. In Paolo Bacigalupi&rsquo;s solarpunk short story &ldquo;Efficiency,&rdquo; an artificial intelligence that absorbs sustainable energies, redistributing them through intricate networks of weights and generators, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Chicago&rsquo;s energy grid.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>have been powering</p>"
+      },
+      {
+        "content": "<p>power</p>"
+      },
+      {
+        "content": "<p>powers</p>"
+      },
+      {
+        "content": "<p>are powering</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "56315bd0",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 5,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

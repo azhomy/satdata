@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. It's given that during a portion of a flight, a small airplane's cruising speed varied between <math alttext=\"150\"><mn>150</mn>\n</math> miles per hour and <math alttext=\"170\"><mn>170</mn>\n</math> miles per hour. It's also given that <math alttext=\"s\"><mi>s</mi>\n</math> represents the cruising speed, in miles per hour, during this portion of the flight. It follows that the airplane's cruising speed, in miles per hour, was at least <math alttext=\"150\"><mn>150</mn>\n</math>, which means <math alttext=\"s greater than or equals 150\"><mi>s</mi><mo>&#8805;</mo><mn>150</mn></math>, and was at most <math alttext=\"170\"><mn>170</mn>\n</math>, which means <math alttext=\"s less than or equals 170\"><mi>s</mi><mo>&#8804;</mo><mn>170</mn></math>. Therefore, the inequality that best represents this situation is <math alttext=\"150 less than or equals s less than or equals 170\"><mn>150</mn><mo>&#8804;</mo><mi>s</mi><mo>&#8804;</mo><mn>170</mn></math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">During a portion of a flight, a small airplane's cruising speed varied between <math alttext=\"150\"><mn>150</mn>\n</math> miles per hour and <math alttext=\"170\"><mn>170</mn>\n</math> miles per hour. Which inequality best represents this situation, where <math alttext=\"s\"><mi>s</mi>\n</math> is the cruising speed, in miles per hour, during this portion of the flight?&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"s less than or equals 20\"><mi>s</mi><mo>&#8804;</mo><mrow><mn>20</mn></mrow></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"s less than or equals 150\"><mi>s</mi><mo>&#8804;</mo><mrow><mn>150</mn></mrow></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"s less than or equals 170\"><mi>s</mi><mo>&#8804;</mo><mrow><mn>170</mn></mrow></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"150 less than or equals s less than or equals 170\"><mrow><mn>150</mn></mrow><mo>&#8804;</mo><mi>s</mi><mo>&#8804;</mo><mrow><mn>170</mn></mrow></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "842cec4d",
+  "skill_cd": "H.E.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Linear inequalities in one or two variables",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

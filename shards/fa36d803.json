@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is the use of punctuation between titles and proper nouns. No punctuation is needed to set off the proper noun \"Marie-Denise Villers\" from the title that describes Villers, \"little-known French portrait artist.\"</p><p>Choice A is incorrect because no punctuation is needed. Choice C is incorrect because no punctuation is needed. Choice D is incorrect because no punctuation is needed.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Long attributed to Jacques-Louis David, the preeminent Neoclassical painter of his day, the 1801 painting <em>Marie Jos&eacute;phine Charlotte du Val d&rsquo;Ognes</em> gained fresh attention in the 1990s when art historians discovered that the painting&mdash;which depicts a solitary young woman sketching&mdash;was actually the work of little-known French portrait <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Marie-Denise Villers (1774&ndash;1821).</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>artist&mdash;</p>"
+      },
+      {
+        "content": "<p>artist</p>"
+      },
+      {
+        "content": "<p>artist:</p>"
+      },
+      {
+        "content": "<p>artist,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "fa36d803",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

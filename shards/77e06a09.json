@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is the use of punctuation within a sentence. The comma after \"taxation\" pairs with the comma after \"that\" to separate the supplementary element \"through trade and centralized taxation\" from the rest of the sentence. This supplementary element functions to identify the funding source of the Mauryan economy, and the pair of commas indicates that this element could be removed without affecting the grammatical coherence of the sentence.</p><p>Choice A is incorrect because a colon can&rsquo;t be paired with a comma in this way to separate the supplementary element from the rest of the sentence. Choice C is incorrect because a dash can&rsquo;t be paired with a comma in this way to separate the supplementary element from the rest of the sentence. Choice D is incorrect because it fails to use appropriate punctuation to separate the supplementary element from the rest of the sentence.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Between 322 and 184 BCE, the Maurya Empire established a complex economic system that, through trade and centralized <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> funded major infrastructure projects throughout the Indian subcontinent. This included the building of many roads, canals, and hospitals. &nbsp;&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>taxation<span data-ssml-say-as=\"characters\">:</span></p>"
+      },
+      {
+        "content": "<p>taxation<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "content": "<p>taxation<span data-ssml-say-as=\"characters\">&mdash;</span></p>"
+      },
+      {
+        "content": "<p>taxation</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "77e06a09",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 5,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

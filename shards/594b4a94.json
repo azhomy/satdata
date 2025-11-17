@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. &ldquo;Marie tharp&rdquo; is essential information that completes the first clause &mdash; the first clause doesn&rsquo;t function without it. So we don&rsquo;t want to separate it with punctuation.&nbsp;</p><p>Choice A is incorrect. This choice creates a punctuation error. &ldquo;The field of geological oceanography owes much to American geologist&rdquo; is unclear: which geologist are we talking about? We need the &ldquo;Marie Tharp&rdquo; for clarity, which means it&rsquo;s essential information and should not be separated by a comma.&nbsp;Choice C is incorrect. This choice creates a punctuation error. &ldquo;The field of geological oceanography owes much to American geologist&rdquo; is unclear: which geologist are we talking about? We need the &ldquo;Marie Tharp&rdquo; for clarity, which means it&rsquo;s essential information and should not be separated by a semicolon.&nbsp;Choice D is incorrect. This choice creates a punctuation error. &ldquo;The field of geological oceanography owes much to American geologist&rdquo; is unclear: which geologist are we talking about? We need the &ldquo;Marie Tharp&rdquo; for clarity, which means it&rsquo;s essential information and should not be separated by a colon.&nbsp;</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The field of geological oceanography owes much to American <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Marie Tharp, a pioneering oceanographic cartographer whose detailed topographical maps of the ocean floor and its multiple rift valleys helped garner acceptance for the theories of plate tectonics and continental drift.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>geologist,</p>"
+      },
+      {
+        "content": "<p>geologist</p>"
+      },
+      {
+        "content": "<p>geologist;</p>"
+      },
+      {
+        "content": "<p>geologist:</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "594b4a94",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

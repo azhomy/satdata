@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is subject-verb agreement. The singular verb \"was\" agrees in number with the singular subject \"Farouk El-Baz.\"</p><p>Choice A is incorrect because the plural verb \"are\" doesn&rsquo;t agree in number with the singular subject \"Farouk El-Baz.\" Choice C is incorrect because the plural verb \"have been\" doesn&rsquo;t agree in number with the singular subject \"Farouk El-Baz.\" Choice D is incorrect because the plural verb \"were\" doesn&rsquo;t agree in number with the singular subject \"Farouk El-Baz.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Farouk El-Baz, a geologist and space scientist, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> part of the team that selected the lunar landing sites for the Apollo program during the 1960s and 1970s.&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>are</p>"
+      },
+      {
+        "content": "<p>was</p>"
+      },
+      {
+        "content": "<p>have been</p>"
+      },
+      {
+        "content": "<p>were</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "77bf77cd",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 2,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It&rsquo;s given that Connor has <math alttext=\"c\"><mi>c</mi>\n</math> dollars, Maria has <math alttext=\"m\"><mi>m</mi>\n</math> dollars, and Connor has <math alttext=\"4\"><mn>4</mn>\n</math> times as many dollars as Maria. This can be represented by the equation <math alttext=\"c equals 4 m\"><mrow>\n\t<mi>c</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>4</mn>\n\t\t<mi>m</mi>\n\t</mrow>\n</mrow>\n</math>. It&rsquo;s also given that together, Connor and Maria have a total of <math alttext=\"dollar sign 25.00\"><mo>$</mo><mn>25.00</mn></math>, which can be represented by the equation <math alttext=\"c plus m equals 25\"><mi>c</mi><mo>+</mo><mi>m</mi><mo>=</mo><mn>25</mn></math>. Therefore, the system consisting of the equations <math alttext=\"c equals 4 m\"><mrow>\n\t<mi>c</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>4</mn>\n\t\t<mi>m</mi>\n\t</mrow>\n</mrow>\n</math> and <math alttext=\"c plus m equals 25\"><mi>c</mi><mo>+</mo><mi>m</mi><mo>=</mo><mn>25</mn></math> represents this situation.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. The equation <math alttext=\"m equals 4 c\"><mrow>\n\t<mi>m</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>4</mn>\n\t\t<mi>c</mi>\n\t</mrow>\n</mrow>\n</math> represents a situation where Maria has <math alttext=\"4\"><mn>4</mn>\n</math> times as many dollars as Connor, rather than the situation where Connor has <math alttext=\"4\"><mn>4</mn>\n</math> times as many dollars as Maria.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. The equation <math alttext=\"c equals 25 m\"><mrow>\n\t<mi>c</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>25</mn>\n\t\t<mi>m</mi>\n\t</mrow>\n</mrow>\n</math> represents a situation where Connor has <math alttext=\"25\"><mn>25</mn>\n</math> times, rather than <math alttext=\"4\"><mn>4</mn>\n</math> times, as many dollars as Maria. The equation <math alttext=\"c plus m equals 4\"><mi>c</mi><mo>+</mo><mi>m</mi><mo>=</mo><mn>4</mn></math> represents a situation where Connor and Maria together have a total of <math alttext=\"dollar sign 4.00\"><mo>$</mo><mn>4.00</mn></math>, rather than <math alttext=\"dollar sign 25.00\"><mo>$</mo><mn>25.00</mn></math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. The equation <math alttext=\"m equals 25 c\"><mrow>\n\t<mi>m</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>25</mn>\n\t\t<mi>c</mi>\n\t</mrow>\n</mrow>\n</math> represents a situation where Maria has <math alttext=\"25\"><mn>25</mn>\n</math> times as many dollars as Connor, rather than the situation where Connor has <math alttext=\"4\"><mn>4</mn>\n</math> times as many dollars as Maria. The equation <math alttext=\"c plus m equals 4\"><mi>c</mi><mo>+</mo><mi>m</mi><mo>=</mo><mn>4</mn></math> represents a situation where Connor and Maria together have a total of <math alttext=\"dollar sign 4.00\"><mo>$</mo><mn>4.00</mn></math>, rather than <math alttext=\"dollar sign 25.00\"><mo>$</mo><mn>25.00</mn></math>.</p>",
+    "stem": "<p style=\"text-align: left;\">Connor has <math alttext=\"c\"><mi>c</mi>\n</math> dollars and Maria has <math alttext=\"m\"><mi>m</mi>\n</math> dollars. Connor has <math alttext=\"4\"><mn>4</mn>\n</math>&nbsp;times as many dollars as Maria, and together they have a total of <math alttext=\"dollar sign 25.00\"><mo>$</mo><mn>25.00</mn>\n</math>. Which system of equations represents this situation?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"c equals 4 m\"><mi>c</mi><mo>=</mo><mn>4</mn><mi>m</mi></math></p>\n<p><math alttext=\"c plus m equals 25\"><mi>c</mi><mo>+</mo><mi>m</mi><mo>=</mo><mn>25</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"m equals 4 c\"><mi>m</mi><mo>=</mo><mn>4</mn><mi>c</mi></math></p>\n<p><math alttext=\"c plus m equals 25\"><mi>c</mi><mo>+</mo><mi>m</mi><mo>=</mo><mn>25</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"c equals 25 m\"><mi>c</mi><mo>=</mo><mn>25</mn><mi>m</mi></math></p>\n<p><math alttext=\"c plus m equals 4\"><mi>c</mi><mo>+</mo><mi>m</mi><mo>=</mo><mn>4</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"m equals 25 c\"><mi>m</mi><mo>=</mo><mn>25</mn><mi>c</mi></math></p>\n<p><math alttext=\"c plus m equals 4\"><mi>c</mi><mo>+</mo><mi>m</mi><mo>=</mo><mn>4</mn></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "ece00725",
+  "skill_cd": "H.D.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Systems of two linear equations in two variables",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

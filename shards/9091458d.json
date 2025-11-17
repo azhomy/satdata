@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is end-of-sentence punctuation. This choice correctly uses a question mark to punctuate the interrogative sentence &ldquo;how are they able to move so fast?&rdquo; The interrogative sentence asks a direct question, and the next sentence answers it. </p><p>Choice A is incorrect because the context requires an interrogative sentence. The exclamative sentence &ldquo;how they are able to move so fast!&rdquo; emphasizes the penguin&rsquo;s high rate of speed, but it doesn&rsquo;t set up the next sentence&rsquo;s explanation of how the penguins achieve such speeds. Choice B is incorrect because a period can&rsquo;t be used in this way to punctuate an interrogative sentence. Choice C is incorrect because the context requires an interrogative sentence. The exclamative sentence &ldquo;how they are able to move so fast&rdquo; emphasizes the penguin&rsquo;s high rate of speed, but it doesn&rsquo;t set up the next sentence&rsquo;s explanation of how the penguins achieve such speeds.\n&nbsp;</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Emperor penguins don&rsquo;t waddle out of the ocean. They launch themselves at such a high speed that they travel up to two meters before landing. How <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> A layer of microbubbles on their plumage reduces friction as the penguins speed to the surface.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>they are able to move so fast!</p>"
+      },
+      {
+        "content": "<p>&nbsp;are they able to move so fast.</p>"
+      },
+      {
+        "content": "<p>they are able to move so fast.</p>"
+      },
+      {
+        "content": "<p>are they able to move so fast?</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "9091458d",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 2,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

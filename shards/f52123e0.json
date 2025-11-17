@@ -1,0 +1,23 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"29\"><mn>29</mn>\n</math>. The range of a data set is the difference between its maximum value and its minimum value. For the data set shown, the maximum score is <math alttext=\"52\"><mn>52</mn>\n</math> and the minimum score is <math alttext=\"23\"><mn>23</mn>\n</math>. The difference between those scores is <math alttext=\"52 minus 23\"><mn>52</mn><mo>-</mo><mn>23</mn></math>, or <math alttext=\"29\"><mn>29</mn>\n</math>. Therefore, the range of the <math alttext=\"7\"><mn>7</mn>\n</math> scores shown is <math alttext=\"29\"><mn>29</mn>\n</math>.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"23\"><mn>23</mn>\n</math>, <math alttext=\"27\"><mn>27</mn>\n</math>, <math alttext=\"27\"><mn>27</mn>\n</math>, <math alttext=\"32\"><mn>32</mn>\n</math>, <math alttext=\"35\"><mn>35</mn>\n</math>, <math alttext=\"36\"><mn>36</mn>\n</math>, <math alttext=\"52\"><mn>52</mn>\n</math></p>\n<p style=\"text-align: left;\">What is the range of the <math alttext=\"7\"><mn>7</mn>\n</math> scores shown?</p>",
+    "type": "spr",
+    "answerOptions": [],
+    "correct_answer": [
+      "29"
+    ]
+  },
+  "questionId": "f52123e0",
+  "skill_cd": "Q.C.",
+  "score_band_range_cd": 4,
+  "skill_desc": "One-variable data: Distributions and measures of center and spread",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

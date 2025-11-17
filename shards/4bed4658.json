@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is the use of non-finite (untensed) verb forms in a sentence. The modal &ldquo;would,&rdquo; which indicates the future from a perspective in the past, should be accompanied by a non-finite plain form verb. In this choice, the non-finite plain form verb &ldquo;create&rdquo; is used correctly in conjunction with the non-finite plain form verb &ldquo;increase&rdquo; to describe what the lock would do.\n&nbsp;</p><p>Choice A is incorrect because&nbsp;the finite present tense verb &ldquo;creates&rdquo; can&rsquo;t be used in this way with the modal &ldquo;would&rdquo; to describe what the lock would do. Choice C is incorrect because&nbsp;the present participle &ldquo;creating&rdquo; can&rsquo;t be used in this way with the modal &ldquo;would&rdquo; to describe what the lock would do. Choice D is incorrect because the finite past tense verb &ldquo;created&rdquo; can&rsquo;t be used in this way with the modal &ldquo;would&rdquo; to describe what the lock would do. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In order to prevent nonnative fish species from moving freely between the Mediterranean and Red Seas, marine biologist Bella Galil has proposed that a saline lock system be installed along the Suez Canal in Egypt&rsquo;s Great Bitter Lakes. The lock would increase the salinity of the lakes and <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> a natural barrier of water most marine creatures would be unable to cross.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>creates</p>"
+      },
+      {
+        "content": "<p>create</p>"
+      },
+      {
+        "content": "<p>creating</p>"
+      },
+      {
+        "content": "<p>created</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "4bed4658",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 3,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

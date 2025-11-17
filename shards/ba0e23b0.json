@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. It's given that <math alttext=\"140\"><mn>140</mn>\n</math> is <math alttext=\"p percent sign\"><mi>p</mi><mo>%</mo></math> greater than <math alttext=\"10\"><mn>10</mn>\n</math>. It follows that <math alttext=\"140 equals 10 plus left parenthesis StartFraction p Over 100 EndFraction right parenthesis 10\"><mn>140</mn><mo>=</mo><mn>10</mn><mo>+</mo><mfenced><mfrac><mi>p</mi><mn>100</mn></mfrac></mfenced><mn>10</mn></math>, which is equivalent to <math alttext=\"140 equals 10 plus StartFraction 10 Over 100 EndFraction p\"><mn>140</mn><mo>=</mo><mn>10</mn><mo>+</mo><mfrac><mn>10</mn><mn>100</mn></mfrac><mi>p</mi></math>, or <math alttext=\"140 equals 10 plus 0.1 p\"><mn>140</mn><mo>=</mo><mn>10</mn><mo>+</mo><mn>0.1</mn><mi>p</mi></math>. Subtracting <math alttext=\"10\"><mn>10</mn>\n</math> from each side of this equation yields <math alttext=\"130 equals 0.1 p\"><mn>130</mn><mo>=</mo><mn>0.1</mn><mi>p</mi></math>. Dividing each side of this equation by <math alttext=\"0.1\"><mn>0.1</mn></math> yields <math alttext=\"1,300 equals p\"><mn>1,300</mn><mo>=</mo><mi>p</mi></math>, or <math alttext=\"p equals 1,300\"><mi>p</mi><mo>=</mo><mn>1,300</mn></math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This would be the value of <math alttext=\"p\"><mi>p</mi>\n</math> if <math alttext=\"140\"><mn>140</mn>\n</math> were <math alttext=\"p percent sign\"><mi>p</mi><mo>%</mo></math> of <math alttext=\"10\"><mn>10</mn>\n</math>, not <math alttext=\"p percent sign\"><mi>p</mi><mo>%</mo></math> greater than <math alttext=\"10\"><mn>10</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\"><math alttext=\"140\"><mn>140</mn>\n</math> is&nbsp;<math alttext=\"p percent sign\"><mi>p</mi><mo>%</mo></math> greater than <math alttext=\"10\"><mn>10</mn>\n</math>. What is the value of <math alttext=\"p\"><mi>p</mi>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"1,400\"><mn>1,400</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"1,300\"><mn>1,300</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"140\"><mn>140</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"130\"><mn>130</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "ba0e23b0",
+  "skill_cd": "Q.B.",
+  "score_band_range_cd": 7,
+  "skill_desc": "Percentages",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

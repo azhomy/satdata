@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. It’s given that a city employee will plant azaleas and boxwoods in a park, where <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a\"><mi>a</mi></math> is the number of azaleas that will be planted and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math> is the number of boxwoods that will be planted. It’s also given that there will be no more than <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"164\"><mn>164</mn></math> total bushes planted, which can be represented by the inequality <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a plus b less than or equals 164\"><mi>a</mi><mo>+</mo><mi>b</mi><mo>≤</mo><mn>164</mn></math>. It’s also given that the number of azaleas planted will be at most three times the number of boxwoods planted, which can be represented by the inequality <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a less than or equals 3 b\"><mi>a</mi><mo>≤</mo><mn>3</mn><mi>b</mi></math>. Therefore, the system of inequalities containing <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a plus b less than or equals 164\"><mi>a</mi><mo>+</mo><mi>b</mi><mo>≤</mo><mn>164</mn></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a less than or equals 3 b\"><mi>a</mi><mo>≤</mo><mn>3</mn><mi>b</mi></math> best represents this situation.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. The inequality <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a plus b greater than or equals 164\"><mi>a</mi><mo>+</mo><mi>b</mi><mo>≥</mo><mn>164</mn></math> represents a situation where at least <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"164\"><mn>164</mn></math> total bushes will be planted, not that there will be no more than <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"164\"><mn>164</mn></math> total bushes planted. Also, the inequality <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3 a greater than or equals b\"><mn>3</mn><mi>a</mi><mo>≥</mo><mi>b</mi></math> represents a situation where the number of boxwoods that will be planted is at most three times the number of azaleas that will be planted, not that the number of azaleas planted will be at most three times the number of boxwoods planted.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. The inequality <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a plus b greater than or equals 164\"><mi>a</mi><mo>+</mo><mi>b</mi><mo>≥</mo><mn>164</mn></math> represents a situation where at least <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"164\"><mn>164</mn></math> total bushes will be planted, not that there will be no more than <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"164\"><mn>164</mn></math> total bushes planted.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. The inequality <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3 a greater than or equals b\"><mn>3</mn><mi>a</mi><mo>≥</mo><mi>b</mi></math> represents a situation where the number of boxwoods that will be planted is at most three times the number of azaleas that will be planted, not that the number of azaleas planted will be at most three times the number of boxwoods planted.</p>",
+    "stem": "<p style=\"text-align: left;\">A city employee will plant two types of bushes, azaleas and boxwoods, in a park. There will be no more than <math alttext=\"164\"><mn>164</mn>\n</math> total bushes planted, and the number of azaleas planted will be at most three times the number of boxwoods planted. Which of the following systems of inequalities best represents this situation, where <math alttext=\"a\"><mi>a</mi>\n</math> is the number of azaleas that will be planted, and <math alttext=\"b\"><mi>b</mi>\n</math> is the number of boxwoods that will be planted?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"a plus b greater than or equals 164\"><mi>a</mi><mo>+</mo><mi>b</mi><mo>&#8805;</mo><mn>164</mn></math></p>\n<p><math alttext=\"3 a greater than or equals b\"><mn>3</mn><mi>a</mi><mo>&#8805;</mo><mi>b</mi></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"a plus b greater than or equals 164\"><mi>a</mi><mo>+</mo><mi>b</mi><mo>&#8805;</mo><mn>164</mn></math></p>\n<p><math alttext=\"a less than or equals 3 b\"><mi>a</mi><mo>&#8804;</mo><mn>3</mn><mi>b</mi></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"a plus b less than or equals 164\"><mi>a</mi><mo>+</mo><mi>b</mi><mo>&#8804;</mo><mn>164</mn></math></p>\n<p><math alttext=\"3 a greater than or equals b\"><mn>3</mn><mi>a</mi><mo>&#8805;</mo><mi>b</mi></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"a plus b less than or equals 164\"><mi>a</mi><mo>+</mo><mi>b</mi><mo>&#8804;</mo><mn>164</mn></math></p>\n<p><math alttext=\"a less than or equals 3 b\"><mi>a</mi><mo>&#8804;</mo><mn>3</mn><mi>b</mi></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "6daf8d70",
+  "skill_cd": "H.E.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Linear inequalities in one or two variables",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": false
+}

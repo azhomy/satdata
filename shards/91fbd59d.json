@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is punctuation between a supplementary element and a main clause. This choice correctly uses a comma to mark the boundary between the supplementary phrase (&ldquo;While...1947&rdquo;), which indicates when the action occurred, and the main clause (&ldquo;Howe had a handheld camera operator wear roller skates&rdquo;). </p><p>Choice A is incorrect because a comma paired with the conjunction &ldquo;and&rdquo; can&rsquo;t be used in this way to mark the boundary between the supplementary element (&ldquo;While&hellip;1947&rdquo;) and the main clause (&ldquo;Howe&hellip;skates&rdquo;). Choice C is incorrect because the conjunction &ldquo;and&rdquo; can&rsquo;t be used in this way to join the supplementary element (&ldquo;While&hellip;1947&rdquo;) and the main clause (&ldquo;Howe&hellip;skates&rdquo;). Choice D is incorrect because it fails to mark the boundary between the supplementary element and the main clause with appropriate punctuation. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Award-winning cinematographer James Wong Howe was known for his innovative filming techniques. While filming a boxing match for the movie <em>Body and Soul</em> <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Howe had a handheld camera operator wear roller skates. This allowed the operator to move smoothly around actors in a boxing ring, creating an immersive experience for viewers.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>(1947), and</p>"
+      },
+      {
+        "content": "<p>(1947),</p>"
+      },
+      {
+        "content": "<p>(1947) and</p>"
+      },
+      {
+        "content": "<p>(1947)</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "91fbd59d",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 3,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

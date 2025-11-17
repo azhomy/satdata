@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The second sentence describes a consequence of the system laid out in the first sentence: because air is owned and sold by companies in this world, people have to buy it. </p><p>Choice B is incorrect. This choice uses a transition that means &ldquo;no matter what happens&rdquo; or &ldquo;whatever the situation is,&rdquo; which doesn&rsquo;t make sense here. There&rsquo;s only one situation described in the text: a fictional world in which companies own all the breathable air, forcing people to buy it. Choice C is incorrect. This choice uses a disagreement transition. But this sentence doesn&rsquo;t disagree with the previous sentence. They both describe the same fictional situation. Choice D is incorrect. This choice uses a transition that indicates a shift back in time, which doesn&rsquo;t make sense here. Both sentences use the present tense, as they&rsquo;re describing the same fictional time period. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>&ldquo;O2 Arena,&rdquo; an award-winning science fiction story by Nigerian author Oghenechovwe Donald Ekpeki, takes place in an alternate version of Nigeria where breathable air is a rare commodity that is owned and sold by companies. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> people must purchase it with currency called O2 credits.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>As a result,</p>"
+      },
+      {
+        "content": "<p>In any case,</p>"
+      },
+      {
+        "content": "<p>Nevertheless,</p>"
+      },
+      {
+        "content": "<p>Earlier,</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "ac8eb085",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 2,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

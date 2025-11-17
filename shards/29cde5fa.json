@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. This quote most effectively illustrates the claim. The claim is that the narrator describes Mr. Johnson as arrogant and self-important. This basically says that Mr. Johnson always looks like he&rsquo;s congratulating himself for something, which definitely supports the idea that Mr. Johnson is arrogant!&nbsp;. </p><p>Choice B is incorrect. This quote doesn&rsquo;t illustrate the claim. The claim is that the narrator describes Mr. Johnson&rsquo;s appearance as conveying his arrogance. This describes his appearance, but the description doesn&rsquo;t suggest a sense of arrogance.&nbsp;Choice C is incorrect. This quote doesn&rsquo;t illustrate the claim. The claim is that the narrator describes Mr. Johnson&rsquo;s appearance as conveying his arrogance. This doesn&rsquo;t describe Mr. Johnson&rsquo;s appearance very much, and it doesn&rsquo;t suggest a sense of arrogance.&nbsp;Choice D is incorrect. This quote doesn&rsquo;t effectively illustrate the claim. It describes Mr. Johnson&rsquo;s tone of voice as &ldquo;large and important,&rdquo; but it doesn&rsquo;t describe his appearance as conveying a sense of self-importance.&nbsp;</p>",
+    "stem": "<p>Which quotation from &ldquo;Mr. Cornelius Johnson, Office-Seeker&rdquo; most effectively illustrates the claim?</p>",
+    "stimulus": "<p>&ldquo;Mr. Cornelius Johnson, Office-Seeker&rdquo; is a 1900 short story by Paul Laurence Dunbar. In the story, the narrator describes Mr. Cornelius Johnson&rsquo;s appearance as conveying his exaggerated sense of his importance: <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>&ldquo;He carried himself always as if he were passing under his own triumphal arch.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;The grey Prince Albert was scrupulously buttoned about his form, and a shiny top hat replaced the felt of the afternoon.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;It was a beautiful day in balmy May and the sun shone pleasantly on Mr. Cornelius Johnson&rsquo;s very spruce Prince Albert suit of grey as he alighted from the train in Washington.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;Mr. Cornelius Johnson always spoke in a large and important tone.&rdquo;</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "29cde5fa",
+  "skill_cd": "COE",
+  "score_band_range_cd": 5,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

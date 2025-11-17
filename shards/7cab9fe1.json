@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. The result of increasing a positive quantity <math alttext=\"w\"><mi>w</mi>\n</math> by <math alttext=\"x percent sign\"><mi>x</mi><mo>%</mo></math> can be represented by the expression&nbsp;<math alttext=\"left parenthesis 1 plus StartFraction x Over 100 EndFraction right parenthesis w\"><mfenced><mrow><mn>1</mn><mo>+</mo><mfrac><mi>x</mi><mn>100</mn></mfrac></mrow></mfenced><mi>w</mi></math>.&nbsp;Therefore, the result of increasing a positive quantity <math alttext=\"w\"><mi>w</mi>\n</math> by&nbsp;<math alttext=\"43 percent sign\"><mn>43</mn><mo>%</mo></math> can be found by substituting <math alttext=\"43\"><mn>43</mn>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> in the expression <math alttext=\"left parenthesis 1 plus StartFraction x Over 100 EndFraction right parenthesis w\"><mfenced><mrow><mn>1</mn><mo>+</mo><mfrac><mi>x</mi><mn>100</mn></mfrac></mrow></mfenced><mi>w</mi></math>, which gives <math alttext=\"left parenthesis 1 plus StartFraction 43 Over 100 EndFraction right parenthesis w\"><mfenced><mrow><mn>1</mn><mo>+</mo><mfrac><mn>43</mn><mn>100</mn></mfrac></mrow></mfenced><mi>w</mi></math>, or <math alttext=\"1.43 w\"><mn>1.43</mn><mi>w</mi></math>. Thus, the expression <math alttext=\"1.43 w\"><mn>1.43</mn><mi>w</mi></math> represents the result of increasing a positive quantity <math alttext=\"w\"><mi>w</mi>\n</math> by <math alttext=\"43 percent sign\"><mn>43</mn><mo>%</mo></math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is the result of decreasing a positive quantity <math alttext=\"w\"><mi>w</mi>\n</math> by <math alttext=\"43 percent sign\"><mn>43</mn><mo>%</mo></math>.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the result of increasing a positive quantity <math alttext=\"w\"><mi>w</mi>\n</math> by <math alttext=\"4,200 percent sign\"><mn>4,200</mn><mo>%</mo></math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is the result of decreasing a positive quantity <math alttext=\"w\"><mi>w</mi>\n</math> by <math alttext=\"57 percent sign\"><mn>57</mn><mo>%</mo></math>.</p>",
+    "stem": "<p style=\"text-align: left;\">Which expression represents the result of increasing a positive quantity <math alttext=\"w\"><mi>w</mi>\n</math> by <math alttext=\"43 percent sign\"><mrow><mn>43</mn></mrow><mo>%</mo></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"1.43 w\"><mrow><mn>1.43</mn></mrow><mi>w</mi></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"0.57 w\"><mrow><mn>0.57</mn></mrow><mi>w</mi></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"43 w\"><mrow>\n\t<mn>43</mn>\n\t<mi>w</mi>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"0.43 w\"><mrow><mn>0.43</mn></mrow><mi>w</mi></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "7cab9fe1",
+  "skill_cd": "Q.B.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Percentages",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

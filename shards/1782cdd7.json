@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The author first describes an unresolved question: what effect do bank forests have on stream biodiversity? Then the author presents a study that answers the question: bank forests increase stream biodiversity. </p><p>Choice A is incorrect. This isn&rsquo;t the main purpose of the text. The text never mentions agricultural yields. Choice B is incorrect. This isn&rsquo;t the main purpose of the text. The text never mentions other kinds of agricultural environments. Choice C is incorrect. This isn&rsquo;t the main purpose of the text. The text never mentions any previously held view about how fish in these streams try to avoid predators. </p>",
+    "stem": "<p>Which choice best states the main purpose of the text?</p>",
+    "stimulus": "<p>In many agricultural environments, the banks of streams are kept forested to protect water quality, but it&rsquo;s been unclear what effects these forests may have on stream biodiversity. To investigate the issue, biologist Xingli Giam and colleagues studied an Indonesian oil palm plantation, comparing the species richness of forested streams with that of nonforested streams. Giam and colleagues found that species richness was significantly higher in forested streams, a finding the researchers attribute to the role leaf litter plays in sheltering fish from predators and providing food resources.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>It discusses research intended to settle a debate about how agricultural yields can be increased without negative effects on water quality. &nbsp;&nbsp;</p>"
+      },
+      {
+        "content": "<p>It explains the differences between stream-protection strategies used in oil palm plantations and stream-protection strategies used in other kinds of agricultural environments.</p>"
+      },
+      {
+        "content": "<p>It describes findings that challenge a previously held view about how fish that inhabit streams in agricultural environments attempt to avoid predators.&nbsp;</p>"
+      },
+      {
+        "content": "<p>It presents a study that addresses an unresolved question about the presence of forests along streams in agricultural environments.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "1782cdd7",
+  "skill_cd": "TSP",
+  "score_band_range_cd": 3,
+  "skill_desc": "Text Structure and Purpose",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

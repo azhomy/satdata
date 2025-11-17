@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is end-of-sentence punctuation. This choice correctly uses a period to punctuate a declarative sentence (\"the reed of a wind instrument is the mouthpiece\") that ends with a prepositional phrase (\"where sound is made\").</p><p>Choice A is incorrect. It&rsquo;s unconventional to use a question mark to punctuate a declarative sentence. Choice B is incorrect. The structure requires that the sentence continue as a declarative clause, not end with an interrogative clause. Choice D is incorrect. The structure requires that the sentence continue as a declarative clause and end with a period, not end with an interrogative clause and a question mark.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The algaita is a double reed wind instrument from West Africa. The reed of a wind instrument is the mouthpiece <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> A double reed contains two pieces of cane that vibrate and produce sound as air passes between them.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>where sound is made?</p>"
+      },
+      {
+        "content": "<p>where is sound made.</p>"
+      },
+      {
+        "content": "<p>where sound is made.</p>"
+      },
+      {
+        "content": "<p>where is sound made?</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "4b0c7b62",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 2,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is correct. It&rsquo;s given that the function <math alttext=\"w\"><mi>w</mi>\n</math> models the volume of liquid, in milliliters, in a container <math alttext=\"t\"><mi>t</mi>\n</math> seconds after it begins draining from a hole at the bottom. The given function <math alttext=\"w left parenthesis t right parenthesis equals 300 minus 4 t\"><mi>w</mi><mfenced><mi>t</mi></mfenced><mo>=</mo><mn>300</mn><mo>-</mo><mn>4</mn><mi>t</mi></math> can be rewritten as <math alttext=\"w left parenthesis t right parenthesis equals minus 4 t plus 300\"><mi>w</mi><mfenced><mi>t</mi></mfenced><mo>=</mo><mo>-</mo><mn>4</mn><mi>t</mi><mo>+</mo><mn>300</mn></math>. Thus, for each increase of <math alttext=\"t\"><mi>t</mi>\n</math> by <math alttext=\"1\"><mn>1</mn>\n</math>, the value of <math alttext=\"w left parenthesis t right parenthesis\"><mi>w</mi><mfenced><mi>t</mi></mfenced></math> decreases by <math alttext=\"4 left parenthesis 1 right parenthesis\"><mn>4</mn><mo>(</mo><mn>1</mn><mo>)</mo></math>, or <math alttext=\"4\"><mn>4</mn>\n</math>. Therefore, the predicted volume, in milliliters, draining from the container each second is <math alttext=\"4\"><mn>4</mn>\n</math> milliliters.</p>\n<p>Choice A is incorrect. This is the amount of liquid, in milliliters, in the container before the liquid begins draining.</p>\n<p>Choice B is incorrect and may result from conceptual errors.</p>\n<p>Choice C is incorrect and may result from conceptual errors.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"w left parenthesis t right parenthesis equals 300 minus 4 t\"><mi>w</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>300</mn><mo>-</mo><mn>4</mn><mi>t</mi></math></p>\n<p style=\"text-align: left;\">The function <math alttext=\"w\"><mi>w</mi>\n</math> models the volume of liquid, in milliliters, in a container <math alttext=\"t\"><mi>t</mi>\n</math> seconds after it begins draining from a hole at the bottom. According to the model, what is the predicted volume, in milliliters, draining from the container each second?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"300\"><mn>300</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"296\"><mn>296</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"75\"><mn>75</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"4\"><mn>4</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "56dc8045",
+  "skill_cd": "H.B.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Linear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

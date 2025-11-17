@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because it provides a detail about Elinor that is established in the text. The text indicates that although Elinor is &ldquo;only nineteen,&rdquo; she gives good advice and exhibits such a high level of understanding and judgment that she serves as &ldquo;the counsellor of her mother.&rdquo; Thus, Elinor is mature beyond her years.&nbsp; &nbsp;</p><p>Choice A is incorrect because it isn&rsquo;t supported by the text: although the text says that Elinor advises her mother and often counteracts her mother&rsquo;s impulses, there&rsquo;s no mention of Elinor arguing with her mother or failing to change her mother&rsquo;s mind. Choice B is incorrect because it isn&rsquo;t supported by the text: although the text mentions that Elinor has strong feelings, it doesn&rsquo;t indicate that she&rsquo;s excessively sensitive when it comes to family issues. Choice C is incorrect because it isn&rsquo;t supported by the text: there&rsquo;s no mention of what Elinor thinks about her mother and no suggestion that she thinks her mother is a bad role model. Because she&rsquo;s described as having &ldquo;an excellent heart,&rdquo; Elinor likely doesn&rsquo;t think ill of her mother. </p>",
+    "stem": "<p>According to the text, what is true about Elinor?</p>",
+    "stimulus": "<p>The following text is from Jane Austen&rsquo;s 1811 novel <em>Sense and Sensibility</em>. Elinor lives with her younger sisters and her mother, Mrs. Dashwood.</p>\n<p style=\"padding-left:1em;\">Elinor, this eldest daughter, whose advice was so effectual, possessed a strength of understanding, and coolness of judgment, which qualified her, though only nineteen, to be the counsellor of her mother, and enabled her frequently to counteract, to the advantage of them all, that eagerness of mind in Mrs. Dashwood which must generally have led to imprudence. She had an excellent heart;&mdash;her disposition was affectionate, and her feelings were strong; but she knew how to govern them: it was a knowledge which her mother had yet to learn; and which one of her sisters had resolved never to be taught.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Elinor often argues with her mother but fails to change her mind.</p>"
+      },
+      {
+        "content": "<p>Elinor can be overly sensitive with regard to family matters.</p>"
+      },
+      {
+        "content": "<p>Elinor thinks her mother is a bad role model.</p>"
+      },
+      {
+        "content": "<p>Elinor is remarkably mature for her age.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "3543e6e2",
+  "skill_cd": "CID",
+  "score_band_range_cd": 3,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

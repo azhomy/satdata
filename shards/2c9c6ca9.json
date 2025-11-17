@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is the use of punctuation within a sentence. This choice uses a semicolon in a conventional way to join the first main clause (\"In many&hellip;rare\") and the second main clause (\"in some&hellip;common\") in this sentence.</p><p>Choice A is incorrect. Joining the first main clause (\"In many&hellip;rare\") and the second main clause (\"in some...common\") with the conjunction \"and\" conflicts with the use of \"however\" later in the sentence, resulting in a confusing and illogical sentence. Choice B is incorrect because it results in a comma splice. Without a conjunction following it, a comma can&rsquo;t be used in this way to join two main clauses. Choice C is incorrect because it results in a run-on sentence. The two main clauses are fused without punctuation and/or a conjunction.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The term &ldquo;retroflex&rdquo; derives from Latin and means &ldquo;bent back,&rdquo; an apt descriptor for the branch of consonants&mdash;retroflex consonants&mdash;pronounced with the tongue curling up and back in the mouth. In many languages, including English, these consonants are <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> in some dialects of Mandarin, however, four such consonants (&ldquo;ch,&rdquo; &ldquo;sh,&rdquo; &ldquo;zh,&rdquo; and &ldquo;r&rdquo;) are relatively common.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>rare and</p>"
+      },
+      {
+        "content": "<p>rare<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "content": "<p>rare</p>"
+      },
+      {
+        "content": "<p>rare<span data-ssml-say-as=\"characters\">;</span></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "2c9c6ca9",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 6,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

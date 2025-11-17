@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. It&rsquo;s the only choice that offers a form of the verb &ldquo;acknowledge&rdquo; that can go with the subject &ldquo;International Astronomical Union&rdquo; to make a complete sentence. This might seem like an odd use of &ldquo;would,&rdquo; but when speaking from a point of view in the past, we can actually use &ldquo;would&rdquo; to express something that happened later. That&rsquo;s the case here: 200 years after Wang Zhenyi&rsquo;s death, the IAU would finally acknowledge her contributions. </p><p>Choice B is incorrect. This choice creates a sentence fragment. There&rsquo;s no main verb elsewhere in the sentence, so we need a form of the verb &ldquo;acknowledge&rdquo; that can go with the subject &ldquo;the International Astronomical Union&rdquo; and serve as that main verb. &ldquo;To acknowledge&rdquo; can&rsquo;t do that. Choice C is incorrect. This choice creates a sentence fragment. There&rsquo;s no main verb elsewhere in the sentence, so we need a form of the verb &ldquo;acknowledge&rdquo; that can go with the subject &ldquo;the International Astronomical Union&rdquo; and serve as that main verb. &ldquo;Having acknowledged&rdquo; can&rsquo;t do that. Choice D is incorrect. This choice creates a sentence fragment. There&rsquo;s no main verb elsewhere in the sentence, so we need a form of the verb &ldquo;acknowledge&rdquo; that can go with the subject &ldquo;the International Astronomical Union&rdquo; and serve as that main verb. The &ldquo;-ing&rdquo; form can&rsquo;t do that. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In 1994, almost 200 years after the death of Wang Zhenyi, the International Astronomical <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the contributions of the barrier-breaking 18th-century astronomer and author of &ldquo;Dispute of the Procession of the Equinoxes,&rdquo; naming a crater on Venus after her.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Union would finally acknowledge</p>"
+      },
+      {
+        "content": "<p>Union to finally acknowledge</p>"
+      },
+      {
+        "content": "<p>Union, having finally acknowledged</p>"
+      },
+      {
+        "content": "<p>Union, finally acknowledging</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "50801257",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 7,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

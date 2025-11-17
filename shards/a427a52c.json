@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is punctuation between a supplementary phrase and a main clause. This choice correctly uses a comma to mark the boundary between the supplementary phrase (&ldquo;powered&hellip;day&rdquo;), which describes how the LEDs are powered, and the main clause (&ldquo;the blinking&hellip;night&rdquo;). </p><p>Choice A is incorrect because it fails to mark the boundary between the supplementary phrase and the main clause with appropriate punctuation. Furthermore, placing commas around the phrase &ldquo;by solar panels&rdquo; suggests that it could be removed without affecting the coherence of the sentence, which isn&rsquo;t the case. Choice B is incorrect because it fails to mark the boundary between the supplementary phrase and the main clause with appropriate punctuation. Choice D is incorrect. Placing commas around the phrase &ldquo;collected by solar panels during the day&Prime; suggests that it could be removed without affecting the coherence of the sentence, which isn&rsquo;t the case. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The Lion Light system, developed by Kenyan inventor Richard Turere, consists of LED lights installed around the perimeter of livestock pastures. Powered with <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the blinking LEDs keep lions away at night, thus protecting the livestock without risking harm to the endangered lions.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>energy collected, by solar panels, during the day</p>"
+      },
+      {
+        "content": "<p>energy collected by solar panels during the day</p>"
+      },
+      {
+        "content": "<p>energy collected by solar panels during the day,</p>"
+      },
+      {
+        "content": "<p>energy, collected by solar panels during the day,</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "a427a52c",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 4,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

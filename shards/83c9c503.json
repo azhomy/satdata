@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is punctuation use between a subject and a verb. No punctuation is needed when, as in this case, a subject (\"Her portrait of novelist Zadie Smith\") is immediately followed by a main verb (\"is displayed\").</p><p>Choice A is incorrect because no punctuation is needed between the subject and the verb. Choice B is incorrect because no punctuation is needed between the subject and the verb. Choice D is incorrect because no punctuation is needed between the subject and the verb.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Nigerian American artist Toyin Ojih Odutola uses black-ink pens to create highly detailed drawings of human figures. Her portrait of novelist Zadie <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> is displayed in the National Portrait Gallery in London.&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Smith<span data-ssml-say-as=\"characters\">:</span></p>"
+      },
+      {
+        "content": "<p>Smith<span data-ssml-say-as=\"characters\">&mdash;</span></p>"
+      },
+      {
+        "content": "<p>Smith</p>"
+      },
+      {
+        "content": "<p>Smith<span data-ssml-say-as=\"characters\">,</span></p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "83c9c503",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 4,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

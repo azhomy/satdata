@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. &ldquo;Ultimately&rdquo; means &ldquo;in the long run&rdquo; or &ldquo;at the highest level.&rdquo; Although Bol&iacute;var wrote to a local merchant, his ultimate goal was to send a message to political leaders in Europe. Therefore, &ldquo;ultimately&rdquo; fits perfectly in this context. </p><p>Choice A is incorrect. This choice uses a transition that indicates the addition of an agreeing idea. However, the second part of the sentence actually disagrees with the first part. Bol&iacute;var addressed the letter to Cullen, but he was really sending a message to someone else. Notice how the contrast word &ldquo;though&rdquo; also acts as a transition between these ideas. Choice C is incorrect. This choice uses a cause-and-effect transition. Bol&iacute;var&rsquo;s writing of the letter to Cullen would not cause him to have a goal of persuading European powers to support him. Choice D is incorrect. This choice uses a cause-and-effect transition. Bol&iacute;var&rsquo;s writing of the letter to Cullen would not cause him to have a goal of persuading European powers to support him. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>In 1815, while in exile in Jamaica, Venezuelan revolutionary Sim&oacute;n Bol&iacute;var penned a letter praising England&rsquo;s republican government and expressing hope that Latin American nations seeking independence from Spain might achieve something similar. The letter was addressed to a local merchant, Henry Cullen; <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> though, Bol&iacute;var&rsquo;s goal was to persuade political leaders from England and Europe to support his cause.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>additionally,</p>"
+      },
+      {
+        "content": "<p>ultimately,</p>"
+      },
+      {
+        "content": "<p>accordingly,</p>"
+      },
+      {
+        "content": "<p>consequently,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "00221c00",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 6,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

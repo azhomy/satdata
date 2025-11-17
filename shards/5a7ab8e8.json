@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice C is correct. If the two sides of a linear equation are equivalent, then the equation is true for any value. If an equation is true for any value, it has infinitely many solutions. Since the two sides of the given linear equation <math alttext=\"66 x equals 66 x\"><mn>66</mn><mi>x</mi><mo>=</mo><mn>66</mn><mi>x</mi></math> are equivalent, the given equation has infinitely many solutions.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"66 x equals 66 x\"><mrow><mn>66</mn></mrow><mi>x</mi><mo>=</mo><mrow><mn>66</mn></mrow><mi>x</mi></math></p>\n<p>How many solutions does the given equation have?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Exactly one</p>"
+      },
+      {
+        "content": "<p>Exactly two</p>"
+      },
+      {
+        "content": "<p>Infinitely many</p>"
+      },
+      {
+        "content": "<p>Zero</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "5a7ab8e8",
+  "skill_cd": "H.A.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Linear equations in one variable",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

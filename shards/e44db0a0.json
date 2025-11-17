@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is subject-verb agreement. The singular verb \"takes\" agrees in number with the singular subject \"a cycle of lunar phases.\"</p><p>Choice A is incorrect because the plural verb \"are taking\" doesn&rsquo;t agree in number with the singular subject \"a cycle of lunar phases.\" Choice B is incorrect because the plural verb \"have taken\" doesn&rsquo;t agree in number with the singular subject \"a cycle of lunar phases.\" Choice C is incorrect because the plural verb \"take\" doesn&rsquo;t agree in number with the singular subject \"a cycle of lunar phases.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Because a cycle of lunar phases <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> 29.5 days to complete, it&rsquo;s possible to observe two full moons in a single month, one at the beginning and one at the end.&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>are taking</p>"
+      },
+      {
+        "content": "<p>have taken</p>"
+      },
+      {
+        "content": "<p>take</p>"
+      },
+      {
+        "content": "<p>takes</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "e44db0a0",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 4,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

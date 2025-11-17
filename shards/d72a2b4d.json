@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice C is correct. It's given that the price of the collectible card was&nbsp;<math alttext=\"dollar sign 15.50\"><mo>$</mo><mn>15.50</mn></math> in March and&nbsp;<math alttext=\"dollar sign 17.36\"><mo>$</mo><mn>17.36</mn></math> in April. It's also given that the price of the collectible card in April was <math alttext=\"p percent sign\"><mi>p</mi><mo>%</mo></math> of the price in March. It follows that <math alttext=\"dollar sign 17.36\"><mo>$</mo><mn>17.36</mn></math> is&nbsp;<math alttext=\"p percent sign\"><mi>p</mi><mo>%</mo></math> of&nbsp;<math alttext=\"dollar sign 15.50\"><mo>$</mo><mn>15.50</mn></math>. Therefore, the value of <math alttext=\"p\"><mi>p</mi>\n</math> can be calculated by solving the equation&nbsp;<math alttext=\"17.36 equals left parenthesis StartFraction p Over 100 EndFraction right parenthesis left parenthesis 15.50 right parenthesis\"><mn>17.36</mn><mo>=</mo><mfenced><mfrac><mi>p</mi><mn>100</mn></mfrac></mfenced><mfenced><mn>15.50</mn></mfenced></math>, or&nbsp;<math alttext=\"17.36 equals StartFraction 15.50 p Over 100 EndFraction\"><mn>17.36</mn><mo>=</mo><mfrac><mrow><mn>15.50</mn><mi>p</mi></mrow><mn>100</mn></mfrac></math>. Multiplying each side of this equation by <math alttext=\"100\"><mn>100</mn>\n</math> yields&nbsp;<math alttext=\"1,736 equals 15.50 p\"><mn>1,736</mn><mo>=</mo><mn>15.50</mn><mi>p</mi></math>. Dividing each side of this equation by&nbsp;<math alttext=\"15.50\"><mn>15.50</mn></math> yields <math alttext=\"112 equals p\"><mrow>\n\t<mn>112</mn>\n\t<mo>=</mo>\n\t<mi>p</mi>\n</mrow>\n</math>. Therefore, the value of <math alttext=\"p\"><mi>p</mi>\n</math> is <math alttext=\"112\"><mn>112</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect.&nbsp;<math alttext=\"12 percent sign\"><mn>12</mn><mo>%</mo></math> is the percent increase in the price of the collectible card from March to April.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">In March, the price of a collectible card was <math alttext=\"dollar sign 15.50\"><mo>$</mo><mn>15.50</mn></math>. In April, the price of the collectible card was <math alttext=\"dollar sign 17.36\"><mo>$</mo><mn>17.36</mn></math>. The price of the collectible card in April was <math alttext=\"p percent sign\"><mi>p</mi><mo>%</mo></math> of the price of the collectible card in March. What is the value of <math alttext=\"p\"><mi>p</mi>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"12\"><mn>12</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"88\"><mn>88</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"112\"><mn>112</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"188\"><mn>188</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "d72a2b4d",
+  "skill_cd": "Q.B.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Percentages",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

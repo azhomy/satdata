@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. An \"anomaly\" is something that deviates from norms or expectations. In this case, the elkhorn coral is an anomaly because it can pass on somatic mutations, whereas most other animals can&rsquo;t.</p><p>Choice A is incorrect. A \"hypothesis\" is \"a theory about something,\" but no theories are provided about elkhorn coral in this text, just facts. Choice B is incorrect. \"Affinity\" represents \"an inclination or liking toward something.\" As genetic mutations tend to occur without any conscious effort, you can&rsquo;t really have an inclination toward passing on somatic mutations. Choice D is incorrect. \"Corroboration\" means \"evidence to support or prove something.\" Because elkhorn coral do the opposite of what most animals do, they do not provide corroboration of the theory that somatic mutations can&rsquo;t be passed onto offspring. Rather, they show the opposite.</p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>While most animals are incapable of passing somatic mutations&mdash;genetic alterations that arise in an organism&rsquo;s nonreproductive cells&mdash;on to their offspring, elkhorn coral (<em>Acropora palmata</em>) presents an intriguing <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span>: in a 2022 study, researchers found that elkhorn coral produced offspring that inherited somatic mutations from a parent.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>hypothesis</p>"
+      },
+      {
+        "content": "<p>affinity</p>"
+      },
+      {
+        "content": "<p>anomaly</p>"
+      },
+      {
+        "content": "<p>corroboration</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "e4f312c5",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 6,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

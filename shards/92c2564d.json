@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer because it presents an explanation that is directly stated in the text for why ecologists are worried about Pando. The text states that Pando is a colony of about 47,000 quaking aspen trees that represents one of the largest organisms on Earth. According to the text, ecologists are worried that Pando&rsquo;s growth is declining, partly because animals are feeding on the trees. In other words, the ecologists are worried that Pando isn&rsquo;t growing at the same rate it used to. </p><p>Choice B is incorrect. Rather than indicating that Pando isn&rsquo;t producing young trees anymore, the text reveals that Pando is indeed producing young trees, stating that those trees can be protected from grazing deer by strong fences. Choice C is incorrect because the text states that fences can be used to prevent deer from eating Pando&rsquo;s young trees, not that Pando itself can&rsquo;t grow in new areas because it&rsquo;s blocked by fences.&nbsp;Choice D is incorrect because the text offers no evidence that Pando&rsquo;s root system is incapable of supporting new trees or is otherwise a cause of worry for ecologists. </p>",
+    "stem": "<p>According to the text, why are ecologists worried about Pando?</p>",
+    "stimulus": "<p>Utah is home to Pando, a colony of about 47,000 quaking aspen trees that all share a single root system. Pando is one of the largest single organisms by mass on Earth, but ecologists are worried that its growth is declining in part because of grazing by animals. The ecologists say that strong fences could prevent deer from eating young trees and help Pando start thriving again.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>It isn&rsquo;t growing at the same rate it used to.</p>"
+      },
+      {
+        "content": "<p>It isn&rsquo;t producing young trees anymore.</p>"
+      },
+      {
+        "content": "<p>It can&rsquo;t grow into new areas because it is blocked by fences.</p>"
+      },
+      {
+        "content": "<p>Its root system can&rsquo;t support many more new trees.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "92c2564d",
+  "skill_cd": "CID",
+  "score_band_range_cd": 4,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

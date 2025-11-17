@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is punctuation use between sentences. In this choice, the period after &ldquo;tombs&rdquo; is used correctly to mark the boundary between one sentence (&ldquo;Archaeologist...tombs&rdquo;) and another (&ldquo;Built...nature&rdquo;). </p><p>Choice B is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to mark the boundary between sentences. Choice C is incorrect. Without a comma preceding it, the conjunction &ldquo;and&rdquo; can&rsquo;t be used in this way to join the two sentences. Choice D is incorrect because it results in a run-on sentence. The sentences (&ldquo;Archaeologist...tombs&rdquo; and &ldquo;Built...nature&rdquo;) are fused without punctuation and/or a conjunction. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Hegra is an archaeological site in present-day Saudi Arabia and was the second largest city of the Nabataean Kingdom (fourth century BCE to first century CE). Archaeologist Laila Nehm&eacute; recently traveled to Hegra to study its ancient <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> into the rocky outcrops of a vast desert, these burial chambers seem to blend seamlessly with nature.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>tombs. Built</p>"
+      },
+      {
+        "content": "<p>tombs, built</p>"
+      },
+      {
+        "content": "<p>tombs and built</p>"
+      },
+      {
+        "content": "<p>tombs built</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "1b97cce9",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 6,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

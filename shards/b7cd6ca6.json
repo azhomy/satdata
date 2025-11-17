@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. For an exponential function of the form <math alttext=\"upper E left parenthesis t right parenthesis equals a left parenthesis b right parenthesis Superscript t\"><mi>E</mi><mfenced><mi>t</mi></mfenced><mo>=</mo><mi>a</mi><msup><mfenced><mi>b</mi></mfenced><mi>t</mi></msup></math>, where <math alttext=\"a\"><mi>a</mi>\n</math> and <math alttext=\"b\"><mi>b</mi>\n</math> are constants, the initial value of the function&mdash;that is, the value of the function when <math alttext=\"t equals 0\"><mrow>\n\t<mi>t</mi>\n\t<mo>=</mo>\n\t<mn>0</mn>\n</mrow>\n</math>&mdash;is <math alttext=\"a\"><mi>a</mi>\n</math> and the value of the function increases by a factor of <math alttext=\"b\"><mi>b</mi>\n</math> each time <math alttext=\"t\"><mi>t</mi>\n</math> increases by <math alttext=\"1\"><mn>1</mn>\n</math>. Since the function <math alttext=\"upper E left parenthesis t right parenthesis equals 5 left parenthesis 1.8 right parenthesis Superscript t\"><mi>E</mi><mfenced><mi>t</mi></mfenced><mo>=</mo><mn>5</mn><msup><mfenced><mn>1.8</mn></mfenced><mi>t</mi></msup></math> gives the estimated number of employees at a restaurant and <math alttext=\"t\"><mi>t</mi>\n</math> is the number of years since the restaurant opened, the best interpretation of the number <math alttext=\"5\"><mn>5</mn>\n</math> in this context is the estimated number of employees when <math alttext=\"t equals 0\"><mrow>\n\t<mi>t</mi>\n\t<mo>=</mo>\n\t<mn>0</mn>\n</mrow>\n</math>, or when the restaurant opened.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual errors.</p>",
+    "stem": "<p style=\"text-align: left;\">The equation&nbsp;<math alttext=\"upper E left parenthesis t right parenthesis equals 5 left parenthesis 1.8 right parenthesis Superscript t\"><mi>E</mi><mfenced><mi>t</mi></mfenced><mo>=</mo><mn>5</mn><msup><mfenced><mn>1.8</mn></mfenced><mi>t</mi></msup></math> gives the estimated number of employees at a restaurant, where <math alttext=\"t\"><mi>t</mi>\n</math> is the number of years since the restaurant opened. Which of the following is the best interpretation of the number <math alttext=\"5\"><mn>5</mn>\n</math> in this context?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p style=\"text-align: left;\">The estimated number of employees when the restaurant opened</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The increase in the estimated number of employees each year</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The number of years the restaurant has been open</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The percent increase in the estimated number of employees each year</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "b7cd6ca6",
+  "skill_cd": "P.C.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Nonlinear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": false
+}

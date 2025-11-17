@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. It's given that the model estimates that whales from the genus <em>Eschrichtius</em> travel <math alttext=\"72\"><mn>72</mn>\n</math> to <math alttext=\"77\"><mn>77</mn>\n</math> miles in the ocean each day during their migration. If one of these whales travels <math alttext=\"72\"><mn>72</mn>\n</math> miles each day for <math alttext=\"16\"><mn>16</mn>\n</math> days, then the whale travels <math alttext=\"72 left parenthesis 16 right parenthesis\"><mn>72</mn><mfenced><mn>16</mn></mfenced></math> miles total. If one of these whales travels <math alttext=\"77\"><mn>77</mn>\n</math> miles each day for <math alttext=\"16\"><mn>16</mn>\n</math> days, then the whale travels <math alttext=\"77 left parenthesis 16 right parenthesis\"><mn>77</mn><mfenced><mn>16</mn></mfenced></math> miles total. Therefore, the model estimates that in <math alttext=\"16\"><mn>16</mn>\n</math> days of its migration, a whale from the genus <em>Eschrichtius</em> could travel at least <math alttext=\"72 left parenthesis 16 right parenthesis\"><mn>72</mn><mfenced><mn>16</mn></mfenced></math> and&nbsp;at most <math alttext=\"77 left parenthesis 16 right parenthesis\"><mn>77</mn><mfenced><mn>16</mn></mfenced></math> miles total. Thus, the inequality <math alttext=\"left parenthesis 72 right parenthesis left parenthesis 16 right parenthesis less than or equals x less than or equals left parenthesis 77 right parenthesis left parenthesis 16 right parenthesis\"><mfenced><mn>72</mn></mfenced><mfenced><mn>16</mn></mfenced><mo>&#8804;</mo><mi>x</mi><mo>&#8804;</mo><mfenced><mn>77</mn></mfenced><mfenced><mn>16</mn></mfenced></math> represents the estimated total number of miles, <math alttext=\"x\"><mi>x</mi>\n</math>, a whale from the genus <em>Eschrichtius</em>&nbsp;could travel in <math alttext=\"16\"><mn>16</mn>\n</math> days of its migration.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual errors.</p>",
+    "stem": "<p style=\"text-align: left;\">A model estimates that whales from the genus <em>Eschrichtius</em> travel <math alttext=\"72\"><mn>72</mn>\n</math> to <math alttext=\"77\"><mn>77</mn>\n</math> miles in the ocean each day during their migration. Based on this model, which inequality represents the estimated total number of miles, <math alttext=\"x\"><mi>x</mi>\n</math>, a whale from the genus<em> Eschrichtius</em> could travel in <math alttext=\"16\"><mn>16</mn>\n</math> days of its migration?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"72 plus 16 less than or equals x less than or equals 77 plus 16\"><mn>72</mn><mo>+</mo><mn>16</mn><mo>&#8804;</mo><mi>x</mi><mo>&#8804;</mo><mn>77</mn><mo>+</mo><mn>16</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"left parenthesis 72 right parenthesis left parenthesis 16 right parenthesis less than or equals x less than or equals left parenthesis 77 right parenthesis left parenthesis 16 right parenthesis\"><mfenced><mn>72</mn></mfenced><mfenced><mn>16</mn></mfenced><mo>&#8804;</mo><mi>x</mi><mo>&#8804;</mo><mfenced><mn>77</mn></mfenced><mfenced><mn>16</mn></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"72 less than or equals 16 plus x less than or equals 77\"><mn>72</mn><mo>&#8804;</mo><mn>16</mn><mo>+</mo><mi>x</mi><mo>&#8804;</mo><mn>77</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"72 less than or equals 16 x less than or equals 77\"><mn>72</mn><mo>&#8804;</mo><mn>16</mn><mi>x</mi><mo>&#8804;</mo><mn>77</mn></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "e9ef0e6b",
+  "skill_cd": "H.E.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Linear inequalities in one or two variables",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": false
+}

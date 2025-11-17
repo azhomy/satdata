@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. Adding <math alttext=\"29 r\"><mrow>\n\t<mn>29</mn>\n\t<mi>r</mi>\n</mrow>\n</math> to each side of the given equation yields&nbsp;<math alttext=\"q equals s plus 29 r\"><mi>q</mi><mo>=</mo><mi>s</mi><mo>+</mo><mn>29</mn><mi>r</mi></math>. Therefore, the equation&nbsp;<math alttext=\"q equals s plus 29 r\"><mi>q</mi><mo>=</mo><mi>s</mi><mo>+</mo><mn>29</mn><mi>r</mi></math> correctly expresses <math alttext=\"q\"><mi>q</mi>\n</math> in terms of <math alttext=\"r\"><mi>r</mi>\n</math> and <math alttext=\"s\"><mi>s</mi>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"q minus 29 r equals s\"><mi>q</mi><mo>-</mo><mrow><mn>29</mn></mrow><mi>r</mi><mo>=</mo><mi>s</mi></math></p>\n<p style=\"text-align: left;\">The given equation relates the positive numbers <math alttext=\"q\"><mi>q</mi>\n</math>, <math alttext=\"r\"><mi>r</mi>\n</math>, and <math alttext=\"s\"><mi>s</mi>\n</math>. Which equation correctly expresses <math alttext=\"q\"><mi>q</mi>\n</math> in terms of <math alttext=\"r\"><mi>r</mi>\n</math> and <math alttext=\"s\"><mi>s</mi>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"q equals s minus 29 r\"><mi>q</mi><mo>=</mo><mi>s</mi><mo>-</mo><mrow><mn>29</mn></mrow><mi>r</mi></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"q equals s plus 29 r\"><mi>q</mi><mo>=</mo><mi>s</mi><mo>+</mo><mrow><mn>29</mn></mrow><mi>r</mi></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"q equals 29 r s\"><mi>q</mi><mo>=</mo><mrow><mn>29</mn></mrow><mi>r</mi><mi>s</mi></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"q equals minus StartFraction s Over 29 r EndFraction\"><mi>q</mi><mo>=</mo><mo>-</mo><mfrac><mi>s</mi><mrow><mrow><mn>29</mn></mrow><mi>r</mi></mrow></mfrac></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "70f98ab4",
+  "skill_cd": "P.B.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Nonlinear equations in one variable and systems of equations in two variables ",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is subject-verb agreement. The plural verb \"increase\" agrees in number with the plural subject \"toxins.\"</p><p>Choice A is incorrect because the singular verb \"is increasing\" doesn&rsquo;t agree in number with the plural subject \"toxins.\" Choice C is incorrect because the singular verb \"increases\" doesn&rsquo;t agree in number with the plural subject \"toxins.\" Choice D is incorrect because the singular verb \"has increased\" doesn&rsquo;t agree in number with the plural subject \"toxins.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>A species of <em>Byropsis</em> algae produces toxins to avoid being eaten by predators. However, in some cases, the toxins the organism uses to protect itself from predation actually <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> its attractiveness to predators. The Hawaiian sea slug, for example, not only tolerates <em>Byropsis</em>&nbsp;toxins but actually uses them for protection in the same way the algae does.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>is increasing</p>"
+      },
+      {
+        "content": "<p>increase</p>"
+      },
+      {
+        "content": "<p>increases</p>"
+      },
+      {
+        "content": "<p>has increased</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "1c65db8f",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 7,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. \"Protect\" means \"preserve\" or \"keep safe from.\" By ensuring that the wilderness areas along the Appalachian Trail can&rsquo;t be sold or developed, the National Trails System Act protects them.</p><p>Choice A is incorrect. \"Borrow\" means \"to take something with intent to return it.\" The text doesn&rsquo;t say anything about taking and returning the wilderness that surrounds the Appalachian Trail. Choice B is incorrect. \"Postpone\" means \"to put off until later.\" Nothing in the passage suggests that Congress wants to \"postpone\" the wilderness areas (and that doesn&rsquo;t make sense anyway&mdash;they can postpone doing something to the wilderness areas, but they can&rsquo;t postpone the areas themselves). Choice D is incorrect. \"Decorate\" means \"to adorn\" or \"add extra items or pictures to make more attractive.\" No details in the text suggest that Congress wishes to make the trail fancier or more attractive.</p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>The Appalachian Trail is a hiking path in the eastern United States. Much of the 2,000 mile trail passes through wilderness areas. In order to <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> those areas, the United States Congress passed the National Trails System Act in 1968, ensuring that the trail would not be sold or commercially developed.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>borrow</p>"
+      },
+      {
+        "content": "<p>postpone</p>"
+      },
+      {
+        "content": "<p>protect</p>"
+      },
+      {
+        "content": "<p>decorate</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "637d0878",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 2,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It&rsquo;s given that the ratio of black pens to red pens is <math alttext=\"8\"><mn>8</mn>\n</math> to <math alttext=\"1\"><mn>1</mn>\n</math>. Therefore, there are <math alttext=\"one eighth\"><mfrac><mn>1</mn><mn>8</mn></mfrac></math> as many red pens as black pens in the box. It&rsquo;s also given that there are <math alttext=\"40\"><mn>40</mn>\n</math> black pens in the box. Therefore, the number of red pens is&nbsp;<math alttext=\"one eighth\"><mfrac><mn>1</mn><mn>8</mn></mfrac></math> of the <math alttext=\"40\"><mn>40</mn>\n</math> black pens. Thus, the number of red pens is <math alttext=\"40 left parenthesis one eighth right parenthesis\"><mn>40</mn><mfenced><mfrac><mn>1</mn><mn>8</mn></mfrac></mfenced></math>, or <math alttext=\"5\"><mn>5</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is the number of black pens in the box for every red pen.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the number of black pens in the box.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is the number of red pens in the box if the ratio of black pens to red pens is <math alttext=\"1\"><mn>1</mn>\n</math> to <math alttext=\"8\"><mn>8</mn>\n</math>.</p>",
+    "stem": "<p style=\"text-align: left;\">In a box of pens, the ratio of black pens to red pens is <math alttext=\"8\"><mn>8</mn>\n</math> to <math alttext=\"1\"><mn>1</mn>\n</math>. There are <math alttext=\"40\"><mn>40</mn>\n</math> black pens in the box. How many red pens are in the box?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"5\"><mn>5</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"8\"><mn>8</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"40\"><mn>40</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"320\"><mn>320</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "312ba47c",
+  "skill_cd": "Q.A.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Ratios, rates, proportional relationships, and units",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

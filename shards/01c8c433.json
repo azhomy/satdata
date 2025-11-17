@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. &ldquo;Consequently&rdquo; logically signals that the postal problems described in this sentence (slow fee collection, heaps of undeliverable mail) were a consequence of the fee system described in the previous sentence. </p><p>Choice A is incorrect because &ldquo;regardless&rdquo; illogically signals that the postal problems described in this sentence occurred despite the fee system described in the previous sentence. Instead, they were a consequence of that system. Choice B is incorrect because &ldquo;on the contrary&rdquo; illogically signals that the postal problems described in this sentence contrast with the fee system described in the previous sentence. Instead, they were a consequence of that system. Choice D is incorrect because &ldquo;for example&rdquo; illogically signals that the postal problems described in this sentence are an example of the fee system described in the previous sentence. Instead, they were a consequence of that system. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Before the 1847 introduction of the US postage stamp, the cost of postage was usually paid by the recipient of a letter rather than the sender, and recipients were not always able or willing to pay promptly. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> collecting this fee could be slow and arduous, and heaps of unpaid-for, undeliverable mail piled up in post offices.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Regardless,</p>"
+      },
+      {
+        "content": "<p>On the contrary,</p>"
+      },
+      {
+        "content": "<p>Consequently,</p>"
+      },
+      {
+        "content": "<p>For example,</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "01c8c433",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 3,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

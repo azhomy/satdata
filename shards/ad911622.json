@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It&rsquo;s given that the value of the comic book increased by&nbsp;<math alttext=\"167 percent sign\"><mn>167</mn><mo>%</mo></math> from the end of <math alttext=\"2011\"><mn>2011</mn></math> to the end of <math alttext=\"2012\"><mn>2012</mn></math>. Therefore, if the value of the comic book at the end of <math alttext=\"2011\"><mn>2011</mn></math> was <math alttext=\"x\"><mi>x</mi>\n</math> dollars, then the value, in dollars, of the comic book at the end of <math alttext=\"2012\"><mn>2012</mn></math> was <math alttext=\"x plus left parenthesis StartFraction 167 Over 100 EndFraction right parenthesis x\"><mi>x</mi><mo>+</mo><mfenced><mfrac><mn>167</mn><mn>100</mn></mfrac></mfenced><mi>x</mi></math>, which can be rewritten as <math alttext=\"1 x plus 1.67 x\"><mn>1</mn><mi>x</mi><mo>+</mo><mn>1.67</mn><mi>x</mi></math>, or <math alttext=\"2.67 x\"><mrow>\n\t<mn>2.67</mn>\n\t<mi>x</mi>\n</mrow>\n</math>. It&rsquo;s also given that the value of the comic book decreased by&nbsp;<math alttext=\"16 percent sign\"><mn>16</mn><mo>%</mo></math> from the end of <math alttext=\"2012\"><mn>2012</mn></math> to the end of <math alttext=\"2013\"><mn>2013</mn></math>. Therefore, the value, in dollars, of the comic book at the end of <math alttext=\"2013\"><mn>2013</mn></math> was <math alttext=\"2.67 x minus 2.67 x left parenthesis StartFraction 16 Over 100 EndFraction right parenthesis\"><mn>2.67</mn><mi>x</mi><mo>-</mo><mn>2.67</mn><mi>x</mi><mfenced><mfrac><mn>16</mn><mn>100</mn></mfrac></mfenced></math>, which can be rewritten as <math alttext=\"2.67 x minus left parenthesis 2.67 x right parenthesis left parenthesis 0.16 right parenthesis\"><mn>2.67</mn><mi>x</mi><mo>-</mo><mfenced><mrow><mn>2.67</mn><mi>x</mi></mrow></mfenced><mfenced><mn>0.16</mn></mfenced></math>, or <math alttext=\"2.2428 x\"><mn>2.2428</mn><mi>x</mi></math>. Thus, if the value of the comic book at the end of <math alttext=\"2011\"><mn>2011</mn></math> was <math alttext=\"x\"><mi>x</mi>\n</math> dollars, and the value of the comic book at the end of <math alttext=\"2013\"><mn>2013</mn></math> was <math alttext=\"2.2428 x\"><mrow>\n\t<mn>2.2428</mn>\n\t<mi>x</mi>\n</mrow>\n</math> dollars, then from the end of <math alttext=\"2011\"><mn>2011</mn></math> to the end of <math alttext=\"2013\"><mn>2013</mn></math>, the value of the comic book increased by <math alttext=\"2.2428 x minus 1 x\"><mn>2.2428</mn><mi>x</mi><mo>-</mo><mn>1</mn><mi>x</mi></math>, or <math alttext=\"1.2428 x\"><mrow>\n\t<mn>1.2428</mn>\n\t<mi>x</mi>\n</mrow>\n</math>, dollars. Therefore, the increase in the value of the comic book from the end of <math alttext=\"2011\"><mn>2011</mn></math> to the end of <math alttext=\"2013\"><mn>2013</mn></math> is equal to <math alttext=\"1.2428\"><mn>1.2428</mn>\n</math> times the value of the comic book at the end of <math alttext=\"2011\"><mn>2011</mn></math>. It follows that from the end of <math alttext=\"2011\"><mn>2011</mn></math> to the end of <math alttext=\"2013\"><mn>2013</mn></math>, the net percentage increase in the value of the comic book was&nbsp;<math alttext=\"left parenthesis 1.2428 right parenthesis left parenthesis 100 right parenthesis percent sign\"><mfenced><mn>1.2428</mn></mfenced><mfenced><mn>100</mn></mfenced><mo>%</mo></math>, or <math alttext=\"124.28 percent sign\"><mn>124.28</mn><mo>%</mo></math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.&nbsp;</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the difference between the net percentage increase in the value of the comic book from the end of <math alttext=\"2011\"><mn>2011</mn></math> to the end of <math alttext=\"2012\"><mn>2012</mn></math> and the net percentage decrease in the value of the comic book from the end of <math alttext=\"2012\"><mn>2012</mn></math> to the end of <math alttext=\"2013\"><mn>2013</mn></math>, not the net percentage increase in the value of the comic book from the end of <math alttext=\"2011\"><mn>2011</mn></math> to the end of <math alttext=\"2013\"><mn>2013</mn></math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is the net percentage increase in the value of the comic book from the end of <math alttext=\"2011\"><mn>2011</mn></math> to the end of <math alttext=\"2013\"><mn>2013</mn></math>, if the value of the comic book increased by&nbsp;<math alttext=\"167 percent sign\"><mn>167</mn><mo>%</mo></math> from the end of <math alttext=\"2011\"><mn>2011</mn></math> to the end of <math alttext=\"2012\"><mn>2012</mn></math> and then increased, not decreased, by&nbsp;<math alttext=\"16 percent sign\"><mn>16</mn><mo>%</mo></math> from the end of <math alttext=\"2012\"><mn>2012</mn></math>&nbsp;to the end of <math alttext=\"2013\"><mn>2013</mn></math>.</p>",
+    "stem": "<p style=\"text-align: left;\">The value of a collectible comic book increased by <math alttext=\"167 percent sign\"><mn>167</mn><mo>%</mo></math> from the end of&nbsp;<math alttext=\"2011\"><mn>2011</mn></math> to the end of&nbsp;<math alttext=\"2012\"><mn>2012</mn></math> and then decreased by&nbsp;<math alttext=\"16 percent sign\"><mn>16</mn><mo>%</mo></math> from the end of&nbsp;<math alttext=\"2012\"><mn>2012</mn></math> to the end of <math alttext=\"2013\"><mn>2013</mn></math>. What was the net percentage increase in the value of the collectible comic book from the end of <math alttext=\"2011\"><mn>2011</mn></math> to the end of <math alttext=\"2013\"><mn>2013</mn></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"124.28 percent sign\"><mn>124.28</mn><mo>%</mo></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"140.28 percent sign\"><mn>140.28</mn><mo>%</mo></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"151.00 percent sign\"><mn>151.00</mn><mo>%</mo></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"209.72 percent sign\"><mn>209.72</mn><mo>%</mo></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "ad911622",
+  "skill_cd": "Q.B.",
+  "score_band_range_cd": 7,
+  "skill_desc": "Percentages",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

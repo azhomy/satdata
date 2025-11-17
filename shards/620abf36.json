@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice C is correct. Subtracting <math alttext=\"4 left parenthesis x plus 4 right parenthesis\"><mn>4</mn><mfenced><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow></mfenced></math> from both sides of the given equation yields <math alttext=\"1 left parenthesis x plus 4 right parenthesis equals 29\"><mn>1</mn><mfenced><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow></mfenced><mo>=</mo><mn>29</mn></math>, or <math alttext=\"x plus 4 equals 29\"><mrow>\n\t<mrow>\n\t\t<mi>x</mi>\n\t\t<mo>+</mo>\n\t\t<mn>4</mn>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>29</mn>\n</mrow>\n</math>. Therefore, the value of <math alttext=\"x plus 4\"><mrow>\n\t<mi>x</mi>\n\t<mo>+</mo>\n\t<mn>4</mn>\n</mrow>\n</math> is <math alttext=\"29\"><mn>29</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is the value of <math alttext=\"x\"><mi>x</mi>\n</math>, not <math alttext=\"x plus 4\"><mrow>\n\t<mi>x</mi>\n\t<mo>+</mo>\n\t<mn>4</mn>\n</mrow>\n</math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p>If <math alttext=\"5 left parenthesis x plus 4 right parenthesis equals 4 left parenthesis x plus 4 right parenthesis plus 29\"><mrow><mn>5</mn></mrow><mfenced><mrow><mi>x</mi><mo>+</mo><mrow><mn>4</mn></mrow></mrow></mfenced><mo>=</mo><mrow><mn>4</mn></mrow><mfenced><mrow><mi>x</mi><mo>+</mo><mrow><mn>4</mn></mrow></mrow></mfenced><mo>+</mo><mrow><mn>29</mn></mrow></math>, what is the value of <math alttext=\"x plus 4\"><mi>x</mi><mo>+</mo><mrow><mn>4</mn></mrow></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"negative 4\"><mo>-</mo><mn>4</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"25\"><mn>25</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"29\"><mn>29</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"33\"><mn>33</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "620abf36",
+  "skill_cd": "H.A.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Linear equations in one variable",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": false
+}

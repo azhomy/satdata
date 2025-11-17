@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of how historians have treated rank-and-file (ordinary) workers in their analyses. In this context, \"marginalize\" means treat as unimportant or relatively powerless within a group or society. The text explains that according to Austin McCoy, historians have tended to treat \"political, business, and labor leaders\" as the \"major actors\" involved in making changes in organized labor in the period after the Second World War. By emphasizing the contributions of these leaders, historians have in effect minimized the contributions of ordinary workers, treating them as relatively unimportant and \"nearly devoid of agency,\" thereby marginalizing them.</p><p>Choice A is incorrect. In this context, \"epitomize\" would mean either serve as an ideal example of something or make into an example of something, neither of which would make sense. In stating that historians have tended to characterize political, business, and labor leaders as the primary actors responsible for changes in the post-Second World War labor movement in a manner that minimizes the influence of ordinary workers, the text suggests that historians have tended to present ordinary workers as unimportant to or uninfluential within the movement, not that historians themselves serve as examples of ordinary workers, or that historians in their analyses have made ordinary workers into examples of the changes that occurred. Choice C is incorrect because in this context, \"extol\" would mean praise highly or glorify. The text states that historians have tended to present ordinary workers as being \"nearly devoid of agency,\" thereby minimizing their importance. It therefore wouldn&rsquo;t make sense to say that in doing so, historians have tended to praise or glorify them. Choice D is incorrect because \"substantiate\" would mean verify with evidence, and nothing in the text suggests that historians have verified rank-and-file workers or their contributions in their analyses. If anything, the text suggests the opposite, implying that by minimizing workers&rsquo; agency in organized labor, historians have likely overlooked evidence demonstrating their influence.</p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Austin McCoy has argued that historians have tended to <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> rank-and-file workers in analyses of changes in organized labor in the United States in the decades following the Second World War, presenting political, business, and labor leaders as the major actors and ordinary workers as nearly devoid of agency.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>epitomize</p>"
+      },
+      {
+        "content": "<p>marginalize</p>"
+      },
+      {
+        "content": "<p>extol</p>"
+      },
+      {
+        "content": "<p>substantiate</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "1374a9fa",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 5,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

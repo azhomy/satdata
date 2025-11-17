@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is the punctuation of supplementary elements within a sentence. This choice correctly uses a comma to separate the supplementary adverb \"however\" from the preceding main clause (\"only...competitions\"), and it uses a colon to introduce the list of dances that follows (\"rumba&hellip;jive\"). Further, placing the colon after \"however\" rather than before indicates that the information in the preceding main clause (only...competitions) is contrary to what might be assumed from the information in the previous sentence (Latin America has many more dance forms).</p><p>Choice B is incorrect. The comma after \"however\" can&rsquo;t be used in this way to introduce a series (\"rumba...jive\"). Choice C is incorrect because it isn&rsquo;t conventional to use a semicolon in this way to introduce a series of items, such as the list of dances. Choice D is incorrect because placing the semicolon after \"competitions\" illogically indicates that the following list of five Latin American dances (\"rumba...jive\") is contrary to the information in the previous clause (only five Latin American dances are included in international ballroom dance competitions).</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Latin America is known to have dozens, if not hundreds, of popular dance forms. Only five of these dances are included in international ballroom dance <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> rumba, samba, cha-cha-cha, paso doble, and jive&mdash;the last of which is grouped with the other Latin dances despite not having Latin roots.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>competitions, however:</p>"
+      },
+      {
+        "content": "<p>competitions, however,</p>"
+      },
+      {
+        "content": "<p>competitions, however;</p>"
+      },
+      {
+        "content": "<p>competitions; however,</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "c15069eb",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

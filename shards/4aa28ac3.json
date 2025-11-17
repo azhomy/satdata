@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is the use of verb forms within a sentence. The nonfinite to-infinitive verb \"to include\" is correctly used to form a subordinate clause that indicates what the Olympic committee decided (to include tug-of-war as an Olympic event).</p><p>Choice A is incorrect because it results in an ungrammatical sentence. The finite verb \"included\" can&rsquo;t be used in this way to form a subordinate clause that indicates what the Olympic committee decided. Choice B is incorrect because it results in an ungrammatical sentence. The nonfinite participle \"including\" can&rsquo;t be used in this way to form a subordinate clause that indicates what the Olympic committee decided. Choice C is incorrect because it results in an ungrammatical sentence. The finite verb \"include\" can&rsquo;t be used in this way to form a subordinate clause that indicates what the Olympic committee decided.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Nowadays, tug-of-war is usually seen as an informal game one might play at a picnic or in gym class. Surprisingly, the Olympic committee once decided <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> tug-of-war as an official Olympic event! Nations competed in the event at the Olympic Games from 1900 to 1920.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>included</p>"
+      },
+      {
+        "content": "<p>including</p>"
+      },
+      {
+        "content": "<p>include</p>"
+      },
+      {
+        "content": "<p>to include</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "4aa28ac3",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 1,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. The equation of a line in the <em>xy</em>-plane can be written in slope-intercept form <math alttext=\"y equals m x plus b\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mi>m</mi>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mi>b</mi>\n\t</mrow>\n</mrow>\n</math>, where <math alttext=\"m\"><mi>m</mi>\n</math> is the slope of the line and <math alttext=\"left parenthesis 0 comma b right parenthesis\"><mfenced><mrow><mn>0</mn><mo>,</mo><mi>b</mi></mrow></mfenced></math> is its <em>y</em>-intercept. It&rsquo;s given that the line passes through the point&nbsp;<math alttext=\"left parenthesis 0 comma 5 right parenthesis\"><mfenced><mrow><mn>0</mn><mo>,</mo><mn>5</mn></mrow></mfenced></math>. Therefore, <math alttext=\"b equals 5\"><mrow>\n\t<mi>b</mi>\n\t<mo>=</mo>\n\t<mn>5</mn>\n</mrow>\n</math>. It&rsquo;s also given that the line is parallel to the graph of <math alttext=\"y equals 7 x plus 4\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>7</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>4</mn>\n\t</mrow>\n</mrow>\n</math>, which means the line has the same slope as the graph of <math alttext=\"y equals 7 x plus 4\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>7</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>4</mn>\n\t</mrow>\n</mrow>\n</math>. The slope of the graph of <math alttext=\"y equals 7 x plus 4\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>7</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>4</mn>\n\t</mrow>\n</mrow>\n</math> is <math alttext=\"7\"><mn>7</mn>\n</math>. Therefore, <math alttext=\"m equals 7\"><mrow>\n\t<mi>m</mi>\n\t<mo>=</mo>\n\t<mn>7</mn>\n</mrow>\n</math>. Substituting <math alttext=\"7\"><mn>7</mn>\n</math> for <math alttext=\"m\"><mi>m</mi>\n</math> and <math alttext=\"5\"><mn>5</mn>\n</math> for <math alttext=\"b\"><mi>b</mi>\n</math> in the equation <math alttext=\"y equals m x plus b\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mi>m</mi>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mi>b</mi>\n\t</mrow>\n</mrow>\n</math> yields <math alttext=\"y equals 7 x plus 5\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>7</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>5</mn>\n\t</mrow>\n</mrow>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. The graph of this equation passes through the point <math alttext=\"left parenthesis 0 comma 0 right parenthesis\"><mfenced><mrow><mn>0</mn><mo>,</mo><mn>0</mn></mrow></mfenced></math>, not&nbsp;<math alttext=\"left parenthesis 0 comma 5 right parenthesis\"><mfenced><mrow><mn>0</mn><mo>,</mo><mn>5</mn></mrow></mfenced></math>, and has a slope of <math alttext=\"5\"><mn>5</mn>\n</math>, not <math alttext=\"7\"><mn>7</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. The graph of this equation passes through the point&nbsp;<math alttext=\"left parenthesis 0 comma 0 right parenthesis\"><mfenced><mrow><mn>0</mn><mo>,</mo><mn>0</mn></mrow></mfenced></math>, not&nbsp;<math alttext=\"left parenthesis 0 comma 5 right parenthesis\"><mfenced><mrow><mn>0</mn><mo>,</mo><mn>5</mn></mrow></mfenced></math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. The graph of this equation passes through the point&nbsp;<math alttext=\"left parenthesis 0 comma 7 right parenthesis\"><mfenced><mrow><mn>0</mn><mo>,</mo><mn>7</mn></mrow></mfenced></math>, not&nbsp;<math alttext=\"left parenthesis 0 comma 5 right parenthesis\"><mfenced><mrow><mn>0</mn><mo>,</mo><mn>5</mn></mrow></mfenced></math>, and has a slope of <math alttext=\"5\"><mn>5</mn>\n</math>, not <math alttext=\"7\"><mn>7</mn>\n</math>.</p>",
+    "stem": "<p>What is the equation of the line that passes through the point <math alttext=\"left parenthesis 0 comma 5 right parenthesis\"><mfenced><mrow><mn>0</mn><mo>,</mo><mrow><mn>5</mn></mrow></mrow></mfenced></math> and is parallel to the graph of <math alttext=\"y equals 7 x plus 4\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>7</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>4</mn>\n\t</mrow>\n</mrow>\n</math> in the <em>xy</em>-plane?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"y equals 5 x\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>5</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"y equals 7 x plus 5\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>7</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>5</mn>\n\t</mrow>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"y equals 7 x\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>7</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"y equals 5 x plus 7\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>5</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>7</mn>\n\t</mrow>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "24854644",
+  "skill_cd": "H.C.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Linear equations in two variables",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. Combining like terms inside the parentheses of the given expression, <math alttext=\"20 w minus left parenthesis 4 w plus 3 w right parenthesis\"><mn>20</mn><mi>w</mi><mo>-</mo><mfenced><mrow><mn>4</mn><mi>w</mi><mo>+</mo><mn>3</mn><mi>w</mi></mrow></mfenced></math>, yields <math alttext=\"20 w minus left parenthesis 7 w right parenthesis\"><mn>20</mn><mi>w</mi><mo>-</mo><mfenced><mrow><mn>7</mn><mi>w</mi></mrow></mfenced></math>. Combining like terms in this resulting expression yields <math alttext=\"13 w\"><mrow>\n\t<mn>13</mn>\n\t<mi>w</mi>\n</mrow>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p>Which expression is equivalent to <math alttext=\"20 w minus left parenthesis 4 w plus 3 w right parenthesis\"><mrow><mn>20</mn></mrow><mi>w</mi><mo>-</mo><mfenced><mrow><mrow><mn>4</mn></mrow><mi>w</mi><mo>+</mo><mrow><mn>3</mn></mrow><mi>w</mi></mrow></mfenced></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"10 w\"><mrow>\n\t<mn>10</mn>\n\t<mi>w</mi>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"13 w\"><mrow>\n\t<mn>13</mn>\n\t<mi>w</mi>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"19 w\"><mrow>\n\t<mn>19</mn>\n\t<mi>w</mi>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"21 w\"><mrow>\n\t<mn>21</mn>\n\t<mi>w</mi>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "0536ad4f",
+  "skill_cd": "P.A.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Equivalent expressions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": false
+}

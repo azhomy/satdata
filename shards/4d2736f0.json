@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. &ldquo;Similarly&rdquo; logically signals that the information in the sentence&mdash;that Dove situates Beulah&rsquo;s life in the context of the US Civil Rights Movement&mdash;is similar to the previous information about Thomas and the Great Migration. Both sentences support the first sentence&rsquo;s claim that Dove portrays her characters in the context of broader historical narratives.&nbsp;</p><p>Choice A is incorrect because &ldquo;specifically&rdquo; illogically signals that the information about Beulah in this sentence provides specific details elaborating on the previous information about Thomas. Instead, it&rsquo;s similar to the previous information about Thomas. Choice B is incorrect because &ldquo;thus&rdquo; illogically signals that the information about Beulah in this sentence is a result or consequence of the previous information about Thomas. Instead, it&rsquo;s similar to the previous information about Thomas. Choice C is incorrect because &ldquo;regardless&rdquo; illogically signals that the information about Beulah in this sentence is true despite the previous information about Thomas. Instead, it&rsquo;s similar to the previous information about Thomas. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>In her poetry collection <em>Thomas and Beulah</em>, Rita Dove interweaves the titular characters&rsquo; personal stories with broader historical narratives. She places Thomas&rsquo;s journey from the American South to the Midwest in the early 1900s within the larger context of the Great Migration. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Dove sets events from Beulah&rsquo;s personal life against the backdrop of the US Civil Rights Movement.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Specifically,</p>"
+      },
+      {
+        "content": "<p>Thus,</p>"
+      },
+      {
+        "content": "<p>Regardless,</p>"
+      },
+      {
+        "content": "<p>Similarly,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "4d2736f0",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 6,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

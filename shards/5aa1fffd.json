@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is end-of-sentence punctuation. This choice correctly uses a question mark to punctuate the interrogative sentence \"where did the word &lsquo;chortle&rsquo; come from,\" which asks a direct question.</p><p>Choice A is incorrect because a period can&rsquo;t be used in this way to punctuate an interrogative sentence, such as \"where did the word &lsquo;chortle&rsquo; come from.\" Choice B is incorrect because \"where the word &lsquo;chortle&rsquo; did come from\" does not follow the conventional structure of a direct question in Standard English. It&rsquo;s conventional in Standard English to follow the interrogative word \"where\" with an auxiliary verb (such as \"did\") when asking a direct question. Choice D is incorrect because \"where the word &lsquo;chortle&rsquo; come from\" does not follow the conventional structure of a direct question in Standard English. It&rsquo;s conventional in Standard English to follow the interrogative word \"where\" with an auxiliary verb (such as \"did\") when asking a direct question. Furthermore, a period can&rsquo;t be used in this way to punctuate an interrogative sentence.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Where <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Interestingly, it was invented by an author. It first appears in the novel <em>Through the Looking Glass</em> by English author Lewis Carroll.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>did the word &ldquo;chortle&rdquo; come from<span data-ssml-say-as=\"characters\">.</span></p>"
+      },
+      {
+        "content": "<p>the word &ldquo;chortle&rdquo; did come from<span data-ssml-say-as=\"characters\">?</span></p>"
+      },
+      {
+        "content": "<p>did the word &ldquo;chortle&rdquo; come from<span data-ssml-say-as=\"characters\">?</span></p>"
+      },
+      {
+        "content": "<p>the word &ldquo;chortle&rdquo; come from<span data-ssml-say-as=\"characters\">.</span></p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "5aa1fffd",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 2,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

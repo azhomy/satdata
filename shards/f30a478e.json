@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is punctuation use between a main clause and a supplementary phrase. In this choice, a colon is correctly used to mark the boundary between the main clause (&ldquo;A study&hellip;continents&rdquo;) and the supplementary phrase (&ldquo;geological&hellip;above&rdquo;) and to introduce the following explanation of the origin of Earth&rsquo;s continents. </p><p>Choice A is incorrect because it fails to mark the boundary between the main clause (&ldquo;A study&hellip;continents&rdquo;) and the supplementary phrase (&ldquo;geological&hellip;above&rdquo;) with appropriate punctuation. Choice C is incorrect because a semicolon can&rsquo;t be used in this way to join the main clause (&ldquo;A study&hellip;continents&rdquo;) and the supplementary phrase (&ldquo;geological&hellip;above&rdquo;). A semicolon is conventionally used to join two main clauses, whereas a colon is conventionally used to introduce an element that explains or amplifies the information in the preceding clause, making it the better choice in this context. Choice D is incorrect because it results in a rhetorically unacceptable sentence fragment beginning with &ldquo;geological.&rdquo; </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>A study published by Rice University geoscientist Ming Tang in 2019 offers a new explanation for the origin of Earth&rsquo;s <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> structures called arcs, towering ridges that form when a dense oceanic plate subducts under a less dense continental plate, melts in the mantle below, and then rises and bursts through the continental crust above.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>continents geological</p>"
+      },
+      {
+        "content": "<p>continents: geological</p>"
+      },
+      {
+        "content": "<p>continents; geological</p>"
+      },
+      {
+        "content": "<p>continents. Geological</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "f30a478e",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

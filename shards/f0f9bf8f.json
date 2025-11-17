@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is pronoun-antecedent agreement. The singular pronoun \"he\" agrees in number with the singular antecedent \"F&eacute;lix Gonz&aacute;lez-Torres,\" and it clearly indicates that Gonz&aacute;lez-Torres created the additional installations.</p><p>Choice A is incorrect because the plural noun phrase \"they all\" doesn&rsquo;t agree in number with the singular antecedent \"F&eacute;lix Gonz&aacute;lez-Torres,\" and it doesn&rsquo;t clearly indicate that he (Gonz&aacute;lez-Torres) created the additional installations. Choice B is incorrect because the plural pronoun \"those\" doesn&rsquo;t agree in number with the singular antecedent \"F&eacute;lix Gonz&aacute;lez-Torres,\" and it doesn&rsquo;t clearly indicate that he (Gonz&aacute;lez-Torres) created the additional installations. Choice C is incorrect because the plural pronoun \"both\" doesn&rsquo;t agree in number with the singular antecedent \"F&eacute;lix Gonz&aacute;lez-Torres,\" and it doesn&rsquo;t clearly indicate that he (Gonz&aacute;lez-Torres) created the additional installations.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>F&eacute;lix Gonz&aacute;lez-Torres debuted his sculpture <em>&ldquo;Untitled&rdquo; (USA Today)</em> in New York City in 1990. The work consists of piled candy, a material Gonz&aacute;lez-Torres became known for. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> created additional installations using a variety of sweets, like bubblegum, lollipops, and chocolates.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>They all</p>"
+      },
+      {
+        "content": "<p>Those</p>"
+      },
+      {
+        "content": "<p>Both</p>"
+      },
+      {
+        "content": "<p>He</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "f0f9bf8f",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 3,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

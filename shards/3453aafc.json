@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. The area <math alttext=\"upper A\"><mi>A</mi>\n</math>, in square centimeters, of a rectangle can be found using the formula <math alttext=\"upper A equals script l w\"><mi>A</mi><mo>=</mo><mi mathvariant=\"script\">l</mi><mi>w</mi></math>, where&nbsp;<math alttext=\"script l\"><mi mathvariant=\"script\">l</mi></math> is the length, in centimeters, of the rectangle and <math alttext=\"w\"><mi>w</mi>\n</math> is its width, in centimeters. It's given that the rectangle has a length of <math alttext=\"36\"><mn>36</mn>\n</math> centimeters and a width of <math alttext=\"34\"><mn>34</mn>\n</math> centimeters. Substituting <math alttext=\"36\"><mn>36</mn>\n</math> for <math alttext=\"script l\"><mi mathvariant=\"script\">l</mi></math> and <math alttext=\"34\"><mn>34</mn>\n</math> for <math alttext=\"w\"><mi>w</mi>\n</math> in the formula <math alttext=\"upper A equals script l w\"><mi>A</mi><mo>=</mo><mi mathvariant=\"script\">l</mi><mi>w</mi></math> yields <math alttext=\"upper A equals 36 left parenthesis 34 right parenthesis\"><mi>A</mi><mo>=</mo><mn>36</mn><mfenced><mn>34</mn></mfenced></math>, or&nbsp;<math alttext=\"upper A equals 1,224\"><mi>A</mi><mo>=</mo><mn>1,224</mn></math>. Therefore, the area, in square centimeters, of this rectangle is <math alttext=\"1,224\"><mn>1,224</mn></math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is the perimeter, in centimeters, not the area, in square centimeters, of the rectangle.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">What is the area, in square centimeters, of a rectangle with a length of <math alttext=\"36\"><mn>36</mn>\n</math> centimeters and a width of <math alttext=\"34\"><mn>34</mn>\n</math> centimeters?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"70\"><mn>70</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"140\"><mn>140</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"1,156\"><mn>1,156</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"1,224\"><mn>1,224</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "3453aafc",
+  "skill_cd": "S.A.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Area and volume",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": true
+}

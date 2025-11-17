@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The subject of the sentence is &ldquo;The African Games Co-production Market.&rdquo; That&rsquo;s one market, so it&rsquo;s a singular noun, which means it needs a singular verb. &ldquo;Promotes&rdquo; is the only singular verb among the choices.&nbsp;</p><p>Choice A is incorrect. This choice creates a subject-verb agreement error. The subject &ldquo;The African Games Co-production Market&rdquo; is singular, but the verb &ldquo;promote&rdquo; is plural. Choice B is incorrect. This choice creates a subject-verb agreement error. The subject &ldquo;The African Games Co-production Market&rdquo; is singular, but the verb &ldquo;are promoting&rdquo; is plural. Choice D is incorrect. This choice creates a subject-verb agreement error. The subject &ldquo;The African Games Co-production Market&rdquo; is singular, but the verb &ldquo;have promoted&rdquo; is plural. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The African Games Co-production Market, one of over 180 annual international conferences supporting video game development, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the growth of the African gaming industry by helping start-up studios in Africa find partners.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>promote</p>"
+      },
+      {
+        "content": "<p>are promoting</p>"
+      },
+      {
+        "content": "<p>promotes</p>"
+      },
+      {
+        "content": "<p>have promoted</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "f4fd123c",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 3,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

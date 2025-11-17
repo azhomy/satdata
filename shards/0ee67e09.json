@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of the fossilized bones of the hominin known as Little Foot. As used in this context, &ldquo;comparable to&rdquo; would mean similar to. The text indicates that the relationship between the fossilized clavicle and shoulder bones of Little Foot and the clavicle and shoulder bones of &ldquo;frequent climbers,&rdquo; such as chimpanzees and gorillas, suggests that Little Foot had adapted to moving around in trees. This context suggests that the relationship between the fossilized bones of Little Foot and the bones of chimpanzees and gorillas is one of similarity&mdash;the Little Foot fossils are likely comparable to the modern ape bones.&nbsp;</p><p>Choice A is incorrect because if the fossilized bones of Little Foot were &ldquo;surpassed by,&rdquo; or exceeded by or made inferior to, the bones of modern apes that are frequent climbers, it wouldn&rsquo;t suggest, as the text says, that Little Foot was adapted to moving around in trees. If anything, learning that Little Foot&rsquo;s clavicle and shoulder bones were surpassed by those of chimpanzees and gorillas would suggest that Little Foot was poorly adapted to climbing.&nbsp;Choice C is incorrect because if Little Foot&rsquo;s fossilized clavicle and shoulder bones were &ldquo;independent of,&rdquo; or not influenced by or affiliated with, the bones of modern apes that climb often, it wouldn&rsquo;t suggest, as the text says, that Little Foot was adapted to moving around in trees.&nbsp;Choice D is incorrect because the text indicates that Little Foot&rsquo;s fossilized bones date to 3.6 million years ago, so they couldn&rsquo;t have been &ldquo;obtained from,&rdquo; or acquired from, the bones of modern apes.&nbsp; &nbsp;</p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Anthropologist Kristian J. Carlson and colleagues examined the fossilized clavicle and shoulder bones of a 3.6-million-year-old early hominin known as &ldquo;Little Foot.&rdquo; They found that these bones were <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the clavicle and shoulder bones of modern apes that are frequent climbers, such as gorillas and chimpanzees, suggesting that Little Foot had adapted to life in the trees.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>surpassed by</p>"
+      },
+      {
+        "content": "<p>comparable to</p>"
+      },
+      {
+        "content": "<p>independent of</p>"
+      },
+      {
+        "content": "<p>obtained from</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "0ee67e09",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 3,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

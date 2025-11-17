@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is subject-modifier placement. This choice ensures that the modifying phrase &ldquo;despite being cheap, versatile, and easy to produce&rdquo; appears immediately before the noun it modifies, &ldquo;commercial plastics,&rdquo; clearly establishing that the commercial plastics&mdash;and not another noun in the sentence&mdash;are being described as cheap, versatile, and easy to produce.&nbsp;</p><p>Choice A is incorrect because it results in a dangling modifier. The placement of the function word &ldquo;there&rdquo; immediately after the modifying phrase illogically and confusingly suggests that &ldquo;there&rdquo; is cheap, versatile, and easy to produce. Choice B is incorrect because it results in a dangling modifier. The placement of the noun &ldquo;two problems&rdquo; immediately after the modifying phrase illogically suggests that the &ldquo;problems&rdquo; are cheap, versatile, and easy to produce. Choice C is incorrect because it results in a dangling modifier. The placement of the noun phrase &ldquo;commercial plastics&rsquo; two associated problems&rdquo; immediately after the modifying phrase illogically suggests that the &ldquo;problems&rdquo; are cheap, versatile, and easy to produce. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Despite being cheap, versatile, and easy to produce, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> they are made from nonrenewable petroleum, and most do not biodegrade in landfills.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>there are two problems associated with commercial plastics:</p>"
+      },
+      {
+        "content": "<p>two problems are associated with commercial plastics:</p>"
+      },
+      {
+        "content": "<p>commercial plastics&rsquo; two associated problems are that</p>"
+      },
+      {
+        "content": "<p>commercial plastics have two associated problems:</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "37e5c794",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 7,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

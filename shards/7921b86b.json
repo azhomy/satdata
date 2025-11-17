@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it describes a reason that Moejoh and team founded U-recycle Initiative Africa. The text mentions two reasons the initiative was founded: to teach young people about how they affect the environment and to teach them &ldquo;why recycling is important.&rdquo; Thus, teaching the importance of recycling to young people accurately describes a motivation that the text cites as a reason for the initiative&rsquo;s founding. </p><p>Choice A is incorrect. Although art is mentioned in the text, there are no details about artists or whether they are being overlooked. Choice C is incorrect because the text is explicitly about young people and their relationship to the environment and recycling. There is no mention of adults or outdoor skills. Choice D is incorrect. Although the text discusses young people, which likely includes teenagers, there is no mention of starting businesses. </p>",
+    "stem": "<p>According to the text, what is one reason Moejoh and others founded U-recycle Initiative Africa?&nbsp;</p>",
+    "stimulus": "<p>Oluwaseyi Moejoh cofounded U-recycle Initiative Africa when she was only a teenager. Moejoh and her team founded the organization to teach young people how their actions affect the environment and why recycling is important. For example, the organization put on an exhibit of art made using recycled materials.&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>To bring attention to overlooked African artists</p>"
+      },
+      {
+        "content": "<p>To teach young people why recycling is important</p>"
+      },
+      {
+        "content": "<p>To help adults gain important outdoor skills</p>"
+      },
+      {
+        "content": "<p>To give teenagers advice about starting businesses</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "7921b86b",
+  "skill_cd": "CID",
+  "score_band_range_cd": 3,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

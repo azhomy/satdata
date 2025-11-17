@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use of verb forms within a sentence. This choice pairs the comma after \"Serra\" with the comma after \"environment\" and uses the nonfinite present participle \"intending\" to correctly form a supplementary phrase describing the reaction Serra intends his sculptures to provoke. This supplementary phrase appears between the noun phrase that it modifies (\"American abstract artist Richard Serra\") and the finite present tense verb (\"assembles\"), which functions as the sentence&rsquo;s main verb and describes what Serra does.</p><p>Choice A is incorrect because it results in an ungrammatical sentence. The finite present continuous tense verb \"is intending\" can&rsquo;t be used in this way in conjunction with the finite present tense verb \"assembles,\" which already functions as the main verb in the sentence. Choice B is incorrect because it results in an ungrammatical sentence. The finite present tense verb \"intends\" can&rsquo;t be used in this way to supplement the noun phrase \"American abstract artist Richard Serra.\" Choice D is incorrect because it results in an ungrammatical sentence. The finite present tense verb \"intends\" can&rsquo;t be used in this way in conjunction with the finite present tense verb \"assembles,\" which already functions as the main verb in the sentence.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>American abstract artist Richard <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> his installations to make passersby keenly aware of how one&rsquo;s movements are affected by the physical features of one&rsquo;s environment, assembles large-scale steel plates into sculptures that dominate the outdoor spaces they occupy.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Serra is intending</p>"
+      },
+      {
+        "content": "<p>Serra, intends</p>"
+      },
+      {
+        "content": "<p>Serra, intending</p>"
+      },
+      {
+        "content": "<p>Serra intends</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "a2816c7f",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 7,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The conventions being tested are the use of plural and possessive nouns. The plural noun \"variables\" correctly indicates that there are multiple variables, and the plural possessive noun \"objects&rsquo;\" correctly indicates that the movement of objects in general is being discussed.</p><p>Choice A is incorrect because the context requires the plural noun \"variables,\" not the singular possessive noun \"variable&rsquo;s.\" Choice C is incorrect because the context requires the plural possessive noun \"objects&rsquo;,\" not the singular possessive noun \"object&rsquo;s.\" Choice D is incorrect because the context requires the plural possessive noun \"objects&rsquo;,\" not the plural noun \"objects.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>To fully describe the motion of an object requires knowing each of five <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> movement: displacement, time, initial velocity, final velocity, and acceleration. These are called kinematic variables. &nbsp;&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>variable&rsquo;s that characterize objects&rsquo;</p>"
+      },
+      {
+        "content": "<p>variables that characterize objects&rsquo;</p>"
+      },
+      {
+        "content": "<p>variables that characterize object&rsquo;s</p>"
+      },
+      {
+        "content": "<p>variables that characterize objects</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "2784cbaf",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 7,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

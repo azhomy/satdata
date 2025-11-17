@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The independent clauses \"researcher Lin Zhi&hellip;silk\" and \"by dissolving&hellip;2 GPa\" can be grammatically separated by a period. They can stand alone as sentences, and this is the only choice that lets them do that.</p><p>Choice A is incorrect. This choice results in a grammar error called a comma splice. \"Researcher Lin Zhi&hellip;silk\" and \"by dissolving&hellip;2 GPa\" are both independent clauses. They need to either be separated with punctuation like a period or a semicolon, or they need to be connected by a comma and a coordinating conjunction like \"and.\" A comma alone isn&rsquo;t enough. Choice B is incorrect. This choice results in a grammar error called a run-on sentence. \"Researcher Lin Zhi&hellip;silk\" and \"by dissolving&hellip;2 GPa\" are both independent clauses. They need to either be separated with punctuation like a period or a semicolon, or they need to be connected by a comma and a coordinating conjunction like \"and.\" Choice C is incorrect. This choice results in a grammar error called a run-on sentence. \"Researcher Lin Zhi&hellip;silk\" and \"by dissolving&hellip;2 GPa\" are both independent clauses. The coordinating conjunction \"and\" isn&rsquo;t enough to link them by itself. We need a comma, too.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Researcher Lin Zhi developed a process for increasing the tensile strength&mdash;measured in gigapascals, or GPa&mdash;of silkworm <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> dissolving and reweaving the silk in a solution of iron metal ions, zinc, and sugar, Zhi increased the amount of force required to stretch it from approximately 0.5 GPa to 2 GPa.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>silk, by</p>"
+      },
+      {
+        "content": "<p>silk by</p>"
+      },
+      {
+        "content": "<p>silk and by</p>"
+      },
+      {
+        "content": "<p>silk. By</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "aab74a3b",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 6,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

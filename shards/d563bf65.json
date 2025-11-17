@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because it most accurately describes the main purpose of the text. In the first sentence of the text, the narrator states that she thinks there&rsquo;s a chance she will become part of the basketball team at her college. She goes on to explain that she is \"quick\" and \"tough.\" Based on these characteristics, she thinks she has a chance to join the team. Thus, the main purpose of the text is to explain why the narrator thinks she might make the basketball team.</p><p>Choice A is incorrect because the text focuses solely on basketball and doesn&rsquo;t mention any other kinds of sports. Choice B is incorrect because the text doesn&rsquo;t describe aspects of the game of basketball. Instead, it provides the narrator&rsquo;s reasoning for thinking that she might make her school basketball team. Choice C is incorrect. Although the narrator explains why she thinks she will be chosen for the basketball team at her school, the text doesn&rsquo;t go into the general decision-making process or the requirements for being picked for the team.</p>",
+    "stem": "<p>Which choice best states the main purpose of the text?</p>",
+    "stimulus": "<p>The following text is adapted from Jean Webster&rsquo;s 1912 novel <em>Daddy-Long-Legs. </em>The narrator is a young college student writing letters detailing her weekly experiences.</p>\n<blockquote>\n<p>[The college is] organizing the Freshman basket-ball team and there&rsquo;s just a chance that I shall make it. I&rsquo;m little of course, but terribly quick and wiry and tough. While the others are hopping about in the air, I can dodge under their feet and grab the ball.&nbsp;</p>\n</blockquote>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>To compare basketball with other sports</p>"
+      },
+      {
+        "content": "<p>To provide details of how to play basketball</p>"
+      },
+      {
+        "content": "<p>To state how players will be chosen for the basketball team</p>"
+      },
+      {
+        "content": "<p>To explain why the narrator thinks she might make the basketball team</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "d563bf65",
+  "skill_cd": "TSP",
+  "score_band_range_cd": 3,
+  "skill_desc": "Text Structure and Purpose",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

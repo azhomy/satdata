@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. The solution to a system of equations is the ordered pair&nbsp;<math alttext=\"left parenthesis x comma y right parenthesis\"><mfenced><mrow><mi>x</mi><mo>,</mo><mi>y</mi></mrow></mfenced></math> that satisfies all equations in the system. It's given by the first equation in the system that <math alttext=\"x plus 7 equals 10\"><mi>x</mi><mo>+</mo><mn>7</mn><mo>=</mo><mn>10</mn></math>. Substituting <math alttext=\"10\"><mn>10</mn>\n</math> for <math alttext=\"x plus 7\"><mrow>\n\t<mi>x</mi>\n\t<mo>+</mo>\n\t<mn>7</mn>\n</mrow>\n</math> into the second equation yields <math alttext=\"10 squared equals y\"><msup><mn>10</mn><mn>2</mn></msup><mo>=</mo><mi>y</mi></math>, or <math alttext=\"y equals 100\"><mi>y</mi><mo>=</mo><mn>100</mn></math>. The <em>x</em>-coordinate of the solution to the system of equations can be found by subtracting <math alttext=\"7\"><mn>7</mn>\n</math> from both sides of the equation <math alttext=\"x plus 7 equals 10\"><mi>x</mi><mo>+</mo><mn>7</mn><mo>=</mo><mn>10</mn></math>, which yields <math alttext=\"x equals 3\"><mi>x</mi><mo>=</mo><mn>3</mn></math>. Therefore, the ordered pair&nbsp;<math alttext=\"left parenthesis 3 comma 100 right parenthesis\"><mfenced><mrow><mn>3</mn><mo>,</mo><mn>100</mn></mrow></mfenced></math> is a solution to the given system of equations.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"x plus 7 equals 10\"><mrow>\n\t<mrow>\n\t\t<mi>x</mi>\n\t\t<mo>+</mo>\n\t\t<mn>7</mn>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>10</mn>\n</mrow>\n</math></p>\n<p style=\"text-align: center;\"><math alttext=\"left parenthesis x plus 7 right parenthesis squared equals y\"><msup><mfenced><mrow><mi>x</mi><mo>+</mo><mrow><mn>7</mn></mrow></mrow></mfenced><mn>2</mn></msup><mo>=</mo><mi>y</mi></math></p>\n<p style=\"text-align: left;\">Which ordered pair <math alttext=\"left parenthesis x comma y right parenthesis\"><mfenced><mrow><mi>x</mi><mo>,</mo><mi>y</mi></mrow></mfenced></math> is a solution to the given system of equations?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"left parenthesis 3 comma 100 right parenthesis\"><mfenced><mrow><mrow><mn>3</mn></mrow><mo>,</mo><mrow><mn>100</mn></mrow></mrow></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"left parenthesis 3 comma 3 right parenthesis\"><mfenced><mrow><mrow><mn>3</mn></mrow><mo>,</mo><mrow><mn>3</mn></mrow></mrow></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"left parenthesis 3 comma 10 right parenthesis\"><mfenced><mrow><mrow><mn>3</mn></mrow><mo>,</mo><mrow><mn>10</mn></mrow></mrow></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"left parenthesis 3 comma 70 right parenthesis\"><mfenced><mrow><mrow><mn>3</mn></mrow><mo>,</mo><mrow><mn>70</mn></mrow></mrow></mfenced></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "a67a439d",
+  "skill_cd": "P.B.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Nonlinear equations in one variable and systems of equations in two variables ",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

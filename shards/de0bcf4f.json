@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. \"With this in mind\" logically signals that the activity described in this sentence&mdash;Dominguez&rsquo;s use of techniques like decalcomania to produce unpredictable abstract patterns&mdash;is a result of his desire to include random elements in his art.</p><p>Choice B is incorrect. \"On the contrary\" illogically signals that the activity in this sentence opposes or is contrary to Dominguez&rsquo;s desire to use random elements in his art. Instead, his use of decalcomania is a result of that desire. Choice C is incorrect. \"In conclusion\" illogically signals that the activity in this sentence is a conclusion or summary of Dominguez&rsquo;s desire to use random elements in his art. Instead, his use of decalcomania is a result of that desire. Choice D is incorrect. \"Regardless\" illogically signals that the activity in this sentence occurs despite Dominguez&rsquo;s desire to use random elements in his art. Instead, his use of decalcomania is a result of that desire.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Spanish surrealist Oscar Dominguez, like many of his contemporaries, wanted to incorporate elements of chance and randomness in his artistic process. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> he employed techniques that produced random, unpredictable results, such as decalcomania, which involved pressing a blank canvas onto a paint-covered surface to generate abstract patterns.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>With this in mind,</p>"
+      },
+      {
+        "content": "<p>On the contrary,</p>"
+      },
+      {
+        "content": "<p>In conclusion,</p>"
+      },
+      {
+        "content": "<p>Regardless,</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "de0bcf4f",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 3,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

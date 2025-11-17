@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The sentence effectively emphasizes Kind&rsquo;s methodology: examining the student policies of 132 medical schools for guidelines about student social media use. </p><p>Choice A is incorrect. The sentence specifies how many medical schools&rsquo; student policies are available online; it doesn&rsquo;t emphasize the study&rsquo;s methodology. Choice C is incorrect. The sentence emphasizes the study&rsquo;s results, not the study&rsquo;s methodology. Choice D is incorrect. The sentence emphasizes the aim of the study, not the study&rsquo;s methodology. </p>",
+    "stem": "<p>The student wants to emphasize the study&rsquo;s methodology. Which choice most effectively uses relevant information from the notes to accomplish this goal?</p>",
+    "stimulus": "<p>While researching a topic, a student has taken the following notes:</p>\n<ul>\n<li>When medical students mention their patients on social media, they may violate patient confidentiality.</li>\n<li>Terry Kind led a study to determine how many medical schools have student policies that mention social media use.</li>\n<li>Kind and her team reviewed 132 medical school websites, examining publicly available student policies.</li>\n<li>Only thirteen medical schools had guidelines that explicitly mention social media, and only five defined what constitutes acceptable social media use.</li>\n</ul>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>The student policies of 132 medical schools can be found online, according to research by Terry Kind.</p>"
+      },
+      {
+        "content": "<p>To find out how many medical schools have guidelines about student social media use, Terry Kind and her team examined the student policies of 132 medical schools.</p>"
+      },
+      {
+        "content": "<p>Out of 132 medical schools, only thirteen had student policies that mentioned social media, and only five specified what use was acceptable.&nbsp;</p>"
+      },
+      {
+        "content": "<p>Terry Kind and her team wanted to know how many medical schools have student social media policies in place about protecting patient confidentiality.&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "dede8260",
+  "skill_cd": "SYN",
+  "score_band_range_cd": 5,
+  "skill_desc": "Rhetorical Synthesis",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

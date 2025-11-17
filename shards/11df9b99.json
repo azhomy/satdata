@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. This sentence compares a chiral molecule to an achiral one. It discusses how when a chiral molecule is flipped, it results in something very different than when an achiral molecule is flipped. So the transition \"by contrast\" fits the context perfectly.</p><p>Choice A is incorrect. This choice uses a transition that indicates a restatement of the same idea in different words. But this sentence doesn&rsquo;t restate the same idea as the previous sentence. Instead, it makes a new point about a different type of molecule (chiral instead of achiral). Choice C is incorrect. This choice uses a transition that introduces an example, which doesn&rsquo;t make sense here. The second sentence isn&rsquo;t an example of the first sentence&rsquo;s claim about achiral molecules: it actually introduces an entirely different idea that focuses on chiral molecules. Choice D is incorrect. This choice uses a transition that indicates the addition of an agreeing idea. But this sentence shows a contrast with the first sentence&mdash;namely, that a chiral molecule acts very differently from an achiral molecule when flipped.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Because an achiral molecule is symmetrical, flipping it yields a structurally identical molecule. A flipped chiral molecule, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> can be compared to a glove that has been turned inside out: it produces a structurally inverted molecule rather than an identical one.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>in other words,</p>"
+      },
+      {
+        "content": "<p>by contrast,</p>"
+      },
+      {
+        "content": "<p>for example,</p>"
+      },
+      {
+        "content": "<p>similarly,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "11df9b99",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 5,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

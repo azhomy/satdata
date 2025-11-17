@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The sentence presents the conclusion of Zhen Wang and colleagues&rsquo; 2016 study: Tibetan mastiffs are able to withstand hypoxic conditions due to their interbreeding with Tibetan wolves 24,000 years ago (which allowed the mastiffs to acquire the necessary genetic mutations).</p><p>Choice A is incorrect. The sentence emphasizes a similarity between Tibetan mastiffs and Tibetan wolves; it doesn&rsquo;t present the conclusions of the 2016 study. Choice B is incorrect. The sentence emphasizes a similarity between the genes of Tibetan mastiffs and Tibetan wolves; it doesn&rsquo;t present the conclusions of the 2016 study. Choice C is incorrect. The sentence misrepresents information from the notes by indicating that a mutation in mastiffs&rsquo; HBB gene prevents excess hemoglobin production; moreover, it doesn&rsquo;t present the conclusions of the 2016 study.</p>",
+    "stem": "<p>The student wants to present the conclusion of Zhen Wang and colleagues&rsquo; 2016 study. Which choice most effectively uses relevant information from the notes to accomplish this goal?</p>",
+    "stimulus": "<p>While researching a topic, a student has taken the following notes:</p>\n<ul>\n<li>Tibetan mastiffs are large dogs native to the Himalayas.</li>\n<li>A mutation in their EPAS1 gene prevents excess hemoglobin production.</li>\n<li>A mutation in their HBB gene boosts hemoglobin&rsquo;s oxygen-carrying ability.</li>\n<li>These mutations enable the dogs to withstand hypoxic (low-oxygen) conditions at high altitudes.</li>\n<li>In a 2016 study, Zhen Wang and colleagues noted that Tibetan wolves&rsquo; DNA has the same EPAS1 and HBB mutations. &nbsp;</li>\n<li>Wang and colleagues determined that the dogs first acquired these mutations by interbreeding with Tibetan wolves around 24,000 years ago.</li>\n</ul>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Like Tibetan mastiffs, Tibetan wolves can withstand hypoxic conditions at high altitudes.&nbsp;</p>"
+      },
+      {
+        "content": "<p>Both Tibetan mastiffs and Tibetan wolves have mutations in their EPAS1 and HBB genes, which prevent excess hemoglobin production and boost hemoglobin&rsquo;s oxygen-carrying ability, respectively.</p>"
+      },
+      {
+        "content": "<p>In addition to preventing excess hemoglobin production, a mutation in Tibetan mastiffs&rsquo; HBB gene boosts hemoglobin&rsquo;s oxygen-carrying ability.&nbsp;</p>"
+      },
+      {
+        "content": "<p>By interbreeding with Tibetan wolves around 24,000 years ago, Tibetan mastiffs acquired the genetic mutations that enable them to withstand hypoxic conditions.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "a0da8114",
+  "skill_cd": "SYN",
+  "score_band_range_cd": 5,
+  "skill_desc": "Rhetorical Synthesis",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

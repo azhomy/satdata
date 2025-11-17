@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. \"Instead\" logically signals that the information in this sentence&mdash;that Bartholdi decided to slim and tilt out the arm of the Statue of Liberty&mdash;contrasts with Eiffel&rsquo;s design suggestions for the statue.</p><p>Choice A is incorrect because \"additionally\" illogically suggests that the information in this sentence is merely an additional fact related to Eiffel&rsquo;s design suggestions in the previous sentence. Instead, it contrasts with those suggestions. Choice C is incorrect because \"thus\" illogically signals that the information that follows is a result of Eiffel&rsquo;s design suggestions in the previous sentence. Instead, it contrasts with those suggestions. Choice D is incorrect because \"for example\" illogically signals that the information about Bartholdi&rsquo;s design decisions in this sentence exemplifies Eiffel&rsquo;s design suggestions in the previous sentence. Instead, it contrasts with those suggestions.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>When sculptor Fr&eacute;d&eacute;ric Auguste Bartholdi was designing the Statue of Liberty, he sought the advice of engineer Gustave Eiffel. Eiffel suggested that he make the statue&rsquo;s arm thick and position it straight above the figure&rsquo;s head. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Bartholdi decided to slim the arm and tilt it out at an angle.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Additionally,</p>"
+      },
+      {
+        "content": "<p>Instead,</p>"
+      },
+      {
+        "content": "<p>Thus,</p>"
+      },
+      {
+        "content": "<p>For example,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "9d4f331c",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 3,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

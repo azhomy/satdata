@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. It's given that object R travels a distance of <math alttext=\"4 x\"><mrow>\n\t<mn>4</mn>\n\t<mi>x</mi>\n</mrow>\n</math> inches in <math alttext=\"y\"><mi>y</mi>\n</math> seconds. This speed can be written as <math alttext=\"StartFraction 4 x inches Over y seconds EndFraction\"><mfrac><mrow><mn>4</mn><mi>x</mi><mo>&#160;</mo><mtext>inches</mtext></mrow><mrow><mi>y</mi><mo>&#160;</mo><mtext>seconds</mtext></mrow></mfrac></math>. It's given that the speed of object R is half the speed of object S. It follows that the speed of object S is twice the speed of object R, which is <math alttext=\"2 left parenthesis StartFraction 4 x inches Over y seconds EndFraction right parenthesis\"><mn>2</mn><mfenced><mfrac><mrow><mn>4</mn><mi>x</mi><mo>&#160;</mo><mtext>inches</mtext></mrow><mrow><mi>y</mi><mo>&#160;</mo><mtext>seconds</mtext></mrow></mfrac></mfenced></math>, or&nbsp;<math alttext=\"StartFraction 8 x inches Over y seconds EndFraction\"><mfrac><mrow><mn>8</mn><mi>x</mi><mo>&#160;</mo><mtext>inches</mtext></mrow><mrow><mi>y</mi><mo>&#160;</mo><mtext>seconds</mtext></mrow></mfrac></math>. Let <math alttext=\"n\"><mi>n</mi>\n</math> represent the time, in seconds, it takes object S to travel a distance of <math alttext=\"24 x\"><mrow>\n\t<mn>24</mn>\n\t<mi>x</mi>\n</mrow>\n</math> inches. The value of <math alttext=\"n\"><mi>n</mi>\n</math> can be found by solving the equation <math alttext=\"StartFraction 8 x inches Over y seconds EndFraction equals StartFraction 24 x inches Over n seconds EndFraction\"><mfrac><mrow><mn>8</mn><mi>x</mi><mo>&#160;</mo><mtext>inches</mtext></mrow><mrow><mi>y</mi><mo>&#160;</mo><mtext>seconds</mtext></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>24</mn><mi>x</mi><mo>&#160;</mo><mtext>inches</mtext></mrow><mrow><mi>n</mi><mo>&#160;</mo><mtext>seconds</mtext></mrow></mfrac></math>, which can be written as <math alttext=\"StartFraction 8 x Over y EndFraction equals StartFraction 24 x Over n EndFraction\"><mrow>\n\t<mrow>\n\t\t<mfrac>\n\t\t\t<mrow>\n\t\t\t\t<mn>8</mn>\n\t\t\t\t<mi>x</mi>\n\t\t\t</mrow>\n\t\t\t<mi>y</mi>\n\t\t</mfrac>\n\t</mrow>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mfrac>\n\t\t\t<mrow>\n\t\t\t\t<mn>24</mn>\n\t\t\t\t<mi>x</mi>\n\t\t\t</mrow>\n\t\t\t<mi>n</mi>\n\t\t</mfrac>\n\t</mrow>\n</mrow>\n</math>. Multiplying each side of this equation by <math alttext=\"n y\"><mrow>\n\t<mi>n</mi>\n\t<mi>y</mi>\n</mrow>\n</math> yields&nbsp;<math alttext=\"8 x n equals 24 x y\"><mn>8</mn><mi>x</mi><mi>n</mi><mo>=</mo><mn>24</mn><mi>x</mi><mi>y</mi></math>. Dividing each side of this equation by <math alttext=\"8 x\"><mrow>\n\t<mn>8</mn>\n\t<mi>x</mi>\n</mrow>\n</math> yields <math alttext=\"n equals 3 y\"><mrow>\n\t<mi>n</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>3</mn>\n\t\t<mi>y</mi>\n\t</mrow>\n</mrow>\n</math>. Therefore, the expression <math alttext=\"3 y\"><mrow>\n\t<mn>3</mn>\n\t<mi>y</mi>\n</mrow>\n</math> represents the time, in seconds, it takes object S to travel a distance of <math alttext=\"24 x\"><mrow>\n\t<mn>24</mn>\n\t<mi>x</mi>\n</mrow>\n</math> inches.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This expression represents the time, in seconds, it would take object S to travel a distance of <math alttext=\"24 x\"><mrow>\n\t<mn>24</mn>\n\t<mi>x</mi>\n</mrow>\n</math> inches if the speed of object R were twice, not half, the speed of object S.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This expression represents the time, in seconds, it takes object S to travel a distance of <math alttext=\"128 x\"><mrow>\n\t<mn>128</mn>\n\t<mi>x</mi>\n</mrow>\n</math> inches, not <math alttext=\"24 x\"><mrow>\n\t<mn>24</mn>\n\t<mi>x</mi>\n</mrow>\n</math> inches.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This expression represents the time, in seconds, it takes object R, not object S, to travel a distance of <math alttext=\"24 x\"><mrow>\n\t<mn>24</mn>\n\t<mi>x</mi>\n</mrow>\n</math> inches.</p>",
+    "stem": "<p>Objects R and S each travel at a constant speed. The speed of object R is half the speed of object S. Object R travels a distance of <math alttext=\"4 x\"><mrow>\n\t<mn>4</mn>\n\t<mi>x</mi>\n</mrow>\n</math> inches in<em> </em><math alttext=\"y\"><mi>y</mi>\n</math> seconds. Which expression represents the time, in seconds, it takes object S to travel a distance of <math alttext=\"24 x\"><mrow>\n\t<mn>24</mn>\n\t<mi>x</mi>\n</mrow>\n</math> inches?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"12 y\"><mrow>\n\t<mn>12</mn>\n\t<mi>y</mi>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"3 y\"><mrow>\n\t<mn>3</mn>\n\t<mi>y</mi>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"16 y\"><mrow>\n\t<mn>16</mn>\n\t<mi>y</mi>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"6 y\"><mrow>\n\t<mn>6</mn>\n\t<mi>y</mi>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "50b99b2d",
+  "skill_cd": "Q.A.",
+  "score_band_range_cd": 7,
+  "skill_desc": "Ratios, rates, proportional relationships, and units",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

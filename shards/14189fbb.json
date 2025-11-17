@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The text describes how Miranda circulated, edited, and added footnotes to &ldquo;Letter to the Spanish Americans,&rdquo; and it claims that the letter and its author would have &ldquo;remained insignificant&rdquo; if it weren&rsquo;t for Miranda&rsquo;s efforts. </p><p>Choice A is incorrect. The text only says that Viscardo wrote the letter and that Miranda edited it: it never suggests that the original authorship of the letter is up for debate. Choice B is incorrect. This contradicts the text. The text says that Miranda edited and footnoted the letter, but it identifies Viscardo as the letter&rsquo;s author. It also never identifies certain arguments as more eloquent than others. Choice D is incorrect. This is outside the scope of the text. The paragraph describes Miranda&rsquo;s role in the creation and distribution of the letter, but it doesn&rsquo;t get into the effects of the letter on other people. </p>",
+    "stem": "<p>Which choice best states the main idea of the text?</p>",
+    "stimulus": "<p>Having written the impassioned call to arms &ldquo;Letter to the Spanish Americans&rdquo; in 1791, Peruvian intellectual Juan Pablo Viscardo y Guzm&aacute;n is often considered a forerunner for the independence movements in Latin America. But Viscardo&rsquo;s role in history would have remained insignificant were it not for Venezuelan revolutionary Francisco de Miranda, who was handed the unpublished letter after Viscardo&rsquo;s death. Miranda not only helped circulate the letter, but his edits and footnotes to the text position Miranda as a central figure in the text&rsquo;s creation.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>The original authorship of &ldquo;Letter to the Spanish Americans&rdquo; is disputed by contemporary historians.</p>"
+      },
+      {
+        "content": "<p>The majority of the most eloquently stated arguments in &ldquo;Letter to the Spanish Americans&rdquo; were written by Miranda.</p>"
+      },
+      {
+        "content": "<p>Miranda played a crucial role in influencing the content and distribution of &ldquo;Letter to the Spanish Americans.&rdquo;&nbsp;</p>"
+      },
+      {
+        "content": "<p>&ldquo;Letter to the Spanish Americans&rdquo; persuaded many people in Latin America to pursue national independence.</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "14189fbb",
+  "skill_cd": "CID",
+  "score_band_range_cd": 6,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

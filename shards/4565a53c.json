@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is end-of-sentence punctuation. This choice correctly uses a question mark to punctuate the interrogative clause &ldquo;could the blueberries thrive,&rdquo; which asks a direct question at the end of the sentence. </p><p>Choice A is incorrect because a period can&rsquo;t be used in this way to punctuate an interrogative clause, such as &ldquo;could the blueberries thrive,&rdquo; at the end of a sentence. Choice B is incorrect because the context requires an interrogative clause. The declarative clause &ldquo;the blueberries could thrive&rdquo; incorrectly indicates that it was known that the blueberries could thrive in alkaline soil, whereas Michel had yet to find this out. Choice C is incorrect because a question mark can&rsquo;t be used in this way to punctuate a declarative clause, such as &ldquo;the blueberries could thrive,&rdquo; at the end of a sentence. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Luc&iacute;a Michel of the University of Chile observed that alkaline soils contain an insoluble form of iron that blueberry plants cannot absorb, thus inhibiting blueberry growth. If these plants were grown in alkaline soil alongside grasses that aid in iron solubilization, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Michel was determined to find out.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>could the blueberries thrive.&nbsp;</p>"
+      },
+      {
+        "content": "<p>the blueberries could thrive.&nbsp;</p>"
+      },
+      {
+        "content": "<p>the blueberries could thrive?</p>"
+      },
+      {
+        "content": "<p>could the blueberries thrive?</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "4565a53c",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 3,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

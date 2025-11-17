@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. It's given that for a snowstorm in a certain town, the minimum rate of snowfall recorded was <math alttext=\"0.6\"><mn>0.6</mn>\n</math> inches per hour, the maximum rate of snowfall recorded was <math alttext=\"1.8\"><mn>1.8</mn>\n</math> inches per hour, and <math alttext=\"s\"><mi>s</mi>\n</math> represents a rate of snowfall, in inches per hour, recorded for this snowstorm. It follows that the inequality <math alttext=\"0.6 less than or equals s less than or equals 1.8\"><mn>0.6</mn><mo>&#8804;</mo><mi>s</mi><mo>&#8804;</mo><mn>1.8</mn></math>&nbsp;is true for all values of <math alttext=\"s\"><mi>s</mi>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">For a snowstorm in a certain town, the minimum rate of snowfall recorded was <math alttext=\"0.6\"><mn>0.6</mn>\n</math> inches per hour, and the maximum rate of snowfall recorded was <math alttext=\"1.8\"><mn>1.8</mn>\n</math> inches per hour. Which inequality is true for all values of <math alttext=\"s\"><mi>s</mi>\n</math>, where <math alttext=\"s\"><mi>s</mi>\n</math> represents a rate of snowfall, in inches per hour, recorded for this snowstorm?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"s greater than or equals 2.4\"><mi>s</mi><mo>&#8805;</mo><mn>2.4</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"s greater than or equals 1.8\"><mi>s</mi><mo>&#8805;</mo><mn>1.8</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"0 less than or equals s less than or equals 0.6\"><mn>0</mn><mo>&#8804;</mo><mi>s</mi><mo>&#8804;</mo><mn>0.6</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"0.6 less than or equals s less than or equals 1.8\"><mn>0.6</mn><mo>&#8804;</mo><mi>s</mi><mo>&#8804;</mo><mn>1.8</mn></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "9e5863bd",
+  "skill_cd": "H.E.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Linear inequalities in one or two variables",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

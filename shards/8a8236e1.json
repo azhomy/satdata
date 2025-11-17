@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The text states that archaeologists are interested in using scents to better understand \"ancient rituals, trade, social hierarchies, and medicine,\" all of which are important aspects of ancient life.</p><p>Choice A is incorrect. The text doesn&rsquo;t say anything about investigating if people&rsquo;s sense of smell has declined in recent centuries. It says that scents fade over time&mdash;not that people have gotten worse at smelling scents. Choice C is incorrect. The text says that archaeologists are interested in using scents to better understand \"ancient rituals, trade, social hierarchies, and medicine,\" but it doesn&rsquo;t say anything about ancient scents being enjoyable to people today. Choice D is incorrect. The text doesn&rsquo;t say anything about developing new medicines. Rather, it says that archaeologists are interested in using scents to better understand \"ancient rituals, trade, social hierarchies, and medicine.\"</p>",
+    "stem": "<p>According to the text, what is one reason some archaeologists are interested in recovering scents from ancient artifacts?</p>",
+    "stimulus": "<p>Scent is tightly interwoven with our daily lives, often evoking significant memories and important social events. This connection is of growing interest to archaeologists who hope to use it to better understand ancient rituals, trade, social hierarchies, and medicine. Although the speed at which odor molecules dissipate makes identifying ancient scents challenging, advancements in biomolecular technologies show promise in unlocking ancient aromas from preserved artifacts. Archaeological studies making use of these advancements may provide new insights into past societies.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>They are investigating whether people&rsquo;s sense of smell has declined in recent centuries.</p>"
+      },
+      {
+        "content": "<p>They believe the scents could illuminate important aspects of ancient life.</p>"
+      },
+      {
+        "content": "<p>They think that ancient scents would be enjoyable to people today.&nbsp;</p>"
+      },
+      {
+        "content": "<p>They hope to develop new medicines using ancient scent molecules.&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "8a8236e1",
+  "skill_cd": "CID",
+  "score_band_range_cd": 3,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

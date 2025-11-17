@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is subject-verb agreement. The singular verb \"stands\" agrees in number with the singular subject \"sculpture.\"</p><p>Choice A is incorrect because the plural verb \"are standing\" doesn&rsquo;t agree in number with the singular subject \"sculpture.\" Choice B is incorrect because the plural verb \"have been standing\" doesn&rsquo;t agree in number with the singular subject \"sculpture.\" Choice D is incorrect because the plural verb \"were standing\" doesn&rsquo;t agree in number with the singular subject \"sculpture.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p><em>Light of Truth</em> is a bronze and marble sculpture by artist Richard Hunt. It honors civil rights icon Ida B. Wells. The sculpture <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> in a tree-lined plaza in Chicago, just a few blocks from where Wells lived.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>are standing</p>"
+      },
+      {
+        "content": "<p>have been standing</p>"
+      },
+      {
+        "content": "<p>stands</p>"
+      },
+      {
+        "content": "<p>were standing</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "bce9910f",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 2,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

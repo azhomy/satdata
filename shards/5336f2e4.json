@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because it accurately describes how the underlined sentence functions in the text as a whole. The text establishes that John has a strong imagination and then goes on to describe the St. John River near John&rsquo;s home in the Florida woods. The underlined sentence depicts John sending twigs sailing down the river while he imagines them reaching &ldquo;Jacksonville, the sea, the wide world,&rdquo; where he wishes he could follow. This suggests that John longs to expand his life experiences beyond the Florida woods. </p><p>Choice A is incorrect because the second and third sentences of the text provide an extended description of the riverbank where John likes to go, whereas the underlined sentence describes what John does at that location. Choice B is incorrect because the first sentence of the text suggests that John&rsquo;s behavior &ldquo;was puzzling&rdquo; to others around him, whereas the underlined sentence concerns the content of John&rsquo;s imaginings. Choice C is incorrect because the underlined sentence elaborates on John&rsquo;s imagination but doesn&rsquo;t mention any other children to whom John could be compared. </p>",
+    "stem": "<p>Which choice best describes the function of the underlined sentence in the text as a whole?</p>",
+    "stimulus": "<p>The following text is adapted from Zora Neale Hurston&rsquo;s 1921 short story &ldquo;John Redding Goes to Sea.&rdquo; John is a child who lives in a town in the woods.</p>\n<p style=\"padding-left:1em;\">Perhaps ten-year-old John was puzzling to the folk there in the Florida woods for he was an imaginative child and fond of day-dreams. The St. John River flowed a scarce three hundred feet from his back door. On its banks at this point grow numerous palms, luxuriant magnolias and bay trees. On the bosom of the stream float millions of delicately colored hyacinths. <span role=\"region\" aria-label=\"Referenced Content\"><u>[John Redding] loved to wander down to the water&rsquo;s edge, and, casting in dry twigs, watch them sail away down stream to Jacksonville, the sea, the wide world and [he] wanted to follow them.</u></span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>It provides an extended description of a location that John likes to visit.</p>"
+      },
+      {
+        "content": "<p>It reveals that some residents of John&rsquo;s town are confused by his behavior.</p>"
+      },
+      {
+        "content": "<p>It illustrates the uniqueness of John&rsquo;s imagination compared to the imaginations of other children.</p>"
+      },
+      {
+        "content": "<p>It suggests that John longs to experience a larger life outside the Florida woods.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "5336f2e4",
+  "skill_cd": "TSP",
+  "score_band_range_cd": 6,
+  "skill_desc": "Text Structure and Purpose",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

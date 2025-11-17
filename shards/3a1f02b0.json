@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because it most accurately states the main idea of the text. The text describes Mary&rsquo;s activities in an overgrown hidden garden, saying that she was &ldquo;very much absorbed&rdquo; and was &ldquo;only becoming more pleased with her work every hour&rdquo; rather than getting tired of it. She also thinks of garden activities as a &ldquo;fascinating sort of play.&rdquo; Thus, the main idea of the text is that Mary feels very satisfied when taking care of the garden. </p><p>Choice A is incorrect because the text never makes any mention of Mary&rsquo;s chores. Choice B is incorrect because the text indicates that Mary finds pulling up weeds to be fascinating, not boring. Choice C is incorrect because Mary thinks of garden activities in and of themselves as play, not as something necessary to do to create a space to play. </p>",
+    "stem": "<p>Which choice best states the main idea of the text?</p>",
+    "stimulus": "<p>The following text is adapted from Frances Hodgson Burnett&rsquo;s 1911 novel <em>The Secret Garden</em>. Mary, a young girl, recently found an overgrown hidden garden.</p>\n<p style='padding-left: 1em;'>Mary was an odd, determined little person, and now she had something interesting to be determined about, she was very much absorbed, indeed. She worked and dug and pulled up weeds steadily, only becoming more pleased with her work every hour instead of tiring of it. It seemed to her like a fascinating sort of play.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Mary hides in the garden to avoid doing her chores.</p>"
+      },
+      {
+        "content": "<p>Mary is getting bored with pulling up so many weeds in the garden.</p>"
+      },
+      {
+        "content": "<p>Mary is clearing out the garden to create a space to play.</p>"
+      },
+      {
+        "content": "<p>Mary feels very satisfied when she&rsquo;s taking care of the garden.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "3a1f02b0",
+  "skill_cd": "CID",
+  "score_band_range_cd": 3,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

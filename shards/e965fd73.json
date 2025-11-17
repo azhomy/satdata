@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. \"For example\" logically signals that this sentence&mdash;noting Singletary&rsquo;s work with Jody Naranjo&mdash;provides an example supporting the previous point about Singletary&rsquo;s collaborations with other artists.</p><p>Choice A is incorrect because \"in conclusion\" illogically signals that the information in this sentence concludes or summarizes the previous point about Singletary&rsquo;s collaborations with other artists. Instead, it provides an example in support of that point. Choice C is incorrect because \"however\" illogically signals that the information in this sentence contrasts with the previous point about Singletary&rsquo;s collaborations with other artists. Instead, it provides an example in support of that point. Choice D is incorrect because \"in comparison\" illogically signals that the information in this sentence is being compared to the previous point about Singletary&rsquo;s collaborations with other artists. Instead, it provides an example in support of that point.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Preston Singletary is a Tlingit glass artist who often collaborates with other artists. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> he has worked with Tewa pottery artist Jody Naranjo several times. Together, Singletary and Naranjo have created pottery-inspired glass pieces such as <em>Sunset Stampede</em> and <em>Kiva Steps</em>.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>In conclusion,&nbsp;</p>"
+      },
+      {
+        "content": "<p>For example,</p>"
+      },
+      {
+        "content": "<p>However,</p>"
+      },
+      {
+        "content": "<p>In comparison,&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "e965fd73",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 2,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

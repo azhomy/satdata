@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. &ldquo;However&rdquo; logically signals that this sentence, which indicates that the Pūhāhonu volcano may be larger than the Mauna Loa volcano, offers a contrast to or refutation of the previous assumption that Mauna Loa is the largest shield volcano. </p><p>Choice A is incorrect because &ldquo;secondly&rdquo; illogically signals that this sentence merely offers an additional or secondary point concerning the previous assumption that Mauna Loa is the largest shield volcano. Instead, the sentence offers a contrast to or refutation of that assumption. Choice B is incorrect because &ldquo;consequently&rdquo; illogically signals that this sentence offers a result or consequence of the previous assumption that Mauna Loa is the largest shield volcano. Instead, the sentence offers a contrast to or refutation of that assumption. Choice C is incorrect because &ldquo;moreover&rdquo; illogically signals that this sentence merely adds to the previous assumption that Mauna Loa is the largest shield volcano. Instead, the sentence offers a contrast to or refutation of that assumption. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Geoscientists have long considered Hawaii&rsquo;s Mauna Loa volcano to be Earth&rsquo;s largest shield volcano by volume, measuring approximately 74,000 cubic kilometers. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> according to a 2020 study by local geoscientist Michael Garcia, Hawaii&rsquo;s Pūhāhonu shield volcano is significantly larger, boasting a volume of about 148,000 cubic kilometers.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Secondly,</p>"
+      },
+      {
+        "content": "<p>Consequently,</p>"
+      },
+      {
+        "content": "<p>Moreover,</p>"
+      },
+      {
+        "content": "<p>However,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "92fe0ed7",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 3,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. It's given that the table shows three values of <math alttext=\"x\"><mi>x</mi>\n</math> and their corresponding values of <math alttext=\"y\"><mi>y</mi>\n</math> for the equation <math alttext=\"y equals 4 left parenthesis 2 right parenthesis Superscript x Baseline plus 3\"><mi>y</mi><mo>=</mo><mn>4</mn><msup><mfenced><mn>2</mn></mfenced><mi>x</mi></msup><mo>+</mo><mn>3</mn></math>. It's also given that when <math alttext=\"x equals 3\"><mrow>\n<mi>x</mi>\n<mo>=</mo>\n<mn>3</mn>\n</mrow>\n</math> the corresponding value of <math alttext=\"y\"><mi>y</mi>\n</math> is <math alttext=\"a\"><mi>a</mi>\n</math>, and <math alttext=\"a\"><mi>a</mi>\n</math> is a constant. Substituting <math alttext=\"3\"><mn>3</mn>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> and <math alttext=\"a\"><mi>a</mi>\n</math> for <math alttext=\"y\"><mi>y</mi>\n</math> in the given equation yields <math alttext=\"a equals 4 left parenthesis 2 right parenthesis cubed plus 3\"><mi>a</mi><mo>=</mo><mn>4</mn><msup><mfenced><mn>2</mn></mfenced><mn>3</mn></msup><mo>+</mo><mn>3</mn></math>, or <math alttext=\"a equals 35\"><mrow>\n<mi>a</mi>\n<mo>=</mo>\n<mn>35</mn>\n</mrow>\n</math>. Therefore, the value of <math alttext=\"a\"><mi>a</mi>\n</math> is <math alttext=\"35\"><mn>35</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<figure class=\"table\"><figure class=\"table\"><table border=\"1\">\n<tbody>\n<tr>\n<th style=\"width: 47.7072%; text-align: center; border-color: #000000; border-style: solid;\" scope=\"col\"><math alttext=\"x\"><mi>x</mi>\n</math></th>\n<th style=\"width: 47.7072%; text-align: center; border-color: #000000; border-style: solid;\" scope=\"col\"><math alttext=\"y\"><mi>y</mi>\n</math></th>\n</tr>\n<tr>\n<td style=\"width: 47.7072%; text-align: center;\"><math alttext=\"1\"><mn>1</mn>\n</math></td>\n<td style=\"width: 47.7072%; text-align: center;\"><math alttext=\"11\"><mn>11</mn>\n</math></td>\n</tr>\n<tr>\n<td style=\"width: 47.7072%; text-align: center;\"><math alttext=\"2\"><mn>2</mn>\n</math></td>\n<td style=\"width: 47.7072%; text-align: center;\"><math alttext=\"19\"><mn>19</mn>\n</math></td>\n</tr>\n<tr>\n<td style=\"width: 47.7072%; text-align: center;\"><math alttext=\"3\"><mn>3</mn>\n</math></td>\n<td style=\"width: 47.7072%; text-align: center;\"><math alttext=\"a\"><mi>a</mi>\n</math></td>\n</tr>\n</tbody>\n</table></figure></figure>\n<p style=\"text-align: left;\">The table shows three values of <math alttext=\"x\"><mi>x</mi>\n</math> and their corresponding values of <math alttext=\"y\"><mi>y</mi>\n</math> for the equation <math alttext=\"y equals 4 left parenthesis 2 right parenthesis Superscript x Baseline plus 3\"><mi>y</mi><mo>=</mo><mrow><mn>4</mn></mrow><msup><mfenced><mrow><mn>2</mn></mrow></mfenced><mi>x</mi></msup><mo>+</mo><mrow><mn>3</mn></mrow></math>. In the table, <math alttext=\"a\"><mi>a</mi>\n</math> is a constant. What is the value of <math alttext=\"a\"><mi>a</mi>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"67\"><mn>67</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"35\"><mn>35</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"32\"><mn>32</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"27\"><mn>27</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "99269e03",
+  "skill_cd": "P.C.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Nonlinear functions",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

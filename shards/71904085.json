@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer because it presents the finding that, if true, would most strongly support Tannen&rsquo;s hypothesis. According to the text, Tannen&rsquo;s hypothesis is that multiple perspectives presented in a noncompetitive format is more informative than a debate between opposing viewpoints is. If participants who saw a panel of three commentators with various views about an issue answered more questions about the issue correctly than did participants who saw a debate, that would support Tannen&rsquo;s hypothesis since it would show that participants who heard multiple varied perspectives were better informed than were participants who heard a debate between opposing viewpoints.</p><p>Choice A is incorrect because finding that participants perceived commentators in the debate as more knowledgeable than commentators in the panel is irrelevant to Tannen&rsquo;s hypothesis, which is that presenting multiple perspectives on an issue is more informative to the audience than presenting opposing views of the issue is. Participants&rsquo; perception of how knowledgeable panelists are has no bearing on how much participants learn from the panelists. Choice B is incorrect because finding that participants perceived commentators in the panel as more knowledgeable than a single commentator is irrelevant to Tannen&rsquo;s hypothesis, which is that presenting multiple perspectives on an issue is more informative to the audience than presenting opposing views of the issue is. Participants&rsquo; perception of how knowledgeable panelists are has no bearing on how much participants learn from the panelists, and Tannen&rsquo;s hypothesis says nothing about how informative single commentators are. Choice D is incorrect because finding that participants who watched a single commentator answered more questions correctly than participants who watched the debate did wouldn&rsquo;t be relevant to Tannen&rsquo;s hypothesis, which is that hearing multiple varying perspectives is more informative than hearing a debate. Tannen&rsquo;s hypothesis says nothing about how informative single commentators are.</p>",
+    "stem": "<p>Which finding from the students&rsquo; study, if true, would most strongly support Tannen&rsquo;s hypothesis?</p>",
+    "stimulus": "<p>Linguist Deborah Tannen has cautioned against framing contentious issues in terms of two highly competitive perspectives, such as pro versus con. According to Tannen, this debate-driven approach can strip issues of their complexity and, when used in front of an audience, can be less informative than the presentation of multiple perspectives in a noncompetitive format. To test Tannen&rsquo;s hypothesis, students conducted a study in which they showed participants one of three different versions of local news commentary about the same issue. Each version featured a debate between two commentators with opposing views, a panel of three commentators with various views, or a single commentator.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>On average, participants perceived commentators in the debate as more knowledgeable about the issue than commentators in the panel.</p>"
+      },
+      {
+        "content": "<p>On average, participants perceived commentators in the panel as more knowledgeable about the issue than the single commentator.</p>"
+      },
+      {
+        "content": "<p>On average, participants who watched the panel correctly answered more questions about the issue than those who watched the debate or the single commentator did.</p>"
+      },
+      {
+        "content": "<p>On average, participants who watched the single commentator correctly answered more questions about the issue than those who watched the debate did.</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "71904085",
+  "skill_cd": "COE",
+  "score_band_range_cd": 7,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

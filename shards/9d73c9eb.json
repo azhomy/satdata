@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. &ldquo;Suitable&rdquo; means &ldquo;appropriate for a particular purpose.&rdquo; Since the text indicates that two of the best ballet dancers of the twentieth century were Osage, we can infer that the author believes that ballet is a very suitable artform for telling Osage stories. </p><p>Choice B is incorrect. The text never suggests that Tinker-Smith&rsquo;s choice was determined. That would imply that Tinker-Smith initially faced some kind of obstacle or opposition, and nothing like that is mentioned in the passage. Choice C is incorrect. The text implies the opposite of this. &ldquo;Arbitrary&rdquo; means &ldquo;based on random choice or whim rather than reason.&rdquo; But the text does give us a good reason behind the choice to tell Osage stories through ballet: two of the best ballet dancers of the twentieth century were Osage. Choice D is incorrect. The text never suggests that Tinker-Smith&rsquo;s choice was &ldquo;unpredictable.&rdquo; Rather, the fact that two of the best ballet dancers of the twentieth century were Osage makes ballet especially appropriate for telling Osage stories. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Osage Nation citizen Randy Tinker-Smith produced and directed the ballet <em>Wahzhazhe</em>, which vividly chronicles Osage history and culture. Telling Osage stories through ballet is <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> choice because two of the foremost ballet dancers of the twentieth century were Osage: sisters Maria and Marjorie Tallchief.&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>a suitable</p>"
+      },
+      {
+        "content": "<p>a determined</p>"
+      },
+      {
+        "content": "<p>an arbitrary</p>"
+      },
+      {
+        "content": "<p>an unpredictable</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "9d73c9eb",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 3,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

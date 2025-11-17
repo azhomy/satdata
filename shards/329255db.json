@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is subject-verb agreement. The singular verb &ldquo;has enhanced&rdquo; agrees in number with the singular subject &ldquo;<em>A Sheaf Gleaned in French Fields,</em>&rdquo; which is the title of a book of poems. </p><p>Choice B is incorrect because the plural verb &ldquo;are enhancing&rdquo; doesn&rsquo;t agree in number with the singular subject &ldquo;<em>A Sheaf Gleaned in French Fields</em>.&rdquo; Choice C is incorrect because the plural verb &ldquo;have enhanced&rdquo; doesn&rsquo;t agree in number with the singular subject &ldquo;<em>A Sheaf Gleaned in French Fields</em>.&rdquo; Choice D is incorrect because the plural verb &ldquo;enhance&rdquo; doesn&rsquo;t agree in number with the singular subject &ldquo;<em>A Sheaf Gleaned in French Fields</em>.&rdquo; </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Bengali author Toru Dutt&rsquo;s <em>A Sheaf Gleaned in French Fields </em>(1876), a volume of English translations of French poems, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> scholars&rsquo; understanding of the transnational and multilingual contexts in which Dutt lived and worked.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>has enhanced</p>"
+      },
+      {
+        "content": "<p>are enhancing</p>"
+      },
+      {
+        "content": "<p>have enhanced</p>"
+      },
+      {
+        "content": "<p>enhance</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "329255db",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 6,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

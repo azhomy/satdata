@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is punctuation use between a noun and a prepositional phrase. No punctuation is needed between the noun \"pieces\" and the prepositional phrase \"of pottery.\" The prepositional phrase provides essential information about what kind of pieces were found, so it shouldn&rsquo;t be separated from the rest of the noun phrase (\"some of the oldest pieces\") with punctuation.</p><p>Choice A is incorrect because no punctuation is needed between the noun phrase \"some of the oldest pieces\" and the prepositional phrase \"of pottery.\" Choice B is incorrect because no punctuation is needed between the noun phrase \"some of the oldest pieces\" and the prepositional phrase \"of pottery.\" Choice D is incorrect because no punctuation is needed between the noun phrase \"some of the oldest pieces\" and the prepositional phrase \"of pottery.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In 2009, researchers determined that pottery fragments from a cave in China were close to 18,000 years old. These are some of the oldest <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> of pottery ever found.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>pieces:</p>"
+      },
+      {
+        "content": "<p>pieces,</p>"
+      },
+      {
+        "content": "<p>pieces</p>"
+      },
+      {
+        "content": "<p>pieces&mdash;</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "6997261f",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 2,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

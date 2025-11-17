@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. \"Accordingly\" logically signals that the information in this sentence&mdash;that the voting members awarded Banda Cuisillos the Best Banda Album award&mdash;is in accordance with, or results from, the previous information about the voters being impressed by Banda Cuisillos&rsquo;s album.</p><p>Choice A is incorrect because \"in contrast\" illogically signals that the information in this sentence contrasts with the previous information about voting members being impressed by Banda Cuisillos&rsquo;s album. Instead, the voters&rsquo; decision to give the group the Best Banda Album award is in accordance with, or results from, that information. Choice B is incorrect because \"meanwhile\" illogically signals that the information in this sentence is separate from (while occurring simultaneously with) the previous information about the voting members being impressed by Banda Cuisillos&rsquo;s album. Instead, the voters&rsquo; decision to give the group the Best Banda Album award is in accordance with, or results from, that information. Choice C is incorrect because \"nevertheless\" illogically signals that the information that follows is despite the information about the voting members being impressed by Banda Cuisillos&rsquo;s album. Instead, the voters&rsquo; decision to give the group the Best Banda Album award is in accordance with, or results from, that information.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Voting members of the 2002 Latin Grammys were impressed by Banda Cuisillos&rsquo;s album <em>Puras Rancheras Con Cuisillos</em> and its contribution to the banda genre, a form of regional Mexican music featuring large ensembles of wind instruments and drums that first developed in southern and central Mexico in the mid-nineteenth century. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> they awarded the group the Best Banda Album award.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>In contrast,</p>"
+      },
+      {
+        "content": "<p>Meanwhile,</p>"
+      },
+      {
+        "content": "<p>Nevertheless,</p>"
+      },
+      {
+        "content": "<p>Accordingly,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "3fd0ab63",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 4,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

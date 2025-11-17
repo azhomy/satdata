@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The first sentence tells us that video meetings are &ldquo;less conducive to&rdquo; (meaning less good for) brainstorming. This suggests that the video meeting participants&rsquo; focus is bad for their creativity. &ldquo;Impede&rdquo; means &ldquo;delay&rdquo; or &ldquo;prevent,&rdquo; which works perfectly in this context. </p><p>Choice A is incorrect. This choice is too positive to fit the context. The first sentence tells us that video meetings are &ldquo;less conducive to&rdquo; (meaning less good for) brainstorming. This suggests that the video meeting participants&rsquo; focus is bad for their creativity. Choice B is incorrect. This choice doesn&rsquo;t make sense. The participants&rsquo; intense focus on the screen is the subject of the missing verb. It wouldn&rsquo;t make sense to say that their over-focusing &ldquo;criticizes&rdquo; their creativity. Choice D is incorrect. &ldquo;Construct&rdquo; means &ldquo;build&rdquo; or &ldquo;make,&rdquo; which is too positive to fit the context. The first sentence tells us that video meetings are &ldquo;less conducive to&rdquo; (meaning less good for) brainstorming. This suggests that the video meeting participants&rsquo; focus is bad for their creativity. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Business researcher Melanie Brucks and colleagues found that remote video conference meetings may be less conducive to brainstorming than in-person meetings are. The researchers suspect that video meeting participants are focused on staring at the speaker on the screen and don&rsquo;t allow their eyes or mind to wander as much, which may ultimately <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> creativity.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>recommend</p>"
+      },
+      {
+        "content": "<p>criticize</p>"
+      },
+      {
+        "content": "<p>impede</p>"
+      },
+      {
+        "content": "<p>construct</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "d8d1ecaa",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 5,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

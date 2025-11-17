@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is correct. In the given expression, the first two terms,&nbsp;<math alttext=\"9 x squared\"><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup></math> and <math alttext=\"7 x squared\"><mn>7</mn><msup><mi>x</mi><mn>2</mn></msup></math>, are like terms. Combining these like terms yields <math alttext=\"9 x squared plus 7 x squared\"><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><msup><mi>x</mi><mn>2</mn></msup></math>, or <math alttext=\"16 x squared\"><mn>16</mn><msup><mi>x</mi><mn>2</mn></msup></math>. It follows that the expression&nbsp;<math alttext=\"9 x squared plus 7 x squared plus 9 x\"><mn>9</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>7</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>9</mn><mi>x</mi></math> is equivalent to <math alttext=\"16 x squared plus 9 x\"><mn>16</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>9</mn><mi>x</mi></math>.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p>Which expression is equivalent to <math alttext=\"9 x squared plus 7 x squared plus 9 x\"><mrow><mn>9</mn></mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mn>7</mn></mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mn>9</mn></mrow><mi>x</mi></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"63 x Superscript 4 plus 9 x\"><mrow>\n\t<mrow>\n\t\t<mn>63</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>4</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>+</mo>\n\t<mrow>\n\t\t<mn>9</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"9 x squared plus 16 x\"><mrow>\n\t<mrow>\n\t\t<mn>9</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>+</mo>\n\t<mrow>\n\t\t<mn>16</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"25 x Superscript 5\"><mrow>\n\t<mn>25</mn>\n\t<msup>\n\t\t<mi>x</mi>\n\t\t<mn>5</mn>\n\t</msup>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"16 x squared plus 9 x\"><mrow>\n\t<mrow>\n\t\t<mn>16</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>+</mo>\n\t<mrow>\n\t\t<mn>9</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "67e866b5",
+  "skill_cd": "P.A.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Equivalent expressions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": false
+}

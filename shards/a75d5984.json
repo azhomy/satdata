@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is the use of verb forms within a sentence. A main clause requires a finite (tensed) verb to perform the action of the subject. In this case, the subject is \"several advantages,\" and the present perfect tense verb \"have positioned\" supplies the finite verb to indicate what has made acoustic waves a promising alternative to electrical waves.</p><p>Choice B is incorrect because it results in an ungrammatical sentence. The nonfinite participle \"positioning\" doesn&rsquo;t supply the main clause with a finite verb. Choice C is incorrect because it results in an ungrammatical sentence. The prepositional phrase \"by positioning\" doesn&rsquo;t supply the main clause with a finite verb. Choice D is incorrect because it results in an ungrammatical sentence. The nonfinite participle \"having positioned\" doesn&rsquo;t supply the main clause with a finite verb.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Several advantages&mdash;the ability to react strongly with chip components, to avoid interference from other waves, and to be confined within tiny circuits&mdash;<span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> acoustic waves as a promising alternative to electrical waves for transmitting data on computer chips; as a result, researchers are invested in developing more acoustic wave&ndash;based chips.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>have positioned</p>"
+      },
+      {
+        "content": "<p>positioning</p>"
+      },
+      {
+        "content": "<p>by positioning</p>"
+      },
+      {
+        "content": "<p>having positioned</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "a75d5984",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 6,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

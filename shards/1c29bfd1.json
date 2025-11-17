@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It's given that the pressure exerted on a scuba diver at sea level is <math alttext=\"14.70 pounds per square inch left parenthesis psi right parenthesis\"><mn>14.70</mn><mo>&#160;</mo><mtext>pounds&#160;per&#160;square&#160;inch</mtext><mo>&#160;</mo><mfenced><mtext>psi</mtext></mfenced></math>. It's also given that for each foot the scuba diver descends below sea level, the pressure exerted on the scuba diver increases by <math alttext=\"0.44 psi\"><mn>0.44</mn><mo>&#160;</mo><mtext>psi</mtext></math>. The total pressure, in <math alttext=\"psi\"><mtext>psi</mtext></math>, exerted on the scuba diver at <math alttext=\"x\"><mi>x</mi>\n</math> feet below sea level can be represented by the expression <math alttext=\"0.44 x plus 14.70\"><mn>0.44</mn><mi>x</mi><mo>+</mo><mn>14.70</mn></math>. Substituting <math alttext=\"105\"><mn>105</mn>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> in this expression yields <math alttext=\"0.44 left parenthesis 105 right parenthesis plus 14.70\"><mn>0.44</mn><mo>(</mo><mn>105</mn><mo>)</mo><mo>+</mo><mn>14.70</mn></math>, or <math alttext=\"60.90\"><mn>60.90</mn></math>. Therefore, the total pressure exerted on the scuba diver at <math alttext=\"105\"><mn>105</mn>\n</math> feet below sea level is <math alttext=\"60.90 psi\"><mn>60.90</mn><mo>&#160;</mo><mtext>psi</mtext></math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the pressure, in <math alttext=\"psi\"><mtext>psi</mtext></math>, exerted on the scuba diver at sea level, not at <math alttext=\"105\"><mn>105</mn>\n</math> feet below sea level.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is the rate by which the pressure, in <math alttext=\"psi\"><mtext>psi</mtext></math>, exerted on the scuba diver increases for each foot the scuba diver descends below sea level.</p>",
+    "stem": "<p style=\"text-align: left;\">The pressure exerted on a scuba diver at sea level is <math alttext=\"14.70 pounds per square inch left parenthesis psi right parenthesis\"><mn>14.70</mn><mo>&#160;</mo><mtext>pounds</mtext><mo>&#160;</mo><mtext>per</mtext><mo>&#160;</mo><mtext>square</mtext><mo>&#160;</mo><mtext>inch</mtext><mo>&#160;</mo><mfenced><mtext>psi</mtext></mfenced></math>. For each foot the scuba diver descends below sea level, the pressure exerted on the scuba diver increases by <math alttext=\"0.44 psi\"><mn>0.44</mn><mo>&#160;</mo><mtext>psi</mtext></math>. What is the total pressure, in <math alttext=\"psi\"><mtext>psi</mtext></math>, exerted on the scuba diver at <math alttext=\"105\"><mn>105</mn>\n</math> feet below sea level?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"60.90\"><mn>60.90</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"31.50\"><mn>31.50</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"14.70\"><mn>14.70</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"0.44\"><mn>0.44</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "1c29bfd1",
+  "skill_cd": "H.B.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Linear functions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

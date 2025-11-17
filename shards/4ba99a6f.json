@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is the coordination of main clauses within a sentence. This choice uses a semicolon in a conventional way to join the first main clause (&ldquo;In 2004&hellip;sampler&rdquo;) and the second main clause (&ldquo;in 2014&hellip;pillars&rdquo;). </p><p>Choice A is incorrect because it results in a comma splice. Without a conjunction following it, a comma can&rsquo;t be used in this way to join two main clauses. The word &ldquo;later&rdquo; is an adverb and cannot be used to join two main clauses unless it is preceded by a conjunction. Choice C is incorrect because it results in a comma splice. Without a conjunction following it, a comma can&rsquo;t be used in this way to join two main clauses. Choice D is incorrect because it results in a comma splice. Without a conjunction following it, a comma can&rsquo;t be used in this way to join two main clauses. The word &ldquo;later&rdquo; is an adverb and cannot be used to join two main clauses unless it is preceded by a conjunction. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Seneca sculptor Marie Watt&rsquo;s blanket art comes in a range of shapes and sizes. In 2004, Watt sewed strips of blankets together to craft a 10-by-13-inch <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> in 2014, she arranged folded blankets into two large stacks and then cast them in bronze, creating two curving 18-foot-tall blue-bronze pillars.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>sampler later,</p>"
+      },
+      {
+        "content": "<p>sampler;&nbsp;</p>"
+      },
+      {
+        "content": "<p>sampler,&nbsp;</p>"
+      },
+      {
+        "content": "<p>sampler, later,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "4ba99a6f",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 5,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

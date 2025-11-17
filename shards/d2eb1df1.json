@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. Based on the text, we&rsquo;re looking for a word that means something similar to &ldquo;pleasant musical quality.&rdquo; That&rsquo;s exactly what &ldquo;melodic&rdquo; means. </p><p>Choice A is incorrect. This isn&rsquo;t a logical word choice. Based on the text, we&rsquo;re looking for a word that means something similar to &ldquo;pleasant musical quality.&rdquo; &ldquo;Scholarly&rdquo; would suggest something that is academic or well-researched, which doesn&rsquo;t match the meaning we&rsquo;re looking for. Choice C is incorrect. This isn&rsquo;t a logical word choice. Based on the text, we&rsquo;re looking for a word that means something similar to &ldquo;pleasant musical quality.&rdquo; &ldquo;Jarring&rdquo; would suggest the opposite: something unpleasant or discordant. Choice D is incorrect. This isn&rsquo;t a logical word choice. Based on the text, we&rsquo;re looking for a word that means something similar to &ldquo;pleasant musical quality.&rdquo; &ldquo;Personal&rdquo; would suggest something that is expressive or intimate, which doesn&rsquo;t match the meaning we&rsquo;re looking for. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>In recommending Bao Phi&rsquo;s collection <em>S</em><em>&ocirc;ng I Sing</em>, a librarian noted that pieces by the spoken-word poet don&rsquo;t lose their <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> nature when printed: the language has the same pleasant musical quality on the page as it does when performed by Phi.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>scholarly</p>"
+      },
+      {
+        "content": "<p>melodic</p>"
+      },
+      {
+        "content": "<p>jarring</p>"
+      },
+      {
+        "content": "<p>personal</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "d2eb1df1",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 3,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

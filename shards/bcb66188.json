@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. If two triangles are similar, then their corresponding angles are congruent. It's given that right triangle <math alttext=\"upper F upper G upper H\"><mrow>\n\t<mi>F</mi>\n\t<mi>G</mi>\n\t<mi>H</mi>\n</mrow>\n</math> is similar to right triangle <math alttext=\"upper J upper K upper L\"><mrow>\n\t<mi>J</mi>\n\t<mi>K</mi>\n\t<mi>L</mi>\n</mrow>\n</math> and angle <math alttext=\"upper F\"><mi>F</mi>\n</math> corresponds to angle <math alttext=\"upper J\"><mi>J</mi>\n</math>. It follows that angle <math alttext=\"upper F\"><mi>F</mi>\n</math> is congruent to angle <math alttext=\"upper J\"><mi>J</mi>\n</math> and, therefore, the measure of angle <math alttext=\"upper F\"><mi>F</mi>\n</math> is equal to the measure of angle <math alttext=\"upper J\"><mi>J</mi>\n</math>. The sine ratios of angles of equal measure are equal. Since the measure of angle <math alttext=\"upper F\"><mi>F</mi>\n</math> is equal to the measure of angle <math alttext=\"upper J\"><mi>J</mi>\n</math>, <math alttext=\"sine left parenthesis upper F right parenthesis equals sine left parenthesis upper J right parenthesis\"><mi>sin</mi><mfenced><mi>F</mi></mfenced><mo>=</mo><mi>sin</mi><mfenced><mi>J</mi></mfenced></math>. It's given that <math alttext=\"sine left parenthesis upper F right parenthesis equals StartFraction 308 Over 317 EndFraction\"><mi>sin</mi><mfenced><mi>F</mi></mfenced><mo>=</mo><mfrac><mn>308</mn><mn>317</mn></mfrac></math>. Therefore, &nbsp;<math alttext=\"sine left parenthesis upper J right parenthesis\"><mi>sin</mi><mfenced><mi>J</mi></mfenced></math> is <math alttext=\"StartFraction 308 Over 317 EndFraction\"><mfrac><mn>308</mn><mn>317</mn></mfrac></math>.</p>\n<p>Choice A is incorrect. This is the value of <math alttext=\"cosine left parenthesis upper J right parenthesis\"><mi>cos</mi><mfenced><mi>J</mi></mfenced></math>, not the value of <math alttext=\"sine left parenthesis upper J right parenthesis\"><mi>sin</mi><mfenced><mi>J</mi></mfenced></math>.</p>\n<p>Choice C is incorrect. This is the reciprocal of the value of <math alttext=\"sine left parenthesis upper J right parenthesis\"><mi>sin</mi><mfenced><mi>J</mi></mfenced></math>, not the value of <math alttext=\"sine left parenthesis upper J right parenthesis\"><mi>sin</mi><mfenced><mi>J</mi></mfenced></math>.</p>\n<p>Choice D is incorrect. This is the reciprocal of the value of <math alttext=\"cosine left parenthesis upper J right parenthesis\"><mi>cos</mi><mfenced><mi>J</mi></mfenced></math>, not the value of <math alttext=\"sine left parenthesis upper J right parenthesis\"><mi>sin</mi><mfenced><mi>J</mi></mfenced></math>.</p>",
+    "stem": "<p style=\"text-align: left;\">Triangle <math alttext=\"upper F upper G upper H\"><mrow>\n\t<mi>F</mi>\n\t<mi>G</mi>\n\t<mi>H</mi>\n</mrow>\n</math> is similar to triangle <math alttext=\"upper J upper K upper L\"><mrow>\n\t<mi>J</mi>\n\t<mi>K</mi>\n\t<mi>L</mi>\n</mrow>\n</math>, where angle <math alttext=\"upper F\"><mi>F</mi>\n</math> corresponds to angle <math alttext=\"upper J\"><mi>J</mi>\n</math> and angles <math alttext=\"upper G\"><mi>G</mi>\n</math> and <math alttext=\"upper K\"><mi>K</mi>\n</math> are right angles. If <math alttext=\"sine left parenthesis upper F right parenthesis equals StartFraction 308 Over 317 EndFraction\"><mi>sin</mi><mfenced><mi>F</mi></mfenced><mo>=</mo><mrow><mfrac><mn>308</mn><mn>317</mn></mfrac></mrow></math>, what is the value of <math alttext=\"sine left parenthesis upper J right parenthesis\"><mi>sin</mi><mo>(</mo><mi>J</mi><mo>)</mo></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"StartFraction 75 Over 317 EndFraction\"><mfrac>\n\t<mn>75</mn>\n\t<mn>317</mn>\n</mfrac>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"StartFraction 308 Over 317 EndFraction\"><mfrac>\n\t<mn>308</mn>\n\t<mn>317</mn>\n</mfrac>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"StartFraction 317 Over 308 EndFraction\"><mfrac>\n\t<mn>317</mn>\n\t<mn>308</mn>\n</mfrac>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"StartFraction 317 Over 75 EndFraction\"><mfrac>\n\t<mn>317</mn>\n\t<mn>75</mn>\n</mfrac>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "bcb66188",
+  "skill_cd": "S.C.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Right triangles and trigonometry",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": true
+}

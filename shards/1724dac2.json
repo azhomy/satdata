@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The clause &ldquo;A subseasonal&hellip;advance&rdquo; and the clause &ldquo;its predictions&hellip;forecast&rdquo; are both independent clauses, so using a semicolon to separate them is grammatically correct.&nbsp;</p><p>Choice A is incorrect. This choice creates a run-on sentence error. The clause &ldquo;A subseasonal&hellip;advance&rdquo; and the clause &ldquo;its predictions&hellip;forecast&rdquo; are both independent clauses, so a comma is not enough to separate them.&nbsp;Choice B is incorrect. This choice creates a run-on sentence error. The clause &ldquo;A subseasonal&hellip;advance&rdquo; and the clause &ldquo;its predictions&hellip;forecast&rdquo; are both independent clauses, so they need to be separated with specific punctuation (a period, a semi-colon, a colon, a dash, or a comma + a coordinating conjunction).&nbsp;Choice D is incorrect. This choice creates a run-on sentence error. The clause &ldquo;A subseasonal&hellip;advance&rdquo; and the clause &ldquo;its predictions&hellip;forecast&rdquo; are both independent clauses, so the word &ldquo;and&rdquo; by itself is not enough to separate them. There would need to be a comma before &ldquo;and&rdquo; for this choice to work.&nbsp;</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>A subseasonal weather forecast attempts to predict weather conditions three to four weeks in <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> its predictions are therefore more short-term than those of the seasonal forecast, which attempts to predict the weather more than a month in advance.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>advance,</p>"
+      },
+      {
+        "content": "<p>advance</p>"
+      },
+      {
+        "content": "<p>advance;</p>"
+      },
+      {
+        "content": "<p>advance and</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "1724dac2",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 3,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

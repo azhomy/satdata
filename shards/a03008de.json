@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is subject-verb agreement. The singular verb \"is\" agrees in number with the singular subject \"the Proto-Nilotic language.\"</p><p>Choice B is incorrect because the plural verb \"are\" doesn&rsquo;t agree in number with the singular subject \"the Proto-Nilotic language.\" Choice C is incorrect because the plural verb \"have been\" doesn&rsquo;t agree in number with the singular subject \"the Proto-Nilotic language.\" Choice D is incorrect because the plural verb \"were\" doesn&rsquo;t agree in number with the singular subject \"the Proto-Nilotic language.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The Proto-Nilotic language, common ancestor of fifty-five African languages with similar linguistic properties, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> like all protolanguages, hypothetical: there&rsquo;s no direct evidence these ancestral languages actually existed.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>is,</p>"
+      },
+      {
+        "content": "<p>are,</p>"
+      },
+      {
+        "content": "<p>have been,</p>"
+      },
+      {
+        "content": "<p>were,</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "a03008de",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 5,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the coordination of main clauses within a sentence. This choice correctly uses a semicolon to join a main clause (&ldquo;Saville...novel&rdquo;) and a second main clause (&ldquo;she&rsquo;s...it&rdquo;) preceded by supplementary elements (&ldquo;rather...narrative&rdquo;). </p><p>Choice A is incorrect because it results in a run-on sentence. The two main clauses are fused without punctuation and/or a conjunction. Choice B is incorrect because it results in a comma splice. Without a conjunction following it, a comma can&rsquo;t be used in this way to join two main clauses. Choice D is incorrect because it results in a comma splice. Without a conjunction following it, the comma after &ldquo;novel&rdquo; can&rsquo;t be used in this way to join the two main clauses. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In discussing Mary Shelley&rsquo;s 1818 epistolary novel <em>Frankenstein</em>, literary theorist Gayatri Spivak directs the reader&rsquo;s attention to the character of Margaret Saville. As Spivak points out, Saville is not the protagonist of Shelley&rsquo;s <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> as the recipient of the letters that frame the book&rsquo;s narrative, she&rsquo;s the &ldquo;occasion&rdquo; of it.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>novel</p>"
+      },
+      {
+        "content": "<p>novel,</p>"
+      },
+      {
+        "content": "<p>novel; rather,</p>"
+      },
+      {
+        "content": "<p>novel, rather,</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "a9e5b788",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 6,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

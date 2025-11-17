@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is subject-modifier placement. This choice makes the noun phrase \"topological tapestries\" the subject of the sentence and places it immediately after the modifying phrase \"woven&hellip;grandmother.\" In doing so, this choice clearly establishes that the topological tapestries&mdash;and not another noun in the sentence&mdash;are being described as woven from recycled yarn and hand tufted.</p><p>Choice B is incorrect because it results in a dangling modifier. The placement of the noun phrase \"Argentine textile artist Alexandra Kehayoglou\" immediately after the modifying phrase illogically suggests that Kehayoglou is woven from recycled yarn and hand tufted. Choice C is incorrect because it results in a dangling modifier. The placement of the pronoun \"she\" and the noun phrase \"Argentine textile artist Alexandra Kehayoglou\" after the modifying phrase illogically suggests that Kehayoglou is woven from recycled yarn and hand tufted. Choice D is incorrect because it results in a dangling modifier. The placement of the noun \"Alexandra Kehayoglou\" immediately after the modifying phrase illogically suggests that Kehayoglou is woven from recycled yarn and hand tufted.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Woven from recycled yarn and hand tufted using a carpet weaving technique passed down by the artist&rsquo;s Turkish grandmother, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> so lush and tactilely inviting that you are tempted to reach out and touch them.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>the topological tapestries of Argentine textile artist Alexandra Kehayoglou are</p>"
+      },
+      {
+        "content": "<p>the Argentine textile artist Alexandra Kehayoglou creates topological tapestries that are</p>"
+      },
+      {
+        "content": "<p>when she creates her topological tapestries, Argentine textile artist Alexandra Kehayoglou makes them</p>"
+      },
+      {
+        "content": "<p>Alexandra Kehayoglou is an Argentine textile artist whose topological tapestries are</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "b369d54c",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 6,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

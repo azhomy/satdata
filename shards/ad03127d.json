@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. Subtracting <math alttext=\"t\"><mi>t</mi>\n</math> from both sides of the given equation&nbsp;yields <math alttext=\"6 r minus t equals 7 s\"><mn>6</mn><mi>r</mi><mo>-</mo><mi>t</mi><mo>=</mo><mn>7</mn><mi>s</mi></math>. Dividing both sides of this equation by <math alttext=\"7\"><mn>7</mn>\n</math> yields <math alttext=\"StartFraction 6 r minus t Over 7 EndFraction equals s\"><mfrac><mrow><mn>6</mn><mi>r</mi><mo>-</mo><mi>t</mi></mrow><mn>7</mn></mfrac><mo>=</mo><mi>s</mi></math>. Therefore, the equation&nbsp;<math alttext=\"s equals StartFraction 6 r minus t Over 7 EndFraction\"><mi>s</mi><mo>=</mo><mfrac><mrow><mn>6</mn><mi>r</mi><mo>-</mo><mi>t</mi></mrow><mn>7</mn></mfrac></math> correctly expresses <math alttext=\"s\"><mi>s</mi>\n</math> in terms of <math alttext=\"r\"><mi>r</mi>\n</math> and <math alttext=\"t\"><mi>t</mi>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"6 r equals 7 s plus t\"><mn>6</mn><mi>r</mi><mo>=</mo><mn>7</mn><mi>s</mi><mo>+</mo><mi>t</mi></math></p>\n<p style=\"text-align: left;\">The given equation relates the variables <math alttext=\"r\"><mi>r</mi>\n</math>, <math alttext=\"s\"><mi>s</mi>\n</math>, and <math alttext=\"t\"><mi>t</mi>\n</math>. Which equation correctly expresses <math alttext=\"s\"><mi>s</mi>\n</math> in terms of <math alttext=\"r\"><mi>r</mi>\n</math> and <math alttext=\"t\"><mi>t</mi>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"s equals 42 r minus t\"><mi>s</mi><mo>=</mo><mn>42</mn><mi>r</mi><mo>-</mo><mi>t</mi></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"s equals 7 left parenthesis 6 r minus t right parenthesis\"><mi>s</mi><mo>=</mo><mn>7</mn><mfenced><mrow><mn>6</mn><mi>r</mi><mo>-</mo><mi>t</mi></mrow></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"s equals six sevenths r minus t\"><mi>s</mi><mo>=</mo><mfrac><mn>6</mn><mn>7</mn></mfrac><mi>r</mi><mo>-</mo><mi>t</mi></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"s equals StartFraction 6 r minus t Over 7 EndFraction\"><mi>s</mi><mo>=</mo><mfrac><mrow><mn>6</mn><mi>r</mi><mo>-</mo><mi>t</mi></mrow><mn>7</mn></mfrac></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "ad03127d",
+  "skill_cd": "P.B.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Nonlinear equations in one variable and systems of equations in two variables ",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

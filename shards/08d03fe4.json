@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice C is correct. For the form of the function in choice C, <math alttext=\"f left parenthesis x right parenthesis equals 128 left parenthesis 1.6 right parenthesis Superscript x minus 1\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>128</mn><msup><mfenced><mn>1.6</mn></mfenced><mrow><mi>x</mi><mo>-</mo><mn>1</mn></mrow></msup></math>, the value of <math alttext=\"f left parenthesis 1 right parenthesis\"><mi>f</mi><mfenced><mn>1</mn></mfenced></math> can be found as <math alttext=\"128 left parenthesis 1.6 right parenthesis Superscript 1 minus 1\"><mn>128</mn><msup><mfenced><mn>1.6</mn></mfenced><mrow><mn>1</mn><mo>-</mo><mn>1</mn></mrow></msup></math>, which is equivalent to&nbsp;<math alttext=\"128 left parenthesis 1.6 right parenthesis Superscript 0\"><mn>128</mn><msup><mfenced><mn>1.6</mn></mfenced><mn>0</mn></msup></math>, or <math alttext=\"128\"><mn>128</mn>\n</math>. Therefore, <math alttext=\"k equals 128\"><mrow>\n\t<mi>k</mi>\n\t<mo>=</mo>\n\t<mn>128</mn>\n</mrow>\n</math>, which is shown in <math alttext=\"f left parenthesis x right parenthesis equals 128 left parenthesis 1.6 right parenthesis Superscript x minus 1\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>128</mn><msup><mfenced><mn>1.6</mn></mfenced><mrow><mi>x</mi><mo>-</mo><mn>1</mn></mrow></msup></math> as the coefficient.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">For the exponential function <math alttext=\"f\"><mi>f</mi>\n</math>, the value of&nbsp;<math alttext=\"f left parenthesis 1 right parenthesis\"><mi>f</mi><mfenced><mn>1</mn></mfenced></math> is <math alttext=\"k\"><mi>k</mi>\n</math>, where <math alttext=\"k\"><mi>k</mi>\n</math> is a constant. Which of the following equivalent forms of the function <math alttext=\"f\"><mi>f</mi>\n</math> shows the value of <math alttext=\"k\"><mi>k</mi>\n</math> as the coefficient or the base?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"f left parenthesis x right parenthesis equals 50 left parenthesis 2 right parenthesis Superscript x plus 1\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mrow><mn>50</mn></mrow><msup><mfenced><mrow><mn>2</mn></mrow></mfenced><mrow><mi>x</mi><mo>+</mo><mn>1</mn></mrow></msup></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"f left parenthesis x right parenthesis equals 80 left parenthesis 2 right parenthesis Superscript x\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mrow><mn>80</mn></mrow><msup><mfenced><mrow><mn>2</mn></mrow></mfenced><mi>x</mi></msup></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"f left parenthesis x right parenthesis equals 128 left parenthesis 2 right parenthesis Superscript x minus 1\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mrow><mn>128</mn></mrow><msup><mfenced><mrow><mn>2</mn></mrow></mfenced><mrow><mi>x</mi><mo>-</mo><mn>1</mn></mrow></msup></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"f left parenthesis x right parenthesis equals 205 left parenthesis 2 right parenthesis Superscript x minus 2\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mrow><mn>205</mn></mrow><msup><mfenced><mrow><mn>2</mn></mrow></mfenced><mrow><mi>x</mi><mo>-</mo><mn>2</mn></mrow></msup></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "08d03fe4",
+  "skill_cd": "P.C.",
+  "score_band_range_cd": 7,
+  "skill_desc": "Nonlinear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

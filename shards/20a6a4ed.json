@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is subject-verb agreement. The singular verb \"studies\" agrees in number with the singular subject \"anthropologist L&iacute;via Barbosa.\"</p><p>Choice B is incorrect because the plural verb \"are studying\" doesn&rsquo;t agree in number with the singular subject \"anthropologist L&iacute;via Barbosa.\" Choice C is incorrect because the plural verb \"have studied\" doesn&rsquo;t agree in number with the singular subject \"anthropologist L&iacute;via Barbosa.\" Choice D is incorrect because the plural verb \"study\" doesn&rsquo;t agree in number with the singular subject \"anthropologist L&iacute;via Barbosa.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Anthropologist L&iacute;via Barbosa, of the Universidade Federal Fluminense in Brazil, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> food and sociability in contemporary Brazil&mdash;specifically, how foods such as <span lang=\"pt\">cabidela</span> (a rice and rabbit dish) and <span lang=\"pt\">churrasco</span> (a barbeque dish) function as central mechanisms in building social relationships, values, and identities.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>studies</p>"
+      },
+      {
+        "content": "<p>are studying</p>"
+      },
+      {
+        "content": "<p>have studied</p>"
+      },
+      {
+        "content": "<p>study</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "20a6a4ed",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 4,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

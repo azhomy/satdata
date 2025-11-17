@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer.&nbsp;The convention being tested is subject&ndash;verb agreement. The singular verb &ldquo;is&rdquo; agrees in number with the singular subject &ldquo;the triangle.&rdquo; </p><p>Choice A is incorrect because the plural verb &ldquo;are&rdquo; doesn&rsquo;t agree in number with the singular subject &ldquo;the triangle.&rdquo; Choice B is incorrect because the plural verb &ldquo;have been&rdquo; doesn&rsquo;t agree in number with the singular subject &ldquo;the triangle.&rdquo; Choice C is incorrect because the plural verb &ldquo;were&rdquo; doesn&rsquo;t agree in number with the singular subject &ldquo;the triangle.&rdquo; </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In many of her landscape paintings from the 1970s and 1980s, Lebanese American artist Etel Adnan worked to capture the essence of California&rsquo;s fog-shrouded Mount Tamalpais region through abstraction, using splotches of color to represent the area&rsquo;s features. Interestingly, the triangle representing the mountain itself <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> among the few defined figures in her paintings.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>are</p>"
+      },
+      {
+        "content": "<p>have been&nbsp;</p>"
+      },
+      {
+        "content": "<p>were</p>"
+      },
+      {
+        "content": "<p>is</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "7a0d9031",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 5,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

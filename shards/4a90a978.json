@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is the use of nonfinite verb forms in a sentence. The nonfinite to-infinitive verb \"to join\" is correctly used to form a subordinate clause that expresses why Ochoa left her position (to join the training program).</p><p>Choice B is incorrect because the finite verb \"is joining\" can&rsquo;t be used in this way to indicate Ochoa&rsquo;s action of joining the training program. A conjunction such as \"and\" would be needed to coordinate \"is joining\" with the previous finite verb, \"left.\" Choice C is incorrect because the finite verb \"joined\" can&rsquo;t be used in this way to indicate Ochoa&rsquo;s action of joining the training program. A conjunction such as \"and\" would be needed to coordinate \"joined\" with the previous finite verb, \"left.\" Choice D is incorrect because the finite verb \"joins\" can&rsquo;t be used in this way to indicate Ochoa&rsquo;s action of joining the training program. A conjunction such as \"and\" would be needed to coordinate \"joins\" with the previous finite verb, \"left.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In 1990, California native and researcher Ellen Ochoa left her position as chief of the Intelligent Systems Technology Branch at a NASA research center <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the space agency&rsquo;s astronaut training program.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>to join</p>"
+      },
+      {
+        "content": "<p>is joining</p>"
+      },
+      {
+        "content": "<p>joined</p>"
+      },
+      {
+        "content": "<p>joins</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "4a90a978",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 1,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

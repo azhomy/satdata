@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. If a house from the street is selected at random, the probability of selecting a house that is blue is equal to the number of houses on the street that are blue divided by the total number of houses on the street. Since there are <math alttext=\"2\"><mn>2</mn>\n</math> blue houses on a street with <math alttext=\"7\"><mn>7</mn>\n</math> total houses, the probability of selecting a house that is blue from this street is <math alttext=\"two sevenths\"><mfrac>\n\t<mn>2</mn>\n\t<mn>7</mn>\n</mfrac>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This is the probability of selecting a house that is blue from a street on which <math alttext=\"1\"><mn>1</mn>\n</math> of the <math alttext=\"7\"><mn>7</mn>\n</math> houses is blue.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the probability of selecting a house that is not blue from this street.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is the probability of selecting a house that is blue from a street on which all the houses are blue.</p>",
+    "stem": "<p style=\"text-align: left;\">On a street with <math alttext=\"7\"><mn>7</mn>\n</math> houses, <math alttext=\"2\"><mn>2</mn>\n</math> houses are blue. If a house from this street is selected at random, what is the probability of selecting a house that is blue?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"one seventh\"><mfrac><mn>1</mn><mn>7</mn></mfrac></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"two sevenths\"><mfrac><mn>2</mn><mn>7</mn></mfrac></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"five sevenths\"><mfrac><mn>5</mn><mn>7</mn></mfrac></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"seven sevenths\"><mfrac><mn>7</mn><mn>7</mn></mfrac></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "c943acba",
+  "skill_cd": "Q.E.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Probability and conditional probability",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

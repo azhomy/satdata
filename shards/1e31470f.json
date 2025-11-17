@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. \"Fittingly\" logically signals that the information in this sentence&mdash;that the audience was amazed when Malinin landed the first quad axel&mdash;describes a suitable or appropriate reaction to the completion of this extremely difficult jump.</p><p>Choice A is incorrect. \"Moreover\" illogically signals that the information in this sentence merely adds to the previous information about the difficulty of completing a quad axel. Instead, the audience&rsquo;s amazement is a suitable or appropriate reaction to this accomplishment. Choice C is incorrect. \"Next\" illogically signals that the information in this sentence is simply the next step in a process. Instead, the audience&rsquo;s amazement is a suitable or appropriate reaction to the accomplishment. Choice D is incorrect. \"However\" illogically signals that the information in this sentence is in contrast or an exception to the difficulty of completing a quad axel. Instead, the audience&rsquo;s amazement is a suitable or appropriate reaction to this accomplishment.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>To perform a quad axel, a figure skater must leap into the air and complete four and a half rotations before landing, an extreme feat. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> in 2022, when 17-year-old Ilia Malinin landed the first quad axel&mdash;considered the most difficult quad jump&mdash;in a high-level competition, the audience was left awestruck.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Moreover,</p>"
+      },
+      {
+        "content": "<p>Fittingly,</p>"
+      },
+      {
+        "content": "<p>Next,</p>"
+      },
+      {
+        "content": "<p>However,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "1e31470f",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 6,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

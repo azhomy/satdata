@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The text says that the cerebellum has long been thought to regulate motor functioning, but new research shows that it may also have other functions&mdash;including regulating emotion and social behavior and some connection to motivation and rewards processing. </p><p>Choice A is incorrect. The VTA is described as &ldquo;a center for motivation and reward processing,&rdquo; and the discovery of the pathway between the VTA and the cerebellum supports the theory that the cerebellum is involved in functions other than motor coordination. Choice B is incorrect. The text says that recent research has identified this pathway, but it doesn&rsquo;t discuss any previous &ldquo;widely accepted claims&rdquo; about the pathway&rsquo;s function. The &ldquo;widespread acknowledgement&rdquo; mentioned early in the passage is about the cerebellum alone, not its connection to the VTA. Choice D is incorrect. The text never discusses any technological limitations or any new technologies. </p>",
+    "stem": "<p>Which choice best states the main idea of the text?</p>",
+    "stimulus": "<p>For centuries, the widespread acknowledgment of the involvement of the cerebellum&mdash;a dense brain structure in vertebrates&mdash;in coordinating motor control in humans has hindered recognition of other possible functions of the structure. Neuroscience research from the last two decades now suggests that the cerebellum regulates emotion and social behavior, and recent research by Ilaria Carta and colleagues has identified a pathway connecting the cerebellum to a center for motivation and reward processing known as the ventral tegmental area (VTA).</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>The recent verification of a pathway between the VTA and the cerebellum confirms the cerebellum&rsquo;s long-suspected role in motor coordination.</p>"
+      },
+      {
+        "content": "<p>Recent advances in the field of neuroscience have challenged widely accepted claims about the function of a pathway connecting the VTA and the cerebellum.&nbsp;</p>"
+      },
+      {
+        "content": "<p>The cerebellum has primarily been thought to regulate motor functioning, but in recent years neuroscience researchers have been uncovering additional functions.</p>"
+      },
+      {
+        "content": "<p>Technological limitations have historically hindered the study of the cerebellum, but the recent development of new technologies has led to greater insights into its functions.&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "96802cc0",
+  "skill_cd": "CID",
+  "score_band_range_cd": 7,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

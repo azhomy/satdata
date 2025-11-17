@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. &ldquo;Meanwhile&rdquo; logically signals that the action described in this sentence (Obinze&rsquo;s move to London to pursue a career) is simultaneous with the action described in the previous sentence (Ifemelu&rsquo;s move to the United States). The first sentence establishes that the actions take place around the same time, referring to the characters&rsquo; &ldquo;divergent experiences&rdquo; following high school. &nbsp;</p><p>Choice B is incorrect because &ldquo;nevertheless&rdquo; illogically signals that the information in this sentence about Obinze&rsquo;s move to London is true despite the previous information about Ifemelu&rsquo;s move to the United States. Instead, as the first sentence establishes, Obinze&rsquo;s move and Ifemelu&rsquo;s move are related, parallel experiences that occur around the same time.&nbsp;Choice C is incorrect because &ldquo;secondly&rdquo; illogically signals that the information in this sentence is a second point or reason separate from the previous information about Ifemelu&rsquo;s move to the United States. Instead, as the first sentence establishes, Obinze&rsquo;s move and Ifemelu&rsquo;s move are related, parallel experiences that occur around the same time.&nbsp;Choice D is incorrect because &ldquo;in fact&rdquo; illogically signals that the information in this sentence emphasizes, modifies, or contradicts the previous information about Ifemelu&rsquo;s move to the United States. Instead, as the first sentence establishes, Obinze&rsquo;s move and Ifemelu&rsquo;s move are related, parallel experiences that occur around the same time.&nbsp;</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Chimamanda Ngozi Adichie&rsquo;s 2013 novel <em>Americanah</em> chronicles the divergent experiences of Ifemelu and Obinze, a young Nigerian couple, after high school. Ifemelu moves to the United States to attend a prestigious university. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Obinze travels to London, hoping to start a career there. However, frustrated with the lack of opportunities, he soon returns to Nigeria.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Meanwhile,</p>"
+      },
+      {
+        "content": "<p>Nevertheless,</p>"
+      },
+      {
+        "content": "<p>Secondly,</p>"
+      },
+      {
+        "content": "<p>In fact,</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "dd087f31",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 3,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

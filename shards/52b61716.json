@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is the use of verbs to express tense. In this choice, the past perfect verb &ldquo;had doubled&rdquo; properly indicates that the doubling of the organization&rsquo;s initial membership occurred during a specific period before the present (between the organization&rsquo;s founding in 1967 and the end of the 1990s).&nbsp;</p><p>Choice A is incorrect because the present perfect verb &ldquo;has doubled&rdquo; doesn&rsquo;t indicate that the organization&rsquo;s doubling of its initial membership occurred during a specific period in the past.&nbsp;Choice C is incorrect because the present tense verb &ldquo;doubles&rdquo; doesn&rsquo;t indicate that the organization&rsquo;s doubling of its initial membership occurred during a specific period in the past. Choice D is incorrect because the future tense verb &ldquo;will double&rdquo; doesn&rsquo;t indicate that the organization&rsquo;s doubling of its initial membership occurred during a specific period in the past. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Formed in 1967 to foster political and economic stability within the Asia-Pacific region, the Association of Southeast Asian Nations was originally made up of five members: Thailand, the Philippines, Singapore, Malaysia, and Indonesia. By the end of the 1990s, the organization <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> its initial membership.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>has doubled</p>"
+      },
+      {
+        "content": "<p>had doubled</p>"
+      },
+      {
+        "content": "<p>doubles</p>"
+      },
+      {
+        "content": "<p>will double</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "52b61716",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 3,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the punctuation of a supplementary element within a sentence. The comma after &ldquo;method&rdquo; pairs with the comma after the closing parenthesis to separate the supplementary element &ldquo;called ELISA (enzyme-linked immunosorbent assay)&rdquo; from the rest of the sentence. This supplementary element functions to identify the name of Engvall and Perlmann&rsquo;s method, and the pair of commas indicates that this element could be removed without affecting the grammatical coherence of the sentence. </p><p>Choice A is incorrect because an opening parenthesis can&rsquo;t be paired with a comma to separate the supplementary element from the rest of the sentence. Choice B is incorrect because a dash can&rsquo;t be paired with a comma to separate the supplementary element from the rest of the sentence. Choice D is incorrect because it fails to use appropriate punctuation to separate the supplementary element from the rest of the sentence. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Swedish scientists Eva Engvall and Peter Perlmann developed a method for measuring the concentration of different proteins in a biological sample. Their <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> ELISA (enzyme-linked immunosorbent assay), is used to detect and measure proteins that indicate the presence of certain diseases.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>method (called</p>"
+      },
+      {
+        "content": "<p>method&mdash;called</p>"
+      },
+      {
+        "content": "<p>method, called</p>"
+      },
+      {
+        "content": "<p>method called</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "c8540a5b",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 5,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

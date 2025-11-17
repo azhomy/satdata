@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer because it most logically completes the discussion of the artist Diego Vel&aacute;zquez&rsquo;s influence outside Spain. As used in this context, &ldquo;confined to&rdquo; means restricted to. The text says that Vel&aacute;zquez was the leading artist in the Spanish court during the seventeenth century, but it also notes that other painters around the world were influenced by his techniques and style. Thus, Vel&aacute;zquez&rsquo;s influence was hardly (or almost not) confined to, or restricted to, Spain. </p><p>Choice A is incorrect because if Vel&aacute;zquez was a leading artist in Spain, it doesn&rsquo;t make logical sense to claim that his influence was hardly (or almost not) derived from, or obtained from, Spain. Moreover, the other painters around the world who employed Vel&aacute;zquez&rsquo;s techniques would by definition be influenced by Spanish style. Choice B is incorrect because if Vel&aacute;zquez was a leading artist in the court of King Philip IV of Spain, then his influence must have been widely recognized, or acknowledged, rather than being hardly (or almost not) recognized. Choice D is incorrect because the text gives no indication that deliberately limiting Vel&aacute;zquez&rsquo;s influence outside Spain was ever considered by anyone. Thus, even if it is true that his influence was not repressed, or restrained, it doesn&rsquo;t make logical sense to say so in this context. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Diego Vel&aacute;zquez was the leading artist in the court of King Philip IV of Spain during the seventeenth century, but his influence was hardly <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Spain: realist and impressionist painters around the world employed his techniques and echoed elements of his style.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>derived from</p>"
+      },
+      {
+        "content": "<p>recognized in</p>"
+      },
+      {
+        "content": "<p>confined to</p>"
+      },
+      {
+        "content": "<p>repressed by</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "8634bf4a",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 4,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer because as used in the text, \"soft\" most nearly means gentle. The text portrays Alice speaking about the snow falling against the window, describing it as sounding \"nice\" and similar to someone \"kissing the window.\" These details most strongly suggest that Alice thinks the sound made by the snow falling against the window is gentle.</p><p>Choice B is incorrect. Although in some contexts, \"gentle\" can mean sensitive, or caring about others&rsquo; feelings, that isn&rsquo;t the meaning in this context; it doesn&rsquo;t make sense to say that Alice thinks the sound of the snow cares about anything. Choice C is incorrect because the text doesn&rsquo;t suggest that Alice thinks the sound of the snow is shapeless, or lacks a definite shape; she isn&rsquo;t indicating how anything looks or feels but, rather, is describing how \"nice\" and gentle the snow sounds. Choice D is incorrect because the text doesn&rsquo;t suggest that Alice thinks the sound of the snow is bland, or uninteresting; rather, she notices the sound and comments on how \"nice\" it is.</p>",
+    "stem": "<p>As used in the text, what does the word &ldquo;soft&rdquo; most nearly mean?</p>",
+    "stimulus": "<p>The following text is adapted from Lewis Carroll&rsquo;s 1871 novel <em>Through the Looking-Glass, and What Alice Found There</em>. Alice, a child, is talking to her cat.</p>\n<blockquote>\n<p>&ldquo;Do you hear the snow against the window-panes, Kitty? How nice and <span role=\"region\" aria-label=\"Referenced Content\"><u>soft</u></span> it sounds! Just as if someone was kissing the window all over outside.&rdquo;</p>\n</blockquote>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Gentle</p>"
+      },
+      {
+        "content": "<p>Sensitive</p>"
+      },
+      {
+        "content": "<p>Shapeless</p>"
+      },
+      {
+        "content": "<p>Bland</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "05575bca",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 1,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

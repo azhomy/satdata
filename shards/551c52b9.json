@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It&rsquo;s given that Tilly earns <math alttext=\"p\"><mi>p</mi>\n</math> dollars for every <math alttext=\"w\"><mi>w</mi>\n</math> hours of work. This can be represented by the proportion <math alttext=\"StartFraction p Over w EndFraction\"><mfrac><mi>p</mi><mi>w</mi></mfrac></math>. The amount of money, <math alttext=\"x\"><mi>x</mi>\n</math>, Tilly earns for <math alttext=\"39 w\"><mrow>\n\t<mn>39</mn>\n\t<mi>w</mi>\n</mrow>\n</math> hours of work can be found by setting up the proportion <math alttext=\"StartFraction p Over w EndFraction equals StartFraction x Over 39 w EndFraction\"><mfrac><mi>p</mi><mi>w</mi></mfrac><mo>=</mo><mfrac><mi>x</mi><mrow><mn>39</mn><mi>w</mi></mrow></mfrac></math>. This can be rewritten as <math alttext=\"39 p w equals x w\"><mn>39</mn><mi>p</mi><mi>w</mi><mo>=</mo><mi>x</mi><mi>w</mi></math>. Dividing both sides by <math alttext=\"w\"><mi>w</mi>\n</math> results in <math alttext=\"x equals 39 p\"><mrow>\n\t<mi>x</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>39</mn>\n\t\t<mi>p</mi>\n\t</mrow>\n</mrow>\n</math>.&nbsp;</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is the amount of money Tilly earns in dollars per hour, not the amount of money Tilly earns for <math alttext=\"39 w\"><mrow>\n\t<mn>39</mn>\n\t<mi>w</mi>\n</mrow>\n</math> hours of work.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the amount of money Tilly earns for <math alttext=\"w\"><mi>w</mi>\n</math> hours of work plus <math alttext=\"39\"><mn>39</mn>\n</math>, not the amount of money Tilly earns for <math alttext=\"39 w\"><mrow>\n\t<mn>39</mn>\n\t<mi>w</mi>\n</mrow>\n</math> hours of work.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is the amount of money Tilly earns for <math alttext=\"w\"><mi>w</mi>\n</math> hours of work minus <math alttext=\"39\"><mn>39</mn>\n</math>, not the amount of money Tilly earns for <math alttext=\"39 w\"><mrow>\n\t<mn>39</mn>\n\t<mi>w</mi>\n</mrow>\n</math> hours of work.</p>",
+    "stem": "<p style=\"text-align: left;\">Tilly earns <math alttext=\"p\"><mi>p</mi>\n</math> dollars for every <math alttext=\"w\"><mi>w</mi>\n</math> hours of work. Which expression represents the amount of money, in dollars, Tilly earns for <math alttext=\"39 w\"><mrow>\n\t<mn>39</mn>\n\t<mi>w</mi>\n</mrow>\n</math> hours of work?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"39 p\"><mrow>\n\t<mn>39</mn>\n\t<mi>p</mi>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"StartFraction p Over 39 EndFraction\"><mfrac><mi>p</mi><mn>39</mn></mfrac></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"p plus 39\"><mrow>\n\t<mi>p</mi>\n\t<mo>+</mo>\n\t<mn>39</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"p minus 39\"><mrow>\n\t<mi>p</mi>\n\t<mo>-</mo>\n\t<mn>39</mn>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "551c52b9",
+  "skill_cd": "Q.A.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Ratios, rates, proportional relationships, and units",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": false
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. \"Specifically\" logically signals that the information in this sentence&mdash;that the Local Bubble&rsquo;s expansion trapped clouds of gas and dust that formed new stars&mdash;provides specific, precise details elaborating on the more general information in the previous sentence about the relationship between the Local Bubble&rsquo;s expansion and the formation of new stars.</p><p>Choice A is incorrect because \"hence\" illogically signals that the information in this sentence is a result of the information in the previous sentence about the relationship between the Local Bubble&rsquo;s expansion and the formation of new stars. Instead, this sentence provides specific, precise details elaborating on that information. Choice B is incorrect because \"however\" illogically signals that the information in this sentence contrasts with the information in the previous sentence about the relationship between the Local Bubble&rsquo;s expansion and the formation of new stars. Instead, this sentence provides specific, precise details elaborating on that information. Choice C is incorrect because \"admittedly\" illogically signals that the information in this sentence provides an exception or caveat to the previous information about the relationship between the Local Bubble&rsquo;s expansion and the formation of new stars. Instead, this sentence provides specific, precise details elaborating on that information.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>In 2021, a model developed by astrophysicist Catherine Zucker and her research team revealed that the same supernovas responsible for the creation and ongoing expansion of the Local Bubble&mdash;a 14-million-year-old cavity in the Milky Way&mdash;are likely responsible for the formation of new stars. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> this model detailed how the bubble&rsquo;s expansion trapped interstellar clouds of gas and dust that became stars upon their eventual collapse.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Hence,</p>"
+      },
+      {
+        "content": "<p>However,</p>"
+      },
+      {
+        "content": "<p>Admittedly,</p>"
+      },
+      {
+        "content": "<p>Specifically,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "a3bf0a9d",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 4,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

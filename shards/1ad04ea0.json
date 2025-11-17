@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of ectomycorrhizae relationships. In this context, &ldquo;reciprocates&rdquo; means responds in kind or degree. The text indicates that the relationship between certain fungi and trees in some habitats is &ldquo;mutually beneficial&rdquo; and involves a &ldquo;symbiotic exchange&rdquo; in which each organism helps the other access an important nutrient. In other words, each organism provides the same kind of benefit it receives: the tree provides a nutrient (carbon) for the fungus and the fungus reciprocates by helping the tree to absorb more of another nutrient (nitrogen). </p><p>Choice A is incorrect because the text emphasizes that the relationship between certain fungi and trees in some habitats involves a &ldquo;symbiotic exchange&rdquo; in which each organism helps the other access an important nutrient. Nothing in the text suggests that the fungus &ldquo;overreacts,&rdquo; or responds too strongly, by allowing the tree to be better able to absorb a beneficial nutrient. Choice C is incorrect because &ldquo;retaliates&rdquo; means responds to a harmful action with a similarly harmful action. The text indicates that the relationship between certain fungi and trees in some habitats is &ldquo;mutually beneficial&rdquo; and involves a &ldquo;symbiotic exchange&rdquo; in which each organism helps the other, not that the relationship is one in which the organisms harm one another.&nbsp;Choice D is incorrect. In this context, &ldquo;deviates&rdquo; would mean departs from an established course or norm. The text explains that the relationship between certain fungi and trees in some habitats involves a &ldquo;symbiotic exchange&rdquo; in which each organism helps the other access an important nutrient. Because the relationship involves benefits for both the fungus and the tree, it wouldn&rsquo;t make sense to say that the fungus deviates by helping the tree be better able to absorb a beneficial nutrient. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>In habitats with limited nutrients, certain fungus species grow on the roots of trees, engaging in mutually beneficial relationships known as ectomycorrhizae: in this symbiotic exchange, the tree provides the fungus with carbon, a nutrient necessary for both species, and the fungus <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> by enhancing the tree&rsquo;s ability to absorb nitrogen, another key nutrient, from the soil.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>overreacts</p>"
+      },
+      {
+        "content": "<p>reciprocates</p>"
+      },
+      {
+        "content": "<p>retaliates</p>"
+      },
+      {
+        "content": "<p>deviates</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "1ad04ea0",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 3,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

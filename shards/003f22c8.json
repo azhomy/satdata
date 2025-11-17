@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is subject-verb agreement. The singular verb \"was\" agrees in number with the singular subject \"every last second.\"</p><p>Choice A is incorrect because the plural verb \"have been\" doesn&rsquo;t agree in number with the singular subject \"every last second.\" Choice B is incorrect because the plural verb \"are\" doesn&rsquo;t agree in number with the singular subject \"every last second.\" Choice D is incorrect because the plural verb \"were\" doesn&rsquo;t agree in number with the singular subject \"every last second.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Every last second of space shuttle mission STS-79, which lasted ten days and three hours, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> carefully monitored by a team of experts.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>have been</p>"
+      },
+      {
+        "content": "<p>are</p>"
+      },
+      {
+        "content": "<p>was</p>"
+      },
+      {
+        "content": "<p>were</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "003f22c8",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 5,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

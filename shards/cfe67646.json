@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. The given point,&nbsp;<math alttext=\"left parenthesis 8 comma 2 right parenthesis\"><mfenced><mrow><mn>8</mn><mo>,</mo><mn>2</mn></mrow></mfenced></math>, is located in the first quadrant in the <em>xy</em>-plane. The system of inequalities in choice A represents all the points in the first quadrant in the <em>xy</em>-plane. Therefore,&nbsp;<math alttext=\"left parenthesis 8 comma 2 right parenthesis\"><mfenced><mrow><mn>8</mn><mo>,</mo><mn>2</mn></mrow></mfenced></math> is a solution to the system of inequalities in choice A.</p>\n<p style=\"text-align: left;\">Alternate approach: Substituting <math alttext=\"8\"><mn>8</mn>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> in the first inequality in choice A, <math alttext=\"x greater than 0\"><mi>x</mi><mo>&gt;</mo><mn>0</mn></math>, yields&nbsp;<math alttext=\"8 greater than 0\"><mn>8</mn><mo>&gt;</mo><mn>0</mn></math>, which is true. Substituting <math alttext=\"2\"><mn>2</mn>\n</math> for <math alttext=\"y\"><mi>y</mi>\n</math> in the second inequality in choice A,&nbsp;<math alttext=\"y greater than 0\"><mi>y</mi><mo>&gt;</mo><mn>0</mn></math>, yields&nbsp;<math alttext=\"2 greater than 0\"><mn>2</mn><mo>&gt;</mo><mn>0</mn></math>, which is true. Since the coordinates of the point&nbsp;<math alttext=\"left parenthesis 8 comma 2 right parenthesis\"><mfenced><mrow><mn>8</mn><mo>,</mo><mn>2</mn></mrow></mfenced></math> make the inequalities <math alttext=\"x greater than 0\"><mi>x</mi><mo>&gt;</mo><mn>0</mn></math> and&nbsp;<math alttext=\"y greater than 0\"><mi>y</mi><mo>&gt;</mo><mn>0</mn></math> true, the point&nbsp;<math alttext=\"left parenthesis 8 comma 2 right parenthesis\"><mfenced><mrow><mn>8</mn><mo>,</mo><mn>2</mn></mrow></mfenced></math> is a solution to the system of inequalities consisting of <math alttext=\"x greater than 0\"><mi>x</mi><mo>&gt;</mo><mn>0</mn></math> and&nbsp;<math alttext=\"y greater than 0\"><mi>y</mi><mo>&gt;</mo><mn>0</mn></math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This system of inequalities represents all the points in the fourth quadrant, not the first quadrant, in the <em>xy</em>-plane.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This system of inequalities represents all the points in the second quadrant, not the first quadrant, in the <em>xy</em>-plane.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This system of inequalities represents all the points in the third quadrant, not the first quadrant, in the <em>xy</em>-plane.</p>",
+    "stem": "<p>The point&nbsp;<math alttext=\"left parenthesis 8 comma 2 right parenthesis\"><mo>(</mo><mrow><mn>8</mn></mrow><mo>,</mo><mrow><mn>2</mn></mrow><mo>)</mo></math> in the <em>xy</em>-plane is a solution to which of the following systems of inequalities?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"x greater than 0\"><mi>x</mi><mo>&#62;</mo><mn>0</mn></math></p>\n<p><math alttext=\"y greater than 0\"><mi>y</mi><mo>&#62;</mo><mn>0</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"x greater than 0\"><mi>x</mi><mo>&#62;</mo><mn>0</mn></math></p>\n<p><math alttext=\"y less than 0\"><mi>y</mi><mo>&#60;</mo><mn>0</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"x less than 0\"><mi>x</mi><mo>&#60;</mo><mn>0</mn></math></p>\n<p><math alttext=\"y greater than 0\"><mi>y</mi><mo>&#62;</mo><mn>0</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"x less than 0\"><mi>x</mi><mo>&#60;</mo><mn>0</mn></math></p>\n<p><math alttext=\"y less than 0\"><mi>y</mi><mo>&#60;</mo><mn>0</mn></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "cfe67646",
+  "skill_cd": "H.E.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Linear inequalities in one or two variables",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

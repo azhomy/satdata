@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. If there are parasites that feed on both snakes and frogs, they could carry <em>BovB</em> from snakes to frogs. HT could occur &ldquo;indirectly&rdquo; through those encounters, which frogs are more likely to survive than snake encounters. </p><p>Choice A is incorrect. The team&rsquo;s conclusion specifically argues that <em>BovB</em> is transmitted from snakes to frogs via HT, and this choice doesn&rsquo;t mention snakes. Choice C is incorrect. The team argues that <em>BovB</em> is transmitted from snakes to frogs via HT, and this answer choice discusses a scenario in which the gene is not transmitted. Choice D is incorrect. Whether or not frog species with <em>BovB</em> are advantaged isn&rsquo;t relevant to the team&rsquo;s conclusion about how the gene is transmitted. </p>",
+    "stem": "<p>Which finding, if true, would most directly support the team&rsquo;s conclusion?</p>",
+    "stimulus": "<p>In vertical inheritance, parents pass genes to their offspring, but in horizontal transfer (HT), one species, often bacteria, passes genetic material to an unrelated species. In a 2022 study, herpetologist Atsushi Kurabayashi and his team investigated HT in multicellular organisms&mdash;namely, snakes and frogs in Madagascar. The team detected <em>BovB</em>&mdash;a gene transmitted vertically in snakes&mdash;in many frog species. The apparent direction of gene transfer seems counterintuitive because frogs usually don&rsquo;t survive encounters with snakes and so wouldn&rsquo;t be able to transmit the newly acquired gene to offspring, but the team concluded that <em>BovB </em>is indeed transmitted from snakes to frogs, either directly or indirectly, via HT.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><em>BovB </em>can be transmitted across frog species through HT.</p>"
+      },
+      {
+        "content": "<p>Parasites known to feed on species of snakes and frogs in which the <em>BovB</em> gene occurs also carry <em>BovB</em>.&nbsp;</p>"
+      },
+      {
+        "content": "<p><em>BovB</em> cannot be reliably transmitted from a snake species to bacteria that are usually encountered by frog species.</p>"
+      },
+      {
+        "content": "<p>Frog species with <em>BovB</em> show few discernible advantages as compared with frog species that do not carry <em>BovB</em>.</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "63e7799d",
+  "skill_cd": "COE",
+  "score_band_range_cd": 7,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

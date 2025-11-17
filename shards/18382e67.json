@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use of possessive determiners. The plural possessive determiner \"their\" agrees in number with the plural noun \"types\" and thus indicates that the more personal subject matter of Marisol&rsquo;s 1968 sculpture takes the place of those types of pop culture references that made Marisol a star.</p><p>Choice A is incorrect because the singular possessive determiner \"its\" doesn&rsquo;t agree in number with the plural noun \"types.\" Choice B is incorrect because \"they&rsquo;re\" is the contraction for \"they are,\" not a possessive determiner. Choice D is incorrect because \"it&rsquo;s\" is the contraction for \"it is\" or \"it has,\" not a possessive determiner.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In Marisol&rsquo;s 1968 sculpture <em>Mi Mama y Yo</em>, gone are the types of pop culture references that made the Parisian-born Venezuelan American artist a star at the height of the pop art movement. In <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> place is a far more personal subject: a sculptural depiction of the artist as a young girl with her mother.&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>its</p>"
+      },
+      {
+        "content": "<p>they&rsquo;re</p>"
+      },
+      {
+        "content": "<p>their</p>"
+      },
+      {
+        "content": "<p>it&rsquo;s</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "18382e67",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 7,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

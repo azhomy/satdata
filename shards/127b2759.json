@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. The given expression can be rewritten as&nbsp;<math alttext=\"d squared plus 8 plus 3\"><msup><mi>d</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mo>+</mo><mn>3</mn></math>. Adding <math alttext=\"8\"><mn>8</mn>\n</math> and <math alttext=\"3\"><mn>3</mn>\n</math> in this expression yields&nbsp;<math alttext=\"d squared plus 11\"><mrow>\n\t<msup>\n\t\t<mi>d</mi>\n\t\t<mn>2</mn>\n\t</msup>\n\t<mo>+</mo>\n\t<mn>11</mn>\n</mrow>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This expression is equivalent to <math alttext=\"d squared plus 8 left parenthesis 3 right parenthesis\"><msup><mi>d</mi><mn>2</mn></msup><mo>+</mo><mn>8</mn><mfenced><mn>3</mn></mfenced></math>.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This expression is equivalent to&nbsp;<math alttext=\"8 plus d squared minus 3\"><mn>8</mn><mo>+</mo><msup><mi>d</mi><mn>2</mn></msup><mo>-</mo><mn>3</mn></math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This expression is equivalent to&nbsp;<math alttext=\"negative 8 plus d squared minus 3\"><mo>-</mo><mn>8</mn><mo>+</mo><msup><mi>d</mi><mn>2</mn></msup><mo>-</mo><mn>3</mn></math>.</p>",
+    "stem": "<p style=\"text-align: left;\">Which expression is equivalent to&nbsp;<math alttext=\"8 plus d squared plus 3\"><mrow><mn>8</mn></mrow><mo>+</mo><msup><mi>d</mi><mn>2</mn></msup><mo>+</mo><mrow><mn>3</mn></mrow></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"d squared plus 24\"><mrow>\n\t<msup>\n\t\t<mi>d</mi>\n\t\t<mn>2</mn>\n\t</msup>\n\t<mo>+</mo>\n\t<mn>24</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"d squared plus 11\"><mrow>\n\t<msup>\n\t\t<mi>d</mi>\n\t\t<mn>2</mn>\n\t</msup>\n\t<mo>+</mo>\n\t<mn>11</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"d squared plus 5\"><mrow>\n\t<msup>\n\t\t<mi>d</mi>\n\t\t<mn>2</mn>\n\t</msup>\n\t<mo>+</mo>\n\t<mn>5</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"d squared minus 11\"><mrow>\n\t<msup>\n\t\t<mi>d</mi>\n\t\t<mn>2</mn>\n\t</msup>\n\t<mo>-</mo>\n\t<mn>11</mn>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "127b2759",
+  "skill_cd": "P.A.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Equivalent expressions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

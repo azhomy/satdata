@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. It&rsquo;s given that it takes the machine <math alttext=\"10\"><mn>10</mn>\n</math> minutes to make a large box. It's also given that <math alttext=\"x\"><mi>x</mi>\n</math> represents the possible number of large boxes the machine can make each day. Multiplying <math alttext=\"10\"><mn>10</mn>\n</math> by <math alttext=\"x\"><mi>x</mi>\n</math> gives <math alttext=\"10 x\"><mrow>\n\t<mn>10</mn>\n\t<mi>x</mi>\n</mrow>\n</math>, which represents the amount of time spent making large boxes. It&rsquo;s given that it takes the machine <math alttext=\"5\"><mn>5</mn>\n</math> minutes to make a small box. It's also given that <math alttext=\"y\"><mi>y</mi>\n</math> represents the possible number of small boxes the machine can make each day. Multiplying <math alttext=\"5\"><mn>5</mn>\n</math> by <math alttext=\"y\"><mi>y</mi>\n</math> gives <math alttext=\"5 y\"><mrow>\n\t<mn>5</mn>\n\t<mi>y</mi>\n</mrow>\n</math>, which represents the amount of time spent making small boxes. Combining the amount of time spent making <math alttext=\"x\"><mi>x</mi>\n</math> large boxes and <math alttext=\"y\"><mi>y</mi>\n</math> small boxes yields <math alttext=\"10 x plus 5 y\"><mrow>\n\t<mrow>\n\t\t<mn>10</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>+</mo>\n\t<mrow>\n\t\t<mn>5</mn>\n\t\t<mi>y</mi>\n\t</mrow>\n</mrow>\n</math>. It&rsquo;s given that the machine makes boxes for a total of <math alttext=\"700\"><mn>700</mn>\n</math> minutes each day. Therefore <math alttext=\"10 x plus 5 y equals 700\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>10</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mrow>\n\t\t\t<mn>5</mn>\n\t\t\t<mi>y</mi>\n\t\t</mrow>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>700</mn>\n</mrow>\n</math> represents the possible number of large boxes, <math alttext=\"x\"><mi>x</mi>\n</math>, and small boxes, <math alttext=\"y\"><mi>y</mi>\n</math>, the machine can make each day.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from associating the time of <math alttext=\"10\"><mn>10</mn>\n</math> minutes with small, rather than large, boxes and the time of <math alttext=\"5\"><mn>5</mn>\n</math> minutes with large, rather than small, boxes.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual errors.</p>",
+    "stem": "<p style=\"text-align: left;\">A machine makes large boxes or small boxes, one at a time, for a total of <math alttext=\"700\"><mn>700</mn>\n</math> minutes each day. It takes the machine <math alttext=\"10\"><mn>10</mn>\n</math> minutes to make a large box or <math alttext=\"5\"><mn>5</mn>\n</math> minutes to make a small box. Which equation represents the possible number of large boxes, <math alttext=\"x\"><mi>x</mi>\n</math>, and small boxes, <math alttext=\"y\"><mi>y</mi>\n</math>, the machine can make each day?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"5 x plus 10 y equals 700\"><mn>5</mn><mi>x</mi><mo>+</mo><mn>10</mn><mi>y</mi><mo>=</mo><mn>700</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"10 x plus 5 y equals 700\"><mn>10</mn><mi>x</mi><mo>+</mo><mn>5</mn><mi>y</mi><mo>=</mo><mn>700</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"left parenthesis x plus y right parenthesis left parenthesis 10 plus 5 right parenthesis equals 700\"><mfenced><mrow><mi>x</mi><mo>+</mo><mi>y</mi></mrow></mfenced><mfenced><mrow><mn>10</mn><mo>+</mo><mn>5</mn></mrow></mfenced><mo>=</mo><mn>700</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"left parenthesis 10 plus x right parenthesis left parenthesis 5 plus y right parenthesis equals 700\"><mfenced><mrow><mn>10</mn><mo>+</mo><mi>x</mi></mrow></mfenced><mfenced><mrow><mn>5</mn><mo>+</mo><mi>y</mi></mrow></mfenced><mo>=</mo><mn>700</mn></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "ebf8d2b7",
+  "skill_cd": "H.C.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Linear equations in two variables",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

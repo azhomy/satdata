@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice C is correct. It&rsquo;s given that <math alttext=\"16 x plus 30 equals 190\"><mn>16</mn><mi>x</mi><mo>+</mo><mn>30</mn><mo>=</mo><mn>190</mn></math>. Subtracting <math alttext=\"30\"><mn>30</mn>\n</math> from each side of this equation yields <math alttext=\"16 x equals 160\"><mn>16</mn><mi>x</mi><mo>=</mo><mn>160</mn></math>. Therefore, the equation <math alttext=\"16 x equals 160\"><mn>16</mn><mi>x</mi><mo>=</mo><mn>160</mn></math> is equivalent to the given equation and has the same solution.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"16 x plus 30 equals 190\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>16</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>30</mn>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>190</mn>\n</mrow>\n</math></p>\n<p style=\"text-align: left;\">Which equation has the same solution as the given equation?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"16 x equals 30\"><mrow>\n\t<mrow>\n\t\t<mn>16</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>30</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"16 x equals 130\"><mrow>\n\t<mrow>\n\t\t<mn>16</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>130</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"16 x equals 160\"><mrow>\n\t<mrow>\n\t\t<mn>16</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>160</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"16 x equals 190\"><mrow>\n\t<mrow>\n\t\t<mn>16</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>190</mn>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "da2e9202",
+  "skill_cd": "H.A.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Linear equations in one variable",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is the use of finite and nonfinite verb forms within a sentence. The nonfinite to-infinitive &ldquo;to tell&rdquo; is correctly used to form a nonfinite (infinitive) clause that explains the reason Engle uses poetry in her novel. </p><p>Choice A is incorrect because the finite present tense verb &ldquo;tells&rdquo; can&rsquo;t be used in this way to explain the reason that Engle uses poetry in her novel.&nbsp;Choice B is incorrect because the finite past tense verb &ldquo;told&rdquo; can&rsquo;t be used in this way to explain the reason that Engle uses poetry in her novel. Choice C is incorrect because the finite present progressive tense verb &ldquo;is telling&rdquo; can&rsquo;t be used in this way to explain the reason that Engle uses poetry in her novel.&nbsp;</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In the historical novel <em>The Surrender Tree</em>, Cuban American author Margarita Engle uses poetry rather than prose <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the true story of Cuban folk hero Rosa La Bayamesa.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>tells</p>"
+      },
+      {
+        "content": "<p>told</p>"
+      },
+      {
+        "content": "<p>is telling</p>"
+      },
+      {
+        "content": "<p>to tell</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "e3b72630",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 3,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is the use of possessive nouns. The singular possessive noun \"Moon&rsquo;s\" correctly indicates that there is only one Moon, and it has a gravitational pull.</p><p>Choice B is incorrect because the context requires the singular possessive noun \"Moon&rsquo;s,\" not the plural noun \"Moons.\" Choice C is incorrect because the context requires the singular possessive noun \"Moon&rsquo;s,\" not the plural possessive noun \"Moons&rsquo;.\" Choice D is incorrect because the context requires the singular possessive noun \"Moon&rsquo;s,\" not the singular noun \"Moon.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Earth is not a perfect sphere. Due to the <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> gravitational pull, Earth bulges out on the sides closest to and farthest from the Moon. This distorting pull is known as a tidal force, and it is responsible for the changes in water levels that are called high and low tides.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Moon&rsquo;s</p>"
+      },
+      {
+        "content": "<p>Moons</p>"
+      },
+      {
+        "content": "<p>Moons&rsquo;</p>"
+      },
+      {
+        "content": "<p>Moon</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "b260c65a",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 2,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

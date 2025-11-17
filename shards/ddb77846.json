@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. \"Nevertheless\" logically signals that the claim in the sentence&mdash;that the speaker could visit every state in the US and not find the oldest public library in the Western Hemisphere&mdash;is true despite the previous claim about the speaker seeking out old public libraries.</p><p>Choice A is incorrect because \"as a result\" illogically signals that the claim in the sentence is a consequence of the previous claim about the speaker seeking out old public libraries. Instead, the claim is true despite the previous claim. Choice C is incorrect because \"earlier\" illogically signals that the claim in the sentence occurs earlier in a chronological sequence of events than the previous claim about the speaker seeking out old public libraries. Instead, the claim is true despite the previous claim. Choice D is incorrect because \"in other words\" illogically signals that the claim in the sentence is merely a paraphrase or restatement of the previous claim about the speaker seeking out old public libraries. Instead, the claim is true despite the previous claim.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>My interest in old public libraries has led me to seek them out whenever I visit a new part of the United States. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> I could visit every state in the US and still not find the oldest public library in the Western Hemisphere. That library, the Biblioteca Palafoxiana, is located in Puebla, Mexico.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>As a result,</p>"
+      },
+      {
+        "content": "<p>Nevertheless,</p>"
+      },
+      {
+        "content": "<p>Earlier,</p>"
+      },
+      {
+        "content": "<p>In other words,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "ddb77846",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 4,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of Samuel R. Delany&rsquo;s character Rydra Wong. As used in this context, &ldquo;atypical&rdquo; would mean unrepresentative or not common. The text indicates that Wong is one of &ldquo;nearly a dozen&rdquo; characters in Delany&rsquo;s novels who are poets or writers. This context conveys that being a poet isn&rsquo;t an atypical occupation for a character in one of Delany&rsquo;s works. &nbsp;</p><p>Choice A is incorrect because &ldquo;infallible&rdquo; means to be accurate or without fault, which wouldn&rsquo;t make sense in context. The text focuses on the fact that Delany has written many characters who are poets and writers. This context suggests that the occupation isn&rsquo;t atypical for Delany, not that the occupation isn&rsquo;t infallible, or problematic.&nbsp;Choice C is incorrect because &ldquo;lucrative&rdquo; means to be profitable, which wouldn&rsquo;t make sense in context. If writing poet characters weren&rsquo;t profitable, it wouldn&rsquo;t be logical to explain this by citing that Delany gave many of his characters the same occupation.&nbsp;Choice D is incorrect because &ldquo;tedious&rdquo; means to be boring, which wouldn&rsquo;t make sense in context. The text focuses on the fact that Delany has written many characters who are poets and writers. This context suggests that the occupation isn&rsquo;t atypical for Delany, not that the occupation isn&rsquo;t tedious. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Rydra Wong, the protagonist of Samuel R. Delany&rsquo;s 1966 novel <em>Babel-17</em>, is a poet, an occupation which, in Delany&rsquo;s work, is not <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span>: nearly a dozen of the characters that populate his novels are poets or writers.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>infallible</p>"
+      },
+      {
+        "content": "<p>atypical</p>"
+      },
+      {
+        "content": "<p>lucrative</p>"
+      },
+      {
+        "content": "<p>tedious</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "6a1194e8",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 4,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

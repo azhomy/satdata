@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. It&rsquo;s given that the value of <math alttext=\"z\"><mi>z</mi>\n</math> is <math alttext=\"1.13\"><mn>1.13</mn></math> times <math alttext=\"100\"><mn>100</mn>\n</math>. This can be written as <math alttext=\"z equals left parenthesis 1.13 right parenthesis left parenthesis 100 right parenthesis\"><mi>z</mi><mo>=</mo><mfenced><mn>1.13</mn></mfenced><mfenced><mn>100</mn></mfenced></math>, which is equivalent to <math alttext=\"z equals left parenthesis 1 plus 0.13 right parenthesis left parenthesis 100 right parenthesis\"><mi>z</mi><mo>=</mo><mfenced><mrow><mn>1</mn><mo>+</mo><mn>0.13</mn></mrow></mfenced><mo>(</mo><mn>100</mn><mo>)</mo></math>, or <math alttext=\"z equals left parenthesis 1 plus StartFraction 13 Over 100 EndFraction right parenthesis left parenthesis 100 right parenthesis\"><mi>z</mi><mo>=</mo><mfenced><mrow><mn>1</mn><mo>+</mo><mfrac><mn>13</mn><mn>100</mn></mfrac></mrow></mfenced><mfenced><mn>100</mn></mfenced></math>. It follows that the value of <math alttext=\"z\"><mi>z</mi>\n</math> is <math alttext=\"100 percent sign\"><mn>100</mn><mo>%</mo></math> of <math alttext=\"100\"><mn>100</mn>\n</math> plus <math alttext=\"13 percent sign\"><mn>13</mn><mo>%</mo></math> of <math alttext=\"100\"><mn>100</mn>\n</math>. Therefore, the value of <math alttext=\"z\"><mi>z</mi>\n</math> is <math alttext=\"13 percent sign\"><mn>13</mn><mo>%</mo></math> greater than <math alttext=\"100\"><mn>100</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This gives a value of <math alttext=\"z\"><mi>z</mi>\n</math> that is <math alttext=\"1.113\"><mn>1.113</mn>\n</math>, not <math alttext=\"1.13\"><mn>1.13</mn>\n</math>, times <math alttext=\"100\"><mn>100</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This gives a value of <math alttext=\"z\"><mi>z</mi>\n</math> that is <math alttext=\"2.30\"><mn>2.30</mn>\n</math>, not <math alttext=\"1.13\"><mn>1.13</mn>\n</math>, times <math alttext=\"100\"><mn>100</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This gives a value of <math alttext=\"z\"><mi>z</mi>\n</math> that is <math alttext=\"3.13\"><mn>3.13</mn>\n</math>, not <math alttext=\"1.13\"><mn>1.13</mn>\n</math>, times <math alttext=\"100\"><mn>100</mn>\n</math>.</p>",
+    "stem": "<p style=\"text-align: left;\">The value of <math alttext=\"z\"><mi>z</mi>\n</math> is <math alttext=\"1.13\"><mn>1.13</mn>\n</math> times <math alttext=\"100\"><mn>100</mn>\n</math>. The value of <math alttext=\"z\"><mi>z</mi>\n</math> is what percent greater than <math alttext=\"100\"><mn>100</mn>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"11.3\"><mn>11.3</mn>\n</math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"13\"><mn>13</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"130\"><mn>130</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"213\"><mn>213</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "709e04de",
+  "skill_cd": "Q.B.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Percentages",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

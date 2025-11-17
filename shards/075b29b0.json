@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. The given expression can be rewritten as <math alttext=\"left parenthesis 9 x cubed plus 6 x cubed right parenthesis plus 5 x squared plus 5 x plus left parenthesis 7 minus 5 right parenthesis\"><mfenced><mrow><mn>9</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>6</mn><msup><mi>x</mi><mn>3</mn></msup></mrow></mfenced><mo>+</mo><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn><mi>x</mi><mo>+</mo><mfenced><mrow><mn>7</mn><mo>-</mo><mn>5</mn></mrow></mfenced></math>. Combining like terms in this expression yields <math alttext=\"15 x cubed plus 5 x squared plus 5 x plus 2\"><mn>15</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>2</mn></math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p>Which expression is equivalent to <math alttext=\"left parenthesis 9 x cubed plus 5 x plus 7 right parenthesis plus left parenthesis 6 x cubed plus 5 x squared minus 5 right parenthesis\"><mfenced><mrow><mn>9</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>7</mn></mrow></mfenced><mo>+</mo><mfenced><mrow><mn>6</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>5</mn></mrow></mfenced></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"15 x Superscript 6 plus 5 x squared minus 5 x minus 35\"><mrow>\n\t<mrow>\n\t\t<mn>15</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>6</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>+</mo>\n\t<mrow>\n\t\t<mn>5</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>-</mo>\n\t<mrow>\n\t\t<mn>5</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>-</mo>\n\t<mn>35</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"15 x cubed plus 10 x squared plus 2\"><mrow>\n\t<mrow>\n\t\t<mn>15</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>3</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>+</mo>\n\t<mrow>\n\t\t<mn>10</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>+</mo>\n\t<mn>2</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"15 x Superscript 6 plus 5 x squared plus 5 x plus 2\"><mrow>\n\t<mrow>\n\t\t<mn>15</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>6</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>+</mo>\n\t<mrow>\n\t\t<mn>5</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>+</mo>\n\t<mrow>\n\t\t<mn>5</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>+</mo>\n\t<mn>2</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"15 x cubed plus 5 x squared plus 5 x plus 2\"><mrow>\n\t<mrow>\n\t\t<mn>15</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>3</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>+</mo>\n\t<mrow>\n\t\t<mn>5</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>+</mo>\n\t<mrow>\n\t\t<mn>5</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>+</mo>\n\t<mn>2</mn>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "075b29b0",
+  "skill_cd": "P.A.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Equivalent expressions",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

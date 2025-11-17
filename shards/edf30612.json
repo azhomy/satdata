@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. \"By contrast\" logically signals that the information about how Massey defined space&mdash;by focusing on socio-political forces&mdash;contrasts with the information in the previous clause, which discusses quantitative analytical approaches and spatial technologies.</p><p>Choice A is incorrect because \"for example\" illogically signals that the information that follows in the sentence exemplifies the quantitative analytical approaches to defining space described previously. Instead, the information about Massey&rsquo;s socio-political focus presents a contrasting approach. Choice C is incorrect because \"as such\" illogically signals that the information that follows in the sentence is a direct result or logical consequence of the quantitative analytical approaches to defining space described previously. Instead, the information about Massey&rsquo;s socio-political focus presents a contrasting approach. Choice D is incorrect because \"likewise\" illogically signals that the information that follows in the sentence is similar to the quantitative analytical approaches to defining space described previously. Instead, the information about Massey&rsquo;s socio-political focus presents a contrasting approach.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>In the late twentieth century, scholars directed much discussion toward issues of spatiality. Adherents to quantitative analytical approaches delineated space with the use of GIS spatial technologies; <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> cultural geographer Doreen Massey defined space as the product of &ldquo;an ever-shifting social geometry of power and signification,&rdquo; focusing instead on socio-political forces.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>for example,</p>"
+      },
+      {
+        "content": "<p>by contrast,</p>"
+      },
+      {
+        "content": "<p>as such,</p>"
+      },
+      {
+        "content": "<p>likewise,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "edf30612",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 6,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

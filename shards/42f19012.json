@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is correct. Since <math alttext=\"StartFraction 12 Over 12 EndFraction equals 1\"><mfrac><mn>12</mn><mn>12</mn></mfrac><mo>=</mo><mn>1</mn></math>, multiplying the exponent of the given expression by <math alttext=\"StartFraction 12 Over 12 EndFraction\"><mfrac><mn>12</mn><mn>12</mn></mfrac></math> yields an equivalent expression: <math alttext=\"a Superscript left parenthesis StartFraction 11 Over 12 EndFraction right parenthesis left parenthesis StartFraction 12 Over 12 EndFraction right parenthesis Baseline equals a Superscript left parenthesis StartFraction 132 Over 144 EndFraction right parenthesis\"><msup><mi>a</mi><mrow><mfenced><mfrac><mn>11</mn><mn>12</mn></mfrac></mfenced><mfenced><mfrac><mn>12</mn><mn>12</mn></mfrac></mfenced></mrow></msup><mo>=</mo><msup><mi>a</mi><mfenced><mfrac><mn>132</mn><mn>144</mn></mfrac></mfenced></msup></math>. Since&nbsp;<math alttext=\"StartFraction 132 Over 144 EndFraction equals 132 left parenthesis StartFraction 1 Over 144 EndFraction right parenthesis\"><mfrac><mn>132</mn><mn>144</mn></mfrac><mo>=</mo><mn>132</mn><mfenced><mfrac><mn>1</mn><mn>144</mn></mfrac></mfenced></math>, the expression&nbsp;<math alttext=\"a Superscript StartFraction 132 Over 144 EndFraction\"><msup><mi>a</mi><mfrac><mn>132</mn><mn>144</mn></mfrac></msup></math> can be rewritten as <math alttext=\"a Superscript left parenthesis 132 right parenthesis left parenthesis StartFraction 1 Over 144 EndFraction right parenthesis\"><msup><mi>a</mi><mrow><mfenced><mn>132</mn></mfenced><mfenced><mfrac><mn>1</mn><mn>144</mn></mfrac></mfenced></mrow></msup></math>. Applying properties of exponents, this expression can be rewritten as <math alttext=\"left parenthesis a Superscript 132 Baseline right parenthesis Superscript StartFraction 1 Over 144 EndFraction\"><msup><mfenced><msup><mi>a</mi><mn>132</mn></msup></mfenced><mfrac><mn>1</mn><mn>144</mn></mfrac></msup></math>. An expression of the form <math alttext=\"left parenthesis m right parenthesis Superscript StartFraction 1 Over k EndFraction\"><msup><mfenced><mi>m</mi></mfenced><mfrac><mn>1</mn><mi>k</mi></mfrac></msup></math>, where <math alttext=\"m greater than 0\"><mi>m</mi><mo>&gt;</mo><mn>0</mn></math> and <math alttext=\"k greater than 0\"><mi>k</mi><mo>&gt;</mo><mn>0</mn></math>, is equivalent to <math alttext=\"RootIndex k StartRoot m EndRoot\"><mroot><mi>m</mi><mi>k</mi></mroot></math>. Therefore, <math alttext=\"left parenthesis a Superscript 132 Baseline right parenthesis Superscript StartFraction 1 Over 144 EndFraction\"><msup><mfenced><msup><mi>a</mi><mn>132</mn></msup></mfenced><mfrac><mn>1</mn><mn>144</mn></mfrac></msup></math> is equivalent to <math alttext=\"RootIndex 144 StartRoot a Superscript 132 Baseline EndRoot\"><mroot><msup><mi>a</mi><mn>132</mn></msup><mn>144</mn></mroot></math>.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.&nbsp;</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.&nbsp;</p>\n<p>Choice D is incorrect and may result from conceptual or calculation errors.&nbsp;</p>",
+    "stem": "<p>Which expression is equivalent to <math alttext=\"a Superscript StartFraction 11 Over 12 EndFraction\"><msup>\n\t<mi>a</mi>\n\t<mfrac>\n\t\t<mn>11</mn>\n\t\t<mn>12</mn>\n\t</mfrac>\n</msup>\n</math>, where <math alttext=\"a greater than 0\"><mi>a</mi><mo>&#62;</mo><mn>0</mn></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"RootIndex 12 StartRoot a Superscript 132 Baseline EndRoot\"><mroot>\n\t<msup>\n\t\t<mi>a</mi>\n\t\t<mn>132</mn>\n\t</msup>\n\t<mn>12</mn>\n</mroot>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"RootIndex 144 StartRoot a Superscript 132 Baseline EndRoot\"><mroot>\n\t<msup>\n\t\t<mi>a</mi>\n\t\t<mn>132</mn>\n\t</msup>\n\t<mn>144</mn>\n</mroot>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"RootIndex 121 StartRoot a Superscript 132 Baseline EndRoot\"><mroot>\n\t<msup>\n\t\t<mi>a</mi>\n\t\t<mn>132</mn>\n\t</msup>\n\t<mn>121</mn>\n</mroot>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"RootIndex 11 StartRoot a Superscript 132 Baseline EndRoot\"><mroot>\n\t<msup>\n\t\t<mi>a</mi>\n\t\t<mn>132</mn>\n\t</msup>\n\t<mn>11</mn>\n</mroot>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "42f19012",
+  "skill_cd": "P.A.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Equivalent expressions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

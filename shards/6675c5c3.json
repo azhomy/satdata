@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The text states that the narrator couldn&rsquo;t remember what his Radha Aunty looked like, so he went to look at the family photographs she was in. </p><p>Choice A is incorrect. There&rsquo;s no mention of any story that the narrator is writing. Rather, we&rsquo;re told that the narrator couldn&rsquo;t remember what his aunt looked like, so he went to look at the family photographs she was in. Choice B is incorrect. The text doesn&rsquo;t mention how the narrator&rsquo;s father dressed. Rather, we&rsquo;re told that the narrator couldn&rsquo;t remember what his aunt looked like, so he went to look at the family photographs she was in. Choice D is incorrect. The text doesn&rsquo;t mention any events shown in the photographs. Rather, we&rsquo;re told that the narrator couldn&rsquo;t remember what his aunt looked like, so he went to look at the family photographs she was in. </p>",
+    "stem": "<p>According to the text, why does the narrator consult some family photographs?</p>",
+    "stimulus": "<p>The following text is from Shyam Selvadurai&rsquo;s 1994 novel <em>Funny Boy. </em>The seven-year-old narrator lives with his family in Sri Lanka. Radha Aunty is the narrator&rsquo;s aunt.</p>\n<p>Radha Aunty, who was the youngest in my father&rsquo;s family, had left for America four years ago when I was three, and I could not remember what she looked like. I went into the corridor to look at the family photographs that were hung there. But all the pictures were old ones, taken when Radha Aunty was a baby or young girl. Try as I might, I couldn&rsquo;t get an idea of what she looked like now. My imagination, however, was quick to fill in this void.</p>\n<p>&copy;1994 by Shyam Selvadurai.<em>&nbsp;</em></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>He wants to use the photographs as inspiration for a story he is writing.&nbsp;</p>"
+      },
+      {
+        "content": "<p>He is curious about how his father dressed a long time ago.&nbsp;</p>"
+      },
+      {
+        "content": "<p>He hopes the photographs will help him recall what his aunt looked like. &nbsp;</p>"
+      },
+      {
+        "content": "<p>He wants to remind his aunt of an event that is shown in an old photograph.&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "6675c5c3",
+  "skill_cd": "CID",
+  "score_band_range_cd": 1,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

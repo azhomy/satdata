@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. \"Conversely\" logically signals that the information in this sentence&mdash;that countries with proportional-representation electoral systems tend toward multi-partyism&mdash;contrasts with the previous information about countries with single-ballot majoritarian elections, which tend to have two-party systems.</p><p>Choice A is incorrect because \"subsequently\" illogically signals that the information in this sentence about countries with proportional-representation electoral systems occurs later in a chronological sequence of events than the information in the previous sentence. Instead, it contrasts with the previous information. Choice C is incorrect because \"for instance\" illogically signals that the information in this sentence about countries with proportional-representation electoral systems is an example supporting the previous statement about countries with single-ballot majoritarian elections. Instead, it contrasts with the previous statement. Choice D is incorrect because \"in other words\" illogically signals that the information in this sentence about countries with proportional-representation electoral systems is a paraphrase or restatement of the previous information about countries with single-ballot majoritarian elections. Instead, it contrasts with the previous information.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>According to Duverger&rsquo;s law, countries with single-ballot majoritarian elections for single-member districts tend to polarize into two-party systems, wherein dueling political parties consistently dominate the political system. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> countries with proportional-representation electoral systems tend to support multi-partyism, under which power gets distributed among many political parties.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Subsequently,</p>"
+      },
+      {
+        "content": "<p>Conversely,</p>"
+      },
+      {
+        "content": "<p>For instance,</p>"
+      },
+      {
+        "content": "<p>In other words,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "6d883838",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 5,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

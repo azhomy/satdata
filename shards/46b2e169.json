@@ -1,0 +1,24 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"StartFraction 13 Over 50 EndFraction\"><mfrac><mn>13</mn><mn>50</mn></mfrac></math>. It's given that a box contains <math alttext=\"13\"><mn>13</mn>\n</math> red pens and <math alttext=\"37\"><mn>37</mn>\n</math> blue pens. If one of these pens is selected at random, the probability of selecting a red pen is the number of red pens in the box divided by the number of red and blue pens in the box. The number of red and blue pens in the box is <math alttext=\"13 plus 37\"><mn>13</mn><mo>+</mo><mn>37</mn></math>, or <math alttext=\"50\"><mn>50</mn>\n</math>. Since there are <math alttext=\"13\"><mn>13</mn>\n</math> red pens in the box, it follows that the probability of selecting a red pen is <math alttext=\"StartFraction 13 Over 50 EndFraction\"><mfrac>\n<mn>13</mn>\n<mn>50</mn>\n</mfrac>\n</math>. Note that 13/50 and .26 are examples of ways to enter a correct answer.</p>",
+    "stem": "<p style=\"text-align: left;\">A box contains <math alttext=\"13\"><mn>13</mn>\n</math> red pens and <math alttext=\"37\"><mn>37</mn>\n</math> blue pens. If one of these pens is selected at random, what is the probability of selecting a red pen? (Express your answer as a decimal or fraction, not as a percent.)</p>",
+    "type": "spr",
+    "answerOptions": [],
+    "correct_answer": [
+      ".26",
+      "13/50"
+    ]
+  },
+  "questionId": "46b2e169",
+  "skill_cd": "Q.E.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Probability and conditional probability",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": false
+}

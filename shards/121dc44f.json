@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice C is correct. It's given that the population of City A increased by <math alttext=\"7 percent sign\"><mn>7</mn><mo>%</mo></math> from <math alttext=\"20 15\"><mn>20</mn>\n<mn>15</mn>\n</math> to <math alttext=\"20 16\"><mn>20</mn>\n<mn>16</mn>\n</math>. Therefore, the population of City A in <math alttext=\"20 16\"><mn>20</mn>\n<mn>16</mn>\n</math> includes <math alttext=\"100 percent sign\"><mn>100</mn><mo>%</mo></math> of the population of City A in <math alttext=\"20 15\"><mn>20</mn>\n<mn>15</mn>\n</math> plus an additional <math alttext=\"7 percent sign\"><mn>7</mn><mo>%</mo></math> of the population of City A in <math alttext=\"20 15\"><mn>20</mn>\n<mn>15</mn>\n</math>. This means that the population of City A in <math alttext=\"20 16\"><mn>20</mn>\n<mn>16</mn>\n</math> is <math alttext=\"107 percent sign\"><mn>107</mn><mo>%</mo></math> of the population in <math alttext=\"20 15\"><mn>20</mn>\n<mn>15</mn>\n</math>. Thus, the population of City A in <math alttext=\"20 16\"><mn>20</mn>\n<mn>16</mn>\n</math> is <math alttext=\"StartFraction 107 Over 100 EndFraction\"><mfrac>\n\t<mn>107</mn>\n\t<mn>100</mn>\n</mfrac>\n</math>, or <math alttext=\"1.07\"><mn>1.07</mn>\n</math>, times the <math alttext=\"20 15\"><mn>20</mn>\n<mn>15</mn>\n</math> population. Therefore, the value of <math alttext=\"k\"><mi>k</mi>\n</math> is <math alttext=\"1.07\"><mn>1.07</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This would be the value of <math alttext=\"k\"><mi>k</mi>\n</math> if the population in <math alttext=\"20 16\"><mn>20</mn>\n<mn>16</mn>\n</math> was <math alttext=\"7 percent sign\"><mn>7</mn><mo>%</mo></math> of the population in <math alttext=\"20 15\"><mn>20</mn>\n<mn>15</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This would be the value of <math alttext=\"k\"><mi>k</mi>\n</math> if the population in <math alttext=\"20 16\"><mn>20</mn>\n<mn>16</mn>\n</math> was <math alttext=\"70 percent sign\"><mn>70</mn><mo>%</mo></math> of the population in <math alttext=\"20 15\"><mn>20</mn>\n<mn>15</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This would be the value of <math alttext=\"k\"><mi>k</mi>\n</math> if the population increased by <math alttext=\"70 percent sign\"><mn>70</mn><mo>%</mo></math>, not <math alttext=\"7 percent sign\"><mn>7</mn><mo>%</mo></math>, from <math alttext=\"20 15\"><mn>20</mn>\n<mn>15</mn>\n</math> to <math alttext=\"20 16\"><mn>20</mn>\n<mn>16</mn>\n</math>.</p>",
+    "stem": "<p>The population of City A increased by <math alttext=\"7 percent sign\"><mrow><mn>7</mn></mrow><mo>%</mo></math> from <math alttext=\"2015\"><mn>2015</mn></math> to <math alttext=\"2016\"><mn>2016</mn></math>. If the <math alttext=\"2016\"><mn>2016</mn></math> population is <math alttext=\"k\"><mi>k</mi>\n</math> times the <math alttext=\"2015\"><mn>2015</mn></math> population, what is the value of <math alttext=\"k\"><mi>k</mi>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"0.07\"><mrow><mn>0.07</mn></mrow></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"0.7\"><mrow><mn>0.7</mn></mrow></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"1.07\"><mrow><mn>1.07</mn></mrow></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"1.7\"><mrow><mn>1.7</mn></mrow></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "121dc44f",
+  "skill_cd": "Q.B.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Percentages",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

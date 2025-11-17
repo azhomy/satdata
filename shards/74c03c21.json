@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. If the bus traveled at an average speed of <math alttext=\"55 miles per hour left parenthesis mph right parenthesis\"><mn>55</mn><mo>&#160;</mo><mtext>miles</mtext><mo>&#160;</mo><mtext>per</mtext><mo>&#160;</mo><mtext>hour</mtext><mo>&#160;</mo><mfenced><mtext>mph</mtext></mfenced></math> on the highway for <math alttext=\"x\"><mi>x</mi>\n</math> hours, then the bus traveled <math alttext=\"55 x\"><mrow>\n\t<mn>55</mn>\n\t<mi>x</mi>\n</mrow>\n</math> miles on the highway. If the bus traveled at an average speed of <math alttext=\"25 mph\"><mn>25</mn><mo>&#160;</mo><mtext>mph</mtext></math> on local roads for <math alttext=\"y\"><mi>y</mi>\n</math> hours, then the bus traveled <math alttext=\"25 y\"><mrow>\n\t<mn>25</mn>\n\t<mi>y</mi>\n</mrow>\n</math> miles on local roads. It's given that the trip was <math alttext=\"160\"><mn>160</mn>\n</math> miles. This can be represented by the equation <math alttext=\"55 x plus 25 y equals 160\"><mn>55</mn><mi>x</mi><mo>+</mo><mn>25</mn><mi>y</mi><mo>=</mo><mn>160</mn></math>. It's also given that the trip took <math alttext=\"4\"><mn>4</mn>\n</math> hours. This can be represented by the equation <math alttext=\"x plus y equals 4\"><mrow>\n\t<mrow>\n\t\t<mi>x</mi>\n\t\t<mo>+</mo>\n\t\t<mi>y</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>4</mn>\n</mrow>\n</math>. Therefore, the system consisting of the equations&nbsp;<math alttext=\"55 x plus 25 y equals 160\"><mn>55</mn><mi>x</mi><mo>+</mo><mn>25</mn><mi>y</mi><mo>=</mo><mn>160</mn></math> and <math alttext=\"x plus y equals 4\"><mrow>\n\t<mrow>\n\t\t<mi>x</mi>\n\t\t<mo>+</mo>\n\t\t<mi>y</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>4</mn>\n</mrow>\n</math> represents this situation.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This system of equations represents a situation where the trip was <math alttext=\"4\"><mn>4</mn>\n</math> miles and took <math alttext=\"160\"><mn>160</mn>\n</math> hours.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This system of equations represents a situation where the trip was <math alttext=\"4\"><mn>4</mn>\n</math> miles and took <math alttext=\"160\"><mn>160</mn>\n</math> hours, and the bus traveled at an average speed of <math alttext=\"25 mph\"><mn>25</mn><mo>&#160;</mo><mtext>mph</mtext></math> on the highway and&nbsp;<math alttext=\"55 mph\"><mn>55</mn><mo>&#160;</mo><mtext>mph</mtext></math> on local roads.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This system of equations represents a situation where the bus traveled at an average speed of&nbsp;<math alttext=\"25 mph\"><mn>25</mn><mo>&#160;</mo><mtext>mph</mtext></math> on the highway and&nbsp;<math alttext=\"55 mph\"><mn>55</mn><mo>&#160;</mo><mtext>mph</mtext></math> on local roads.</p>",
+    "stem": "<p style=\"text-align: left;\">A bus traveled on the highway and on local roads to complete a trip of&nbsp;<math alttext=\"160 miles\"><mn>160</mn><mo>&#160;</mo><mtext>miles</mtext></math>. The trip took <math alttext=\"4 hours\"><mn>4</mn><mo>&#160;</mo><mtext>hours</mtext></math>. The bus traveled at an average speed of <math alttext=\"55 miles per hour left parenthesis mph right parenthesis\"><mn>55</mn><mo>&#160;</mo><mtext>miles</mtext><mo>&#160;</mo><mtext>per</mtext><mo>&#160;</mo><mtext>hour</mtext><mo>&#160;</mo><mfenced><mtext>mph</mtext></mfenced></math>&nbsp;on the highway and an average speed of <math alttext=\"25 mph\"><mn>25</mn><mo>&#160;</mo><mtext>mph</mtext></math>&nbsp;on local roads. If <math alttext=\"x\"><mi>x</mi>\n</math> is the time, in hours, the bus traveled on the highway and <math alttext=\"y\"><mi>y</mi>\n</math> is the time, in hours, it traveled on local roads, which system of equations represents this situation?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"55 x plus 25 y equals 4\"><mn>55</mn><mi>x</mi><mo>+</mo><mn>25</mn><mi>y</mi><mo>=</mo><mn>4</mn></math><br /><math alttext=\"x plus y equals 160\"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>160</mn></math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"55 x plus 25 y equals 160\"><mn>55</mn><mi>x</mi><mo>+</mo><mn>25</mn><mi>y</mi><mo>=</mo><mn>160</mn></math><br /><math alttext=\"x plus y equals 4\"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>4</mn></math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"25 x plus 55 y equals 4\"><mn>25</mn><mi>x</mi><mo>+</mo><mn>55</mn><mi>y</mi><mo>=</mo><mn>4</mn></math><br /><math alttext=\"x plus y equals 160\"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>160</mn></math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"25 x plus 55 y equals 160\"><mn>25</mn><mi>x</mi><mo>+</mo><mn>55</mn><mi>y</mi><mo>=</mo><mn>160</mn></math><br /><math alttext=\"x plus y equals 4\"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>4</mn></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "74c03c21",
+  "skill_cd": "H.D.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Systems of two linear equations in two variables",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

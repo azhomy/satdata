@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the punctuation of a supplementary element within a sentence. The comma after &ldquo;that&rdquo; pairs with the comma after &ldquo;roles&rdquo; to separate the supplementary element &ldquo;among their many roles&rdquo; from the rest of the sentence. This supplementary element functions to clarify that polyphenols have many roles, and the pair of commas indicates that this element could be removed without affecting the grammatical coherence of the sentence. </p><p>Choice A is incorrect because a dash can&rsquo;t be paired with a comma to separate the supplementary element from the rest of the sentence.&nbsp;Choice B is incorrect because a semicolon can&rsquo;t be paired with a comma to separate the supplementary element from the rest of the sentence.&nbsp;Choice D is incorrect because a colon can&rsquo;t be paired with a comma to separate the supplementary element from the rest of the sentence. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Polyphenols are organic compounds <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> among their many roles, provide pigment that helps protect plants against ultraviolet radiation from sunlight.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>that&mdash;</p>"
+      },
+      {
+        "content": "<p>that;</p>"
+      },
+      {
+        "content": "<p>that,</p>"
+      },
+      {
+        "content": "<p>that:</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "60713427",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 3,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

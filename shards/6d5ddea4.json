@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because it most logically completes the text&rsquo;s discussion of the Indigenous method of harvesting <em>Hierochloe odorata.</em> As used in this context, &ldquo;replenishes&rdquo; means helps increase the population or helps it recover. The text explains that although snapping off a wild plant at the root might seem detrimental to the wild population, it actually helps <em>Hierochloe odorata</em>, increasing both their &ldquo;number and vigor.&rdquo; This context conveys the idea that even though it seems counterintuitive, the Indigenous method of harvesting <em>Hierochloe odorata</em> actually replenishes the wild population. </p><p>Choice A is incorrect. Although a harvesting method could be used to select for certain traits in plants, it&rsquo;s not clear what it would mean for a harvesting method to select &ldquo;wild populations&rdquo; of plants. Choice B is incorrect because as used in this context, &ldquo;originates&rdquo; means creates. The text doesn&rsquo;t address the origin of <em>Hierochloe odorata</em>, but rather how the Indigenous harvesting method affects it. Choice C is incorrect because in this context, &ldquo;conditions&rdquo; means to influence someone or something to behave in a certain way, and the text doesn&rsquo;t suggest the new plants that replace the harvested ones differ in any meaningful way, or in any way that could be the result of conditioning. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>According to Potawatomi ecologist Robin Wall Kimmerer, the Indigenous method of harvesting <em>Hierochloe odorata</em>, or sweetgrass, by snapping the plant off at the root actually <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> wild populations: it may seem counterintuitive, she says, but this method of removal allows new sweetgrass plants to repopulate the space, with an overall increase in number and vigor.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>selects</p>"
+      },
+      {
+        "content": "<p>originates</p>"
+      },
+      {
+        "content": "<p>conditions</p>"
+      },
+      {
+        "content": "<p>replenishes</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "6d5ddea4",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 3,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

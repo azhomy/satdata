@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. It&prime;s given that Juan rides his bike at an average rate of <math alttext=\"5.7\"><mn>5.7</mn>\n</math> minutes per mile. The number of minutes it will take Juan to ride <math alttext=\"x\"><mi>x</mi>\n</math> miles can be determined by multiplying his average rate by the number of miles, <math alttext=\"x\"><mi>x</mi>\n</math>, which yields&nbsp;<math alttext=\"5.7 x\"><mn>5.7</mn><mi>x</mi></math>. Therefore, the function <math alttext=\"m left parenthesis x right parenthesis equals 5.7 x\"><mi>m</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>5.7</mn><mi>x</mi></math> models the number of minutes it will take Juan to ride <math alttext=\"x\"><mi>x</mi>\n</math> miles.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual errors.&nbsp;</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual errors.&nbsp;</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual errors.&nbsp;</p>",
+    "stem": "<p style=\"text-align: left;\">For a training program, Juan rides his bike at an average rate of <math alttext=\"5.7\"><mn>5.7</mn>\n</math> minutes per mile. Which function <math alttext=\"m\"><mi>m</mi>\n</math> models the number of minutes it will take Juan to ride <math alttext=\"x\"><mi>x</mi>\n</math> miles at this rate?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"m left parenthesis x right parenthesis equals StartFraction x Over 5.7 EndFraction\"><mi>m</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mfrac><mi>x</mi><mn>5.7</mn></mfrac></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"m left parenthesis x right parenthesis equals x plus 5.7\"><mi>m</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mi>x</mi><mo>+</mo><mn>5.7</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"m left parenthesis x right parenthesis equals x minus 5.7\"><mi>m</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mi>x</mi><mo>-</mo><mn>5.7</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"m left parenthesis x right parenthesis equals 5.7 x\"><mi>m</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>5.7</mn><mi>x</mi></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "a396ed75",
+  "skill_cd": "H.B.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Linear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": false
+}

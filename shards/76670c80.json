@@ -1,0 +1,23 @@
+{
+  "content": {
+    "rationale": "<p>The correct answer is <math alttext=\"180\"><mn>180</mn>\n</math>. The perimeter of a polygon is equal to the sum of the lengths of the sides of the polygon. It&rsquo;s given that each side of the square has a length of <math alttext=\"45\"><mn>45</mn>\n</math>. Since a square is a polygon with <math alttext=\"4\"><mn>4</mn>\n</math> sides, the perimeter of this square is <math alttext=\"45 plus 45 plus 45 plus 45\"><mn>45</mn><mo>+</mo><mn>45</mn><mo>+</mo><mn>45</mn><mo>+</mo><mn>45</mn></math>, or <math alttext=\"180\"><mn>180</mn>\n</math>.</p>",
+    "stem": "<p style=\"text-align: left;\">Each side of a square has a length of <math alttext=\"45\"><mn>45</mn>\n</math>. What is the perimeter of this square?</p>",
+    "type": "spr",
+    "answerOptions": [],
+    "correct_answer": [
+      "180"
+    ]
+  },
+  "questionId": "76670c80",
+  "skill_cd": "S.A.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Area and volume",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": true
+}

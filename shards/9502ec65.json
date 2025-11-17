@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. &ldquo;Alternatively&rdquo; logically signals that the soil decontamination method described in this sentence&mdash;removing toxic metals from the soil via phytoremediation&mdash;offers an alternative to the previously described method (removing the contaminated soil from the ground). </p><p>Choice B is incorrect because &ldquo;specifically&rdquo; illogically signals that the soil decontamination method described in this sentence specifies or elaborates on an aspect of the previously described method (removing the contaminated soil from the ground). Instead, phytoremediation is an alternative to that method. Choice C is incorrect because &ldquo;for example&rdquo; illogically signals that the soil decontamination method described in this sentence is an example of the previously described method (removing the contaminated soil from the ground). Instead, phytoremediation is an alternative to that method. Choice D is incorrect because &ldquo;as a result&rdquo; illogically signals that the soil decontamination method described in this sentence is a result or consequence of the previously described method (removing the contaminated soil from the ground). Instead, phytoremediation is an alternative to that method. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>When soil becomes contaminated by toxic metals, it can be removed from the ground and disposed of in a landfill. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> contaminated soil can be detoxified via phytoremediation: plants that can withstand high concentrations of metals absorb the pollutants and store them in their shoots, which are then cut off and safely disposed of, preserving the health of the plants.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Alternatively,</p>"
+      },
+      {
+        "content": "<p>Specifically,</p>"
+      },
+      {
+        "content": "<p>For example,</p>"
+      },
+      {
+        "content": "<p>As a result,</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "9502ec65",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 6,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

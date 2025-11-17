@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is correct. It&rsquo;s given that the function <math alttext=\"p\"><mi>p</mi>\n</math> models the population of Lowell <math alttext=\"t\"><mi>t</mi>\n</math> years after a census. Since there are <math alttext=\"12\"><mn>12</mn>\n</math> months in a year, <math alttext=\"m\"><mi>m</mi>\n</math> months after the census is equivalent to&nbsp;<math alttext=\"StartFraction m Over 12 EndFraction\"><mfrac><mi>m</mi><mn>12</mn></mfrac></math> years after the census. Substituting <math alttext=\"StartFraction m Over 12 EndFraction\"><mfrac><mi>m</mi><mn>12</mn></mfrac></math> for <math alttext=\"t\"><mi>t</mi>\n</math> in the equation&nbsp;<math alttext=\"p left parenthesis t right parenthesis equals 90,000 left parenthesis 1.06 right parenthesis Superscript t\"><mi>p</mi><mfenced><mi>t</mi></mfenced><mo>=</mo><mn>90,000</mn><msup><mfenced><mn>1.06</mn></mfenced><mi>t</mi></msup></math> yields <math alttext=\"p left parenthesis StartFraction m Over 12 EndFraction right parenthesis equals 90,000 left parenthesis 1.06 right parenthesis Superscript StartFraction m Over 12 EndFraction\"><mi>p</mi><mfenced><mfrac><mi>m</mi><mn>12</mn></mfrac></mfenced><mo>=</mo><mn>90,000</mn><msup><mfenced><mn>1.06</mn></mfenced><mfrac><mi>m</mi><mn>12</mn></mfrac></msup></math>. Therefore, the function <math alttext=\"r\"><mi>r</mi>\n</math> that best models the population of Lowell <math alttext=\"m\"><mi>m</mi>\n</math> months after the census is <math alttext=\"r left parenthesis m right parenthesis equals 90,000 left parenthesis 1.06 right parenthesis Superscript StartFraction m Over 12 EndFraction\"><mi>r</mi><mfenced><mi>m</mi></mfenced><mo>=</mo><mn>90,000</mn><msup><mfenced><mn>1.06</mn></mfenced><mfrac><mi>m</mi><mn>12</mn></mfrac></msup></math>.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"p left parenthesis t right parenthesis equals 90,000 left parenthesis 1.06 right parenthesis Superscript t\"><mi>p</mi><mfenced><mi>t</mi></mfenced><mo>=</mo><mn>90,000</mn><msup><mfenced><mn>1.06</mn></mfenced><mi>t</mi></msup></math></p>\n<p>The given function <math alttext=\"p\"><mi>p</mi>\n</math> models the population of Lowell&nbsp;<math alttext=\"t\"><mi>t</mi>\n</math> years after a census. Which of the following functions best models the population of Lowell&nbsp;<math alttext=\"m\"><mi>m</mi>\n</math> months after the census?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"r left parenthesis m right parenthesis equals StartFraction 90,000 Over 12 EndFraction left parenthesis 1.06 right parenthesis Superscript m\"><mi>r</mi><mfenced><mi>m</mi></mfenced><mo>=</mo><mfrac><mn>90,000</mn><mn>12</mn></mfrac><msup><mfenced><mn>1.06</mn></mfenced><mi>m</mi></msup></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"r left parenthesis m right parenthesis equals 90,000 left parenthesis StartFraction 1.06 Over 12 EndFraction right parenthesis Superscript m\"><mi>r</mi><mfenced><mi>m</mi></mfenced><mo>=</mo><mn>90,000</mn><msup><mfenced><mfrac><mn>1.06</mn><mn>12</mn></mfrac></mfenced><mi>m</mi></msup></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"r left parenthesis m right parenthesis equals 90,000 left parenthesis StartFraction 1.06 Over 12 EndFraction right parenthesis Superscript StartFraction m Over 12 EndFraction\"><mi>r</mi><mfenced><mi>m</mi></mfenced><mo>=</mo><mn>90,000</mn><msup><mfenced><mfrac><mn>1.06</mn><mn>12</mn></mfrac></mfenced><mfrac><mi>m</mi><mn>12</mn></mfrac></msup></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"r left parenthesis m right parenthesis equals 90,000 left parenthesis 1.06 right parenthesis Superscript StartFraction m Over 12 EndFraction\"><mi>r</mi><mfenced><mi>m</mi></mfenced><mo>=</mo><mn>90,000</mn><msup><mfenced><mn>1.06</mn></mfenced><mfrac><mi>m</mi><mn>12</mn></mfrac></msup></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "1fe10d97",
+  "skill_cd": "P.C.",
+  "score_band_range_cd": 6,
+  "skill_desc": "Nonlinear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": false
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The author describes Coketown as having streets that are all very similar and residents who live similarly and do the same work. This repetition of similarities emphasizes how everything in Coketown is alike. </p><p>Choice B is incorrect. While the text mentions that all the residents &ldquo;do the same work,&rdquo; it never explains what that work is or why everyone does it. Besides, the idea that they all do the same work is just one of several similarities among the townspeople described in the text. Choice C is incorrect. While the last sentence states that &ldquo;every day was the same as yesterday and tomorrow, and every year the counterpart of the last and the next,&rdquo; it never suggests that people actually &ldquo;lose track of time.&rdquo; This is also too narrow to be the main idea, since time is just one of many aspects of Coketown that the text describes as always being the same. Choice D is incorrect. The text never mentions whether life is simple in Coketown, and the town sounds as though it&rsquo;s probably a pretty dull place to live, rather than a pleasant one. </p>",
+    "stem": "<p>Which choice best states the main purpose of the text?</p>",
+    "stimulus": "<p>The following text is adapted from Charles Dickens&rsquo;s 1854 novel <em>Hard Times</em>. Coketown is a fictional town in England.&nbsp;</p>\n<p>[Coketown] contained several large streets all very like one another, and many small streets still more like one another, inhabited by people equally like one another, who all went in and out at the same hours, with the same sound upon the same pavements, to do the same work, and to whom every day was the same as yesterday and tomorrow, and every year the counterpart of the last and the next.&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>To emphasize the uniformity of both the town and the people who live there</p>"
+      },
+      {
+        "content": "<p>To explain the limited work opportunities available to the town&rsquo;s residents</p>"
+      },
+      {
+        "content": "<p>To reveal how the predictability of the town makes it easy for people lose track of time</p>"
+      },
+      {
+        "content": "<p>To argue that the simplicity of life in the town makes it a pleasant place to live</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "6f5fc289",
+  "skill_cd": "TSP",
+  "score_band_range_cd": 4,
+  "skill_desc": "Text Structure and Purpose",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

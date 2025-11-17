@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use of possessive determiners. The plural possessive determiner &ldquo;their&rdquo; agrees in number with the plural conjoined noun phrase &ldquo;Watson and Crick&rdquo; and thus indicates that the findings were those of Watson and Crick. </p><p>Choice A is incorrect because &ldquo;they&rsquo;re&rdquo; is the contraction for &ldquo;they are,&rdquo; not a possessive determiner. Choice B is incorrect because &ldquo;it&rsquo;s&rdquo; is the contraction for &ldquo;it is&rdquo; or &ldquo;it has,&rdquo; not a possessive determiner. Choice D is incorrect because&nbsp;the singular possessive determiner &ldquo;its&rdquo; doesn&rsquo;t agree in number with the plural conjoined noun phrase &ldquo;Watson and Crick.&rdquo; </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>British scientists James Watson and Francis Crick won the Nobel Prize in part for their 1953 paper announcing the double helix structure of DNA, but it is misleading to say that Watson and Crick discovered the double helix. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> findings were based on a famous X-ray image of DNA fibers, &ldquo;Photo 51,&rdquo; developed by X-ray crystallographer Rosalind Franklin and her graduate student Raymond Gosling.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>They&rsquo;re</p>"
+      },
+      {
+        "content": "<p>It&rsquo;s</p>"
+      },
+      {
+        "content": "<p>Their</p>"
+      },
+      {
+        "content": "<p>Its</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "430d929a",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 2,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

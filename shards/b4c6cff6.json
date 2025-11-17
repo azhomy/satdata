@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because as used in the text, &ldquo;answers&rdquo; most nearly means fulfills. In the text, Fabry and Busman claim that the robots manufactured by their company are more efficient than human workers, which they refer to as &ldquo;the human machine.&rdquo; Fabry observes that the human machine &ldquo;no longer answers the requirements of <em>modern engineering</em>.&rdquo; That is, human workers are incapable of meeting the rigorous needs of modern, industrialized workplaces. </p><p>Choice A is incorrect. Although in some contexts &ldquo;answers&rdquo; can mean explains, it doesn&rsquo;t have that meaning in this context because the topic under discussion is human beings&rsquo; inability to perform labor efficiently, not their inability to engage in discussion or explanation.&nbsp;Choice B is incorrect. Although in some contexts &ldquo;answers&rdquo; can mean rebuts, or proves a claim or argument to be false, it wouldn&rsquo;t make sense to speak of proving<em> </em>requirements<em> </em>to be false; requirements might or might not be reasonable, but they can&rsquo;t be verified as truthful or untruthful, as claims or accusations can.&nbsp;Choice C is incorrect. Although in some contexts, &ldquo;answers&rdquo; can mean defends against criticism, or justifies, it doesn&rsquo;t have that meaning in this context because the opinion that Fabry expresses is that human workers can no longer fulfill the requirements of modern workplaces, not that they have ceased to justify those requirements or to defend them against criticism; indeed, there is no suggestion in the text that workers ever defended those requirements.&nbsp;</p>",
+    "stem": "<p>As used in the text, what does the word &ldquo;answers&rdquo; most nearly mean?</p>",
+    "stimulus": "<p>The following text is adapted from Karel Čapek&rsquo;s 1920 play <em>R.U.R. (Rossum&rsquo;s Universal Robots</em>), translated by Paul Selver and Nigel Playfair in 1923. Fabry and Busman are telling Miss Glory why their company manufactures robots.</p>\n<p style=\"padding-left:1em\">FABRY: One Robot can replace two and a half&nbsp;<em>workmen</em>. The human machine, Miss Glory, was terribly&nbsp;<em>imperfect</em>. It had to be removed sooner or later.</p>\n<p style=\"padding-left:1em\">BUSMAN: It was too expensive.</p>\n<p style=\"padding-left:1em\">FABRY: It was not <em>effective</em>. It no longer <span role=\"region\" aria-label=\"Referenced Content\"><u>answers</u></span> the requirements of&nbsp;<em>modern engineering</em>. Nature has no idea of keeping pace with&nbsp;<em>modern labor</em>.&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Explains</p>"
+      },
+      {
+        "content": "<p>Rebuts</p>"
+      },
+      {
+        "content": "<p>Defends</p>"
+      },
+      {
+        "content": "<p>Fulfills</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "b4c6cff6",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 5,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

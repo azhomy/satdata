@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. &ldquo;Increasingly&rdquo; logically signals that the claim in this sentence&mdash;that mathematicians are collaborating with their peers&mdash;marks a change relative to what was traditionally done. As the previous sentence explains, while mathematicians may have traditionally worked alone, evidence points to a shift in the opposite direction. The claim describes the shift: a rise in collaboration. </p><p>Choice A is incorrect because &ldquo;similarly&rdquo; illogically signals that the claim in this sentence is similar to, but separate from, the previous claim about the shift away from mathematicians working alone. Instead, the claim about the rise in collaboration elaborates on the previous claim, describing the shift. Choice B is incorrect because &ldquo;for this reason&rdquo; illogically signals that the claim in this sentence is caused by the previous claim about the shift away from mathematicians working alone. Instead, the claim about the rise in collaboration elaborates on the previous claim, describing the shift. Choice C is incorrect because &ldquo;furthermore&rdquo; illogically signals that the claim in this sentence is in addition to the previous claim about the shift away from mathematicians working alone. Instead, the claim about the rise in collaboration elaborates on the previous claim, describing the shift. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Researchers Helena Mihaljević-Brandt, Luc&iacute;a Santamar&iacute;a, and Marco Tullney report that while mathematicians may have traditionally worked alone, evidence points to a shift in the opposite direction. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> mathematicians are choosing to collaborate with their peers&mdash;a trend illustrated by a rise in the number of mathematics publications credited to multiple authors.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Similarly,</p>"
+      },
+      {
+        "content": "<p>For this reason,</p>"
+      },
+      {
+        "content": "<p>Furthermore,</p>"
+      },
+      {
+        "content": "<p>Increasingly,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "b8eec031",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 5,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

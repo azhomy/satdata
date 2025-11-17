@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of Renata Flores Rivera&rsquo;s use of Quechua in her music. In this context, &ldquo;inexperienced with&rdquo; means not accustomed to. The text indicates that Flores Rivera wanted to promote the Quechua language in her music and overcame a challenge by seeking help with pronunciation from her grandmother and by taking language classes. This context conveys the idea that Flores Rivera was not sufficiently familiar with Quechua to use it in her music without help. Thus, she was inexperienced with speaking the language, which she addressed by seeking help. </p><p>Choice A is incorrect because describing Flores Rivera as &ldquo;prepared for&rdquo;&mdash;or ready for&mdash;speaking Quechua wouldn&rsquo;t make sense in context. The text indicates that speaking Quechua presented a challenge, but if she were ready to speak the language, then there would be no challenge. Choice C is incorrect because describing Flores Rivera as &ldquo;skilled in&rdquo;&mdash;meaning good at or capable of&mdash;speaking Quechua wouldn&rsquo;t make sense in context. The text indicates that speaking Quechua presented a challenge, but if she were capable of speaking the language, then there would be no challenge. Choice D is incorrect. Flores Rivera was likely &ldquo;excited about&rdquo;&mdash;or thrilled or delighted with&mdash;speaking Quechua, but this wouldn&rsquo;t make sense in context. The text indicates that speaking Quechua presented a challenge, but if she were delighted with speaking the language, then there would be no challenge. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>A musician and member of the Quechua of Peru, Renata Flores Rivera was eager to promote the Quechua language in her music, but she was <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> speaking it. She met this challenge by asking her grandmother, a native speaker of Quechua, to help her pronounce words in her song lyrics and also by taking classes in the language.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>prepared for</p>"
+      },
+      {
+        "content": "<p>inexperienced with</p>"
+      },
+      {
+        "content": "<p>skilled in</p>"
+      },
+      {
+        "content": "<p>excited about</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "06b96bfc",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 2,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

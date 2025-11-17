@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is the use of verbs to express tense in a sentence. In this choice, the past tense verb &ldquo;was ruled&rdquo; correctly indicates that Oba Ewuare I ruled the Kingdom of Benin in the distant past (from 1440 to 1473). This past tense verb choice is consistent with the other past tense verb (&ldquo;was&rdquo;) used to describe the Kingdom of Benin. </p><p>Choice A is incorrect because the present tense verb &ldquo;is ruled&rdquo; doesn&rsquo;t indicate that Oba Ewuare I ruled the Kingdom of Benin in the distant past. Choice B is incorrect because the future tense verb &ldquo;will be ruled&rdquo; doesn&rsquo;t indicate that Oba Ewuare I ruled the Kingdom of Benin in the distant past. Choice C is incorrect because the present perfect tense verb &ldquo;has been ruled&rdquo; doesn&rsquo;t indicate that Oba Ewuare I ruled the Kingdom of Benin in the distant past. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Occupying a significant part of modern-day Nigeria, the Kingdom of Benin was one of the major powers in West Africa between the thirteenth and nineteenth centuries. It <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> ruled by Oba Ewuare I from 1440 to 1473.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>is</p>"
+      },
+      {
+        "content": "<p>will be</p>"
+      },
+      {
+        "content": "<p>has been</p>"
+      },
+      {
+        "content": "<p>was</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "e2759b92",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 3,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

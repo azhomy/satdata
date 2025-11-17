@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is the use of verbs to express tense. In this choice, the present tense verb \"illuminates\" is consistent with the other present tense verb (\"is\") used to describe the sculpture, correctly indicating that the sculpture habitually glows (\"each night\") and that the lamp inside is the source of its illumination.</p><p>Choice A is incorrect because the future progressive tense verb \"will be illuminating\" isn&rsquo;t consistent with the other present tense verb used to describe the sculpture and the source of its glow. Choice C is incorrect because the modal  \"would,\" which is used to indicate a typical behavior in the past, isn&rsquo;t consistent with the other present tense verb used to describe the sculpture and the source of its glow. Choice D is incorrect because the past tense verb \"illuminated\" isn&rsquo;t consistent with the other present tense verb used to describe the sculpture and the source of its glow.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Each night in Gij&oacute;n, Spain, a section of the city&rsquo;s marina is bathed in a soft green glow. The source of the glow is the &Aacute;rbol de la Sidra, a large sculpture made up of 3,200 recycled glass bottles. A lamp inside the tree-shaped structure <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the green glass.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>will be illuminating</p>"
+      },
+      {
+        "content": "<p>illuminates</p>"
+      },
+      {
+        "content": "<p>would illuminate</p>"
+      },
+      {
+        "content": "<p>illuminated</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "83617355",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 3,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. &ldquo;However&rdquo; logically signals that the theory discussed in this sentence&mdash;that humans may have arrived in the Americas over 30,000 years ago&mdash;contrasts with the previously discussed theory that humans arrived around 13,000 years ago. </p><p>Choice A is incorrect because &ldquo;as a result&rdquo; illogically signals that the theory in this sentence is the result of the theory discussed in the previous sentence. Instead, this theory contrasts with the previous one. Choice B is incorrect because &ldquo;similarly&rdquo; illogically signals that the theory in this sentence is similar to the theory discussed in the previous sentence. Instead, this theory contrasts with the previous one. Choice D is incorrect because &ldquo;in conclusion&rdquo; illogically signals that the theory in this sentence concludes or summarizes the discussion of the previous theory. Instead, this theory contrasts with the previous one. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>It has long been thought that humans first crossed a land bridge into the Americas approximately 13,000 years ago. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> based on radiocarbon dating of samples uncovered in Mexico, a research team recently suggested that humans may have arrived more than 30,000 years ago&mdash;much earlier than previously thought.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>As a result,</p>"
+      },
+      {
+        "content": "<p>Similarly,</p>"
+      },
+      {
+        "content": "<p>However,</p>"
+      },
+      {
+        "content": "<p>In conclusion,&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "20733eac",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 2,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

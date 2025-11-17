@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It's given that for a camping trip a group bought <math alttext=\"x\"><mi>x</mi>\n</math> one-liter bottles of water and <math alttext=\"y\"><mi>y</mi>\n</math> three-liter bottles of water. Since the group bought <math alttext=\"x\"><mi>x</mi>\n</math> one-liter bottles of water, the total number of liters bought from <math alttext=\"x\"><mi>x</mi>\n</math> one-liter bottles of water is represented as <math alttext=\"1 x\"><mn>1</mn><mi>x</mi></math>, or <math alttext=\"x\"><mi>x</mi>\n</math>. Since the group bought <math alttext=\"y\"><mi>y</mi>\n</math> three-liter bottles of water, the total number of liters bought from <math alttext=\"y\"><mi>y</mi>\n</math> three-liter bottles of water is represented as <math alttext=\"3 y\"><mrow>\n\t<mn>3</mn>\n\t<mi>y</mi>\n</mrow>\n</math>. It's given that the group bought a total of <math alttext=\"240\"><mn>240</mn>\n</math> liters; thus, the equation <math alttext=\"x plus 3 y equals 240\"><mrow>\n\t<mrow>\n\t\t<mi>x</mi>\n\t\t<mo>+</mo>\n\t\t<mrow>\n\t\t\t<mn>3</mn>\n\t\t\t<mi>y</mi>\n\t\t</mrow>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>240</mn>\n</mrow>\n</math> represents this situation.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This equation represents a situation where the group bought <math alttext=\"x\"><mi>x</mi>\n</math> three-liter bottles of water and <math alttext=\"y\"><mi>y</mi>\n</math> one-liter bottles of water, for a total of <math alttext=\"240\"><mn>240</mn>\n</math> liters of water.</p>",
+    "stem": "<p style=\"text-align: left;\">For a camping trip a group bought <math alttext=\"x\"><mi>x</mi>\n</math> one-liter bottles of water and <math alttext=\"y\"><mi>y</mi>\n</math> three-liter bottles of water, for a total of <math alttext=\"240\"><mn>240</mn>\n</math> liters of water. Which equation represents this situation?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"x plus 3 y equals 240\"><mi>x</mi><mo>+</mo><mn>3</mn><mi>y</mi><mo>=</mo><mn>240</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"x plus y equals 240\"><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>240</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"3 x plus 3 y equals 240\"><mn>3</mn><mi>x</mi><mo>+</mo><mn>3</mn><mi>y</mi><mo>=</mo><mn>240</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"3 x plus y equals 240\"><mn>3</mn><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>240</mn></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "c8e0f511",
+  "skill_cd": "H.C.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Linear equations in two variables",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

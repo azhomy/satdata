@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because it most logically completes the text&rsquo;s discussion of the creation of <em>The Adventures of Prince Achmed.</em> In this context, \"arduous\" means that the process is marked by great labor or effort. According to the text, the creation of the 1926 animated film <em>The Adventures of Prince Achmed</em> took three years and was a painstaking process. Since the process was so long and required great efforts by Lotte Reiniger and her team, the creation of the film was therefore an arduous process.</p><p>Choice A is incorrect because the text doesn&rsquo;t indicate that the creation of Reiniger&rsquo;s film was \"a haphazard,\" or disorganized, process. In fact, the text suggests that the creation process was quite meticulous and the team worked hard together to produce the envisioned effects. Choice B is incorrect. While the text does suggest that the creation of Reiniger&rsquo;s film was a long and difficult process, it doesn&rsquo;t suggest that the process was \"a contentious\" one, or one causing controversy or argument. The text suggests that the team worked together to produce the envisioned effects. Choice C is incorrect because rather than describing the process of creating the film as \"ineffectual,\" or not having the effect it was intended to have, the text describes the process as ultimately successful despite the difficulty it involved.</p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>The creation of Lotte Reiniger&rsquo;s 1926 animated film <em>The Adventures of Prince Achmed</em> was <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> process. Over the course of three years, Reiniger and her collaborators painstakingly made more than 250,000 individual images of hand-cut paper silhouettes and repeatedly had to invent entirely new methods and tools to create the special effects Reiniger envisioned.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>a haphazard</p>"
+      },
+      {
+        "content": "<p>a contentious</p>"
+      },
+      {
+        "content": "<p>an ineffectual</p>"
+      },
+      {
+        "content": "<p>an arduous</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "af4300b0",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 6,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

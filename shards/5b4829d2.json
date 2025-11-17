@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The passage tells us that participants who had seen a less detailed ad for a product beforehand had a higher opinion of the store than those who had seen a more detailed ad. This suggests that reactions to an ad may be affected by the amount of detail viewed in previous ads. </p><p>Choice A is incorrect. The passage doesn&rsquo;t mention the number of people who viewed the ad, so there&rsquo;s no basis for this inference. Choice B is incorrect. The passage doesn&rsquo;t mention the length of time viewing previous ads, so there&rsquo;s no basis for this inference. Choice D is incorrect. The passage doesn&rsquo;t mention the time of day that the ad is viewed, so there&rsquo;s no basis for this inference. </p>",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>Researchers wanted to study how consumers&rsquo; reactions to an ad may be affected by other ads. The researchers began by showing study participants an ad for a product, with some seeing a less detailed ad and others seeing a more detailed one. Then, all participants viewed the same second ad for a store and shared their opinion of the store based on this second ad. Participants who had first seen an ad less detailed than the second ad had a higher opinion of the store than the participants who had first seen a more detailed ad. The researchers concluded that reactions to an ad may be affected by <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>the number of people who viewed the ad.</p>"
+      },
+      {
+        "content": "<p>the length of time viewing previous ads.&nbsp;</p>"
+      },
+      {
+        "content": "<p>the amount of detail viewed in previous ads.</p>"
+      },
+      {
+        "content": "<p>the time of day that the ad is viewed.</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "5b4829d2",
+  "skill_cd": "INF",
+  "score_band_range_cd": 1,
+  "skill_desc": "Inferences",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

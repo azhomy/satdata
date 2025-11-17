@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. It&rsquo;s given that the function <math alttext=\"f left parenthesis x right parenthesis equals 55.20 minus 0.16 x\"><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>55.20</mn><mo>-</mo><mn>0.16</mn><mi>x</mi></math> gives the estimated surface water temperature, in degrees Celsius, of a body of water on the <math alttext=\"xth\"><mi>x</mi><mtext>th</mtext></math> day of the year. Substituting <math alttext=\"326\"><mn>326</mn>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> in the given function yields <math alttext=\"f left parenthesis 326 right parenthesis equals 55.20 minus 0.16 left parenthesis 326 right parenthesis\"><mi>f</mi><mo>(</mo><mn>326</mn><mo>)</mo><mo>=</mo><mn>55.20</mn><mo>-</mo><mn>0.16</mn><mo>(</mo><mn>326</mn><mo>)</mo></math>, which is equivalent to <math alttext=\"f left parenthesis 326 right parenthesis equals 55.20 minus 52.16\"><mi>f</mi><mo>(</mo><mn>326</mn><mo>)</mo><mo>=</mo><mn>55.20</mn><mo>-</mo><mn>52.16</mn></math>, or <math alttext=\"f left parenthesis 326 right parenthesis equals 3.04\"><mi>f</mi><mo>(</mo><mn>326</mn><mo>)</mo><mo>=</mo><mn>3.04</mn></math>. Therefore, the estimated surface water temperature, in degrees Celsius, of this body of water on the <math alttext=\"326th\"><mn>326</mn><mtext>th</mtext></math> day of the year is <math alttext=\"3.04\"><mn>3.04</mn></math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the rate of change, in degrees Celsius per day, of the estimated surface water temperature.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is the change, in degrees Celsius, in the estimated surface water temperature over <math alttext=\"326\"><mn>326</mn>\n</math> days.</p>",
+    "stem": "<p style=\"text-align: left;\">The function&nbsp;<math alttext=\"f left parenthesis x right parenthesis equals 55.20 minus 0.16 x\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>55.20</mn><mo>-</mo><mn>0.16</mn><mi>x</mi></math> gives the estimated surface water temperature <math alttext=\"f left parenthesis x right parenthesis\"><mi>f</mi><mfenced><mi>x</mi></mfenced></math>, in degrees Celsius, of a body of water on the <math alttext=\"xth\"><mi>x</mi>\n<mtext>th</mtext></math> day of the year, where <math alttext=\"220 less than or equals x less than or equals 360\"><mn>220</mn><mo>&#8804;</mo><mi>x</mi><mo>&#8804;</mo><mn>360</mn></math>. Based on the model, what is the estimated surface water temperature, in degrees Celsius, of this body of water on the&nbsp;<math alttext=\"326th\"><mn>326</mn><mtext>th</mtext></math> day of the year?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"55.20\"><mn>55.20</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"3.04\"><mn>3.04</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"negative 0.16\"><mo>-</mo><mn>0.16</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"negative 52.16\"><mo>-</mo><mn>52.16</mn></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "2f34cd1c",
+  "skill_cd": "H.B.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Linear functions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

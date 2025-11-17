@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is subject-verb agreement. The singular verb \"is\" agrees in number with the singular subject \"vest frottoir.\"</p><p>Choice A is incorrect because the plural verb \"have been\" doesn&rsquo;t agree in number with the singular subject \"vest frottoir.\" Choice C is incorrect because the plural verb \"were\" doesn&rsquo;t agree in number with the singular subject \"vest frottoir.\" Choice D is incorrect because the plural verb \"are\" doesn&rsquo;t agree in number with the singular subject \"vest frottoir.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Zydeco music originated in the French Creole community of southwest Louisiana. One instrument that gives zydeco its unique sound is the vest frottoir. The vest frottoir <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> a wearable washboard that is played by rubbing spoons or bottle openers against it.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>have been&nbsp;</p>"
+      },
+      {
+        "content": "<p>is</p>"
+      },
+      {
+        "content": "<p>were</p>"
+      },
+      {
+        "content": "<p>are</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "100269ad",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 2,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

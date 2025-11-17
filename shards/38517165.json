@@ -1,0 +1,23 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"31\"><mn>31</mn>\n</math>. The circumference of a circle is equal to <math alttext=\"2 pi r\"><mn>2</mn><mi>&#960;</mi><mi>r</mi></math> centimeters, where <math alttext=\"r\"><mi>r</mi>\n</math> represents the radius, in centimeters, of the circle, and the diameter of the circle is equal to <math alttext=\"2 r\"><mrow>\n\t<mn>2</mn>\n\t<mi>r</mi>\n</mrow>\n</math> centimeters. It's given that a circle has a circumference of <math alttext=\"31 pi\"><mn>31</mn><mi>&#960;</mi></math> centimeters. Therefore,&nbsp;<math alttext=\"31 pi equals 2 pi r\"><mn>31</mn><mi>&#960;</mi><mo>=</mo><mn>2</mn><mi>&#960;</mi><mi>r</mi></math>. Dividing both sides of this equation by&nbsp;<math alttext=\"pi\"><mi>&#960;</mi></math> yields <math alttext=\"31 equals 2 r\"><mrow>\n\t<mn>31</mn>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>2</mn>\n\t\t<mi>r</mi>\n\t</mrow>\n</mrow>\n</math>. Since the diameter of the circle is equal to <math alttext=\"2 r\"><mrow>\n\t<mn>2</mn>\n\t<mi>r</mi>\n</mrow>\n</math> centimeters, it follows that the diameter, in centimeters, of the circle is <math alttext=\"31\"><mn>31</mn>\n</math>.</p>",
+    "stem": "<p>A circle has a circumference of <em><math alttext=\"31 pi\"><mrow><mn>31</mn></mrow><mi>&#960;</mi></math></em> centimeters. What is the diameter, in centimeters, of the circle?</p>",
+    "type": "spr",
+    "answerOptions": [],
+    "correct_answer": [
+      "31"
+    ]
+  },
+  "questionId": "38517165",
+  "skill_cd": "S.A.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Area and volume",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": false
+}

@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. The volume, <math alttext=\"upper V\"><mi>V</mi>\n</math>, of a cube can be found using the formula <math alttext=\"upper V equals s cubed\"><mi>V</mi><mo>=</mo><msup><mi>s</mi><mn>3</mn></msup></math>, where <math alttext=\"s\"><mi>s</mi>\n</math> is the edge length of the cube. It's given that a cube has an edge length of <math alttext=\"41\"><mn>41</mn>\n</math> inches. Substituting <math alttext=\"41\"><mn>41</mn>\n</math> inches for <math alttext=\"s\"><mi>s</mi>\n</math> in this equation yields <math alttext=\"upper V equals 41 cubed\"><mi>V</mi><mo>=</mo><msup><mn>41</mn><mn>3</mn></msup></math> cubic inches, or <math alttext=\"upper V equals 68,921\"><mrow>\n\t<mi>V</mi>\n\t<mo>=</mo>\n\t<mn>68,921</mn>\n</mrow>\n</math> cubic inches. Therefore, the volume of the cube is <math alttext=\"68,921\"><mn>68,921</mn>\n</math> cubic inches.</p>\n<p>Choice A is incorrect. This is the perimeter, in inches, of the cube.</p>\n<p>Choice B is incorrect. This is the area, in square inches, of a face of the cube.</p>\n<p>Choice C is incorrect. This is the surface area, in square inches, of the cube.</p>",
+    "stem": "<p style=\"text-align: left;\">A cube has an edge length of <math alttext=\"41\"><mn>41</mn>\n</math> inches. What is the volume, in cubic inches, of the cube?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"164\"><mn>164</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"1,681\"><mn>1,681</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"10,086\"><mn>10,086</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"68,921\"><mn>68,921</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "e336a1d2",
+  "skill_cd": "S.A.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Area and volume",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": false
+}

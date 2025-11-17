@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. &ldquo;For example&rdquo; logically signals that the information in this sentence&mdash;that tadpole shrimp embryos can pause development during extended periods of drought&mdash;exemplifies the previous sentence&rsquo;s claim that organisms have evolved surprising adaptations to survive in adverse conditions. &nbsp;</p><p>Choice A is incorrect because &ldquo;in contrast&rdquo; illogically signals that the information in this sentence contrasts with the claim about organisms in the previous sentence. Instead, it exemplifies this claim. Choice C is incorrect because &ldquo;meanwhile&rdquo; illogically signals that the information in this sentence is separate from (while occurring simultaneously with) the claim about organisms in the previous sentence. Instead, it exemplifies this claim. Choice D is incorrect because &ldquo;consequently&rdquo; illogically signals that the information in this sentence is a consequence, or result, of the claim about organisms in the previous sentence. Instead, it exemplifies this claim.&nbsp;</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Organisms have evolved a number of surprising adaptations to ensure their survival in adverse conditions. Tadpole shrimp (<em>Triops longicaudatus</em>) embryos, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> can pause development for over ten years during extended periods of drought.  </p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>in contrast,</p>"
+      },
+      {
+        "content": "<p>for example,</p>"
+      },
+      {
+        "content": "<p>meanwhile,</p>"
+      },
+      {
+        "content": "<p>consequently,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "4f2710ab",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 3,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

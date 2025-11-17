@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use of punctuation between titles and proper nouns. No punctuation is needed to set off the proper noun \"Diane Massam\" from the title that describes Massam, \"linguist.\" Because \"Diane Massam\" is essential information identifying the \"linguist,\" no punctuation is necessary.</p><p>Choice A is incorrect because no punctuation is needed before or after the proper noun \"Diane Massam.\" Setting the linguist&rsquo;s name off with commas suggests that it could be removed without affecting the coherence of the sentence, which isn&rsquo;t the case. Choice B is incorrect because no punctuation is needed. Choice D is incorrect because no punctuation is needed.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The Austronesian language family includes Tagalog, Malagasy, and some 1,200 other languages throughout the Pacific, making it one of the largest language families in the world and of keen interest to <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> of the University of Toronto.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>linguist<span data-ssml-say-as=\"characters\">,</span> Diane Massam<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "content": "<p>linguist<span data-ssml-say-as=\"characters\">,</span> Diane Massam</p>"
+      },
+      {
+        "content": "<p>linguist Diane Massam</p>"
+      },
+      {
+        "content": "<p>linguist<span data-ssml-say-as=\"characters\">:</span> Diane Massam</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "80aa7690",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 6,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. No punctuation should separate the subject of the sentence (&ldquo;the Huntington Library in California&rdquo;) from its verb (&ldquo;received&rdquo;). </p><p>Choice A is incorrect. No punctuation should separate the subject of the sentence (&ldquo;the Huntington Library in California&rdquo;) from its verb (&ldquo;received&rdquo;). Choice B is incorrect. No punctuation should separate the subject of the sentence (&ldquo;the Huntington Library in California&rdquo;) from its verb (&ldquo;received&rdquo;). Choice C is incorrect. No punctuation should separate the subject of the sentence (&ldquo;the Huntington Library in California&rdquo;) from its verb (&ldquo;received&rdquo;). </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In 2008, two years after the death of science fiction writer Octavia Butler, the Huntington Library in <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> received a collection of more than 8,000 items, including Butler&rsquo;s private notes, research materials, manuscripts, photos, and drawings. Today, the Octavia E. Butler Collection is one of the most researched archives at the library.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>California,</p>"
+      },
+      {
+        "content": "<p>California:</p>"
+      },
+      {
+        "content": "<p>California&mdash;</p>"
+      },
+      {
+        "content": "<p>California</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "be34a3df",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 4,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

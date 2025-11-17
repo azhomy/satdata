@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. If a data set contains an odd number of data values, the median is represented by the middle data value in the list when the data values are listed in ascending or descending order. Since the numbers of employees are given as ranges of values rather than specific values, it's only possible to determine the range in which the median falls, rather than the exact median. Since there are <math alttext=\"17\"><mn>17</mn>\n</math> restaurants included in the data set and the numbers of employees are listed in ascending order, it follows that the median number of employees will be represented by the ninth restaurant in the list. Since the first <math alttext=\"2\"><mn>2</mn>\n</math> restaurants each have <math alttext=\"2\"><mn>2</mn>\n</math> to <math alttext=\"7\"><mn>7</mn>\n</math> employees, numbers of employees in the <math alttext=\"2\"><mn>2</mn>\n</math> to <math alttext=\"7\"><mn>7</mn>\n</math> range would be represented by the first and second restaurants in the list. The next <math alttext=\"4\"><mn>4</mn>\n</math> restaurants each have <math alttext=\"8\"><mn>8</mn>\n</math> to <math alttext=\"13\"><mn>13</mn>\n</math> employees. Therefore, numbers of employees in the <math alttext=\"8\"><mn>8</mn>\n</math> to <math alttext=\"13\"><mn>13</mn>\n</math> range will be represented by the third through sixth restaurants in the list. The next <math alttext=\"2\"><mn>2</mn>\n</math> restaurants each have <math alttext=\"14\"><mn>14</mn>\n</math> to <math alttext=\"19\"><mn>19</mn>\n</math> employees. Therefore, numbers of employees in the <math alttext=\"14\"><mn>14</mn>\n</math> to <math alttext=\"19\"><mn>19</mn>\n</math> range will be represented by the seventh and eighth restaurants in the list. Since the next <math alttext=\"7\"><mn>7</mn>\n</math> restaurants each have <math alttext=\"20\"><mn>20</mn>\n</math> to <math alttext=\"25\"><mn>25</mn>\n</math> employees, numbers of employees in the <math alttext=\"20\"><mn>20</mn>\n</math> to <math alttext=\"25\"><mn>25</mn>\n</math> range will be represented by the ninth through fifteenth restaurants in the list. This means that the ninth restaurant in the list, which has the median number of employees for the restaurants in this town, has a number of employees in the <math alttext=\"20\"><mn>20</mn>\n</math> to <math alttext=\"25\"><mn>25</mn>\n</math> range. Of the given choices, the only number of employees in the <math alttext=\"20\"><mn>20</mn>\n</math> to <math alttext=\"25\"><mn>25</mn>\n</math> range is <math alttext=\"21\"><mn>21</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is the position of the median in the list, not the value of the median.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">The table shown summarizes the number of employees at each of the <math alttext=\"17\"><mn>17</mn>\n</math> restaurants in a town.</p>\n<figure class=\"table\"><table border=\"1\">\n<tbody>\n<tr style=\"height: 22.3864px;\">\n<th style=\"width: 47.704%; text-align: center; height: 22.3864px;\" scope=\"col\">Number of employees</th>\n<th style=\"width: 47.704%; text-align: center; height: 22.3864px;\" scope=\"col\">Number of restaurants</th>\n</tr>\n<tr style=\"height: 22.3864px;\">\n<td style=\"width: 47.704%; text-align: center; height: 22.3864px;\"><math alttext=\"2\"><mn>2</mn>\n</math> to <math alttext=\"7\"><mn>7</mn>\n</math></td>\n<td style=\"width: 47.704%; text-align: center; height: 22.3864px;\"><math alttext=\"2\"><mn>2</mn>\n</math></td>\n</tr>\n<tr style=\"height: 22.3864px;\">\n<td style=\"width: 47.704%; text-align: center; height: 22.3864px;\"><math alttext=\"8\"><mn>8</mn>\n</math> to <math alttext=\"13\"><mn>13</mn>\n</math></td>\n<td style=\"width: 47.704%; text-align: center; height: 22.3864px;\"><math alttext=\"4\"><mn>4</mn>\n</math></td>\n</tr>\n<tr style=\"height: 22.3864px;\">\n<td style=\"width: 47.704%; text-align: center; height: 22.3864px;\"><math alttext=\"14\"><mn>14</mn>\n</math> to <math alttext=\"19\"><mn>19</mn>\n</math></td>\n<td style=\"width: 47.704%; text-align: center; height: 22.3864px;\"><math alttext=\"2\"><mn>2</mn>\n</math></td>\n</tr>\n<tr style=\"height: 22.3864px;\">\n<td style=\"width: 47.704%; text-align: center; height: 22.3864px;\"><math alttext=\"20\"><mn>20</mn>\n</math> to <math alttext=\"25\"><mn>25</mn>\n</math></td>\n<td style=\"width: 47.704%; text-align: center; height: 22.3864px;\"><math alttext=\"7\"><mn>7</mn>\n</math></td>\n</tr>\n<tr style=\"height: 22.3864px;\">\n<td style=\"width: 47.704%; text-align: center; height: 22.3864px;\"><math alttext=\"26\"><mn>26</mn>\n</math> to <math alttext=\"31\"><mn>31</mn>\n</math></td>\n<td style=\"width: 47.704%; text-align: center; height: 22.3864px;\"><math alttext=\"2\"><mn>2</mn>\n</math></td>\n</tr>\n</tbody>\n</table></figure>\n<p style=\"text-align: left;\">Which of the following could be the median number of employees for the restaurants in this town?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"2\"><mn>2</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"9\"><mn>9</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"15\"><mn>15</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"21\"><mn>21</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "ecbdbe84",
+  "skill_cd": "Q.C.",
+  "score_band_range_cd": 6,
+  "skill_desc": "One-variable data: Distributions and measures of center and spread",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

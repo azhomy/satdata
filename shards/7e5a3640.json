@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. Let <math alttext=\"y\"><mi>y</mi>\n</math> represent the number of cells per milliliter <math alttext=\"x\"><mi>x</mi>\n</math> hours after the initial observation. Since the number of cells per milliliter doubles every <math alttext=\"3\"><mn>3</mn>\n</math> hours, the relationship between <math alttext=\"x\"><mi>x</mi>\n</math> and <math alttext=\"y\"><mi>y</mi>\n</math> can be represented by an exponential equation of the form <math alttext=\"y equals a left parenthesis b right parenthesis Superscript StartFraction x Over k EndFraction\"><mi>y</mi><mo>=</mo><mi>a</mi><msup><mfenced><mi>b</mi></mfenced><mfrac><mi>x</mi><mi>k</mi></mfrac></msup></math>, where <math alttext=\"a\"><mi>a</mi>\n</math> is the number of cells per milliliter during the initial observation and the number of cells per milliliter increases by a factor of <math alttext=\"b\"><mi>b</mi>\n</math> every <math alttext=\"k\"><mi>k</mi>\n</math> hours. It&rsquo;s given that there were <math alttext=\"300,000\"><mn>300,000</mn>\n</math> cells per milliliter during the initial observation. Therefore, <math alttext=\"a equals 300,000\"><mrow>\n\t<mi>a</mi>\n\t<mo>=</mo>\n\t<mn>300,000</mn>\n</mrow>\n</math>. It&rsquo;s also given that the number of cells per milliliter doubles, or increases by a factor of <math alttext=\"2\"><mn>2</mn>\n</math>, every <math alttext=\"3\"><mn>3</mn>\n</math> hours. Therefore, <math alttext=\"b equals 2\"><mrow>\n\t<mi>b</mi>\n\t<mo>=</mo>\n\t<mn>2</mn>\n</mrow>\n</math> and <math alttext=\"k equals 3\"><mrow>\n\t<mi>k</mi>\n\t<mo>=</mo>\n\t<mn>3</mn>\n</mrow>\n</math>. Substituting <math alttext=\"300,000\"><mn>300,000</mn>\n</math> for <math alttext=\"a\"><mi>a</mi>\n</math>, <math alttext=\"2\"><mn>2</mn>\n</math> for <math alttext=\"b\"><mi>b</mi>\n</math>, and <math alttext=\"3\"><mn>3</mn>\n</math> for <math alttext=\"k\"><mi>k</mi>\n</math> in the equation <math alttext=\"y equals a left parenthesis b right parenthesis Superscript StartFraction x Over k EndFraction\"><mi>y</mi><mo>=</mo><mi>a</mi><msup><mfenced><mi>b</mi></mfenced><mfrac><mi>x</mi><mi>k</mi></mfrac></msup></math>&nbsp;yields <math alttext=\"y equals 300,000 left parenthesis 2 right parenthesis Superscript StartFraction x Over 3 EndFraction\"><mi>y</mi><mo>=</mo><mn>300,000</mn><msup><mfenced><mn>2</mn></mfenced><mfrac><mi>x</mi><mn>3</mn></mfrac></msup></math>. The number of cells per milliliter there will be <math alttext=\"15\"><mn>15</mn>\n</math> hours after the initial observation is the value of <math alttext=\"y\"><mi>y</mi>\n</math> in this equation when <math alttext=\"x equals 15\"><mrow>\n\t<mi>x</mi>\n\t<mo>=</mo>\n\t<mn>15</mn>\n</mrow>\n</math>. Substituting <math alttext=\"15\"><mn>15</mn>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> in the equation <math alttext=\"y equals 300,000 left parenthesis 2 right parenthesis Superscript StartFraction x Over 3 EndFraction\"><mi>y</mi><mo>=</mo><mn>300,000</mn><msup><mfenced><mn>2</mn></mfenced><mfrac><mi>x</mi><mn>3</mn></mfrac></msup></math>&nbsp;yields <math alttext=\"y equals 300,000 left parenthesis 2 right parenthesis Superscript StartFraction 15 Over 3 EndFraction\"><mi>y</mi><mo>=</mo><mn>300,000</mn><msup><mfenced><mn>2</mn></mfenced><mfrac><mn>15</mn><mn>3</mn></mfrac></msup></math>, or <math alttext=\"y equals 300,000 left parenthesis 2 right parenthesis Superscript 5\"><mi>y</mi><mo>=</mo><mn>300,000</mn><msup><mfenced><mn>2</mn></mfenced><mn>5</mn></msup></math>. This is equivalent to&nbsp;<math alttext=\"y equals 300,000 left parenthesis 32 right parenthesis\"><mi>y</mi><mo>=</mo><mn>300,000</mn><mfenced><mn>32</mn></mfenced></math>, or <math alttext=\"y equals 9,600,000\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mn>9,600,000</mn>\n</mrow>\n</math>. Therefore, <math alttext=\"15\"><mn>15</mn>\n</math> hours after the initial observation, there will be <math alttext=\"9,600,000\"><mn>9,600,000</mn>\n</math> cells per milliliter.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect&nbsp;and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">Bacteria are growing in a liquid growth medium. There were <math alttext=\"300,000\"><mn>300,000</mn>\n</math> cells per milliliter during an initial observation. The number of cells per milliliter doubles every <math alttext=\"3\"><mn>3</mn>\n</math> hours. How many cells per milliliter will there be <math alttext=\"15\"><mn>15</mn>\n</math> hours after the initial observation?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"1,500,000\"><mn>1,500,000</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"2,400,000\"><mn>2,400,000</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"4,500,000\"><mn>4,500,000</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"9,600,000\"><mn>9,600,000</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "7e5a3640",
+  "skill_cd": "P.C.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Nonlinear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is punctuation use between sentences. In this choice, the period is used correctly to mark the boundary between one sentence (\"The poem&hellip;exclamation\") and another sentence that begins with a supplementary element (\"Translated&hellip;poem\"). The supplementary element \"translated as &lsquo;hark!&rsquo; or &lsquo;listen!&rsquo; in some versions\" modifies the subject of the second sentence, \"the word\" (referring to <span lang=\"oe\">hw&aelig;t</span>).</p><p>Choice A is incorrect because it results in a comma splice after \"exclamation.\" A comma can&rsquo;t be used in this way to mark the boundary between sentences. Choice B is incorrect. Without a comma preceding it, the conjunction \"and\" can&rsquo;t be used in this way to join sentences. Choice C is incorrect because it results in a comma splice after \"versions.\" A comma can&rsquo;t be used in this way to mark the boundary between sentences.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The poem <em>Beowulf</em> begins with the word &ldquo;<span lang=\"ang\">hw&aelig;t</span>,&rdquo; which is an Old English <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> as &ldquo;hark!&rdquo; or &ldquo;listen!&rdquo; in some versions, the word was playfully rendered as &ldquo;bro!&rdquo; by Maria Dahvana Headley in her 2020 translation of the poem.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>exclamation, translated</p>"
+      },
+      {
+        "content": "<p>exclamation and translated</p>"
+      },
+      {
+        "content": "<p>exclamation translated</p>"
+      },
+      {
+        "content": "<p>exclamation. Translated</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "ba8ebf49",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

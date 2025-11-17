@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is punctuation use between sentences. In this choice, the period is used correctly to mark the boundary between the first sentence (&ldquo;The...adjustments&rdquo;) and the second sentence (&ldquo;Prior...days&rdquo;). Because the adverbial phrase beginning with &ldquo;prior&rdquo; indicates when changing a spreadsheet required redoing the sheet by hand, that phrase belongs with the second sentence.&nbsp;</p><p>Choice A is incorrect because it results in a run-on sentence. Two sentences are fused without punctuation and/or a conjunction. Choice B is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to mark the boundary between sentences. Choice D is incorrect. Without a comma preceding it, the conjunction &ldquo;and&rdquo; can&rsquo;t be used in this way to join the sentences. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The first computerized spreadsheet, Dan Bricklin&rsquo;s <em>VisiCalc</em>, improved financial recordkeeping not only by providing users with an easy means of adjusting data in spreadsheets but also by automatically updating all calculations that were dependent on these <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> to VisiCalc&rsquo;s release, changing a paper spreadsheet often required redoing the entire sheet by hand, a process that could take days.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>adjustments prior</p>"
+      },
+      {
+        "content": "<p>adjustments, prior&nbsp;</p>"
+      },
+      {
+        "content": "<p>adjustments. Prior</p>"
+      },
+      {
+        "content": "<p>adjustments and prior</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "01a32c84",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 5,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

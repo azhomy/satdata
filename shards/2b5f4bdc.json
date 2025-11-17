@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer because &ldquo;additionally&rdquo; logically signals that the information in this sentence&mdash;that Id&aacute;r founded the League of Mexican Women&mdash;is another instance of Id&aacute;r fighting injustice, this time advocating for the rights of Mexican Americans. </p><p>Choice B is incorrect because &ldquo;in conclusion&rdquo; illogically signals that the information in this sentence sums up or concludes the discussion of Id&aacute;r&rsquo;s support for the Mexican people&rsquo;s revolt. Instead, the founding of the League of Mexican Women is a separate instance of Id&aacute;r fighting injustice. Choice C is incorrect because &ldquo;for example&rdquo; illogically signals that the information in this sentence is an example of how, as a newspaper reporter, Id&aacute;r voiced support for the Mexican people&rsquo;s revolt. Instead, the founding of the League of Mexican Women is a separate instance of Id&aacute;r fighting injustice, this time in support of Mexican Americans.&nbsp;Choice D is incorrect because &ldquo;rather&rdquo; illogically signals that the information in this sentence offers a contrast or exception to the previous information about Id&aacute;r&rsquo;s support for the Mexican people&rsquo;s revolt. Instead, the founding of the League of Mexican Women is a separate instance of Id&aacute;r fighting injustice. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>In the early 1900s, Jovita Id&aacute;r fought injustice on both sides of the Mexico&ndash;United States border. As a reporter for the Texas newspaper <em>La Cr&oacute;nica,</em> she voiced support for the Mexican people&rsquo;s revolt against authoritarian rule. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> she founded the League of Mexican Women, a group that advocated for the rights of Mexican Americans.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Additionally,</p>"
+      },
+      {
+        "content": "<p>In conclusion,</p>"
+      },
+      {
+        "content": "<p>For example,</p>"
+      },
+      {
+        "content": "<p>Rather,</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "2b5f4bdc",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 4,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

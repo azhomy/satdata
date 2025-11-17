@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is punctuation use between sentences. In this choice, the period after &ldquo;percent&rdquo; is used correctly to mark the boundary between one sentence (&ldquo;After&hellip;percent&rdquo;) and another (&ldquo;Such&hellip;up&rdquo;). </p><p>Choice A is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to mark the boundary between sentences.&nbsp;Choice B is incorrect. Without a comma preceding it, the conjunction &ldquo;and&rdquo; can&rsquo;t be used in this way to join sentences.&nbsp;Choice D is incorrect because it results in a run-on sentence. The sentences (&ldquo;After&hellip;percent&rdquo; and &ldquo;Such&hellip;up&rdquo;) are fused without punctuation and/or a conjunction. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>After the United Kingdom began rolling out taxes equivalent to a few cents on single-use plastic grocery bags in 2011, plastic-bag consumption decreased by up to ninety <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> taxes are subject to what economists call the &ldquo;rebound effect&rdquo;: as the change became normalized, plastic-bag use started to creep back up.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>percent, such</p>"
+      },
+      {
+        "content": "<p>percent and such</p>"
+      },
+      {
+        "content": "<p>percent. Such</p>"
+      },
+      {
+        "content": "<p>percent such</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "8a3998f1",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 3,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

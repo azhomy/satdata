@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is punctuation use between a preposition and its complement. No punctuation is needed between the preposition \"of\" and its complement \"all the elements on the periodic table.\" The complement completes the meaning of the preposition in the phrase \"the highest melting point of all the elements on the periodic table,\" and using punctuation to separate the complement from the preposition results in an ungrammatical sentence.</p><p>Choice B is incorrect because no punctuation is needed between the preposition and its complement. Choice C is incorrect because no punctuation is needed between the preposition and its complement. Choice D is incorrect because no punctuation is needed between the preposition and its complement.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The element carbon has the highest melting point <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> all the elements on the periodic table&mdash;3,500 degrees Celsius.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>of</p>"
+      },
+      {
+        "content": "<p>of&mdash;</p>"
+      },
+      {
+        "content": "<p>of,</p>"
+      },
+      {
+        "content": "<p>of:</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "b5ff8f8e",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 1,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

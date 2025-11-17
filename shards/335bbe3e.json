@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. \"That said\" logically signals that the statement in this sentence&mdash;that Metzinger offers a glimpse of four-dimensional space by depicting multiple, simultaneous perspectives&mdash;is true despite the point in the previous sentence (that Metzinger&rsquo;s painting doesn&rsquo;t technically represent a fourth dimension because humans can only see in three dimensions).</p><p>Choice A is incorrect because \"moreover\" illogically signals that the information in this sentence merely adds to the previous point about Metzinger&rsquo;s painting. Instead, it provides information that is true despite that previous point. Choice C is incorrect because \"in other words\" illogically signals that the information in this sentence is a paraphrase or restatement of the previous point about Metzinger&rsquo;s painting. Instead, it provides information that is true despite that previous point. Choice D is incorrect because \"for example\" illogically signals that the information in this sentence provides an example that supports the previous point about Metzinger&rsquo;s painting. Instead, it provides information that is true despite that previous point.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>In his painting <em>At the Cycle-Race Track</em>, Jean Metzinger aims to depict a bike race in four-dimensional space. Of course, Metzinger&rsquo;s painting doesn&rsquo;t technically represent a fourth dimension; humans can only see in three dimensions. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> by depicting the race through multiple, simultaneous perspectives, Metzinger offers a fascinating glimpse at what this other universe might look like.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Moreover,</p>"
+      },
+      {
+        "content": "<p>That said,</p>"
+      },
+      {
+        "content": "<p>In other words,</p>"
+      },
+      {
+        "content": "<p>For example,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "335bbe3e",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 4,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

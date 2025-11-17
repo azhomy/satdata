@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is the use of plural and possessive nouns. The singular possessive proper noun \"Austen&rsquo;s\" and the plural noun \"novels\" correctly indicates that Austen wrote multiple novels that were famous.</p><p>Choice B is incorrect because the context requires the singular possessive proper noun \"Austen&rsquo;s\" and the plural noun \"novels,\" not the plural possessive nouns \"Austens&rsquo;\" and \"novels&rsquo;.\" Choice C is incorrect because the context requires the singular possessive proper noun \"Austen&rsquo;s,\" not the plural proper noun \"Austens.\" Choice D is incorrect because the context requires the plural noun \"novels,\" not the singular possessive noun \"novel&rsquo;s.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Novelist Jane Austen greatly admired the work of Fanny Burney, a popular English author. In fact, scholars believe that a passage from the last chapter of <em>Cecilia</em>, a 1782 novel by Burney, likely inspired the title of one of <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> <em>Pride and Prejudice</em>.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Austen&rsquo;s most famous novels,</p>"
+      },
+      {
+        "content": "<p>Austens&rsquo; most famous novels&rsquo;,</p>"
+      },
+      {
+        "content": "<p>Austens most famous novels,</p>"
+      },
+      {
+        "content": "<p>Austen&rsquo;s most famous novel&rsquo;s,</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "6bc907c9",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 3,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

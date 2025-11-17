@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. The Pythagorean theorem states that in a right triangle, the sum of the squares of the lengths of the two legs is equal to the square of the length of the hypotenuse. It's given that the right triangle has legs with lengths of <math alttext=\"28\"><mn>28</mn>\n</math> centimeters and <math alttext=\"20\"><mn>20</mn>\n</math> centimeters. Let <math alttext=\"c\"><mi>c</mi>\n</math> represent the length of this triangle's hypotenuse, in centimeters. Therefore, by the Pythagorean theorem, <math alttext=\"28 squared plus 20 squared equals c squared\"><msup><mn>28</mn><mn>2</mn></msup><mo>+</mo><msup><mn>20</mn><mn>2</mn></msup><mo>=</mo><msup><mi>c</mi><mn>2</mn></msup></math>, or <math alttext=\"1,184 equals c squared\"><mn>1,184</mn><mo>=</mo><msup><mi>c</mi><mn>2</mn></msup></math>. Taking the positive square root of both sides of this equation yields <math alttext=\"StartRoot 1,184 EndRoot equals c\"><msqrt><mn>1,184</mn></msqrt><mo>=</mo><mi>c</mi></math>, or <math alttext=\"4 StartRoot 74 EndRoot equals c\"><mn>4</mn><msqrt><mn>74</mn></msqrt><mo>=</mo><mi>c</mi></math>. Therefore, the length of this triangle's hypotenuse, in centimeters, is <math alttext=\"4 StartRoot 74 EndRoot\"><mn>4</mn><msqrt><mn>74</mn></msqrt></math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is the square of the length of the triangle&rsquo;s hypotenuse.</p>",
+    "stem": "<p style=\"text-align: left;\">A right triangle has legs with lengths of <math alttext=\"28\"><mn>28</mn>\n</math> centimeters and <math alttext=\"20\"><mn>20</mn>\n</math> centimeters. What is the length of this triangle's hypotenuse, in centimeters?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"8 StartRoot 6 EndRoot\"><mrow>\n\t<mn>8</mn>\n\t<msqrt>\n\t\t<mn>6</mn>\n\t</msqrt>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"4 StartRoot 74 EndRoot\"><mrow>\n\t<mn>4</mn>\n\t<msqrt>\n\t\t<mn>74</mn>\n\t</msqrt>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"48\"><mn>48</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"1,184\"><mn>1,184</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "9ec76b54",
+  "skill_cd": "S.C.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Right triangles and trigonometry",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": true
+}

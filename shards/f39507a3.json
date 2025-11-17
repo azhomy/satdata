@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because it presents the conclusion that most logically follows from the text&rsquo;s discussion of the challenge researchers face when studying the effects of holding elected office on a person&rsquo;s behavior. The text explains that it&rsquo;s hard for researchers to test for the effects that elected office has on people because finding people to serve as a control group is difficult. The text indicates that a control group needs to be made up of people who share characteristics of the group being tested but don&rsquo;t have the variable being tested (in this case, holding elected office). Because researchers aren&rsquo;t able to influence who wins elections, they&rsquo;re also unable to determine who would serve as an appropriately similar member of a control group. Thus, it logically follows that researchers will find it difficult to identify a group of people who can function as an appropriate control group for their studies.</p><p>Choice A is incorrect because the text focuses on the struggle to put together a control group for experiments; it doesn&rsquo;t suggest that finding information about politicians&rsquo; behavior is difficult. Choice B is incorrect because the experiments mentioned in the text are testing the effects of holding elected office on a person&rsquo;s behavior. Studying people who have already held elected office wouldn&rsquo;t provide an opportunity to note any behavioral changes that the position might cause. Choice C is incorrect because the text defines people in a control group as those \"who are otherwise similar to the office-holders\"; selecting people who differ from the office-holders wouldn&rsquo;t fit the criteria for an appropriate control group.</p>",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>One challenge when researching whether holding elected office changes a person&rsquo;s behavior is the problem of ensuring that the experiment has an appropriate control group. To reveal the effect of holding office, researchers must compare people who hold elected office with people who do not hold office but who are otherwise similar to the office-holders. Since researchers are unable to control which politicians win elections, they therefore <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>struggle to find valid data about the behavior of politicians who do not currently hold office.</p>"
+      },
+      {
+        "content": "<p>can only conduct valid studies with people who have previously held office rather than people who presently hold office.</p>"
+      },
+      {
+        "content": "<p>should select a control group of people who differ from office-holders in several significant ways.</p>"
+      },
+      {
+        "content": "<p>will find it difficult to identify a group of people who can function as an appropriate control group for their studies.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "f39507a3",
+  "skill_cd": "INF",
+  "score_band_range_cd": 6,
+  "skill_desc": "Inferences",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

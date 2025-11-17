@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. The measure of an angle, in radians, can be found by multiplying its measure, in degrees, by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartFraction pi Over 180 EndFraction\"><mfrac><mi>&#960;</mi><mn>180</mn></mfrac></math>. It's given that the measure of angle&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"upper Z\"><mi>Z</mi></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"60 degree\"><mn>60</mn><mo>&#176;</mo></math>. It follows that&nbsp;the measure, in radians, of angle&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"upper Z\"><mi>Z</mi></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"60 left parenthesis StartFraction pi Over 180 EndFraction right parenthesis\"><mn>60</mn><mfenced><mfrac><mi>&#960;</mi><mn>180</mn></mfrac></mfenced></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"one third pi\"><mfrac><mn>1</mn><mn>3</mn></mfrac><mi>&#960;</mi></math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This is the measure, in radians, of an angle whose measure is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"30 degree\"><mn>30</mn><mo>&#176;</mo></math>, not <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"60 degree\"><mn>60</mn><mo>&#176;</mo></math>.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the measure, in radians, of an angle whose measure is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"120 degree\"><mn>120</mn><mo>&#176;</mo></math>, not <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"60 degree\"><mn>60</mn><mo>&#176;</mo></math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is the measure, in radians, of an angle whose measure is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"180 degree\"><mn>180</mn><mo>&#176;</mo></math>, not <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"60 degree\"><mn>60</mn><mo>&#176;</mo></math>.</p>",
+    "stem": "<p style=\"text-align: left;\">The measure of angle <math alttext=\"upper Z\"><mi>Z</mi>\n</math> is <math alttext=\"60 degree\"><mn>60</mn>\n<mo>&#176;</mo></math>. What is the measure, in <span style=\"text-decoration: underline;\">radians</span>, of angle <math alttext=\"upper Z\"><mi>Z</mi>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"one sixth pi\"><mfrac>\n\t<mn>1</mn>\n\t<mn>6</mn>\n</mfrac>\n<mi>&#960;</mi></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"one third pi\"><mfrac>\n\t<mn>1</mn>\n\t<mn>3</mn>\n</mfrac>\n<mi>&#960;</mi></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"two thirds pi\"><mfrac>\n\t<mn>2</mn>\n\t<mn>3</mn>\n</mfrac>\n<mi>&#960;</mi></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"1 pi\"><mn>1</mn>\n<mi>&#960;</mi></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "2d521ca9",
+  "skill_cd": "S.D.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Circles",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": false
+}

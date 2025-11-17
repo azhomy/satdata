@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it presents a statement about how Richard Wagner achieved moments of extremely high volume in his operas that is supported by the text. The text states that European composers experimented with volume in their works by increasing the number of musicians in the orchestra and provides the example of Wagner, who \"added more horns, trombones, and tubas to the orchestra.\" The text explains that by having more of these instruments playing at the same time, the overall volume of the orchestra could be dramatically increased at key moments in Wagner&rsquo;s operas.</p><p>Choice A is incorrect because the text never indicates that Wagner moved his operas indoors to achieve moments of extremely high volume, nor does it indicate that his operas were previously performed outdoors. The only technique discussed in the text for achieving extremely high volume is Wagner&rsquo;s addition of more instruments to create a bigger, louder orchestra. Choice C is incorrect because the text never says that Wagner built or used a specially designed concert hall to increase volume through echoes. The only technique discussed in the text is Wagner&rsquo;s addition of more instruments to create a bigger, louder orchestra. Choice D is incorrect because the text never mentions any special training for singers related to volume or singing for extended periods. The text&rsquo;s focus is entirely on the orchestra and how Wagner and other European composers used instruments to experiment with volume in their musical works.</p>",
+    "stem": "<p>According to the text, how did Richard Wagner achieve moments of extremely high volume in his operas?</p>",
+    "stimulus": "<p>In the 1700s and 1800s, European composers experimented with volume in their musical works. They did so by increasing the number of musicians playing in the orchestra. For example, in some of his operas, German composer Richard Wagner added more horns, trombones, and tubas to the orchestra. With more instruments playing at the same time, the orchestra could play extremely loudly at key moments in his operas.&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>By moving the performances of his operas from outdoor stages to indoor ones&nbsp;</p>"
+      },
+      {
+        "content": "<p>By increasing the number of musicians playing horns, trombones, and tubas in the orchestra</p>"
+      },
+      {
+        "content": "<p>By building a concert hall whose shape would cause sounds to echo</p>"
+      },
+      {
+        "content": "<p>By insisting that the singers undergo special training to sing for extended periods of time</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "748995b3",
+  "skill_cd": "CID",
+  "score_band_range_cd": 1,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

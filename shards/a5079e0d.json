@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use of punctuation within a sentence. This choice uses a semicolon in a conventional way to join the first main clause (\"The measurement...moved\") and the second main clause (\"for example...second\").</p><p>Choice A is incorrect because it results in a comma splice. Without a coordinating conjunction, a comma can&rsquo;t be used in this way to join the two main clauses (\"The measurement&hellip;moved\" and \"for example&hellip;second\"). Choice B is incorrect because it results in a comma splice. Without a conjunction following it, a comma can&rsquo;t be used in this way to join the two main clauses (\"The measurement&hellip;moved\" and \"one unit&hellip;second\"). Choice D is incorrect because it results in a run-on sentence. The two main clauses (\"The measurement&hellip;moved\" and \"one unit&hellip;second\") are fused without punctuation and/or a conjunction.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Horsepower is a unit of measurement used to determine how much power a vehicle produces. The measurement is based on how much and how quickly weight can be <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> one unit of mechanical horsepower is equivalent to the amount of power it takes to lift 550 pounds one foot off the ground in one second.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>moved, for example,</p>"
+      },
+      {
+        "content": "<p>moved,</p>"
+      },
+      {
+        "content": "<p>moved; for example,</p>"
+      },
+      {
+        "content": "<p>moved</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "a5079e0d",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 4,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

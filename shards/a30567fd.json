@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The word \"earning\" is being used to introduce an additional modifying phrase, which describes how Fairuz&rsquo;s repertoire lent her cross-generational appeal. When a verb ends in -ing and doesn&rsquo;t have a helper verb like \"is\" before it, it can be used to modify a noun or verb. This is appropriate here.</p><p>Choice A is incorrect. The underlined verb is being used to introduce additional descriptive information, which is set off from the rest of the sentence by a comma. Because there is no subject here, a finite form of the verb (like \"earned\") creates an error. We need another form of the verb that doesn&rsquo;t require a subject and can introduce descriptive information. Choice B is incorrect. The underlined verb is being used to introduce additional descriptive information, which is set off from the rest of the sentence by a comma. Because there is no subject here, a finite form of the verb (like \"had earned\") creates an error. We need another form of the verb that doesn&rsquo;t require a subject and can introduce descriptive information. Choice D is incorrect. The underlined verb is being used to introduce additional descriptive information, which is set off from the rest of the sentence by a comma. Because there is no subject here, a finite form of the verb (like \"earn\") creates an error. We need another form of the verb that doesn&rsquo;t require a subject and can introduce descriptive information.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Nuhād al-Ḥaddād, known as Fairuz, was one of the most beloved Lebanese singers of the twentieth century. Her broad singing repertoire&mdash;which included traditional forms, such as the Arabic <em>qasida</em> and <em>maqam</em>, alongside modern pop and jazz styles&mdash;lent Fairuz a timeless, cross-generational appeal, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span>&nbsp;her the moniker &ldquo;the soul of Lebanon.&rdquo;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>earned</p>"
+      },
+      {
+        "content": "<p>had earned</p>"
+      },
+      {
+        "content": "<p>earning</p>"
+      },
+      {
+        "content": "<p>earn</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "a30567fd",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 5,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

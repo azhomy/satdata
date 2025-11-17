@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. &ldquo;For instance&rdquo; logically signals that the details in this sentence&mdash;that Mexican conductor Alondra de la Parra and Colombian conductor Lina Gonzalez-Granados took new conducting positions&mdash;are examples supporting the previous claim about the new generation of artists. </p><p>Choice A is incorrect because &ldquo;in addition&rdquo; illogically signals that the details in this sentence about de la Parra and Gonzalez-Granados are merely additional facts related to the previous claim about the new generation of artists. Instead, they are examples supporting that claim. Choice B is incorrect because &ldquo;lastly&rdquo; illogically signals that the details in this sentence about de la Parra and Gonzalez-Granados are the last step or a concluding summary of the previous claim about the new generation of artists. Instead, they are examples supporting that claim. Choice C is incorrect because &ldquo;granted&rdquo; illogically signals that the details in this sentence about de la Parra and Gonzalez-Granados are exceptions to the previous claim about the new generation of artists. Instead, they are examples supporting that claim. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Historically, most conductors of major orchestras and opera companies have been European men, but a new, more diverse generation of artists is stepping up to the podium. Mexico&rsquo;s Alondra de la Parra took over as conductor for the Queensland Symphony Orchestra in 2017, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> and Colombia&rsquo;s Lina Gonzalez-Granados did the same for the Los Angeles Opera in 2022.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>in addition,</p>"
+      },
+      {
+        "content": "<p>lastly,</p>"
+      },
+      {
+        "content": "<p>granted,</p>"
+      },
+      {
+        "content": "<p>for instance,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "1c6e1d55",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 6,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The first sentence tells us that Al-Malaika sometimes used \"traditional forms\". The second tells us that even when she used traditional forms, Al-Malaika was \"breaking new ground\". To connect these ideas, we need a contrast word like \"but.\" \"Though\" is a contrast word similar to \"but.\"</p><p>Choice A is incorrect. This isn&rsquo;t a logical transition. The first sentence tells us that Al-Malaika sometimes used \"traditional forms\". The second tells us that even when she used traditional forms, Al-Malaika was \"breaking new ground\". To connect these ideas, we need a contrast word like \"but.\" \"Therefore\" doesn&rsquo;t show contrast; it shows cause and effect. Choice B is incorrect. This isn&rsquo;t a logical transition. The first sentence tells us that Al-Malaika sometimes used \"traditional forms\". The second tells us that even when she used traditional forms, Al-Malaika was \"breaking new ground\". To connect these ideas, we need a contrast word like \"but.\" \"In fact\" is a phrase that usually emphasizes the truth of the previous statement. Choice C is incorrect. This isn&rsquo;t a logical transition. The first sentence tells us that Al-Malaika sometimes used \"traditional forms\". The second tells us that even when she used traditional forms, Al-Malaika was \"breaking new ground\". To connect these ideas, we need a contrast word like \"but.\" \"Moreover\" doesn&rsquo;t show contrast&mdash;it introduces additional information that continues or supports the previous idea.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Iraqi artist Nazik Al-Malaika, celebrated as the first Arabic poet to write in free verse, didn&rsquo;t reject traditional forms entirely; her poem &ldquo;Elegy for a Woman of No Importance&rdquo; consists of two ten-line stanzas and a standard number of syllables. Even in this superficially traditional work, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Al-Malaika was breaking new ground by memorializing an anonymous woman rather than a famous man.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>therefore,</p>"
+      },
+      {
+        "content": "<p>in fact,</p>"
+      },
+      {
+        "content": "<p>moreover,</p>"
+      },
+      {
+        "content": "<p>though,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "c071eca2",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 6,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

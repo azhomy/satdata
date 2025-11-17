@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It&rsquo;s given that a scientist studying the life cycle of dragonflies counted the number of dragonflies in a certain habitat each day for <math alttext=\"46\"><mn>46</mn>\n</math> days. It&rsquo;s also given that on February <math alttext=\"15\"><mn>15</mn>\n</math>, there were <math alttext=\"99\"><mn>99</mn>\n</math> dragonflies in the habitat and that the percent increase in the number of dragonflies in the habitat from January <math alttext=\"1\"><mn>1</mn>\n</math> to February <math alttext=\"15\"><mn>15</mn>\n</math> was <math alttext=\"12.50 percent sign\"><mn>12.50</mn><mo>%</mo></math>. This can be represented by the equation<br/><math alttext=\"99 equals left parenthesis 1 plus StartFraction 12.50 Over 100 EndFraction right parenthesis x\"><mn>99</mn><mo>=</mo><mfenced><mrow><mn>1</mn><mo>+</mo><mfrac><mn>12.50</mn><mn>100</mn></mfrac></mrow></mfenced><mi>x</mi></math>, where <math alttext=\"x\"><mi>x</mi>\n</math> represents the number of dragonflies in the habitat on January <math alttext=\"1\"><mn>1</mn>\n</math>. This equation can be rewritten as <math alttext=\"99 equals 1.125 x\"><mn>99</mn><mo>=</mo><mn>1.125</mn><mi>x</mi></math>. Dividing both sides of this equation by&nbsp;<math alttext=\"1.125\"><mn>1.125</mn></math> yields <math alttext=\"88 equals x\"><mrow>\n<mn>88</mn>\n<mo>=</mo>\n<mi>x</mi>\n</mrow>\n</math>. Therefore, there were <math alttext=\"88\"><mn>88</mn>\n</math> dragonflies in the habitat on January <math alttext=\"1\"><mn>1</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">A scientist studying the life cycle of dragonflies counted the number of dragonflies in a certain habitat each day for <math alttext=\"46\"><mn>46</mn>\n</math> days. On February <math alttext=\"15\"><mn>15</mn></math>, there were <math alttext=\"99\"><mn>99</mn>\n</math> dragonflies in the habitat. The percent increase in the number of dragonflies in the habitat from January <math alttext=\"1\"><mn>1</mn></math> to February <math alttext=\"15\"><mn>15</mn></math> was <math alttext=\"12.50 percent sign\"><mn>12.50</mn><mo>%</mo></math>. How many dragonflies were in the habitat on January <math alttext=\"1\"><mn>1</mn></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"88\"><mn>88</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"87\"><mn>87</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"12\"><mn>12</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"8\"><mn>8</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "a0b165f8",
+  "skill_cd": "Q.B.",
+  "score_band_range_cd": 6,
+  "skill_desc": "Percentages",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

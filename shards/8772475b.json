@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is punctuation use between two main clauses. In this choice, a colon is correctly used to mark the boundary between one main clause (\"goats are notoriously indiscriminate\") and another main clause (\"they will devour all kinds of shrubs and weeds\") and to introduce the following explanation of goats&rsquo; nondiscriminatory behavior when it comes to what they eat.</p><p>Choice A is incorrect because when coordinating two longer main clauses such as these, it&rsquo;s conventional to use a comma before the coordinating conjunction. Furthermore, the conjunction \"and\" fails to indicate that what follows is an explanation of goats&rsquo; nondiscriminatory behavior when it comes to their diets. Choice B is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to join two main clauses (\"goats&hellip;indiscriminate\" and \"they&hellip;weeds\"). Choice C is incorrect because it results in a run-on sentence. The two main clauses (\"goats&hellip;indiscriminate\" and \"they&hellip;weeds\") are fused without punctuation and/or a conjunction.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>For thousands of years, humans have used domesticated goats (<em>Capra hircus</em>) to clear land of unwanted vegetation. When it comes to their diets, goats are notoriously <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> they will devour all kinds of shrubs and weeds, leaving virtually no part of any plant unconsumed.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>indiscriminate and</p>"
+      },
+      {
+        "content": "<p>indiscriminate,</p>"
+      },
+      {
+        "content": "<p>indiscriminate</p>"
+      },
+      {
+        "content": "<p>indiscriminate:&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "8772475b",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

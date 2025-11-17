@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice C is correct. Subtracting <math alttext=\"6\"><mn>6</mn>\n</math> from both sides of the given equation yields <math alttext=\"4 x equals 12\"><mrow>\n\t<mrow>\n\t\t<mn>4</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>12</mn>\n</mrow>\n</math>, which is the equation given in choice C. Since this equation is equivalent to the given equation, it has the same solution as the given equation.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"4 x plus 6 equals 18\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>4</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>6</mn>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>18</mn>\n</mrow>\n</math></p>\n<p style=\"text-align: left;\">Which equation has the same solution as the given equation?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"4 x equals 108\"><mrow>\n\t<mrow>\n\t\t<mn>4</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>108</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"4 x equals 24\"><mrow>\n\t<mrow>\n\t\t<mn>4</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>24</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"4 x equals 12\"><mrow>\n\t<mrow>\n\t\t<mn>4</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>12</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"4 x equals 3\"><mrow>\n\t<mrow>\n\t\t<mn>4</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>3</mn>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "e7b6f0d1",
+  "skill_cd": "H.A.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Linear equations in one variable",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

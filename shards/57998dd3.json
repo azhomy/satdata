@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use of verbs to express tense in a sentence. In this choice, the future tense verb &ldquo;will learn,&rdquo; used in conjunction with the phrase &ldquo;in a later chapter,&rdquo; correctly indicates that &ldquo;you&rdquo; (the reader) are going to learn about obsidian&rsquo;s structure at some point in the future. </p><p>Choice A is incorrect because the past perfect verb &ldquo;had learned&rdquo; doesn&rsquo;t indicate that the subject is going to learn about obsidian&rsquo;s structure in the future. Choice B is incorrect because the past perfect progressive verb &ldquo;had been learning&rdquo; doesn&rsquo;t indicate that the subject is going to learn about obsidian&rsquo;s structure in the future. Choice D is incorrect because the present perfect verb &ldquo;have learned&rdquo; doesn&rsquo;t indicate that the subject is going to learn about obsidian&rsquo;s structure in the future. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Obsidian is a kind of volcanic glass formed when lava cools so quickly that the atoms inside it cannot arrange themselves in a crystalline structure. You <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> more about obsidian&rsquo;s structure, which is classified as amorphous, in a later chapter.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>had learned</p>"
+      },
+      {
+        "content": "<p>had been learning</p>"
+      },
+      {
+        "content": "<p>will learn</p>"
+      },
+      {
+        "content": "<p>have learned</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "57998dd3",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 1,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

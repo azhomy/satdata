@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is subject-modifier placement. This choice makes the noun phrase &ldquo;Julian&rsquo;s 1935 synthesis&rdquo; the subject of the sentence and places it immediately after the modifying phrase &ldquo;named&hellip;years.&rdquo; In doing so, this choice clearly establishes that Julian&rsquo;s 1935 synthesis of the alkaloid physostigmine&mdash;and not another noun in the sentence&mdash;was named in 1999 as one of the greatest achievements by a US chemist in the past hundred years. &nbsp;</p><p>Choice A is incorrect because it results in a dangling modifier. The placement of the noun &ldquo;Julian&rdquo; immediately after the modifying phrase illogically suggests that Julian himself was named as one of the greatest achievements by a US chemist in the past hundred years. Choice B is incorrect because it results in a dangling modifier. The placement of the prepositional phrase &ldquo;in 1935&rdquo; immediately after the modifying phrase illogically and confusingly suggests that &ldquo;in 1935&rdquo; was named as one of the greatest achievements by a US chemist in the past hundred years. Choice D is incorrect because it results in a dangling modifier. The placement of the noun phrase &ldquo;the alkaloid physostigmine&rdquo; immediately after the modifying phrase illogically and confusingly suggests that the alkaloid physostigmine itself (not the synthesis of it) was named as one of the greatest achievements by a US chemist in the past hundred years. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>African American Percy Julian was a scientist and entrepreneur whose work helped people around the world to see. Named in 1999 as one of the greatest achievements by a US chemist in the past hundred years, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> led to the first mass-produced treatment for glaucoma.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Julian synthesized the alkaloid physostigmine in 1935; it&nbsp;</p>"
+      },
+      {
+        "content": "<p>in 1935 Julian synthesized the alkaloid physostigmine, which</p>"
+      },
+      {
+        "content": "<p>Julian&rsquo;s 1935 synthesis of the alkaloid physostigmine</p>"
+      },
+      {
+        "content": "<p>the alkaloid physostigmine was synthesized by Julian in 1935 and</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "dd6a0326",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 5,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

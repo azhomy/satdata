@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. It&rsquo;s given that at the beginning of the&nbsp;<math alttext=\"1st\"><mn>1</mn><mtext>st</mtext></math> week of the year there was <math alttext=\"dollar sign 600\"><mo>$</mo><mn>600</mn></math> in a savings account and Gabriella deposits <math alttext=\"dollar sign 35\"><mo>$</mo><mn>35</mn></math> in that savings account at the end of each week. Therefore, the amount of money, in dollars, in the savings account at the end of the <math alttext=\"4th\"><mn>4</mn><mtext>th</mtext></math> week of that year is <math alttext=\"600 plus 4 left parenthesis 35 right parenthesis\"><mn>600</mn><mo>+</mo><mn>4</mn><mfenced><mn>35</mn></mfenced></math>, or <math alttext=\"740\"><mn>740</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This is the amount of money, in dollars, that will be in the account at the end of the <math alttext=\"4th\"><mn>4</mn><mtext>th</mtext></math> week if Gabriella withdraws, rather than deposits, <math alttext=\"dollar sign 35\"><mo>$</mo><mn>35</mn></math> at the end of each week.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is the amount of money, in dollars, that will be in the account at the end of the&nbsp;<math alttext=\"1st\"><mn>1</mn><mtext>st</mtext></math> week, not the <math alttext=\"4th\"><mn>4</mn><mtext>th</mtext></math> week.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">Gabriella deposits <math alttext=\"dollar sign 35\"><mo>$</mo><mn>35</mn></math> in a savings account at the end of each week. At the beginning of the <math alttext=\"1st\"><mn>1</mn><mtext>st</mtext></math> week of a year there was <math alttext=\"dollar sign 600\"><mo>$</mo><mn>600</mn></math> in that savings account. How much money, in dollars, will be in the account at the end of the <math alttext=\"4th\"><mn>4</mn><mtext>th</mtext></math> week of that year?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"460\"><mn>460</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"635\"><mn>635</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"639\"><mn>639</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"740\"><mn>740</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "0d6ab461",
+  "skill_cd": "H.B.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Linear functions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

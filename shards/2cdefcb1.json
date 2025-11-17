@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice C is correct. Since <math alttext=\"1\"><mn>1</mn>\n</math> meter is equal to <math alttext=\"100\"><mn>100</mn>\n</math> centimeters, <math alttext=\"51\"><mn>51</mn>\n</math> meters is equal to&nbsp;<math alttext=\"51 meters left parenthesis StartFraction 100 centimeters Over 1 meter EndFraction right parenthesis\"><mn>51</mn><mo>&nbsp;</mo><mtext>meters</mtext><mfenced><mfrac><mrow><mn>100</mn><mo>&nbsp;</mo><mtext>centimeters</mtext></mrow><mrow><mn>1</mn><mo>&nbsp;</mo><mtext>meter</mtext></mrow></mfrac></mfenced></math>, or <math alttext=\"5,100\"><mn>5,100</mn>\n</math> centimeters.&nbsp;</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice B is incorrect and may result from dividing, rather than multiplying, <math alttext=\"51\"><mn>51</mn>\n</math> by <math alttext=\"100\"><mn>100</mn>\n</math>.</p>\n<p>Choice D is incorrect. This is the length, in millimeters rather than centimeters, that is equivalent to a length of <math alttext=\"51\"><mn>51</mn>\n</math> meters.&nbsp;</p>",
+    "stem": "<p style=\"text-align: left;\">What length, in <span style=\"text-decoration: underline;\">centimeters</span>, is equivalent to a length of <math alttext=\"51\"><mn>51</mn>\n</math> meters? <math alttext=\"left parenthesis 1 meter  equals 100 centimeters right parenthesis\"><mfenced><mrow><mn>1</mn><mo>&#160;</mo><mtext>meter</mtext><mo>=</mo><mn>100</mn><mo>&#160;</mo><mtext>centimeters</mtext></mrow></mfenced></math></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"0.051\"><mn>0.051</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"0.51\"><mn>0.51</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"5,100\"><mn>5,100</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"51,000\"><mn>51,000</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "2cdefcb1",
+  "skill_cd": "Q.A.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Ratios, rates, proportional relationships, and units",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

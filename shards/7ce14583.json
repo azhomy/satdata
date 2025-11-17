@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. \"What&rsquo;s more\" logically signals that this sentence introduces an additional aspect of Wadud&rsquo;s poem beyond what was previously discussed. While the previous sentence establishes that Adnan&rsquo;s painting has inspired \"the poem&rsquo;s exploration of temporality and identity,\" this sentence provides a separate, additional claim about the poem: that it reflects on poetry&rsquo;s relationship to other art forms.</p><p>Choice A is incorrect because \"in other words\" illogically signals that the information in this sentence is a paraphrase or restatement of the previous point about how Adnan&rsquo;s painting has inspired \"the poem&rsquo;s exploration of temporality and identity.\" Instead, the sentence provides a separate, additional claim about the poem. Choice B is incorrect because \"for instance\" illogically signals that the information in this sentence supports the previous point about \"the poem&rsquo;s exploration of temporality and identity\" by providing an example. Instead, the sentence provides a separate, additional claim about the poem. Choice D is incorrect because \"conversely\" illogically signals that the information in this sentence is contrary to the previous point about how Adnan&rsquo;s painting has inspired \"the poem&rsquo;s exploration of temporality and identity.\" Instead, the sentence provides a separate, additional claim about the poem.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>In Asiya Wadud&rsquo;s 2022 poem &ldquo;Shorn, Treaded Red,&rdquo; the poet contemplates a painting that has inspired her: Etel Adnan&rsquo;s 2020 work <em>Satellites 27</em>. The painting, which features overlapping geometric shapes, fuels the poem&rsquo;s exploration of temporality and identity. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> in responding to Adnan&rsquo;s artwork, Wadud&rsquo;s poem reflects on the relationship between poetry and other art forms.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>In other words,&nbsp;</p>"
+      },
+      {
+        "content": "<p>For instance,</p>"
+      },
+      {
+        "content": "<p>What&rsquo;s more,</p>"
+      },
+      {
+        "content": "<p>Conversely,&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "7ce14583",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 7,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

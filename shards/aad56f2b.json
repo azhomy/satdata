@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. \"Defied\" means \"resisted\" or \"deliberately disobeyed,\" which matches the way Klein broke from the conventions of photography in his time by including features that were generally seen as flaws.</p><p>Choice A is incorrect. \"Reviewed\" means \"analyzed\" or \"evaluated,\" but that doesn&rsquo;t really fit the context here. Klein isn&rsquo;t directly providing any thoughtful examination of the conventions of photography: he&rsquo;s just breaking all the rules. Choice C is incorrect. \"Respected\" can mean \"admired\" or \"followed\" (as in the case of conventions). It&rsquo;s clear that Klein didn&rsquo;t respect conventions, given his use of photographic features that were generally considered \"flaws.\" Choice D is incorrect. \"Prevented\" means \"stopped,\" and Klein did not stop the conventions&mdash;they still existed. Instead, he made images that were seen as \"flawed\" under those conventions.</p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>As a young photographer in the 1950s, William Klein <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the conventions of photography by creating images that were high contrast and included blurred and distorted elements&mdash;features generally seen as flaws. So unorthodox was Klein&rsquo;s work that he had difficulty finding a publisher for his now-iconic 1956 photo book <em>Life is Good &amp; Good for You in New York</em>.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>reviewed</p>"
+      },
+      {
+        "content": "<p>defied</p>"
+      },
+      {
+        "content": "<p>respected</p>"
+      },
+      {
+        "content": "<p>prevented</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "aad56f2b",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 3,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

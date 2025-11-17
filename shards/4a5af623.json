@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. Since <math alttext=\"2\"><mn>2</mn>\n</math> is a common factor of each of the terms in the given expression, the expression can be rewritten as <math alttext=\"2 left parenthesis x squared plus 19 x plus 5 right parenthesis\"><mn>2</mn><mfenced><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>19</mn><mi>x</mi><mo>+</mo><mn>5</mn></mrow></mfenced></math>. Therefore, the factors of the given expression are <math alttext=\"2\"><mn>2</mn>\n</math> and <math alttext=\"x squared plus 19 x plus 5\"><mrow>\n\t<msup>\n\t\t<mi>x</mi>\n\t\t<mn>2</mn>\n\t</msup>\n\t<mo>+</mo>\n\t<mrow>\n\t\t<mn>19</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>+</mo>\n\t<mn>5</mn>\n</mrow>\n</math>. Of these two factors, only <math alttext=\"2\"><mn>2</mn>\n</math> is listed as a choice.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is a term of the given expression, not a factor of the given expression.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is a term of the given expression, not a factor of the given expression.</p>",
+    "stem": "<p style=\"text-align: left;\">Which expression is a factor of <math alttext=\"2 x squared plus 38 x plus 10\"><mrow>\n\t<mrow>\n\t\t<mn>2</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>+</mo>\n\t<mrow>\n\t\t<mn>38</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>+</mo>\n\t<mn>10</mn>\n</mrow>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"2\"><mn>2</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"5 x\"><mrow>\n\t<mn>5</mn>\n\t<mi>x</mi>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"38 x\"><mrow>\n\t<mn>38</mn>\n\t<mi>x</mi>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"2 x squared\"><mrow>\n\t<mn>2</mn>\n\t<msup>\n\t\t<mi>x</mi>\n\t\t<mn>2</mn>\n\t</msup>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "4a5af623",
+  "skill_cd": "P.A.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Equivalent expressions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

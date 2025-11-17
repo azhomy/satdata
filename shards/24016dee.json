@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. The given expression is equivalent to <math alttext=\"8 x cubed plus 8 minus x cubed minus left parenthesis negative 2 right parenthesis\"><mn>8</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>8</mn><mo>-</mo><msup><mi>x</mi><mn>3</mn></msup><mo>-</mo><mfenced><mrow><mo>-</mo><mn>2</mn></mrow></mfenced></math>, or &nbsp;<math alttext=\"8 x cubed plus 8 minus x cubed plus 2\"><mn>8</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>8</mn><mo>-</mo><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>2</mn></math>. Combining like terms in this expression yields&nbsp;<math alttext=\"7 x cubed plus 10\"><mn>7</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>10</mn></math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This expression is equivalent to <math alttext=\"left parenthesis 8 x cubed plus 8 right parenthesis minus 2\"><mfenced><mrow><mn>8</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>8</mn></mrow></mfenced><mo>-</mo><mn>2</mn></math>, not <math alttext=\"left parenthesis 8 x cubed plus 8 right parenthesis minus left parenthesis x cubed minus 2 right parenthesis\"><mfenced><mrow><mn>8</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>8</mn></mrow></mfenced><mo>-</mo><mfenced><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>-</mo><mn>2</mn></mrow></mfenced></math>.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This expression is equivalent to <math alttext=\"left parenthesis 8 x cubed plus 8 right parenthesis minus left parenthesis negative 2 right parenthesis\"><mfenced><mrow><mn>8</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>8</mn></mrow></mfenced><mo>-</mo><mfenced><mrow><mo>-</mo><mn>2</mn></mrow></mfenced></math>, not <math alttext=\"left parenthesis 8 x cubed plus 8 right parenthesis minus left parenthesis x cubed minus 2 right parenthesis\"><mfenced><mrow><mn>8</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>8</mn></mrow></mfenced><mo>-</mo><mfenced><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>-</mo><mn>2</mn></mrow></mfenced></math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This expression is equivalent to <math alttext=\"left parenthesis 8 x cubed plus 8 right parenthesis minus left parenthesis x cubed plus 2 right parenthesis\"><mfenced><mrow><mn>8</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>8</mn></mrow></mfenced><mo>-</mo><mfenced><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>2</mn></mrow></mfenced></math>, not <math alttext=\"left parenthesis 8 x cubed plus 8 right parenthesis minus left parenthesis x cubed minus 2 right parenthesis\"><mfenced><mrow><mn>8</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>8</mn></mrow></mfenced><mo>-</mo><mfenced><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>-</mo><mn>2</mn></mrow></mfenced></math>.</p>",
+    "stem": "<p>Which expression is equivalent to <math alttext=\"left parenthesis 8 x cubed plus 8 right parenthesis minus left parenthesis x cubed minus 2 right parenthesis\"><mfenced><mrow><mrow><mn>8</mn></mrow><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mrow><mn>8</mn></mrow></mrow></mfenced><mo>-</mo><mfenced><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>-</mo><mrow><mn>2</mn></mrow></mrow></mfenced></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"8 x cubed plus 6\"><mrow>\n\t<mrow>\n\t\t<mn>8</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>3</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>+</mo>\n\t<mn>6</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"7 x cubed plus 10\"><mrow>\n\t<mrow>\n\t\t<mn>7</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>3</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>+</mo>\n\t<mn>10</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"8 x cubed plus 10\"><mrow>\n\t<mrow>\n\t\t<mn>8</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>3</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>+</mo>\n\t<mn>10</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"7 x cubed plus 6\"><mrow>\n\t<mrow>\n\t\t<mn>7</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>3</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>+</mo>\n\t<mn>6</mn>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "24016dee",
+  "skill_cd": "P.A.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Equivalent expressions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

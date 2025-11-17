@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is correct. The proportion of the beads that are silver can be written as <math alttext=\"StartFraction 828,000 Over 900,000 EndFraction\"><mfrac><mn>828,000</mn><mn>900,000</mn></mfrac></math>, or <math alttext=\"0.92\"><mn>0.92</mn>\n</math>. Therefore, the percentage of the beads that are silver is <math alttext=\"0.92 left parenthesis 100 right parenthesis\"><mn>0.92</mn><mfenced><mn>100</mn></mfenced></math>, or <math alttext=\"92 percent sign\"><mn>92</mn><mo>%</mo></math>.</p>\n<p>Choice A is incorrect. This is the percentage of the beads that are not silver.</p>\n<p>Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">Of <math alttext=\"900,000\"><mn>900,000</mn>\n</math> beads, <math alttext=\"828,000\"><mn>828,000</mn>\n</math> are silver. What percentage of the beads are silver?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"8 percent sign\"><mn>8</mn>\n<mo>%</mo></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"36 percent sign\"><mn>36</mn>\n<mo>%</mo></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"72 percent sign\"><mn>72</mn>\n<mo>%</mo></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"92 percent sign\"><mn>92</mn>\n<mo>%</mo></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "3a6ed720",
+  "skill_cd": "Q.B.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Percentages",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": false
+}

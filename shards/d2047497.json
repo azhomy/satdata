@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is correct. The area of a rectangle with length <math alttext=\"l\"><mi>l</mi>\n</math>&nbsp;and width <math alttext=\"w\"><mi>w</mi>\n</math> can be found using the formula <math alttext=\"upper A equals l w\"><mi>A</mi><mo>=</mo><mi>l</mi><mi>w</mi></math>. It&rsquo;s given that the rectangle has a length of <math alttext=\"17 cm\"><mn>17</mn><mo>&#160;</mo><mtext>cm</mtext></math>&nbsp;and a width of&nbsp;<math alttext=\"7 cm\"><mn>7</mn><mo>&#160;</mo><mtext>cm</mtext></math>. Therefore, the area of this rectangle is <math alttext=\"upper A equals 17 left parenthesis 7 right parenthesis\"><mi>A</mi><mo>=</mo><mn>17</mn><mfenced><mn>7</mn></mfenced></math>, or&nbsp;<math alttext=\"119 cm squared\"><mn>119</mn><mo>&#160;</mo><msup><mtext>cm</mtext><mn>2</mn></msup></math>.</p>\n<p>Choice A is incorrect. This is the sum of the length and width of the rectangle, not the area.</p>\n<p>Choice B is incorrect. This is the perimeter of the rectangle, not the area.</p>\n<p>Choice D is incorrect. This is the sum of the length and width of the rectangle squared, not the area.</p>",
+    "stem": "<p>What is the area of a rectangle with a length of <math alttext=\"17 centimeters left parenthesis cm right parenthesis\"><mrow><mn>17</mn></mrow><mo>&#160;</mo><mtext>centimeters</mtext><mo>&#160;</mo><mfenced><mtext>cm</mtext></mfenced></math> and a width of <math alttext=\"7 cm\"><mrow><mn>7</mn></mrow><mo>&#160;</mo><mtext>cm</mtext></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"24 cm squared\"><mn>24</mn>\n<mo>&#160;</mo><msup><mtext>cm</mtext><mtext>2</mtext></msup></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"48 cm squared\"><mn>48</mn>\n<mo>&#160;</mo><msup><mtext>cm</mtext><mtext>2</mtext></msup></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"119 cm squared\"><mn>119</mn>\n<mo>&#160;</mo><msup><mtext>cm</mtext><mtext>2</mtext></msup></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"576 cm squared\"><mn>576</mn>\n<mo>&#160;</mo><msup><mtext>cm</mtext><mtext>2</mtext></msup></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "d2047497",
+  "skill_cd": "S.A.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Area and volume",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": false
+}

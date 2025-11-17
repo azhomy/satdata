@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice C is correct. Since angles <math alttext=\"upper B\"><mi>B</mi>\n</math> and <math alttext=\"upper E\"><mi>E</mi>\n</math> each have the same measure and angles <math alttext=\"upper C\"><mi>C</mi>\n</math> and <math alttext=\"upper F\"><mi>F</mi>\n</math> each have the same measure, triangles <math alttext=\"upper A upper B upper C\"><mrow>\n\t<mi>A</mi>\n\t<mi>B</mi>\n\t<mi>C</mi>\n</mrow>\n</math> and <math alttext=\"upper D upper E upper F\"><mrow>\n\t<mi>D</mi>\n\t<mi>E</mi>\n\t<mi>F</mi>\n</mrow>\n</math> are similar, where side <math alttext=\"upper B upper C\"><mrow>\n\t<mi>B</mi>\n\t<mi>C</mi>\n</mrow>\n</math> corresponds to side <math alttext=\"upper E upper F\"><mrow>\n\t<mi>E</mi>\n\t<mi>F</mi>\n</mrow>\n</math>. To determine whether two similar triangles are congruent, it is sufficient to determine whether one pair of corresponding sides are congruent. Therefore, to determine whether triangles <math alttext=\"upper A upper B upper C\"><mrow>\n\t<mi>A</mi>\n\t<mi>B</mi>\n\t<mi>C</mi>\n</mrow>\n</math> and <math alttext=\"upper D upper E upper F\"><mrow>\n\t<mi>D</mi>\n\t<mi>E</mi>\n\t<mi>F</mi>\n</mrow>\n</math> are congruent, it is sufficient to determine whether sides <math alttext=\"upper B upper C\"><mrow>\n\t<mi>B</mi>\n\t<mi>C</mi>\n</mrow>\n</math> and <math alttext=\"upper E upper F\"><mrow>\n\t<mi>E</mi>\n\t<mi>F</mi>\n</mrow>\n</math> have equal length. Thus, the lengths of <math alttext=\"upper B upper C\"><mrow>\n\t<mi>B</mi>\n\t<mi>C</mi>\n</mrow>\n</math> and <math alttext=\"upper E upper F\"><mrow>\n\t<mi>E</mi>\n\t<mi>F</mi>\n</mrow>\n</math> are sufficient to determine whether triangle <math alttext=\"upper A upper B upper C\"><mrow>\n\t<mi>A</mi>\n\t<mi>B</mi>\n\t<mi>C</mi>\n</mrow>\n</math> is congruent to triangle <math alttext=\"upper D upper E upper F\"><mrow>\n\t<mi>D</mi>\n\t<mi>E</mi>\n\t<mi>F</mi>\n</mrow>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. The given information is sufficient to determine that triangles <math alttext=\"upper A upper B upper C\"><mrow>\n\t<mi>A</mi>\n\t<mi>B</mi>\n\t<mi>C</mi>\n</mrow>\n</math> and <math alttext=\"upper D upper E upper F\"><mrow>\n\t<mi>D</mi>\n\t<mi>E</mi>\n\t<mi>F</mi>\n</mrow>\n</math> are similar, but not whether they are congruent.</p>",
+    "stem": "<p style=\"text-align: left;\">In triangles <math alttext=\"upper A upper B upper C\"><mrow>\n\t<mi>A</mi>\n\t<mi>B</mi>\n\t<mi>C</mi>\n</mrow>\n</math> and <math alttext=\"upper D upper E upper F\"><mrow>\n\t<mi>D</mi>\n\t<mi>E</mi>\n\t<mi>F</mi>\n</mrow>\n</math>, angles <math alttext=\"upper B\"><mi>B</mi>\n</math> and <math alttext=\"upper E\"><mi>E</mi>\n</math> each have measure <math alttext=\"27 degree\"><mrow><mn>27</mn></mrow><mo>&#176;</mo></math> and angles <math alttext=\"upper C\"><mi>C</mi>\n</math> and <math alttext=\"upper F\"><mi>F</mi>\n</math> each have measure <math alttext=\"41 degree\"><mrow><mn>41</mn></mrow><mo>&#176;</mo></math>. Which additional piece of information is sufficient to determine whether triangle <math alttext=\"upper A upper B upper C\"><mrow>\n\t<mi>A</mi>\n\t<mi>B</mi>\n\t<mi>C</mi>\n</mrow>\n</math> is congruent to triangle <math alttext=\"upper D upper E upper F\"><mrow>\n\t<mi>D</mi>\n\t<mi>E</mi>\n\t<mi>F</mi>\n</mrow>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p style=\"text-align: left;\">The measure of angle <math alttext=\"upper A\"><mi>A</mi>\n</math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The length of side <math alttext=\"upper A upper B\"><mrow>\n\t<mi>A</mi>\n\t<mi>B</mi>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The lengths of sides <math alttext=\"upper B upper C\"><mrow>\n\t<mi>B</mi>\n\t<mi>C</mi>\n</mrow>\n</math> and <math alttext=\"upper E upper F\"><mrow>\n\t<mi>E</mi>\n\t<mi>F</mi>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">No additional information is necessary.</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "901c3215",
+  "skill_cd": "S.B.",
+  "score_band_range_cd": 7,
+  "skill_desc": "Lines, angles, and triangles",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": true
+}

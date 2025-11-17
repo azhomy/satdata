@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer because it best describes how the underlined portion functions in the text as a whole. The text says that the increased production quotas of food processing companies during World War II enabled employees to make better bargains in exchange for their labor. The underlined portion presents an example of this increased bargaining power: employees requested more favorable benefits, and employers complied because they were under pressure to fulfill the demanding terms of their contracts. Thus, the underlined portion of the text elaborates on a claim about labor relations in a particular industry (food processing) made earlier in the text. </p><p>Choice B is incorrect because there is no indication in the text that the economic factors that influenced food processing also influenced other parts of the economy; thus, the bargaining described in the underlined portion of the text cannot be called an example of a trend. Choice C is incorrect because the underlined portion supports the historical narrative of labor activism in food processing that is sketched in the text, instead of noting an exception to that narrative. Choice D is incorrect because while the underlined portion does discuss the demands that workers made in exchange for their labor, it does not discuss the identities of the workers. </p>",
+    "stem": "<p>Which choice best describes the function of the underlined portion in the text as a whole?</p>",
+    "stimulus": "<p>According to historian Vicki L. Ruiz, Mexican American women made crucial contributions to the labor movement during World War II. At the time, food processing companies entered into contracts to supply United States armed forces with canned goods. Increased production quotas conferred greater bargaining power on the companies&rsquo; employees, many of whom were Mexican American women: <span role=\"region\" aria-label=\"Referenced Content\"><u>employees insisted on more favorable benefits, and employers, who were anxious to fulfill the contracts, complied.</u></span> Thus, labor activism became a platform for Mexican American women to assert their agency.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>It elaborates on a claim about labor relations in a particular industry made earlier in the text.</p>"
+      },
+      {
+        "content": "<p>It offers an example of a trend in the World War II&ndash;era economy discussed earlier in the text.</p>"
+      },
+      {
+        "content": "<p>It notes a possible exception to the historical narrative of labor activism sketched earlier in the text.</p>"
+      },
+      {
+        "content": "<p>It provides further details about the identities of the workers discussed earlier in the text.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "ac9a3a26",
+  "skill_cd": "TSP",
+  "score_band_range_cd": 6,
+  "skill_desc": "Text Structure and Purpose",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

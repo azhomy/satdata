@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer because it most accurately describes the overall structure of the text. Throughout the text, the speaker characterizes nighttime as if it were a person who wears clothing (&ldquo;a garment&rdquo; that is &ldquo;velvet soft&rdquo; and &ldquo;violet blue&rdquo;) and a veil &ldquo;over her face&rdquo; and who moves her hands &ldquo;slowly with their gem-starred light&rdquo; through her dark hair. Thus, the text is structured as an extended comparison of night to a human being. </p><p>Choice A is incorrect because the text never mentions any particular location; instead, it focuses on presenting a single description of night as a person with certain clothing and features. Choice B is incorrect because the text doesn&rsquo;t make any reference to the sun or sunrise; instead, it focuses on presenting a single image of night as a person with certain clothing and features. Choice D is incorrect. Rather than describing how nighttime changes seasonally (or in any other way), the text presents a single image of night as a person with certain clothing and features. </p>",
+    "stem": "<p>Which choice best describes the overall structure of the text?</p>",
+    "stimulus": "<p>The following text is adapted from Gwendolyn Bennett&rsquo;s 1926 poem &ldquo;Street Lamps in Early Spring.&rdquo; </p>\n<p style=\"padding-left:1em;\">Night wears a garment<br>All velvet soft, all violet blue...&nbsp;<br>And over her face she draws a veil<br>As shimmering fine as floating dew...&nbsp;<br>And here and there<br>In the black of her hair<br>The subtle hands of Night<br>Move slowly with their gem-starred light.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>It presents alternating descriptions of night in a rural area and in a city.</p>"
+      },
+      {
+        "content": "<p>It sketches an image of nightfall, then an image of sunrise.</p>"
+      },
+      {
+        "content": "<p>It makes an extended comparison of night to a human being.</p>"
+      },
+      {
+        "content": "<p>It portrays how night changes from one season of the year to the next.</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "97360a00",
+  "skill_cd": "TSP",
+  "score_band_range_cd": 4,
+  "skill_desc": "Text Structure and Purpose",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

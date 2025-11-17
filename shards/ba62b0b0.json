@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It's given that a kangaroo has a mass of <math alttext=\"28\"><mn>28</mn>\n</math> kilograms and that <math alttext=\"1\"><mn>1</mn>\n</math> kilogram is equal to <math alttext=\"1,000\"><mn>1,000</mn>\n</math> grams. Therefore, the kangaroo's mass, in grams, is <math alttext=\"28 kilograms left parenthesis StartFraction 1,000 grams Over 1 kilogram EndFraction right parenthesis\"><mn>28</mn><mo>&#160;</mo><mtext>kilograms</mtext><mfenced><mfrac><mrow><mn>1,000</mn><mo>&#160;</mo><mtext>grams</mtext></mrow><mrow><mn>1</mn><mo>&#160;</mo><mtext>kilogram</mtext></mrow></mfrac></mfenced></math>, which is equivalent to <math alttext=\"28,000\"><mn>28,000</mn>\n</math> grams.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">A kangaroo has a mass of <math alttext=\"28\"><mn>28</mn>\n</math> kilograms. What is the kangaroo's mass, in <span style=\"text-decoration: underline;\">grams</span>?&nbsp;<math alttext=\"left parenthesis 1 kilogram  equals 1,000 grams right parenthesis\"><mtext>(</mtext><mn>1</mn><mo>&#160;</mo><mtext>kilogram</mtext><mo>=</mo><mn>1,000</mn><mo>&#160;</mo><mtext>grams)</mtext></math></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"28,000\"><mn>28,000</mn>\n</math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"1,028\"><mn>1,028</mn>\n</math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"972\"><mn>972</mn>\n</math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"784\"><mn>784</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "ba62b0b0",
+  "skill_cd": "Q.A.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Ratios, rates, proportional relationships, and units",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": false
+}

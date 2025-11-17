@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it most logically and precisely completes the text&rsquo;s discussion of Jeyifous&rsquo;s series of images for the 2020 exhibition. In this context, &ldquo;created&rdquo; means produced. The text explains that Jeyifous, a photographer and neurobiologist, photographed adults who had appeared as children in posters from the 1970s, then combined those photographs with magnified images of the adults&rsquo; cells&mdash;a process that resulted in what he called &ldquo;micro and macro portraiture.&rdquo; This context suggests that Jeyifous drew on his dual interests in photography and neurobiology to produce the images for display in the exhibition. </p><p>Choice A is incorrect because there&rsquo;s nothing in the text to suggest that Jeyifous &ldquo;validated,&rdquo; or corroborated, the series of images. The text describes Jeyifous&rsquo;s process for composing the images but&nbsp;doesn&rsquo;t describe Jeyifous making an effort to evaluate the images for their artistic or scientific legitimacy. Choice C is incorrect because there&rsquo;s nothing in the text to suggest that Jeyifous &ldquo;challenged,&rdquo; or disputed, an aspect of the images; rather, the focus of the text is on the inspiration behind the images and the method Jeyifous used to achieve them. Choice D is incorrect because the text indicates that Jeyifous made the images himself using a combination of photography and magnified pictures of cells, not that he &ldquo;restored,&rdquo; or reconditioned, the images from a deteriorated state. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>For a 2020 exhibition, photographer and neurobiologist Okunola Jeyifous <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> a series of new images based on a series of alphabet posters from the 1970s known as the &ldquo;Black ABCs,&rdquo; which featured Black children from Chicago. Jeyifous photographed the now-adult models and layered the photos over magnified images of the models&rsquo; cells, resulting in what he called &ldquo;micro and macro portraiture.&rdquo;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>validated</p>"
+      },
+      {
+        "content": "<p><strong> </strong>created</p>"
+      },
+      {
+        "content": "<p>challenged</p>"
+      },
+      {
+        "content": "<p>restored</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "94eb800d",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 4,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

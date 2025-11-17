@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. The proportion of the paper clips that are size large can be written as <math alttext=\"StartFraction 234,000 Over 300,000 EndFraction\"><mfrac><mn>234,000</mn><mn>300,000</mn></mfrac></math>, or <math alttext=\"0.78\"><mn>0.78</mn>\n</math>. Therefore, the percentage of the paper clips that are size large is <math alttext=\"0.78 left parenthesis 100 right parenthesis\"><mn>0.78</mn><mfenced><mn>100</mn></mfenced></math>, or <math alttext=\"78 percent sign\"><mn>78</mn><mo>%</mo></math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This is the percentage of the paper clips that are not size large.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">Of <math alttext=\"300,000\"><mn>300,000</mn>\n</math> paper clips, <math alttext=\"234,000\"><mn>234,000</mn>\n</math> are size large. What percentage of the paper clips are size large?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"22 percent sign\"><mn>22</mn>\n<mo>%</mo></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"33 percent sign\"><mn>33</mn>\n<mo>%</mo></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"66 percent sign\"><mn>66</mn>\n<mo>%</mo></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"78 percent sign\"><mn>78</mn>\n<mo>%</mo></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "58a71e06",
+  "skill_cd": "Q.B.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Percentages",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

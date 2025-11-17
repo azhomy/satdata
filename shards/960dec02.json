@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is punctuation use between a name and title and between a subject and a verb. No punctuation is needed between the proper noun &ldquo;Heather Grab&rdquo; and &ldquo;entomologist,&rdquo; the title that describes Grab. Additionally, no punctuation is needed between the sentence&rsquo;s subject (&ldquo;Entomologist Heather Grab&rdquo;) and the main verb (&ldquo;found&rdquo;) that indicates what Grab did. </p><p>Choice A is incorrect because no punctuation is needed between the subject and the verb. Choice B is incorrect because no punctuation is needed. Setting the entomologist&rsquo;s name off with commas suggests that it could be removed without affecting the coherence of the sentence, which isn&rsquo;t the case. Choice D is incorrect because no punctuation is needed between the subject and the verb. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>A recent study tracked the number of bee species present in twenty-seven New York apple orchards over a ten-year period. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> found that when wild growth near an orchard was cleared, the number of different bee species visiting the orchard decreased.&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Entomologist Heather Grab:</p>"
+      },
+      {
+        "content": "<p>Entomologist, Heather Grab,</p>"
+      },
+      {
+        "content": "<p>Entomologist Heather Grab</p>"
+      },
+      {
+        "content": "<p>Entomologist Heather Grab,</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "960dec02",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

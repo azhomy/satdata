@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is the use of verbs to express tense. In this choice, the present tense verb \"is,\" used in conjunction with the word \"today,\" correctly indicates that Paik is currently considered the first video artist.</p><p>Choice A is incorrect because the future tense verb \"will be\" doesn&rsquo;t indicate that Paik is currently considered the first video artist. Choice B is incorrect because the past perfect tense verb \"had been\" doesn&rsquo;t indicate that Paik is currently considered the first video artist. Choice C is incorrect because the past tense verb \"was\" doesn&rsquo;t indicate that Paik is currently considered the first video artist.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In his 1963 exhibition <em>Exposition of Music&mdash;Electronic Television</em>, Korean American artist Nam June Paik showed how television images could be manipulated to express an artist&rsquo;s perspective. Today, Paik <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> considered the first video artist.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>will be</p>"
+      },
+      {
+        "content": "<p>had been</p>"
+      },
+      {
+        "content": "<p>was</p>"
+      },
+      {
+        "content": "<p>is</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "56770dda",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 3,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

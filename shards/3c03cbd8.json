@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is correct. It's given that a certain township consists of a <math alttext=\"5\"><mn>5</mn>\n</math>-hectare industrial park and a <math alttext=\"24\"><mn>24</mn>\n</math>-hectare neighborhood and that the total number of trees in the township is <math alttext=\"4,529\"><mn>4,529</mn>\n</math>. It's also given that the equation <math alttext=\"5 x plus 24 y equals 4,529\"><mn>5</mn><mi>x</mi><mo>+</mo><mn>24</mn><mi>y</mi><mo>=</mo><mn>4,529</mn></math> represents this situation. Since the total number of trees for a given area can be determined by taking the size of the area, in hectares, times the average number of trees per hectare, the best interpretation of <math alttext=\"5 x\"><mrow>\n<mn>5</mn>\n<mi>x</mi>\n</mrow>\n</math> is the number of trees in the industrial park and the best interpretation of <math alttext=\"24 y\"><mrow>\n<mn>24</mn>\n<mi>y</mi>\n</mrow>\n</math> is the number of trees in the neighborhood. Since <math alttext=\"5\"><mn>5</mn>\n</math> is the size of the industrial park, in hectares, the best interpretation of <math alttext=\"x\"><mi>x</mi>\n</math> is the average number of trees per hectare in the industrial park.</p>\n<p>Choice B is incorrect and may result from conceptual errors.</p>\n<p>Choice C is incorrect and may result from conceptual errors.</p>\n<p>Choice D is incorrect and may result from conceptual errors.</p>",
+    "stem": "<p>A certain township consists of a <math alttext=\"5\"><mn>5</mn>\n</math>-hectare industrial park and a <math alttext=\"24\"><mn>24</mn>\n</math>-hectare neighborhood. The total number of trees in the township is <math alttext=\"4,529\"><mn>4,529</mn>\n</math>. The equation <math alttext=\"5 x plus 24 y equals 4,529\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>5</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mrow>\n\t\t\t<mn>24</mn>\n\t\t\t<mi>y</mi>\n\t\t</mrow>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>4,529</mn>\n</mrow>\n</math> represents this situation. Which of the following is the best interpretation of <math alttext=\"x\"><mi>x</mi>\n</math> in this context?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>The average number of trees per hectare in the industrial park</p>"
+      },
+      {
+        "content": "<p>The average number of trees per hectare in the neighborhood</p>"
+      },
+      {
+        "content": "<p>The total number of trees in the industrial park</p>"
+      },
+      {
+        "content": "<p>The total number of trees in the neighborhood</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "3c03cbd8",
+  "skill_cd": "H.C.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Linear equations in two variables",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

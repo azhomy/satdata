@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is punctuation between main clauses and a supplementary element. This choice correctly uses a comma to mark the boundary between the main clause (\"The vessel took six days to dislodge\") and the supplementary element (\"in part due to its sheer size\") that provides additional information on why the vessel was difficult to dislodge. Additionally, this choice correctly uses a colon to introduce another main clause that describes the vessel&rsquo;s size (\"it&rsquo;s as heavy as two thousand blue whales when fully loaded\").</p><p>Choice A is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to mark the boundary between two main clauses (\"The vessel&hellip;size\" and \"it&rsquo;s&hellip;loaded\"). Additionally, it fails to mark the boundary between the main clause (\"The vessel took six days to dislodge\") and the supplementary element (\"in part due to its sheer size\"). Choice C is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to mark the boundary between two main clauses (\"The vessel&hellip;size\" and \"it&rsquo;s&hellip;loaded\"). Choice D is incorrect because it results in a run-on sentence. The two main clauses (\"The vessel&hellip;size\" and \"it&rsquo;s&hellip;loaded\") are fused without punctuation and/or a conjunction.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>On March 23, 2021, a gust of wind wreaked havoc on global trade. <em>Ever Given</em>, an international shipping container vessel, became lodged in Egypt&rsquo;s Suez Canal, a major shipping route between Europe and Asia. The vessel took six days to <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> it&rsquo;s as heavy as two thousand blue whales when fully loaded.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>dislodge in part due to its sheer size,</p>"
+      },
+      {
+        "content": "<p>dislodge, in part due to its sheer size:</p>"
+      },
+      {
+        "content": "<p>dislodge, in part due to its sheer size,</p>"
+      },
+      {
+        "content": "<p>dislodge, in part, due to its sheer size</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "435809d8",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 6,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

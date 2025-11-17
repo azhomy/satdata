@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. To express <math alttext=\"n\"><mi>n</mi>\n</math> in terms of <math alttext=\"p\"><mi>p</mi>\n</math>, the given equation must be solved for <math alttext=\"n\"><mi>n</mi>\n</math>. Subtracting <math alttext=\"9\"><mn>9</mn>\n</math> from both sides of the given equation yields <math alttext=\"p minus 9 equals StartFraction 14 Over n EndFraction\"><mi>p</mi><mo>-</mo><mn>9</mn><mo>=</mo><mfrac><mn>14</mn><mi>n</mi></mfrac></math>. Since <math alttext=\"n\"><mi>n</mi>\n</math> is not equal to <math alttext=\"0\"><mn>0</mn>\n</math>, multiplying both sides of this equation by <math alttext=\"n\"><mi>n</mi>\n</math> yields&nbsp;<math alttext=\"left parenthesis p minus 9 right parenthesis left parenthesis n right parenthesis equals 14\"><mfenced><mrow><mi>p</mi><mo>-</mo><mn>9</mn></mrow></mfenced><mfenced><mi>n</mi></mfenced><mo>=</mo><mn>14</mn></math>. It's given that <math alttext=\"p greater than 9\"><mi>p</mi><mo>&gt;</mo><mn>9</mn></math>, which means <math alttext=\"p minus 9\"><mrow>\n\t<mi>p</mi>\n\t<mo>-</mo>\n\t<mn>9</mn>\n</mrow>\n</math> is not equal to <math alttext=\"0\"><mn>0</mn>\n</math>. Therefore, dividing both sides of&nbsp;<math alttext=\"left parenthesis p minus 9 right parenthesis left parenthesis n right parenthesis equals 14\"><mfenced><mrow><mi>p</mi><mo>-</mo><mn>9</mn></mrow></mfenced><mfenced><mi>n</mi></mfenced><mo>=</mo><mn>14</mn></math> by <math alttext=\"left parenthesis p minus 9 right parenthesis\"><mfenced><mrow><mi>p</mi><mo>-</mo><mn>9</mn></mrow></mfenced></math> yields&nbsp;<math alttext=\"StartFraction left parenthesis p minus 9 right parenthesis left parenthesis n right parenthesis Over p minus 9 EndFraction equals StartFraction 14 Over p minus 9 EndFraction\"><mfrac><mrow><mfenced><mrow><mi>p</mi><mo>-</mo><mn>9</mn></mrow></mfenced><mfenced><mi>n</mi></mfenced></mrow><mrow><mi>p</mi><mo>-</mo><mn>9</mn></mrow></mfrac><mo>=</mo><mfrac><mn>14</mn><mrow><mi>p</mi><mo>-</mo><mn>9</mn></mrow></mfrac></math>, or&nbsp;<math alttext=\"n equals StartFraction 14 Over p minus 9 EndFraction\"><mi>n</mi><mo>=</mo><mfrac><mn>14</mn><mrow><mi>p</mi><mo>-</mo><mn>9</mn></mrow></mfrac></math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"p equals 20 plus StartFraction 16 Over n EndFraction\"><mrow>\n\t<mi>p</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>20</mn>\n\t\t<mo>+</mo>\n\t\t<mrow>\n\t\t\t<mfrac>\n\t\t\t\t<mn>16</mn>\n\t\t\t\t<mi>n</mi>\n\t\t\t</mfrac>\n\t\t</mrow>\n\t</mrow>\n</mrow>\n</math></p>\n<p>The given equation relates the numbers <math alttext=\"p\"><mi>p</mi>\n</math> and <math alttext=\"n\"><mi>n</mi>\n</math>, where <math alttext=\"n\"><mi>n</mi>\n</math> is not equal to <math alttext=\"0\"><mn>0</mn>\n</math> and <math alttext=\"p greater than 20\"><mi>p</mi><mo>&#62;</mo><mrow><mn>20</mn></mrow></math>. Which equation correctly expresses <math alttext=\"n\"><mi>n</mi>\n</math> in terms of <math alttext=\"p\"><mi>p</mi>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"n equals StartFraction p minus 20 Over 16 EndFraction\"><mi>n</mi><mo>=</mo><mfrac><mrow><mi>p</mi><mo>-</mo><mrow><mn>20</mn></mrow></mrow><mrow><mn>16</mn></mrow></mfrac></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"n equals StartFraction p Over 16 EndFraction plus 20\"><mrow>\n\t<mi>n</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mfrac>\n\t\t\t\t<mi>p</mi>\n\t\t\t\t<mn>16</mn>\n\t\t\t</mfrac>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>20</mn>\n\t</mrow>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"n equals StartFraction p Over 16 EndFraction minus 20\"><mrow>\n\t<mi>n</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mfrac>\n\t\t\t\t<mi>p</mi>\n\t\t\t\t<mn>16</mn>\n\t\t\t</mfrac>\n\t\t</mrow>\n\t\t<mo>-</mo>\n\t\t<mn>20</mn>\n\t</mrow>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"n equals StartFraction 16 Over p minus 20 EndFraction\"><mrow>\n\t<mi>n</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mfrac>\n\t\t\t<mn>16</mn>\n\t\t\t<mrow>\n\t\t\t\t<mi>p</mi>\n\t\t\t\t<mo>-</mo>\n\t\t\t\t<mn>20</mn>\n\t\t\t</mrow>\n\t\t</mfrac>\n\t</mrow>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "29ed5d39",
+  "skill_cd": "P.B.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Nonlinear equations in one variable and systems of equations in two variables ",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": false
+}

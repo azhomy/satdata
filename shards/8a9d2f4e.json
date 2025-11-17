@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is subject-verb agreement. The singular verb \"is\" agrees in number with the singular subject \"the shape.\"</p><p>Choice A is incorrect because the plural verb \"are\" doesn&rsquo;t agree in number with the singular subject \"the shape.\" Choice C is incorrect because the plural verb \"were\" doesn&rsquo;t agree in number with the singular subject \"the shape.\" Choice D is incorrect because the plural verb \"have been\" doesn&rsquo;t agree in number with the singular subject \"the shape.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Researchers studying the &ldquo;terra-cotta army,&rdquo; the thousands of life-size statues of warriors found interred near the tomb of Emperor Qin Shi Huang of China, were shocked to realize that the shape of each statue&rsquo;s ears, like the shape of each person&rsquo;s ears, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> unique.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>are</p>"
+      },
+      {
+        "content": "<p>&nbsp;is</p>"
+      },
+      {
+        "content": "<p>were</p>"
+      },
+      {
+        "content": "<p>have been</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "8a9d2f4e",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 7,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

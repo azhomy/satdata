@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The text describes how Barve found an association between habitat temperature and feather structure among Himalayan songbirds, which supports the general prediction that birds&rsquo; feather structures vary with habitat temperature. </p><p>Choice A is incorrect. Barve&rsquo;s study isn&rsquo;t said to contradict previous predictions. In fact, the study supports the prediction described in the first sentence, which is that birds&rsquo; feather structures vary with habitat temperature. Choice C is incorrect. Barve&rsquo;s study isn&rsquo;t said to &ldquo;complicate an earlier hypothesis.&rdquo; In fact, the study supports the earlier prediction described in the first sentence, which is that birds&rsquo; feather structures vary with habitat temperature. Choice D is incorrect. The text doesn&rsquo;t compare the importance of feather length and feather structure, and it doesn&rsquo;t say that Barve&rsquo;s study challenges any established beliefs. In fact, the study supports the prediction described in the first sentence, which is that birds&rsquo; feather structures vary with habitat temperature. </p>",
+    "stem": "<p>Which choice best states the main idea of the text?</p>",
+    "stimulus": "<p>Biologists have predicted that birds&rsquo; feather structures vary with habitat temperature, but this hadn&rsquo;t been tested in mountain environments. Ornithologist Sahas Barve studied feathers from 249 songbird species inhabiting different elevations&mdash;and thus experiencing different temperatures&mdash;in the Himalaya Mountains. He found that feathers of high-elevation species not only have a greater proportion of warming downy sections to flat and smooth sections than do feathers of low-elevation species, but high-elevation species&rsquo; feathers also tend to be longer, providing a thicker layer of insulation.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Barve&rsquo;s investigation shows that some species of Himalayan songbirds have evolved feathers that better regulate body temperature than do the feathers of other species, contradicting previous predictions.</p>"
+      },
+      {
+        "content": "<p>Barve found an association between habitat temperature and feather structure among Himalayan songbirds, lending new support to a general prediction.</p>"
+      },
+      {
+        "content": "<p>Barve discovered that songbirds have adapted to their environment by growing feathers without flat and smooth sections, complicating an earlier hypothesis.</p>"
+      },
+      {
+        "content": "<p>The results of Barve&rsquo;s study suggest that the ability of birds to withstand cold temperatures is determined more strongly by feather length than feather structure, challenging an established belief.</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "602b47c7",
+  "skill_cd": "CID",
+  "score_band_range_cd": 5,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

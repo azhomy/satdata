@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. \"Hence\" correctly signals that the claim in this sentence regarding extraterrestrial material follows logically from the information in the previous sentences. The previous sentences establish that siderophile elements in the mantle are more abundant than predicted in the core-differentiation model. This sentence claims, logically, that these elements came from extraterrestrial material that accreted to Earth <em>after</em> core differentiation.</p><p>Choice A is incorrect because \"that said\" illogically signals that the information in this sentence regarding extraterrestrial material is an exception to the previous information about siderophiles&rsquo; abundance in the mantle. Instead, it is a new claim that follows logically from the previous information. Choice C is incorrect because \"for example\" illogically signals that the information in this sentence regarding extraterrestrial material exemplifies the previous information about siderophiles&rsquo; abundance in the mantle. Instead, it is a new claim that follows logically from the previous information. Choice D is incorrect because \"likewise\" illogically signals that the information in this sentence regarding extraterrestrial material is merely similar to the previous information about siderophiles&rsquo; abundance in the mantle. Instead, it is a new claim that follows logically from the previous information.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>If the formation of Earth&rsquo;s mantle had been purely a product of core differentiation&mdash;whereby heavier elements sink toward the core and lighter elements rise&mdash;the upper mantle would be depleted of heavy siderophile elements. Siderophiles are much more abundant in the mantle than predicted in that model, however. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> extraterrestrial material containing siderophiles, likely from asteroid or comet impacts, almost certainly accreted to Earth following core differentiation.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>That said,</p>"
+      },
+      {
+        "content": "<p>Hence,</p>"
+      },
+      {
+        "content": "<p>For example, &nbsp;</p>"
+      },
+      {
+        "content": "<p>Likewise,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "f5a00eff",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 7,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

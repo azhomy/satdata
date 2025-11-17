@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of Marilyn Dingle&rsquo;s baskets. In this context, to say that Dingle&rsquo;s baskets are &ldquo;handmade from&rdquo; particular plants means that Dingle creates baskets herself using those plants but without using machines. The text says that Dingle &ldquo;skillfully winds&rdquo; parts of palmetto palm plants around sweetgrass plants to make baskets with an appearance that &ldquo;no factory can reproduce.&rdquo; This context suggests that Dingle&rsquo;s baskets are handmade from sweetgrass and palmetto palm.&nbsp;</p><p>Choice A is incorrect because the text describes how Dingle uses sweetgrass and palmetto palm to create her baskets, not how her baskets are &ldquo;indicated by,&rdquo; or signified by, sweetgrass and palmetto palm. Choice C is incorrect. Although Dingle&rsquo;s baskets are described as being made using sweetgrass and palm, there&rsquo;s nothing in the text to suggest that the baskets are &ldquo;represented by,&rdquo; or exemplified or portrayed by, sweetgrass and palmetto palm. Instead, the focus of the text is on Dingle&rsquo;s use of sweetgrass and palmetto palm and the impossibility of replicating the appearance of her baskets using machines. Choice D is incorrect because there&rsquo;s nothing in the text to suggest that Dingle&rsquo;s baskets are &ldquo;collected with,&rdquo; or brought together in a group with, sweetgrass and palmetto palm. Instead, the text describes how Dingle uses those plants to make her baskets. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Artist Marilyn Dingle&rsquo;s intricate, coiled baskets are <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> sweetgrass and palmetto palm. Following a Gullah technique that originated in West Africa, Dingle skillfully winds a thin palm frond around a bunch of sweetgrass with the help of a &ldquo;sewing bone&rdquo; to create the basket&rsquo;s signature look that no factory can reproduce.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>indicated by</p>"
+      },
+      {
+        "content": "<p>handmade from</p>"
+      },
+      {
+        "content": "<p>represented by</p>"
+      },
+      {
+        "content": "<p>collected with</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "84b5125b",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 2,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

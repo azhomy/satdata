@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The modifier &ldquo;Based on events&hellip;by a king,&rdquo; is describing the drama &ldquo;Rabinal Ach&iacute;.&rdquo; Modifiers need to be next to the subjects they describe, so &ldquo;Rabinal Ach&iacute;&rdquo; needs to be the first word after the comma.&nbsp;</p><p>Choice B is incorrect. This doesn&rsquo;t complete the text in a way that conforms to the conventions of Standard English. The modifier &ldquo;Based on events&hellip;by a king,&rdquo; is describing the drama &ldquo;Rabinal Ach&iacute;.&rdquo; Modifiers need to be next to the subjects they describe, so &ldquo;Rabinal Ach&iacute;&rdquo; needs to be the first word after the comma.&nbsp;Choice C is incorrect. This doesn&rsquo;t complete the text in a way that conforms to the conventions of Standard English. The modifier &ldquo;Based on events&hellip;by a king,&rdquo; is describing the drama &ldquo;Rabinal Ach&iacute;.&rdquo; Modifiers need to be next to the subjects they describe, so &ldquo;Rabinal Ach&iacute;&rdquo; needs to be the first word after the comma.&nbsp;Choice D is incorrect. This doesn&rsquo;t complete the text in a way that conforms to the conventions of Standard English. The modifier &ldquo;Based on events&hellip;by a king,&rdquo; is describing the drama &ldquo;Rabinal Ach&iacute;.&rdquo; Modifiers need to be next to the subjects they describe, so &ldquo;Rabinal Ach&iacute;&rdquo; needs to be the first word after the comma.&nbsp;</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p><em>Rabinal Ach</em><em>&iacute;</em> is a precolonial Maya dance drama performed annually in Rabinal, a town in the Guatemalan highlands. Based on events that occurred when Rabinal was a city-state ruled by a king, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> had once been an ally of the king but was later captured while leading an invading force against him.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><em>Rabinal Ach&iacute; </em>tells the story of K&rsquo;iche&rsquo; Ach&iacute;, a military leader who</p>"
+      },
+      {
+        "content": "<p>K&rsquo;iche&rsquo; Ach&iacute;, the military leader in the story of <em>Rabinal Ach&iacute;</em>,</p>"
+      },
+      {
+        "content": "<p>the military leader whose story is told in <em>Rabinal Ach&iacute;</em>, K&rsquo;iche&rsquo; Ach&iacute;,&nbsp;</p>"
+      },
+      {
+        "content": "<p>there was a military leader, K&rsquo;iche&rsquo; Ach&iacute;, who in <em>Rabinal Ach&iacute;</em></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "f0864217",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 6,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

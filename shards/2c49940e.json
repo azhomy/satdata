@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The conventions being tested are the use of possessive nouns and the use of possessive determiners. The singular possessive noun \"phrase&rsquo;s\" correctly indicates that there is only one simple phrase. The singular possessive determiner \"its\" agrees in number with the singular possessive noun \"phrase&rsquo;s,\" reinforcing the idea that there is only one simple yet complex phrase.</p><p>Choice A is incorrect because the context requires the singular possessive noun \"phrase&rsquo;s,\" not the plural possessive noun \"phrases&rsquo;.\" Choice B is incorrect because the context requires the singular possessive noun \"phrase&rsquo;s\" and the corresponding singular possessive determiner \"its,\" not the plural noun \"phrases\" and the corresponding plural possessive determiner \"their.\" Choice C is incorrect because the context requires the singular possessive determiner \"its,\" not the plural possessive determiner \"their.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>French philosopher Ren&eacute; Descartes doubted whether he could prove his own existence. Eventually, he found proof in his famous phrase &ldquo;I think, therefore I am.&rdquo; The <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> complexity: only those who exist would be able to ponder their existence.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>phrases&rsquo; simplicity masks its</p>"
+      },
+      {
+        "content": "<p>phrases simplicity masks their</p>"
+      },
+      {
+        "content": "<p>phrase&rsquo;s simplicity masks their</p>"
+      },
+      {
+        "content": "<p>phrase&rsquo;s simplicity masks its</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "2c49940e",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 4,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

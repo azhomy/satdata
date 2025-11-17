@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. \"Finally\" logically signals that the actions in this sentence&mdash;the removal, cataloging, and analysis of artifacts&mdash;are the next and final steps in a process, following the previous actions of surveying, digging, recording, and mapping.</p><p>Choice A is incorrect because \"for instance\" illogically signals that the actions in this sentence are an example of the actions in the previous sentence. Instead, the removal, cataloging, and analysis of artifacts are the next and final steps in a process. Choice B is incorrect because \"on the contrary\" illogically signals that the actions in this sentence are directly opposed to the actions in the previous sentence. Instead, the removal, cataloging, and analysis of artifacts are the next and final steps in a process. Choice C is incorrect because \"earlier\" illogically signals that the actions in this sentence occur before the actions in the previous sentence. Instead, the removal, cataloging, and analysis of artifacts are the next and final steps in a process.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>After appropriate permissions are granted, a typical archaeological dig begins with a surveyor making a detailed grid of the excavation site. Then, the site is carefully dug, and any artifacts found are recorded and mapped onto the site grid. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the artifacts are removed, cataloged, and analyzed in a laboratory.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>For instance,</p>"
+      },
+      {
+        "content": "<p>On the contrary,</p>"
+      },
+      {
+        "content": "<p>Earlier,</p>"
+      },
+      {
+        "content": "<p>Finally,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "911c7a87",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 2,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

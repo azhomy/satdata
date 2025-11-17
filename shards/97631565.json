@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. It&rsquo;s given that from the sample of <math alttext=\"20\"><mn>20</mn>\n</math> employees at the company, <math alttext=\"16\"><mn>16</mn>\n</math> of the employees are enrolled in exactly three professional development courses this year. Since <math alttext=\"left parenthesis StartFraction 16 Over 20 EndFraction right parenthesis\"><mfenced><mfrac><mn>16</mn><mn>20</mn></mfrac></mfenced></math> is equal to <math alttext=\"0.80\"><mn>0.80</mn></math>, or&nbsp;<math alttext=\"StartFraction 80 Over 100 EndFraction\"><mfrac><mn>80</mn><mn>100</mn></mfrac></math>, it follows that <math alttext=\"80 percent sign\"><mn>80</mn><mo>%</mo></math> of the employees in the sample are enrolled in exactly three professional development courses this year. Therefore, the best estimate for the percentage of employees at the company who are enrolled in exactly three professional development courses this year is <math alttext=\"80 percent sign\"><mn>80</mn><mo>%</mo></math>. It&rsquo;s given that there are a total of <math alttext=\"400\"><mn>400</mn>\n</math> employees at the company. Therefore, the best estimate of the number of employees at the company who are enrolled in exactly three professional development courses this year is <math alttext=\"left parenthesis StartFraction 80 Over 100 EndFraction right parenthesis left parenthesis 400 right parenthesis\"><mfenced><mfrac><mn>80</mn><mn>100</mn></mfrac></mfenced><mfenced><mn>400</mn></mfenced></math>, or <math alttext=\"320\"><mn>320</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This is the number of employees from the sample who aren't enrolled in exactly three professional development courses this year.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the number of employees who weren't selected for the sample.&nbsp;</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p>Scott selected <math alttext=\"20\"><mn>20</mn>\n</math> employees at random from all <math alttext=\"400\"><mn>400</mn>\n</math> employees at a company. He found that <math alttext=\"16\"><mn>16</mn>\n</math> of the employees in this sample are enrolled in exactly three professional development courses this year. Based on Scott&rsquo;s findings, which of the following is the best estimate of the number of employees at the company who are enrolled in exactly three professional development courses this year?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"4\"><mn>4</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"320\"><mn>320</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"380\"><mn>380</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"384\"><mn>384</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "97631565",
+  "skill_cd": "Q.F.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Inference from sample statistics and margin of error ",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is subject-modifier placement. This choice makes the noun phrase \"pine trees and the fungus <em>Tricholoma matsutake</em>\" the subject of the sentence and places it immediately after the modifying phrase \"forming&hellip;association.\" In doing so, this choice clearly establishes that the pine trees and fungus&mdash;and not another noun in the sentence&mdash;are forming the networks.</p><p>Choice A is incorrect because it results in a dangling modifier. The placement of the it-cleft \"it is\" immediately after the modifying phrase illogically and confusingly suggests that \"it\" is forming extensive networks. Furthermore, it&rsquo;s not conventional to follow a long introductory modifying element with an it-cleft construction because it results in an unnecessarily wordy and confusing sentence, such as this. Choice B is incorrect because it results in a dangling modifier. The placement of \"the transport of nutrients\" immediately after the modifying phrase illogically suggests that the transport of nutrients is forming extensive networks. Choice C is incorrect because it results in a dangling modifier. The placement of \"nutrients\" immediately after the modifying phrase illogically suggests that nutrients are forming extensive networks.<strong/></p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Forming extensive networks via mycorrhizal association&mdash;that is, a symbiotic relationship between plants and fungi&mdash;<span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>it is the entanglement of pine trees&rsquo; roots and the fungus <em>Tricholoma matsutake</em>&rsquo;s fungal hyphae that makes nutrient transport possible.</p>"
+      },
+      {
+        "content": "<p>the transport of nutrients is possible through the entanglement of pine trees&rsquo; roots and the fungus <em>Tricholoma matsutake</em>&rsquo;s fungal hyphae.</p>"
+      },
+      {
+        "content": "<p>nutrients can be transported through the entanglement of pine trees&rsquo; roots and the fungus <em>Tricholoma matsutake</em>&rsquo;s fungal hyphae.</p>"
+      },
+      {
+        "content": "<p>pine trees and the fungus <em>Tricholoma matsutake</em> can transport nutrients through their entangled tree roots and fungal hyphae.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "2bca654a",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 7,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

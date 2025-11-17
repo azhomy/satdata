@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It's given that the store's sales of a certain Greek yogurt totaled <math alttext=\"1,277.94\"><mn>1,277.94</mn>\n</math> dollars last month. It's also given that the equation <math alttext=\"5.48 x plus 7.30 y equals 1,277.94\"><mn>5.48</mn><mi>x</mi><mo>+</mo><mn>7.30</mn><mi>y</mi><mo>=</mo><mn>1,277.94</mn></math> represents this situation, where <math alttext=\"x\"><mi>x</mi>\n</math> is the number of smaller containers sold and <math alttext=\"y\"><mi>y</mi>\n</math> is the number of larger containers sold. Since <math alttext=\"x\"><mi>x</mi>\n</math> represents the number of smaller containers of yogurt sold, the expression <math alttext=\"5.48 x\"><mrow>\n\t<mn>5.48</mn>\n\t<mi>x</mi>\n</mrow>\n</math> represents the total sales, in dollars, from smaller containers of yogurt. This means that <math alttext=\"x\"><mi>x</mi>\n</math> smaller containers of yogurt were sold at a price of <math alttext=\"5.48\"><mn>5.48</mn>\n</math> dollars each. Therefore, according to the equation, <math alttext=\"5.48\"><mn>5.48</mn>\n</math> represents the price, in dollars, of each smaller container.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This expression represents the total sales, in dollars, from selling <math alttext=\"y\"><mi>y</mi>\n</math> larger containers of yogurt.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This value represents the price, in dollars, of each larger container of yogurt.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This expression represents the total sales, in dollars, from selling <math alttext=\"x\"><mi>x</mi>\n</math> smaller containers of yogurt.</p>",
+    "stem": "<p style=\"text-align: left;\">A store sells two different-sized containers of a certain Greek yogurt. The store&rsquo;s sales of this Greek yogurt totaled <math alttext=\"1,277.94\"><mn>1,277.94</mn>\n</math> dollars last month. The equation <math alttext=\"5.48 x plus 7.30 y equals 1,277.94\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>5.48</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mrow>\n\t\t\t<mn>7.30</mn>\n\t\t\t<mi>y</mi>\n\t\t</mrow>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>1,277.94</mn>\n</mrow>\n</math> represents this situation, where <math alttext=\"x\"><mi>x</mi>\n</math> is the number of smaller containers sold and <math alttext=\"y\"><mi>y</mi>\n</math> is the number of larger containers sold. According to the equation, which of the following represents the price, in dollars, of each smaller container?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"5.48\"><mn>5.48</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"7.30 y\"><mrow>\n\t<mn>7.30</mn>\n\t<mi>y</mi>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"7.30\"><mn>7.30</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"5.48 x\"><mrow>\n\t<mn>5.48</mn>\n\t<mi>x</mi>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "ee846db7",
+  "skill_cd": "H.C.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Linear equations in two variables",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

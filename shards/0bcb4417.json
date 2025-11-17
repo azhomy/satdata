@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is the use of possessive determiners. The plural possessive determiner \"their\" agrees in number with the plural noun \"the poems,\" thus indicating that the poems had eight panels of text stitched together in the shape of a traditional eight-pointed Lakota star quilt.</p><p>Choice B is incorrect because \"it&rsquo;s\" is the contraction for \"it is\" or \"it has,\" not a possessive determiner. Choice C is incorrect because \"they&rsquo;re\" is the contraction for \"they are,\" not a possessive determiner. Choice D is incorrect because the singular possessive determiner \"its\" doesn&rsquo;t agree in number with the plural noun \"the poems.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Oglala Lakota poet Layli Long Soldier&rsquo;s star quilt poems offer an unusually open-ended reading experience. With <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> eight panels of text stitched together in the shape of a traditional eight-pointed Lakota star quilt, the poems present viewers with a seemingly infinite number of ways to read them.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>their</p>"
+      },
+      {
+        "content": "<p>it&rsquo;s</p>"
+      },
+      {
+        "content": "<p>they&rsquo;re</p>"
+      },
+      {
+        "content": "<p>its</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "0bcb4417",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 4,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

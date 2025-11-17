@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. \"Stimulated\" means \"encouraged interest or increased activity in.\" Because the newspapers discussed the benefits of westward migration and \"inspired readers to relocate,\" we can infer that they encouraged people to move west.</p><p>Choice B is incorrect. \"Assigned\" means \"gave a job or duty.\" Newspapers do not have the power to assign people to move west, although they can encourage it. Choice C is incorrect. \"Opposed\" means \"disapproved of.\" We can tell that this isn&rsquo;t the case, because the newspapers discussed \"the easy fortunes and high salaries miners could make in California\" and \"inspired readers to relocate.\" Choice D is incorrect. \"Disregarded\" means \"ignored.\" If the newspapers are writing about the west and \"inspir[ing] readers to relocate,\" they can&rsquo;t be ignoring it at the same time.</p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>In the mid-nineteenth century, some abolitionist newspapers <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> westward migration in the United States; by printing a letter that described the easy fortunes and high salaries miners could make in California during the Gold Rush, Frederick Douglass&rsquo;s newspaper <em>North Star</em> was one such publication that inspired readers to relocate.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>stimulated</p>"
+      },
+      {
+        "content": "<p>assigned</p>"
+      },
+      {
+        "content": "<p>opposed</p>"
+      },
+      {
+        "content": "<p>disregarded</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "849bf8d7",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 3,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

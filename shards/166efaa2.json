@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is pronoun&ndash;antecedent agreement. The plural pronoun &ldquo;they&rdquo; agrees in number with the plural antecedent &ldquo;customers.&rdquo; </p><p>Choice B is incorrect because the singular pronoun &ldquo;one&rdquo; doesn&rsquo;t agree in number with the plural antecedent &ldquo;customers.&rdquo; Choice C is incorrect because the second person pronoun &ldquo;you&rdquo; isn&rsquo;t conventional as a substitute for &ldquo;customers.&rdquo; It suggests that the audience (&ldquo;you&rdquo;) is the customer. Choice D is incorrect because the singular pronoun &ldquo;it&rdquo; doesn&rsquo;t agree in number with the plural antecedent &ldquo;customers.&rdquo; </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Public-awareness campaigns about the need to reduce single-use plastics can be successful, says researcher Kim Borg of Monash University in Australia, when these campaigns give consumers a choice: for example, Japan achieved a 40 percent reduction in plastic-bag use after cashiers were instructed to ask customers whether <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> wanted a bag.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>they</p>"
+      },
+      {
+        "content": "<p>one</p>"
+      },
+      {
+        "content": "<p>you</p>"
+      },
+      {
+        "content": "<p>it</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "166efaa2",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 2,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is pronoun-antecedent agreement. The singular pronoun \"it\" agrees in number with the singular antecedent \"industry\" and clearly indicates that the industry consists of just one or two suppliers per municipality.</p><p>Choice A is incorrect. The plural pronoun \"these\" neither agrees in number with the singular antecedent \"industry\" nor clearly indicates that the industry&mdash;not another plural noun in the sentence, such as \"start-up costs\" or \"barriers\"&mdash;consists of just one or two suppliers per municipality. Choice B is incorrect because the plural pronoun \"they\" doesn&rsquo;t agree in number with the singular antecedent \"industry.\" Choice D is incorrect because the singular pronoun \"this\" is ambiguous in this context; the resulting sentence leaves unclear what consists of just one or two suppliers per municipality.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>When a given industry&mdash;water and electricity are two well-known examples&mdash;carries high infrastructural start-up costs and other barriers that discourage competition, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> of just one or two suppliers per municipality. Such industries are known as natural monopolies.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>these often consist</p>"
+      },
+      {
+        "content": "<p>they often consist</p>"
+      },
+      {
+        "content": "<p>it often consists</p>"
+      },
+      {
+        "content": "<p>this often consists</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "908a76b8",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 6,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

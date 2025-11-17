@@ -1,0 +1,23 @@
+{
+  "content": {
+    "rationale": "<p>The correct answer is <math alttext=\"60\"><mn>60</mn>\n</math>. Subtracting <math alttext=\"t\"><mi>t</mi>\n</math> from both sides of the given equation yields <math alttext=\"2 left parenthesis 3 t minus 10 right parenthesis equals 40 plus 3 t\"><mn>2</mn><mo>(</mo><mn>3</mn><mi>t</mi><mo>-</mo><mn>10</mn><mo>)</mo><mo>=</mo><mn>40</mn><mo>+</mo><mn>3</mn><mi>t</mi></math>. Applying the distributive property to the left-hand side of this equation yields <math alttext=\"6 t minus 20 equals 40 plus 3 t\"><mn>6</mn><mi>t</mi><mo>-</mo><mn>20</mn><mo>=</mo><mn>40</mn><mo>+</mo><mn>3</mn><mi>t</mi></math>. Adding <math alttext=\"20\"><mn>20</mn>\n</math> to both sides of this equation yields <math alttext=\"6 t equals 60 plus 3 t\"><mn>6</mn><mi>t</mi><mo>=</mo><mn>60</mn><mo>+</mo><mn>3</mn><mi>t</mi></math>. Subtracting <math alttext=\"3 t\"><mrow>\n\t<mn>3</mn>\n\t<mi>t</mi>\n</mrow>\n</math> from both sides of this equation yields <math alttext=\"3 t equals 60\"><mn>3</mn><mi>t</mi><mo>=</mo><mn>60</mn></math>. Therefore, the value of <math alttext=\"3 t\"><mrow>\n\t<mn>3</mn>\n\t<mi>t</mi>\n</mrow>\n</math> is <math alttext=\"60\"><mn>60</mn>\n</math>.</p>",
+    "stem": "<p style=\"text-align: left;\">If <math alttext=\"2 left parenthesis 3 t minus 10 right parenthesis plus t equals 40 plus 4 t\"><mrow><mn>2</mn></mrow><mo>(</mo><mrow><mn>3</mn></mrow><mi>t</mi><mo>-</mo><mrow><mn>10</mn></mrow><mo>)</mo><mo>+</mo><mi>t</mi><mo>=</mo><mrow><mn>40</mn></mrow><mo>+</mo><mrow><mn>4</mn></mrow><mi>t</mi></math>, what is the value of <math alttext=\"3 t\"><mrow><mn>3</mn></mrow><mi>t</mi></math>?</p>",
+    "type": "spr",
+    "answerOptions": [],
+    "correct_answer": [
+      "60"
+    ]
+  },
+  "questionId": "ce6b52d8",
+  "skill_cd": "H.A.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Linear equations in one variable",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": false
+}

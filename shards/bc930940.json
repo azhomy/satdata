@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The sentence indicates the year <em>Yosemite Falls</em> was completed, stating that it was completed in 1930.</p><p>Choice A is incorrect. The sentence indicates where Obata created black ink paintings; it doesn&rsquo;t indicate when the painting was completed. Choice B is incorrect. While the sentence identifies Obata as an artist who created a notable painting, it doesn&rsquo;t indicate when that painting was completed. Choice D is incorrect. The sentence identifies the method Obata used; it doesn&rsquo;t indicate when the painting was completed.</p>",
+    "stem": "<p>The student wants to indicate the year <em>Yosemite Falls</em> was completed.&nbsp; Which choice most effectively uses relevant information from the notes to accomplish this goal?</p>",
+    "stimulus": "<p>While researching a topic, a student has taken the following notes:</p>\n<ul>\n<li>Chiura Obata was a Japanese American artist who lived in California.</li>\n<li><em>Yosemite Falls</em> is a notable painting by Obata. &nbsp;</li>\n<li>It uses a Japanese method of black ink painting called sumi-e.</li>\n<li>This painting was completed in 1930.</li>\n</ul>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>While living in California, Obata created black ink paintings.&nbsp;</p>"
+      },
+      {
+        "content": "<p>Obata, a Japanese American artist, created a notable painting.</p>"
+      },
+      {
+        "content": "<p><em>Yosemite Falls</em> was completed in 1930.</p>"
+      },
+      {
+        "content": "<p>Obata used a Japanese painting method called sumi-e.</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "bc930940",
+  "skill_cd": "SYN",
+  "score_band_range_cd": 3,
+  "skill_desc": "Rhetorical Synthesis",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

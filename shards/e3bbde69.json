@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. The second equation in the given system is <math alttext=\"y equals 9 x plus 1\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>9</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>1</mn>\n\t</mrow>\n</mrow>\n</math>. Substituting <math alttext=\"9 x plus 1\"><mrow>\n\t<mrow>\n\t\t<mn>9</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>+</mo>\n\t<mn>1</mn>\n</mrow>\n</math> for <math alttext=\"y\"><mi>y</mi>\n</math> in the first equation in the given system yields <math alttext=\"8 x plus 9 x plus 1 equals 5\"><mn>8</mn><mi>x</mi><mo>+</mo><mn>9</mn><mi>x</mi><mo>+</mo><mn>1</mn><mo>=</mo><mn>5</mn></math>, which is equivalent to <math alttext=\"17 x plus 1 equals 5\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>17</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>1</mn>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>5</mn>\n</mrow>\n</math>. Subtracting <math alttext=\"1\"><mn>1</mn>\n</math> from both sides of this equation yields <math alttext=\"17 x equals 4\"><mrow>\n\t<mrow>\n\t\t<mn>17</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>4</mn>\n</mrow>\n</math>. Dividing both sides of this equation by <math alttext=\"17\"><mn>17</mn>\n</math> yields <math alttext=\"x equals four seventeenths\"><mrow>\n\t<mi>x</mi>\n\t<mo>=</mo>\n\t<mfrac>\n\t\t<mn>4</mn>\n\t\t<mn>17</mn>\n\t</mfrac>\n</mrow>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"8 x plus y equals 5\"><mn>8</mn><mi>x</mi><mo>+</mo><mi>y</mi><mo>=</mo><mn>5</mn></math></p>\n<p style=\"text-align: center;\"><math alttext=\"y equals 9 x plus 1\"><mi>y</mi><mo>=</mo><mn>9</mn><mi>x</mi><mo>+</mo><mn>1</mn></math>&nbsp;</p>\n<p style=\"text-align: left;\">The solution to the given system of equations is <math alttext=\"left parenthesis x comma y right parenthesis\"><mfenced><mrow><mi>x</mi><mo>,</mo><mi>y</mi></mrow></mfenced></math>. What is the value of <math alttext=\"x\"><mi>x</mi>\n</math>?&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"negative 6\"><mo>-</mo><mn>6</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"four seventeenths\"><mfrac>\n\t<mn>4</mn>\n\t<mn>17</mn>\n</mfrac>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"six seventeenths\"><mfrac>\n\t<mn>6</mn>\n\t<mn>17</mn>\n</mfrac>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"4\"><mn>4</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "e3bbde69",
+  "skill_cd": "H.D.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Systems of two linear equations in two variables",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

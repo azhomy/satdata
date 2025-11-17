@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is the use of punctuation within a sentence. This choice correctly uses a comma to mark the boundary between the main clause (\"The short...<em>Stars</em>\") and the supplementary element (\"an anthology...descent\") that provides additional information about what <em>Reclaim the Stars</em> is.</p><p>Choice A is incorrect because it results in a rhetorically unacceptable sentence fragment beginning with \"an anthology.\" Choice B is incorrect. Joining the main clause and the following supplementary element with the conjunction \"while\" results in a confusing and ungrammatical sentence. Choice C is incorrect because it fails to mark the boundary between the main clause and the supplementary element with appropriate punctuation.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The short story &ldquo;Rogue Enchantments&rdquo; by Isabel Ibañez appears in <em>Reclaim the</em> <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> anthology of fantasy and science fiction written by authors of Latin American descent.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><em>Stars</em>. An</p>"
+      },
+      {
+        "content": "<p><em>Stars</em>, while an</p>"
+      },
+      {
+        "content": "<p><em>Stars</em> an</p>"
+      },
+      {
+        "content": "<p><em>Stars</em>, an</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "486f03da",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 3,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

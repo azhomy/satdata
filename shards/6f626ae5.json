@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer because it presents the quotation that most directly illustrates the claim that Whitman&rsquo;s poem suggests that its readers haven&rsquo;t fully understood themselves. This quotation makes that point directly by saying to readers, &ldquo;You have not known what you are.&rdquo; The quotation goes on to reinforce this point using a metaphor of sleep, saying that readers have &ldquo;slumber&rsquo;d&rdquo; and that their &ldquo;eyelids have been the same as closed most of the time.&rdquo;&nbsp;</p><p>Choice B is incorrect because this quotation doesn&rsquo;t suggest that readers haven&rsquo;t fully understood themselves but instead characterizes readers as &ldquo;immense&rdquo; and &ldquo;interminable.&rdquo; Although immense and interminable things can be difficult to understand, this quotation doesn&rsquo;t make that point.&nbsp;Choice C is incorrect because this quotation doesn&rsquo;t suggest that readers haven&rsquo;t fully understood themselves but instead conveys the speaker&rsquo;s regret over not having celebrated readers sooner. In fact, this quotation says nothing at all about readers themselves&mdash;it&rsquo;s focused solely on the speaker&rsquo;s feelings about readers.&nbsp;Choice D is incorrect because this quotation doesn&rsquo;t suggest that readers haven&rsquo;t fully understood themselves; instead, this quotation makes the point that the speaker has understood readers and is determined to create &ldquo;hymns&rdquo; about them. </p>",
+    "stem": "<p>Which quotation from &ldquo;To You&rdquo; most effectively illustrates the claim?</p>",
+    "stimulus": "<p>&ldquo;To You&rdquo; is an 1856 poem by Walt Whitman. In the poem, Whitman suggests that readers, whom he addresses directly, have not fully understood themselves, writing, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>&ldquo;You have not known what you are, you have slumber&rsquo;d upon yourself / all your life, / Your eyelids have been the same as closed most of the time.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;These immense meadows, these interminable rivers, you are immense / and interminable as they.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;I should have made my way straight to you long ago, / I should have blabb&rsquo;d nothing but you, I should have chanted nothing / but you.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;I will leave all and come and make the hymns of you, / None has understood you, but I understand you.&rdquo;</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "6f626ae5",
+  "skill_cd": "COE",
+  "score_band_range_cd": 3,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

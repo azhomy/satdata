@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer because it logically and precisely completes the text&rsquo;s discussion of <em>The Mule Bone</em>, a play that Zora Neale Hurston and Langston Hughes wrote together. In this context, &ldquo;collaboration&rdquo; means working together with someone to write a literary work. The text indicates that most writers prefer to work alone and that working together destroyed the friendship between Hurston and Hughes. This establishes that <em>The Mule Bone </em>is a relatively rare example of collaboration in literature. </p><p>Choice A is incorrect&nbsp;because in this context, &ldquo;characterization&rdquo; would mean a literary work&rsquo;s portrayal of characters&rsquo; psychological experiences and motivations, but the text doesn&rsquo;t discuss characterization in <em>The Mule Bone </em>specifically or in collaborative works more generally. Choice B is incorrect&nbsp;because in this context, &ldquo;interpretation&rdquo; would mean the explanation of a literary work&rsquo;s meaning or significance, but the text doesn&rsquo;t discuss how readers or critics have interpreted <em>The Mule Bone</em>; instead, the text discusses how the play was written collaboratively and how the writing process affected the two authors. Choice D is incorrect because in this context, &ldquo;commercialization&rdquo; would mean writing a literary work in such a way as to ensure its commercial appeal, but the text never discusses commercial appeal as a factor in the writing of <em>The Mule Bone </em>specifically or the writing of collaborative works more generally. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p><em>The Mule Bone</em>, a 1930 play written by Zora Neale Hurston and Langston Hughes, is perhaps the best-known of the few examples of <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> in literature. Most writers prefer working alone, and given that working together cost Hurston and Hughes their friendship, it is not hard to see why.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>characterization</p>"
+      },
+      {
+        "content": "<p>interpretation</p>"
+      },
+      {
+        "content": "<p>collaboration</p>"
+      },
+      {
+        "content": "<p>commercialization</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "d5235d39",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 3,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

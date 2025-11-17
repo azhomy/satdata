@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because it presents a description of how Zerviah Holme felt that is directly supported by the text. The text states that Holme \"did not like to be interrupted\" while reading Gibbon and that he considered interruptions to be \"an insult.\" Furthermore, the text suggests that Gibbon is Holme&rsquo;s favorite author because, as the text states, \"he was always reading Gibbon.\" Thus, Holme would have felt annoyed at having been interrupted when the letter was delivered.</p><p>Choice A is incorrect because the text doesn&rsquo;t suggest that Holme is relieved to receive the letter. Instead, the text states that Holme \"just glanced indifferently at the letter,\" suggesting that the letter wasn&rsquo;t important to him. Choice B is incorrect because the text doesn&rsquo;t suggest that Holme is excited to receive the letter. Instead, the text states that Holme didn&rsquo;t put down his book to receive the letter and that he looked at the letter \"indifferently\" and at the postman \"impatiently.\" This suggests that Holme isn&rsquo;t excited. Also, there is no mention that Holme knows who sent the letter. Choice C is incorrect because the text doesn&rsquo;t indicate that Holme is sad or that he wants to speak with the postman. Instead, the text describes Holme as looking \"impatiently at the postman,\" which suggests that he wants the postman to leave.</p>",
+    "stem": "<p>Based on the text, how did Zerviah Holme most likely feel when the letter was delivered?</p>",
+    "stimulus": "<p>The following text is from Beatrice Harraden&rsquo;s 1894 novel <em>Ships that Pass in the Night</em>.</p>\n<blockquote>\n<p>In an old second-hand bookshop in London, an old man sat reading Gibbon&rsquo;s <em>History of Rome</em>. He did not put down his book when the postman brought him a letter. He just glanced indifferently at the letter, and impatiently at the postman. Zerviah Holme did not like to be interrupted when he was reading Gibbon; and as he was always reading Gibbon, an interruption was always regarded by him as an insult.</p>\n</blockquote>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>He felt relieved because he had been expecting an important letter.&nbsp;</p>"
+      },
+      {
+        "content": "<p>He felt excited because the letter was from a good friend.</p>"
+      },
+      {
+        "content": "<p>He felt sad because the postman did not stop to talk with him before leaving.&nbsp;</p>"
+      },
+      {
+        "content": "<p>He felt annoyed because he was interrupted while reading his favorite author.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "41d5c33e",
+  "skill_cd": "CID",
+  "score_band_range_cd": 3,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

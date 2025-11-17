@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The text says that the production&rsquo;s use of its large, winding space has a very specific effect on the audience. Given that the space itself is so important to creating this effect, it would be difficult to reproduce the production in a different space.</p><p>Choice A is incorrect. The fact that the venue is in New York City isn&rsquo;t connected to the experimental nature of the performance. It&rsquo;s the size of the venue, not its location in New York, that affects the theatrical experience. Choice B is incorrect. The text never suggests that audience members are disappointed because they can&rsquo;t see the entire production. In fact, it suggests that that&rsquo;s an important part of the experience. Choice D is incorrect. The text doesn&rsquo;t mention a recommended itinerary for audience members.</p>",
+    "stem": "<p>What does the text most strongly suggest about <em>Sleep No More</em>&rsquo;s use of its performance space?&nbsp;</p>",
+    "stimulus": "<p>The most recent iteration of the immersive theater experience <em>Sleep No More</em>, which premiered in New York City in 2011, transforms its performance space&mdash;a five-story warehouse&mdash;into a 1930s-era hotel. Audience members, who wander through the labyrinthine venue at their own pace and follow the actors as they play out simultaneous, interweaving narrative loops, confront the impossibility of experiencing the production in its entirety. The play&rsquo;s refusal of narrative coherence thus hinges on the sense of spatial fragmentation that the venue&rsquo;s immense and intricate layout generates.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>The choice of a New York City venue likely enabled the play&rsquo;s creators to experiment with the use of theatrical space in a way that venues from earlier productions could not.&nbsp;</p>"
+      },
+      {
+        "content": "<p>Audience members likely find the experience of the play disappointing because they generally cannot make their way through the entire venue.</p>"
+      },
+      {
+        "content": "<p>The production&rsquo;s dependence on a particular performance environment would likely make it difficult to reproduce exactly in a different theatrical space.&nbsp;</p>"
+      },
+      {
+        "content": "<p>Audience members who navigate the space according to a recommended itinerary will likely have a better grasp of the play&rsquo;s narrative than audience members who depart from that itinerary.</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "ed314256",
+  "skill_cd": "CID",
+  "score_band_range_cd": 7,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

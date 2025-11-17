@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is correct. The median of a data set with an odd number of data values is defined as the middle value of the ordered list of values. The data set shown has nine values, so the median is the fifth value in the ordered list, which is <math alttext=\"77\"><mn>77</mn>\n</math>.</p>\n<p>Choice A is incorrect. This is the minimum value of the data set, not the median.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice D is incorrect. This is the mean of the data set, not the median.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"71\"><mn>71</mn>\n</math>, <math alttext=\"72\"><mn>72</mn>\n</math>, <math alttext=\"73\"><mn>73</mn>\n</math>, <math alttext=\"76\"><mn>76</mn>\n</math>, <math alttext=\"77\"><mn>77</mn>\n</math>, <math alttext=\"79\"><mn>79</mn>\n</math>, <math alttext=\"83\"><mn>83</mn>\n</math>, <math alttext=\"87\"><mn>87</mn>\n</math>, <math alttext=\"93\"><mn>93</mn>\n</math></p>\n<p style=\"text-align: left;\">What is the median of the data shown?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"71\"><mn>71</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"77\"><mn>77</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"78\"><mn>78</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"79\"><mn>79</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "66f03086",
+  "skill_cd": "Q.C.",
+  "score_band_range_cd": 1,
+  "skill_desc": "One-variable data: Distributions and measures of center and spread",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": false
+}

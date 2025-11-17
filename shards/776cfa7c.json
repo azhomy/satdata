@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is correct. It's given that <math alttext=\"t\"><mi>t</mi>\n</math> represents the number of monthly deposits. In the given function&nbsp;<math alttext=\"f left parenthesis t right parenthesis equals 100 plus 25 t\"><mi>f</mi><mfenced><mi>t</mi></mfenced><mo>=</mo><mn>100</mn><mo>+</mo><mn>25</mn><mi>t</mi></math>, the coefficient of <math alttext=\"t\"><mi>t</mi>\n</math> is <math alttext=\"25\"><mn>25</mn>\n</math>. This means that for every increase in the value of <math alttext=\"t\"><mi>t</mi>\n</math> by <math alttext=\"1\"><mn>1</mn>\n</math>, the value of&nbsp;<math alttext=\"f left parenthesis t right parenthesis\"><mi>f</mi><mfenced><mi>t</mi></mfenced></math> increases by <math alttext=\"25\"><mn>25</mn>\n</math>. It follows that with each monthly deposit, the amount in Hana's bank account increased by <math alttext=\"dollar sign 25\"><mo>$</mo><mn>25</mn></math>.</p>\n<p>Choice B is incorrect. Before Hana made any monthly deposits, the amount in her bank account was&nbsp;<math alttext=\"dollar sign 100\"><mo>$</mo><mn>100</mn></math>.&nbsp;</p>\n<p>Choice C is incorrect. After <math alttext=\"1\"><mn>1</mn>\n</math> monthly deposit, the amount in Hana's bank account was <math alttext=\"dollar sign 125\"><mo>$</mo><mn>125</mn></math>.&nbsp;</p>\n<p>Choice D is incorrect and may result from conceptual errors.</p>",
+    "stem": "<p>Hana deposited a fixed amount into her bank account each month. The function&nbsp;<math alttext=\"f left parenthesis t right parenthesis equals 100 plus 25 t\"><mi>f</mi><mfenced><mi>t</mi></mfenced><mo>=</mo><mn>100</mn><mo>+</mo><mn>25</mn><mi>t</mi></math> gives the amount, in dollars, in Hana's bank account after <math alttext=\"t\"><mi>t</mi>\n</math> monthly deposits. What is the best interpretation of <math alttext=\"25\"><mn>25</mn>\n</math> in this context?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>With each monthly deposit, the amount in Hana's bank account increased by <math alttext=\"dollar sign 25\"><mo>$</mo><mn>25</mn></math>.</p>"
+      },
+      {
+        "content": "<p>Before Hana made any monthly deposits, the amount in her bank account was&nbsp;<math alttext=\"dollar sign 25\"><mo>$</mo><mn>25</mn></math>.</p>"
+      },
+      {
+        "content": "<p>After <math alttext=\"1\"><mn>1</mn>\n</math> monthly deposit, the amount in Hana's bank account was <math alttext=\"dollar sign 25\"><mo>$</mo><mn>25</mn></math>.</p>"
+      },
+      {
+        "content": "<p>Hana made a total of <math alttext=\"25\"><mn>25</mn>\n</math> monthly deposits.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "776cfa7c",
+  "skill_cd": "H.B.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Linear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

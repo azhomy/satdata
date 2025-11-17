@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the punctuation of a supplementary element within a sentence. The comma after \"sisters\" pairs with the comma after \"<em>Butterflies</em>\" to separate the supplementary element \"a fictionalized account of the lives of the Mirabal sisters\" from the rest of the sentence. This supplementary element functions to describe the novel <em>In the Time of the Butterflies</em>, and the pair of commas indicates that this element could be removed without affecting the grammatical coherence of the sentence.</p><p>Choice A is incorrect because a comma and conjunction can&rsquo;t be used in this way to separate the supplementary element from the rest of the sentence. Choice B is incorrect because it fails to use appropriate punctuation to separate the supplementary element from the rest of the sentence. Choice D is incorrect because it fails to use appropriate punctuation to separate the supplementary element from the rest of the sentence.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Julia Alvarez&rsquo;s 1994 novel <em>In the Time of the Butterflies, </em>a fictionalized account of the lives of the Mirabal <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> can serve as a starting point for those wanting to explore how the rule of dictator Rafael Trujillo<em>&nbsp;</em>has been represented in Dominican American literature.&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>sisters, and</p>"
+      },
+      {
+        "content": "<p>sisters and</p>"
+      },
+      {
+        "content": "<p>sisters,</p>"
+      },
+      {
+        "content": "<p>sisters</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "a3e87535",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 5,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is punctuation use between sentences. In this choice, the period is used correctly to mark the boundary between one sentence (&ldquo;In 2017...<em>Nutcracker</em>&rdquo;) and another (&ldquo;According...culture&rdquo;). The supplementary element &ldquo;according to reviewers&rdquo; modifies the main clause of the second sentence (&ldquo;the Toledos&rsquo;...culture&rdquo;). </p><p>Choice A is incorrect because it results in a run-on sentence. The sentences are fused without punctuation and/or a conjunction. Furthermore, no punctuation is needed within the supplementary element &ldquo;according to reviewers.&rdquo; Choice B is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to mark the boundary between sentences. Choice C is incorrect because it results in a run-on sentence. The sentences are fused without punctuation and/or a conjunction. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In 2017, artists Isabel and Ruben Toledo redesigned the costumes and sets for The Miami City Ballet&rsquo;s production of <em>The</em> <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> to reviewers, the Toledos&rsquo; designs helped infuse the production with elements of Miami&rsquo;s Latin American culture.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><em>Nutcracker</em> according,&nbsp;</p>"
+      },
+      {
+        "content": "<p><em>Nutcracker</em>, according&nbsp;</p>"
+      },
+      {
+        "content": "<p><em>Nutcracker</em> according&nbsp;</p>"
+      },
+      {
+        "content": "<p><em>Nutcracker</em>. According&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "2c84f96a",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 4,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

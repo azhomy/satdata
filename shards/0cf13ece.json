@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because it accurately reflects the data in the table. According to the table, the dolphin with ID FB43 has a recording year of 1992.</p><p>Choice A is incorrect. None of the dolphins in the table have a recording year of 1999. Choice B is incorrect. The table shows 2012 as the recording year for the dolphin with ID FB07, not ID FB43. Choice C is incorrect. None of the dolphins in the table have a recording year of 2020.</p>",
+    "stem": "<p>According to the table, in which year was the dolphin with the ID FB43 recorded with her calf?</p>",
+    "stimulus": "<p><figure class=\"table\"><table class=\"gdr\"><caption style=\"caption-side: top;\"><p style=\"text-align: center;\">Recordings of Female Bottlenose Dolphins with Their Calves</p></caption><thead><tr><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Dolphin ID</th><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Recording year</th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align: left;\">FB07</th><td style=\"text-align: center;\">2012</td></tr><tr><th scope=\"row\" style=\"text-align: left;\">FB25</th><td style=\"text-align: center;\">1989</td></tr><tr><th scope=\"row\" style=\"text-align: left;\">FB43</th><td style=\"text-align: center;\">1992</td></tr><tr><th scope=\"row\" style=\"text-align: left;\">FB79</th><td style=\"text-align: center;\">2018</td></tr></tbody></table></figure></p>\n<p>&nbsp;</p>\n<p>In a study of bottlenose dolphins, biologist Laela <span data-ssml-sub-alias=\"S\">S.</span> Sayigh and a team of researchers analyzed recordings of female bottlenose dolphins interacting with their calves.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>1999</p>"
+      },
+      {
+        "content": "<p>2012</p>"
+      },
+      {
+        "content": "<p>2020</p>"
+      },
+      {
+        "content": "<p>1992</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "0cf13ece",
+  "skill_cd": "COE",
+  "score_band_range_cd": 1,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

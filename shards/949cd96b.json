@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. It's given that the length of the base of the parallelogram is&nbsp;<math alttext=\"89 percent sign\"><mn>89</mn><mo>%</mo></math> of the height of the parallelogram. Since <math alttext=\"h\"><mi>h</mi>\n</math> is the height of the parallelogram, it follows that the length of the base of the parallelogram can be represented by the expression <math alttext=\"StartFraction 89 Over 100 EndFraction h\"><mfrac><mn>89</mn><mn>100</mn></mfrac><mi>h</mi></math>, or <math alttext=\"0.89 h\"><mrow>\n\t<mn>0.89</mn>\n\t<mi>h</mi>\n</mrow>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This expression represents&nbsp;<math alttext=\"8,900 percent sign\"><mn>8,900</mn><mo>%</mo></math>, not <math alttext=\"89 percent sign\"><mn>89</mn><mo>%</mo></math>, of the height of the parallelogram.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This expression represents&nbsp;<math alttext=\"8.9 percent sign\"><mn>8.9</mn><mo>%</mo></math>, not&nbsp;<math alttext=\"89 percent sign\"><mn>89</mn><mo>%</mo></math>, of the height of the parallelogram.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This expression represents&nbsp;<math alttext=\"890 percent sign\"><mn>890</mn><mo>%</mo></math>, not&nbsp;<math alttext=\"89 percent sign\"><mn>89</mn><mo>%</mo></math>, of the height of the parallelogram.</p>",
+    "stem": "<p style=\"text-align: left;\">The length of the base of a certain parallelogram is <math alttext=\"89 percent sign\"><mrow><mn>89</mn></mrow><mo>%</mo></math> of the height of the parallelogram. Which expression represents the length of the base of the parallelogram, where <math alttext=\"h\"><mi>h</mi>\n</math> is the height of the parallelogram?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"89 h\"><mrow>\n\t<mn>89</mn>\n\t<mi>h</mi>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"0.089 h\"><mrow>\n\t<mn>0.089</mn>\n\t<mi>h</mi>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"8.9 h\"><mrow>\n\t<mn>8.9</mn>\n\t<mi>h</mi>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"0.89 h\"><mrow>\n\t<mn>0.89</mn>\n\t<mi>h</mi>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "949cd96b",
+  "skill_cd": "Q.B.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Percentages",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

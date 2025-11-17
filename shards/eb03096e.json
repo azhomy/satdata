@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is punctuation use between a preposition and its complement. No punctuation is needed between the preposition \"by\" and its complement \"Native Hawaiians.\" The complement completes the meaning of the preposition in the phrase \"proudly embodied by Native Hawaiians,\" and any punctuation within it results in an ungrammatical sentence.</p><p>Choice A is incorrect because no punctuation is needed between the preposition and its complement. Choice B is incorrect because no punctuation is needed between the preposition and its complement. Choice C is incorrect because no punctuation is needed between the preposition and its complement.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>According to the University of Hawaiʻi at Mānoa, <span lang=\"haw\">aloha ʻāina</span> is &ldquo;a recognition, commitment, and practice sustaining the ea&mdash;or life breath&rdquo; between the Hawaiian people and their natural environments. The concept has been proudly embodied <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Native Hawaiians for generations, contributing to the lush flora and renowned beauty of the islands.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>by;</p>"
+      },
+      {
+        "content": "<p>by:</p>"
+      },
+      {
+        "content": "<p>by,</p>"
+      },
+      {
+        "content": "<p>by</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "eb03096e",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 2,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

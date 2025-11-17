@@ -1,0 +1,182 @@
+{
+  "lookupData": {
+    "domain": {
+      "eng": [
+        {
+          "text": "Information and Ideas",
+
+          "primaryClassCd": "INI",
+          "skill": [
+            {
+              "text": "Central Ideas and Details",
+              "skillCd": "CID"
+            },
+            {
+              "text": "Inferences",
+              "skillCd": "INF"
+            },
+            {
+              "text": "Command of Evidence",
+              "skillCd": "COE"
+            }
+          ]
+        },
+        {
+          "text": "Craft and Structure",
+
+          "primaryClassCd": "CAS",
+          "skill": [
+            {
+              "text": "Words in Context",
+              "skillCd": "WIC"
+            },
+            {
+              "text": "Text Structure and Purpose",
+              "skillCd": "TSP"
+            },
+            {
+              "text": "Cross-Text Connections",
+              "skillCd": "CTC"
+            }
+          ]
+        },
+        {
+          "text": "Expression of Ideas",
+
+          "primaryClassCd": "EOI",
+          "skill": [
+            {
+              "text": "Rhetorical Synthesis",
+              "skillCd": "SYN"
+            },
+            {
+              "text": "Transitions",
+              "skillCd": "TRA"
+            }
+          ]
+        },
+        {
+          "text": "Standard English Conventions",
+
+          "primaryClassCd": "SEC",
+          "skill": [
+            {
+              "text": "Boundaries",
+              "skillCd": "BOU"
+            },
+            {
+              "text": "Form, Structure, and Sense",
+              "skillCd": "FSS"
+            }
+          ]
+        }
+      ],
+      "math": [
+        {
+          "text": "Algebra",
+
+          "primaryClassCd": "H",
+          "skill": [
+            {
+              "text": "Linear equations in one variable",
+              "skillCd": "HA"
+            },
+            {
+              "text": "Linear functions",
+              "skillCd": "HB"
+            },
+            {
+              "text": "Linear equations in two variables",
+              "skillCd": "HC"
+            },
+            {
+              "text": "Systems of two linear equations in two variables",
+              "skillCd": "HD"
+            },
+            {
+              "text": "Linear inequalities in one or two variables",
+              "skillCd": "HE"
+            }
+          ]
+        },
+        {
+          "text": "Advanced Math",
+
+          "primaryClassCd": "P",
+          "skill": [
+            {
+              "text": "Nonlinear functions",
+              "skillCd": "PA"
+            },
+            {
+              "text": "Nonlinear equations in one variable and systems of equations in two variables",
+              "skillCd": "PB"
+            },
+            {
+              "text": "Equivalent expressions",
+              "skillCd": "PC"
+            }
+          ]
+        },
+        {
+          "text": "Problem-Solving and Data Analysis",
+
+          "primaryClassCd": "Q",
+          "skill": [
+            {
+              "text": "Ratios, rates, proportional relationships, and units",
+              "skillCd": "QA"
+            },
+            {
+              "text": "Percentages",
+              "skillCd": "QB"
+            },
+            {
+              "text": "One-variable data: Distributions and measures of center and spread",
+              "skillCd": "QC"
+            },
+            {
+              "text": "Two-variable data: Models and scatterplots",
+              "skillCd": "QD"
+            },
+            {
+              "text": "Probability and conditional probability",
+              "skillCd": "QE"
+            },
+            {
+              "text": "Inference from sample statistics and margin of error",
+              "skillCd": "QF"
+            },
+            {
+              "text": "Evaluating statistical claims: Observational studies and experiments",
+              "skillCd": "QG"
+            }
+          ]
+        },
+        {
+          "text": "Geometry and Trigonometry",
+
+          "primaryClassCd": "S",
+          "skill": [
+            {
+              "text": "Area and volume",
+              "skillCd": "SA"
+            },
+            {
+              "text": "Lines, angles, and triangles",
+              "skillCd": "SB"
+            },
+            {
+              "text": "Right triangles and trigonometry",
+              "skillCd": "SC"
+            },
+            {
+              "text": "Circles",
+              "skillCd": "SD"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

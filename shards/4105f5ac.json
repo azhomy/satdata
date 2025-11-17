@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. \"To that end\" logically signals that the information in this sentence&mdash;the students&rsquo; creation of a show with six starring female roles&mdash;is the product of a goal or desire in the previous sentence (the students&rsquo; wish to develop a musical with roles for female actors).</p><p>Choice A is incorrect because \"in other words\" illogically signals that the information in this sentence is a paraphrase or restatement of the previous information about the students&rsquo; wish to develop a musical with roles for female actors. Instead, the students&rsquo; show is the product of that desire. Choice B is incorrect because \"in summary\" illogically signals that the information in this sentence summarizes the previous information about the students&rsquo; wish to develop a musical with roles for female actors. Instead, the students&rsquo; show is the product of that desire. Choice C is incorrect because \"for example\" illogically signals that the information in this sentence is merely an example of the previous information about the students&rsquo; wish to develop a musical with roles for female actors. Instead, the students&rsquo; show is the direct product of that desire.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>When, in 2017, Cambridge University students Lucy Moss and Toby Marlow decided they wanted to develop a musical together, one of their goals was for their female actor friends to have good parts to play. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> they created the show <em>Six</em>, a retelling of the history of King Henry VIII&rsquo;s wives in which each of the six queens has a starring role.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>In other words,</p>"
+      },
+      {
+        "content": "<p>In summary,</p>"
+      },
+      {
+        "content": "<p>For example,</p>"
+      },
+      {
+        "content": "<p>To that end,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "4105f5ac",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 5,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

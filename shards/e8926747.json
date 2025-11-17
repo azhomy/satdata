@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is the use of determiners in a sentence. The plural determiner \"these\" agrees in number with the plural noun \"letters\" that it modifies. This choice clearly indicates that the letters demonstrate Alcott&rsquo;s business sense.</p><p>Choice A is incorrect because the singular determiner \"one\" doesn&rsquo;t agree in number with the plural noun \"letters.\" Choice B is incorrect because the singular determiner \"that\" doesn&rsquo;t agree in number with the plural noun \"letters.\" Choice C is incorrect because the singular determiner \"this\" doesn&rsquo;t agree in number with the plural noun \"letters.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Eighteen letters written by Louisa May Alcott, author of the popular novel <em>Little Women</em> (<span data-ssml-say-as=\"date\">1868</span>), can be found at the New York Historical Society. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> letters demonstrate Alcott&rsquo;s keen business sense in her interactions with publishers.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>One</p>"
+      },
+      {
+        "content": "<p>That</p>"
+      },
+      {
+        "content": "<p>This</p>"
+      },
+      {
+        "content": "<p>These</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "e8926747",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 2,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

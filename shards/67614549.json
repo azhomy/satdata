@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The subject of the verb is &ldquo;Lincoln,&rdquo; and the first sentence tells us that we&rsquo;re talking about something that Abraham Lincoln did in 1860. So the simple past tense &ldquo;leveraged&rdquo; fits the logic of the text. </p><p>Choice A is incorrect. This choice creates a tense issue. &ldquo;Has leveraged&rdquo; is the present perfect tense, which is used for an action that began in the past and continues into the present. Lincoln started leveraging his rivals&rsquo; talents in 1860&mdash;it&rsquo;s definitely not still happening today. So the present perfect tense isn&rsquo;t appropriate. Choice B is incorrect. This choice creates a tense issue. &ldquo;Is leveraging&rdquo; is the present tense, but Lincoln leveraged his rivals&rsquo; talents in 1860, so the present tense isn&rsquo;t appropriate. Choice C is incorrect. This choice creates a tense issue. &ldquo;Will leverage&rdquo; is the future tense, but Lincoln leveraged his rivals&rsquo; talents in 1860, so the future tense isn&rsquo;t appropriate. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>After winning the 1860 presidential election, Abraham Lincoln appointed Edward Bates, Salmon P. Chase, and William H. Seward to his cabinet. Lincoln&rsquo;s decision was surprising, since each of these men had run against him, but historians have praised it, noting that Lincoln <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> his rivals&rsquo; diverse talents to strengthen his administration.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>has leveraged</p>"
+      },
+      {
+        "content": "<p>is leveraging</p>"
+      },
+      {
+        "content": "<p>will leverage</p>"
+      },
+      {
+        "content": "<p>leveraged</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "67614549",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 5,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

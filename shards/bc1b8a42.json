@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because it effectively uses data from the table to complete the student&rsquo;s claim about the highest percentage of bus stops with shaded shelter in the areas represented. The table shows the highest average surface temperature of five areas and the percentage of bus stops with shaded shelter in each area, and 29% is the highest percentage listed.</p><p>Choice A is incorrect because the list of percentages of bus stops with shaded shelter does not include 50%; the highest percentage in the table is 29%. Choice B is incorrect because 15% is the lowest value in the listed percentages of bus stops with shaded shelter, not the highest value. Choice C is incorrect because the list of percentages of bus stops with shaded shelter does not include 90%; the highest percentage in the table is 29%.</p>",
+    "stem": "<p>Which choice most effectively uses data from the table to complete the student&rsquo;s claim?&nbsp;</p>",
+    "stimulus": "<p><figure class=\"table\"><table class=\"gdr\"><caption style=\"caption-side: top;\"><p style=\"text-align: center;\">Percentage of Bus Shelters with Shade in a County by Areas’ Highest Average Summer Surface Temperature</p></caption><thead><tr><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Highest average surface temperature (Fahrenheit)</th><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Percentage of bus stops with shaded shelter</th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align: center;\">90.2&deg;</th><td style=\"text-align: center;\">15%</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">97.7&deg;</th><td style=\"text-align: center;\">22%</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">102.7&deg;</th><td style=\"text-align: center;\">24%</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">111.2&deg;</th><td style=\"text-align: center;\">28%</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">125.6&deg;</th><td style=\"text-align: center;\">29%</td></tr></tbody></table></figure></p>\n<p>A student is researching a bus system in a large county where surface temperatures vary by area and are hot in the summer. The student claims that all areas of the county should have more bus stops with shaded shelter, noting that the highest percentage of bus stops with shaded shelter for any area is only <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>50%.</p>"
+      },
+      {
+        "content": "<p>15%.</p>"
+      },
+      {
+        "content": "<p>90%.</p>"
+      },
+      {
+        "content": "<p>29%.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "bc1b8a42",
+  "skill_cd": "COE",
+  "score_band_range_cd": 1,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It's given that&nbsp;<math alttext=\"68 x plus 85 y equals 1,258\"><mn>68</mn><mi>x</mi><mo>+</mo><mn>85</mn><mi>y</mi><mo>=</mo><mn>1,258</mn></math> represents the situation where an interior designer earned a total of&nbsp;<math alttext=\"dollar sign 1,258\"><mo>$</mo><mn>1,258</mn></math> last week from consulting for <math alttext=\"x\"><mi>x</mi>\n</math> hours and drawing up plans for <math alttext=\"y\"><mi>y</mi>\n</math> hours. Thus, <math alttext=\"68 x\"><mrow>\n\t<mn>68</mn>\n\t<mi>x</mi>\n</mrow>\n</math> represents the amount earned, in dollars, from consulting for <math alttext=\"x\"><mi>x</mi>\n</math> hours, and <math alttext=\"85 y\"><mrow>\n\t<mn>85</mn>\n\t<mi>y</mi>\n</mrow>\n</math> represents the amount earned, in dollars, from drawing up plans for <math alttext=\"y\"><mi>y</mi>\n</math> hours. Since <math alttext=\"68 x\"><mrow>\n\t<mn>68</mn>\n\t<mi>x</mi>\n</mrow>\n</math> represents the amount earned, in dollars, from consulting for <math alttext=\"x\"><mi>x</mi>\n</math> hours, it follows that the interior designer earned <math alttext=\"dollar sign 68\"><mo>$</mo><mn>68</mn></math> per hour consulting last week.</p>\n<p>Choice B is incorrect. The interior designer worked <math alttext=\"y\"><mi>y</mi>\n</math> hours, not <math alttext=\"68\"><mn>68</mn>\n</math> hours, drawing up plans last week.</p>\n<p>Choice C is incorrect. The interior designer earned&nbsp;<math alttext=\"dollar sign 85\"><mo>$</mo><mn>85</mn></math> per hour, not&nbsp;<math alttext=\"dollar sign 68\"><mo>$</mo><mn>68</mn></math> per hour, drawing up plans last week.</p>\n<p>Choice D is incorrect. The interior designer worked <math alttext=\"x\"><mi>x</mi>\n</math> hours, not <math alttext=\"68\"><mn>68</mn>\n</math> hours, consulting last week.</p>",
+    "stem": "<p style=\"text-align: left;\">Last week, an interior designer earned a total of <math alttext=\"dollar sign 1,258\"><mo>$</mo><mn>1,258</mn></math>&nbsp;from consulting for <math alttext=\"x\"><mi>x</mi>\n</math> hours and drawing up plans for <math alttext=\"y\"><mi>y</mi>\n</math> hours. The equation&nbsp;<math alttext=\"68 x plus 85 y equals 1,258\"><mn>68</mn><mi>x</mi><mo>+</mo><mn>85</mn><mi>y</mi><mo>=</mo><mn>1,258</mn></math> represents this situation. Which of the following is the best interpretation of <math alttext=\"68\"><mn>68</mn>\n</math> in this context?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p style=\"text-align: left;\">The interior designer earned <math alttext=\"dollar sign 68\"><mo>$</mo><mn>68</mn></math> per hour consulting last week.</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The interior designer worked <math alttext=\"68\"><mn>68</mn>\n</math> hours drawing up plans last week.</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The interior designer earned <math alttext=\"dollar sign 68\"><mo>$</mo><mn>68</mn></math> per hour drawing up plans last week.</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The interior designer worked <math alttext=\"68\"><mn>68</mn>\n</math> hours consulting last week.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "768b2425",
+  "skill_cd": "H.C.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Linear equations in two variables",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

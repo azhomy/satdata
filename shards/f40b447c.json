@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use of verb forms within a sentence. The nonfinite past participle \"characterized\" is correctly used within a supplementary element that modifies the main clause \"Zhang...<em>shanshui</em>,\" defining <em>qingl&uuml; shanshui</em> and explaining some of its identifying traits.</p><p>Choice A is incorrect because it results in a comma splice. Using the finite present perfect tense verb \"has been characterized\" creates a second main clause in the sentence, and the two main clauses can&rsquo;t be joined in this way by only the comma before \"a type.\" Choice B is incorrect because it results in a comma splice. Using the finite future tense verb \"will be characterized\" creates a second main clause in the sentence, and the two main clauses can&rsquo;t be joined in this way by only the comma before \"a type.\" Choice D is incorrect because it results in a comma splice. Using the finite present tense verb \"is characterized\" creates a second main clause in the sentence, and the two main clauses can&rsquo;t be joined in this way by only the comma before \"a type.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Featuring jagged peaks of black ink surrounded by hazy swirls of blue and green paint, Zhang Daqian&rsquo;s 1983 painting <em>Panorama of Mount Lu</em> is inspired by the tradition of <span lang=\"zh\"><em>qingl&uuml; shanshui</em></span>, a type of Chinese landscape painting <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> by the use of blue and green hues to depict ethereal, otherworldly landscapes.&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>has been characterized</p>"
+      },
+      {
+        "content": "<p>will be characterized</p>"
+      },
+      {
+        "content": "<p>characterized</p>"
+      },
+      {
+        "content": "<p>is characterized</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "f40b447c",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 4,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

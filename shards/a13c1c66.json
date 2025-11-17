@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. It most logically completes the text. The text says that some scientists can&rsquo;t explain why prolonged deep sleep is so widespread, given that the known benefits of sleep don&rsquo;t seem to make up for how vulnerable it leaves an animal. This suggests that prolonged deep sleep probably has unknown evolutionary benefits that make up for the vulnerability. &nbsp; &nbsp;</p><p>Choice B is incorrect. It doesn&rsquo;t logically complete the text. The text only discusses the benefits and risks of one trait: sleep. So there&rsquo;s no basis for an inference about &ldquo;most traits.&rdquo; Choice C is incorrect. It doesn&rsquo;t logically complete the text. The text says that it is already known that prolonged deep sleep is widespread in the animal kingdom. Rather, what some scientists can&rsquo;t explain is WHY prolonged deep sleep is so widespread, given that the known benefits of sleep don&rsquo;t seem to make up for how vulnerable it leaves an animal.&nbsp;Choice D is incorrect. It doesn&rsquo;t logically complete the text. The text only discusses the benefits and risks of one trait: sleep. So there&rsquo;s no basis for an inference about &ldquo;many traits.&rdquo; </p>",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>Many animals, including humans, must sleep, and sleep is known to have a role in everything from healing injuries to encoding information in long-term memory. But some scientists claim that, from an evolutionary standpoint, deep sleep for hours at a time leaves an animal so vulnerable that the known benefits of sleeping seem insufficient to explain why it became so widespread in the animal kingdom. These scientists therefore imply that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span>  </p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>prolonged deep sleep is likely advantageous in ways that have yet to be discovered.</p>"
+      },
+      {
+        "content": "<p>most traits perform functions that are hard to understand from an evolutionary standpoint.</p>"
+      },
+      {
+        "content": "<p>it is more important to understand how widespread prolonged deep sleep is than to understand its function.</p>"
+      },
+      {
+        "content": "<p>many traits that provide significant benefits for an animal also likely pose risks to that animal.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "a13c1c66",
+  "skill_cd": "INF",
+  "score_band_range_cd": 7,
+  "skill_desc": "Inferences",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

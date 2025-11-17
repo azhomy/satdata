@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is the use of verbs to express tense in a sentence. In this choice, the past progressive tense verb &ldquo;was studying&rdquo; is consistent with the other past tense verbs (e.g., &ldquo;made&rdquo; and &ldquo;collected&rdquo;) used to describe Buratti&rsquo;s discovery. Further, the past progressive tense correctly indicates that an ongoing action in the past was occurring (she was studying) at the same time that another event occurred in the past (she made an interesting discovery).&nbsp;</p><p>Choice A is incorrect because the present tense verb &ldquo;studies&rdquo; isn&rsquo;t consistent with the past tense verbs used to describe Buratti&rsquo;s discovery. Choice B is incorrect because the present perfect progressive tense verb &ldquo;has been studying&rdquo; isn&rsquo;t consistent with the past tense verbs used to describe Buratti&rsquo;s discovery. Choice C is incorrect because the future tense verb &ldquo;will study&rdquo; isn&rsquo;t consistent with the past tense verbs used to describe Buratti&rsquo;s discovery. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Bonnie Buratti of NASA&rsquo;s Jet Propulsion Laboratory <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> data about Saturn&rsquo;s rings collected by the <em>Cassini </em>spacecraft when she made an interesting discovery: the tiny moons embedded between and within Saturn&rsquo;s rings are shaped by the buildup of ring material on the moons&rsquo; surfaces. </p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>studies&nbsp;</p>"
+      },
+      {
+        "content": "<p>has been studying</p>"
+      },
+      {
+        "content": "<p>will study</p>"
+      },
+      {
+        "content": "<p>was studying</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "1ee7b429",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 5,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is the use of verbs to express tense in a sentence. In this choice, the present tense verb &ldquo;get&rdquo; is consistent with the other present tense verbs (&ldquo;are,&rdquo; &ldquo;travel,&rdquo; and &ldquo;pack&rdquo;) used to describe the Sherpas and their activities. </p><p>Choice B is incorrect. The past perfect verb &ldquo;had gotten&rdquo; isn&rsquo;t consistent with the other present tense verbs used to describe the Sherpas and their activities. Choice C is incorrect. The past tense verb &ldquo;got&rdquo; isn&rsquo;t consistent with the other present tense verbs used to describe the Sherpas and their activities. Choice D is incorrect. The past progressive verb &ldquo;were getting&rdquo; isn&rsquo;t consistent with the other present tense verbs used to describe the Sherpas and their activities. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Led by Syrian American astronomer Shadia Habbal, the Solar Wind Sherpas are an intrepid team of scientists who travel the globe to study solar winds, the streams of particles emanating from the Sun that are only visible from certain locations during a total solar eclipse. When such an eclipse is imminent, the Sherpas pack up their telescopes and <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> ready.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>get</p>"
+      },
+      {
+        "content": "<p>had gotten</p>"
+      },
+      {
+        "content": "<p>got</p>"
+      },
+      {
+        "content": "<p>were getting</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "dbd78791",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 3,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

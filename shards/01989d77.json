@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The passage tells us that &ldquo;tanks with duckweed (a floating plant) and algae released higher levels of methane than tanks with watermilfoil (an underwater plant) did.&rdquo; This suggests that the presence of some kinds of underwater plants like watermilfoil may help prevent methane from escaping shallow lakes and ponds. </p><p>Choice B is incorrect. The passage doesn&rsquo;t mention deeper bodies of water at all, so there&rsquo;s no basis for this inference. Choice C is incorrect. The passage doesn&rsquo;t compare the likelihood of shallow lakes and ponds containing algae, watermilfoil, or duckweed. Choice D is incorrect. The study didn&rsquo;t include any tanks with a mix of plants, so there&rsquo;s no basis for this inference. </p>",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>Microbes that live in shallow lakes and ponds produce methane, a harmful greenhouse gas. Ecologist Ralf Aben and his team wanted to see how different types of shallow-water plants might affect the amount of methane that escapes into the atmosphere. Aben&rsquo;s team set up some water tanks with soil and microbes from local ponds. Some tanks had a type of underwater plant that grows in the soil called watermilfoil. Other tanks had either duckweed, a type of plant that floats on the water&rsquo;s surface, or algae. Aben and his team found that tanks with duckweed and algae released higher levels of methane than tanks with watermilfoil did. This finding suggests that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>the presence of some kinds of underwater plants like watermilfoil helps prevent methane from escaping shallow lakes and ponds.</p>"
+      },
+      {
+        "content": "<p>shallow lakes and ponds release more methane than deeper bodies of water because shallow bodies of water usually have more plants than deep bodies of water do. &nbsp;&nbsp;&nbsp;</p>"
+      },
+      {
+        "content": "<p>shallow lakes and ponds are more likely to contain algae than to contain either watermilfoil or duckweed.</p>"
+      },
+      {
+        "content": "<p>having a mix of algae, underwater plants, and floating plants is the best way to reduce the amount of methane in shallow lakes and ponds.&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "01989d77",
+  "skill_cd": "INF",
+  "score_band_range_cd": 2,
+  "skill_desc": "Inferences",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

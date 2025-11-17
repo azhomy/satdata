@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. \"Next\" logically signals that the action in this sentence&mdash;the water spraying&mdash;is the next step in the resurfacing process, following the ice scraping mentioned in the previous sentence.</p><p>Choice A is incorrect because \"for example\" illogically signals that the action in this sentence is an example of the action in the previous sentence. Instead, the water spraying is the next step in a process that begins with the ice scraping. Choice C is incorrect because \"similarly\" illogically signals that the action in this sentence is similar to the action in the previous sentence. Instead, the water spraying is the next step in a process that begins with the ice scraping. Choice D is incorrect because \"in contrast\" illogically signals that the action in this sentence contrasts with the action in the previous sentence. Instead, the water spraying is the next step in a process that begins with the ice scraping.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>In 1949, Frank Zamboni developed an ice rink resurfacing machine. As Zamboni&rsquo;s machine moved along the rink&rsquo;s surface, it first scraped off the top layer of ice. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> it sprayed water into the deep grooves left behind by customers&rsquo; skates. Lastly, it smoothed over the newly formed ice.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>For example,</p>"
+      },
+      {
+        "content": "<p>Next,</p>"
+      },
+      {
+        "content": "<p>Similarly,</p>"
+      },
+      {
+        "content": "<p>In contrast,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "a204d618",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 2,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

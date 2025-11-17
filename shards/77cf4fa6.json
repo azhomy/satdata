@@ -1,0 +1,23 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"17\"><mn>17</mn>\n</math>. It's given that there are <math alttext=\"170\"><mn>170</mn>\n</math> blocks in a container, and of these blocks, <math alttext=\"10 percent sign\"><mn>10</mn><mo>%</mo></math>&nbsp;are green. Since <math alttext=\"10 percent sign\"><mn>10</mn><mo>%</mo></math> can be rewritten as <math alttext=\"StartFraction 10 Over 100 EndFraction\"><mfrac><mn>10</mn><mn>100</mn></mfrac></math>, or <math alttext=\"0.1\"><mn>0.1</mn></math>, the number of green blocks in the container is <math alttext=\"0.1 left parenthesis 170 right parenthesis\"><mn>0.1</mn><mfenced><mn>170</mn></mfenced></math>, or <math alttext=\"17\"><mn>17</mn>\n</math>.</p>",
+    "stem": "<p style=\"text-align: left;\">There are <math alttext=\"170\"><mn>170</mn>\n</math> blocks in a container. Of these blocks,&nbsp;<math alttext=\"10 percent sign\"><mn>10</mn><mo>%</mo></math> are green. How many blocks in the container are green?</p>",
+    "type": "spr",
+    "answerOptions": [],
+    "correct_answer": [
+      "17"
+    ]
+  },
+  "questionId": "77cf4fa6",
+  "skill_cd": "Q.B.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Percentages",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

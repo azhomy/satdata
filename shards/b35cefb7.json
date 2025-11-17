@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is punctuation between a subordinate clause and a main clause. This choice correctly uses a comma to mark the boundary between the subordinate clause (&ldquo;Because...content&rdquo;) and the main clause (&ldquo;scientists...settlements&rdquo;). </p><p>Choice A is incorrect. Joining the subordinate clause (&ldquo;Because...content&rdquo;) and the clause that follows (&ldquo;scientists...settlements&rdquo;) with the conjunction &ldquo;and&rdquo; results in an ungrammatical sentence that lacks a main clause. Choice C is incorrect because it fails to mark the boundary between the subordinate clause and the main clause with appropriate punctuation. Choice D is incorrect. Joining the subordinate clause (&ldquo;Because...content&rdquo;) and the clause that follows (&ldquo;scientists...settlements&rdquo;) with a comma and the conjunction &ldquo;and&rdquo; results in an ungrammatical sentence that lacks a main clause. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The fine, powdery substance that covers the Moon&rsquo;s surface is called regolith. Because regolith is both readily available and high in oxygen <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> scientists have wondered whether it could be used as a potential source of oxygen for future lunar settlements.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>content and</p>"
+      },
+      {
+        "content": "<p>content,</p>"
+      },
+      {
+        "content": "<p>content</p>"
+      },
+      {
+        "content": "<p>content, and</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "b35cefb7",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 3,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

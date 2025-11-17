@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is punctuation between a supplementary phrase and a main clause. This choice correctly uses a comma to mark the boundary between the supplementary phrase (&ldquo;A conceptual artist&hellip;world&rdquo;), which describes Mary Ping, and the main clause (&ldquo;Mary&hellip;America&rdquo;). </p><p>Choice A is incorrect because it fails to mark the boundary between the supplementary phrase (&ldquo;A conceptual artist&hellip;world&rdquo;) and the main clause (&ldquo;Mary&hellip;America&rdquo;) with appropriate punctuation. Choice B is incorrect because a colon can&rsquo;t be used in this way to join the supplementary phrase (&ldquo;A conceptual artist&hellip;world&rdquo;) and the main clause (&ldquo;Mary&hellip;America&rdquo;). In this context, the colon incorrectly suggests that the information in the supplementary phrase is an explanation or amplification of the information in the main clause (Mary Ping being chosen to curate the exhibition), which isn&rsquo;t the case. Choice C is incorrect because a semicolon can&rsquo;t be used in this way to join the supplementary phrase (&ldquo;A conceptual artist&hellip;world&rdquo;) and the main clause (&ldquo;Mary&hellip;America&rdquo;). Semicolons are conventionally used to separate two main clauses or to separate items in a complex series. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>A conceptual artist and designer embraced by both the art world and the fashion <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Mary Ping was chosen to curate the exhibition <em>Front Row: Chinese American Designers </em>for the Museum of Chinese in America.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>world</p>"
+      },
+      {
+        "content": "<p>world:</p>"
+      },
+      {
+        "content": "<p>world;</p>"
+      },
+      {
+        "content": "<p>world,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "5cc85f01",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 5,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer because it explains how the researchers determined the level of surprise displayed by the cats in the study. The text states that Saho Takagi and colleagues played recordings of the voice of each cat&rsquo;s owner and measured how surprised the cat was by the recording based on how it moved its ears and head. </p><p>Choice B is incorrect because, as the text explains, the recordings played for each cat in the study were of the voice of the cat&rsquo;s owner, not a stranger&rsquo;s voice. Choice C is incorrect because the text explains that during the study, the cats didn&rsquo;t interact directly with their owners; instead, the cats listened to recordings of their owners&rsquo; voices. Choice D is incorrect because the text doesn&rsquo;t indicate that the researchers monitored the cats&rsquo; movement around the room in which the study was conducted. </p>",
+    "stem": "<p>According to the text, how did the researchers determine the level of surprise displayed by the cats in the study?</p>",
+    "stimulus": "<p>Cats can judge unseen people&rsquo;s positions in space by the sound of their voices and thus react with surprise when the same person calls to them from two different locations in a short span of time. Saho Takagi and colleagues reached this conclusion by measuring cats&rsquo; levels of surprise based on their ear and head movements while the cats heard recordings of their owners&rsquo; voices from two speakers spaced far apart. Cats exhibited a low level of surprise when owners&rsquo; voices were played twice from the same speaker, but they showed a high level of surprise when the voice was played once each from the two different speakers.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>They watched how each cat moved its ears and head.</p>"
+      },
+      {
+        "content": "<p>They examined how each cat reacted to the voice of a stranger.</p>"
+      },
+      {
+        "content": "<p>They studied how each cat physically interacted with its owner.</p>"
+      },
+      {
+        "content": "<p>They tracked how each cat moved around the room.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "a66f9b8d",
+  "skill_cd": "CID",
+  "score_band_range_cd": 4,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

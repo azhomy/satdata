@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is subject-verb agreement. The singular verb &ldquo;has been&rdquo; agrees in number with the singular subject &ldquo;writing.&rdquo; </p><p>Choice A is incorrect because the plural verb &ldquo;were&rdquo; doesn&rsquo;t agree in number with the singular subject &ldquo;writing.&rdquo; Choice B is incorrect because the plural verb &ldquo;have been&rdquo; doesn&rsquo;t agree in number with the singular subject &ldquo;writing.&rdquo; Choice D is incorrect because the plural verb &ldquo;are&rdquo; doesn&rsquo;t agree in number with the singular subject &ldquo;writing.&rdquo; </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>When writing <em>The Other Black Girl </em>(2021), novelist Zakiya Dalila Harris drew on her own experiences working at a publishing office. The award-winning book is Harris&rsquo;s first novel, but her writing <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> honored before. At the age of twelve, she entered a contest to have a story published in<em> American</em> <em>Girl</em> magazine&mdash;and won.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>were</p>"
+      },
+      {
+        "content": "<p>have been</p>"
+      },
+      {
+        "content": "<p>has been</p>"
+      },
+      {
+        "content": "<p>are</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "b5b74c3f",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 2,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is correct. It&prime;s given that the airplane descends at a constant rate of <math alttext=\"400 feet per minute\"><mn>400</mn><mo>&nbsp;</mo><mtext>feet</mtext><mo>&nbsp;</mo><mtext>per</mtext><mo>&nbsp;</mo><mtext>minute</mtext></math>. Since the altitude decreases by a constant amount during each fixed time period, the relationship between the airplane&prime;s altitude and time is linear. Since the airplane descends from an altitude of <math alttext=\"9,500 feet\"><mn>9,500</mn><mo>&nbsp;</mo><mtext>feet</mtext></math> to <math alttext=\"5,000 feet\"><mn>5,000</mn><mo>&nbsp;</mo><mtext>feet</mtext></math>, the airplane&prime;s altitude is decreasing with time. Thus, the relationship is best modeled by a decreasing linear function.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">An airplane descends from an altitude of <math alttext=\"9,500\"><mn>9,500</mn>\n</math> feet to <math alttext=\"5,000\"><mn>5,000</mn>\n</math> feet at a constant rate of <math alttext=\"400\"><mn>400</mn>\n</math> feet per minute. What type of function best models the relationship between the descending airplane's altitude and time?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p style=\"text-align: left;\">Decreasing exponential</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">Decreasing linear</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">Increasing exponential</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">Increasing linear</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "43744269",
+  "skill_cd": "Q.D.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Two-variable data: Models and scatterplots",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

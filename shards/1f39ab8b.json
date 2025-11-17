@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The clause before the colon tells us that the novel &ldquo;asks a question,&rdquo; so the clause after the colon should be in the conventional form of a question: with the verb before the subject, and a question mark at the end.&nbsp;</p><p>Choice A is incorrect. This choice ends the sentence with a period, which isn&rsquo;t right. The clause before the colon tells us that the novel &ldquo;asks a question,&rdquo; so the clause after the colon should be that question.&nbsp;Choice B is incorrect. This choice ends the sentence with a period, which isn&rsquo;t right. The clause before the colon tells us that the novel &ldquo;asks a question,&rdquo; so the clause after the colon should be that question. In Standard English, questions place the verb before the subject and end with a question mark.&nbsp;Choice C is incorrect. This choice doesn&rsquo;t conform to the conventions of Standard English. In Standard English, questions place the verb before the subject. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In the novel <em>Things Fall Apart</em> by Chinua Achebe, Okonkwo is a leader of Umuofia (a fictional Nigerian clan) and takes pride in his culture&rsquo;s traditions. However, when the arrival of European missionaries brings changes to Umuofia, the novel asks a central question: How <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Umuofia&rsquo;s traditions will be affected.</p>"
+      },
+      {
+        "content": "<p>will Umuofia&rsquo;s traditions be affected.</p>"
+      },
+      {
+        "content": "<p>Umuofia&rsquo;s traditions will be affected?</p>"
+      },
+      {
+        "content": "<p>will Umuofia&rsquo;s traditions be affected?</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "1f39ab8b",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 1,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

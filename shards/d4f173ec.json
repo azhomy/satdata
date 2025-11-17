@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is the use of plural nouns and possessive determiners. The plural noun \"jugglers\" and the plural possessive determiner \"their\" correctly indicate that there are multiple jugglers whose motion is being discussed.</p><p>Choice A is incorrect because the context requires the plural noun \"jugglers\" and the plural possessive determiner \"their,\" not the plural possessive noun \"jugglers&rsquo;\" and the contraction \"they&rsquo;re.\" Choice B is incorrect because the context requires the plural possessive determiner \"their,\" not the word \"there,\" which means \"in that place.\" Choice C is incorrect because the context requires the plural noun \"jugglers,\" not the singular possessive noun \"juggler&rsquo;s.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>To illustrate Albert Einstein&rsquo;s special theory of relativity, picture two jugglers: one juggling on a steadily moving parade float, the other juggling while standing still on a sidewalk. The laws of physics are identical for both <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> motion relative to each other. But what, Einstein wondered, about the speed of light?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>jugglers&rsquo;, regardless of they&rsquo;re</p>"
+      },
+      {
+        "content": "<p>jugglers, regardless of there</p>"
+      },
+      {
+        "content": "<p>juggler&rsquo;s, regardless of their</p>"
+      },
+      {
+        "content": "<p>jugglers, regardless of their</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "d4f173ec",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 3,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

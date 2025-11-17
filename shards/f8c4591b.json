@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. \"Though\" logically signals that the information in this sentence&mdash;that volcanologists can distinguish the two volcanoes by how they were formed&mdash;presents a qualification or exception to the previous statement that the volcanoes look similar. The volcanoes are actually of two different types.</p><p>Choice A is incorrect because \"for example\" illogically signals that the information in this sentence exemplifies the previous information about the volcanoes looking similar. Instead, the sentence presents a qualification to that apparent similarity&mdash;the volcanoes are actually of two different types. Choice B is incorrect because \"in addition\" illogically signals that the information in this sentence merely adds to the previous information about the volcanoes looking similar. Instead, the sentence presents a qualification to that apparent similarity&mdash;the volcanoes are actually of two different types. Choice C is incorrect because \"therefore\" illogically signals that the information in this sentence is a result of the previous information about the volcanoes looking similar. Instead, the sentence presents a qualification to that apparent similarity&mdash;the volcanoes are actually of two different types.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>With their distinctive cone shapes and steeply sloping sides, the volcanoes Hverfjall (Iceland) and Toliman (Guatemala) may look similar from afar. Tehnuka Ilanko and other volcanologists, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> can tell by how each was formed that Hverfjall is a cinder cone volcano, while Toliman is a composite volcano.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>for example,</p>"
+      },
+      {
+        "content": "<p>in addition,</p>"
+      },
+      {
+        "content": "<p>therefore,</p>"
+      },
+      {
+        "content": "<p>though,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "f8c4591b",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 5,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

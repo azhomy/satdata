@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It's given that the estimate for the average weight of all boxes of oranges filled by the company in an <math alttext=\"8\"><mn>8</mn>\n</math>-hour period is <math alttext=\"23.1\"><mn>23.1</mn>\n</math> pounds, with an associated margin of error of <math alttext=\"0.19\"><mn>0.19</mn>\n</math> pounds. It follows that plausible values for this average weight are between&nbsp;<math alttext=\"23.1 minus 0.19\"><mn>23.1</mn><mo>-</mo><mn>0.19</mn></math> pounds and&nbsp;<math alttext=\"23.1 plus 0.19\"><mn>23.1</mn><mo>+</mo><mn>0.19</mn></math> pounds. Therefore, plausible values for the average weight of all boxes of oranges filled by the company are between <math alttext=\"22.91\"><mn>22.91</mn>\n</math> pounds and <math alttext=\"23.29\"><mn>23.29</mn>\n</math> pounds.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">A company fills boxes with approximately <math alttext=\"23\"><mn>23</mn>\n</math> pounds of oranges. To test the accuracy of the filling process, <math alttext=\"344\"><mn>344</mn>\n</math> boxes of oranges were selected at random and weighed. Based on the sample, it is estimated that the average weight of all boxes of oranges filled by the company in an <math alttext=\"8\"><mn>8</mn>\n</math>-hour period is <math alttext=\"23.1\"><mn>23.1</mn>\n</math> pounds, with an associated margin of error of <math alttext=\"0.19\"><mn>0.19</mn>\n</math> pounds. Which of the following is the best interpretation of this estimate?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Plausible values for the average weight of all boxes of oranges filled by the company are between <math alttext=\"22.91\"><mn>22.91</mn>\n</math> pounds and <math alttext=\"23.29\"><mn>23.29</mn>\n</math> pounds.</p>"
+      },
+      {
+        "content": "<p>Plausible values for the average weight of all boxes of oranges filled by the company are less than <math alttext=\"22.91\"><mn>22.91</mn>\n</math> pounds or greater than <math alttext=\"23.29\"><mn>23.29</mn>\n</math> pounds.</p>"
+      },
+      {
+        "content": "<p>The average weight of all boxes of oranges filled by the company is less than <math alttext=\"23.01\"><mn>23.01</mn>\n</math> pounds.</p>"
+      },
+      {
+        "content": "<p>The average weight of all boxes of oranges filled by the company is greater than <math alttext=\"23.01\"><mn>23.01</mn>\n</math> pounds.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "a2162ea1",
+  "skill_cd": "Q.F.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Inference from sample statistics and margin of error ",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

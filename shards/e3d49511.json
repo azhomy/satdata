@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It&rsquo;s given that there are <math alttext=\"2,358\"><mn>2,358</mn>\n</math> raccoons in a <math alttext=\"131\"><mn>131</mn>\n</math>-square-mile area. The estimated population density, in raccoons per square mile, is the estimated number of raccoons divided by the number of square miles. Therefore, the estimated population density of this area is <math alttext=\"StartFraction 2,358 raccoons Over 131 square miles EndFraction\"><mfrac><mrow><mn>2,358</mn><mtext>&nbsp;raccoons</mtext></mrow><mrow><mn>131</mn><mo>&nbsp;</mo><mtext>square&nbsp;miles</mtext></mrow></mfrac></math>, or <math alttext=\"18\"><mn>18</mn>\n</math> raccoons per square mile.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is the number of square miles in the area, not the estimated number of raccoons per square mile in this area.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">The number of raccoons in a <math alttext=\"131\"><mn>131</mn>\n</math>-square-mile area is estimated to be <math alttext=\"2,358\"><mn>2,358</mn>\n</math>. What is the estimated population density, in raccoons per square mile, of this area?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"18\"><mn>18</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"131\"><mn>131</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"149\"><mn>149</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"2,376\"><mn>2,376</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "e3d49511",
+  "skill_cd": "Q.A.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Ratios, rates, proportional relationships, and units",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

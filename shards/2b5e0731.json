@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. \"For this reason\" is a cause-and-effect transition. The cause in this case is that the mother elephant wants to know that her calf is safe, so the effect is that she lets out an infrasonic call for the calf to hear. Therefore, \"for this reason\" fits perfectly in this context.</p><p>Choice A is incorrect. This choice uses a transition that introduces an example of a previous idea. But the second sentence doesn&rsquo;t provide an example of the events described in the first sentence. Instead, it describes what happens next: the mother elephant calls for her calf. Choice C is incorrect. This choice uses a transition that indicates a shift from the past to the current time, which doesn&rsquo;t make sense here. Both sentences use the present tense, as they&rsquo;re describing the same time period. Choice D is incorrect. This choice uses a transition that indicates commonality or agreement between two ideas. But this sentence isn&rsquo;t similar to the events in the first sentence. Instead, it describes the events that happen next.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>With darkness falling, a mother elephant loses sight of her calf and wants to make sure it is safe. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> she releases an infrasonic call for the calf to hear. Infrasonic sound is below the range of human hearing, but many animals can hear these sounds from several miles away.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>For example,</p>"
+      },
+      {
+        "content": "<p>For this reason,</p>"
+      },
+      {
+        "content": "<p>Nowadays,</p>"
+      },
+      {
+        "content": "<p>Similarly,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "2b5e0731",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 1,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

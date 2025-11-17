@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is punctuation between a subordinate clause and a main clause. This choice correctly uses a comma to mark the boundary between the subordinate clause (&ldquo;While&hellip;lifelike&rdquo;) and the main clause (&ldquo;others look to the past&rdquo;). </p><p>Choice A is incorrect because it results in an incomplete sentence with no main clause. Choice B is incorrect because it fails to mark the boundary between the subordinate clause (&ldquo;While&hellip;lifelike&rdquo;) and the main clause (&ldquo;others&hellip;past&rdquo;). Choice D is incorrect because it results in an incomplete sentence with no main clause. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>While many video game creators strive to make their graphics ever more <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> others look to the past, developing titles with visuals inspired by the &ldquo;8-bit&rdquo; games of the 1980s and 1990s. (The term &ldquo;8-bit&rdquo; refers to a console whose processor could only handle eight bits of data at once.)</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>lifelike but</p>"
+      },
+      {
+        "content": "<p>lifelike</p>"
+      },
+      {
+        "content": "<p>lifelike,</p>"
+      },
+      {
+        "content": "<p>lifelike, but</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "d75d57a0",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 3,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

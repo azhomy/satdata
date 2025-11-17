@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is the use of finite verbs in a relative clause. Relative clauses, such as the one beginning with &ldquo;which,&rdquo; require a finite verb, a verb that can function as the main verb of a clause. This choice correctly supplies the clause with the finite past tense verb &ldquo;provided.&rdquo; </p><p>Choice B is incorrect because the non-finite participle &ldquo;having provided&rdquo; doesn&rsquo;t supply the clause with a finite verb. Choice C is incorrect because the non-finite to-infinitive &ldquo;to provide&rdquo; doesn&rsquo;t supply the clause with a finite verb. Choice D is incorrect because the non-finite participle &ldquo;providing&rdquo; doesn&rsquo;t supply the clause with a finite verb. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>A member of the Cherokee Nation, Mary Golda Ross is renowned for her contributions to NASA&rsquo;s Planetary Flight Handbook, which <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> detailed mathematical guidance for missions to Mars and Venus.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>provided</p>"
+      },
+      {
+        "content": "<p>having provided</p>"
+      },
+      {
+        "content": "<p>to provide</p>"
+      },
+      {
+        "content": "<p>providing</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "576b2c70",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 2,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

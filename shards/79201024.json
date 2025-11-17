@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. The probability of an event occurring is the ratio of the number of favorable outcomes to the total number of possible outcomes. It&rsquo;s given that there are <math alttext=\"45\"><mn>45</mn>\n</math> band members, which is the total number of possible outcomes. It's also given that there are <math alttext=\"11\"><mn>11</mn>\n</math> band members who play saxophone. Therefore, the number of favorable outcomes is <math alttext=\"11\"><mn>11</mn>\n</math>. Thus, the probability of selecting a band member who plays saxophone is <math alttext=\"StartFraction 11 Over 45 EndFraction\"><mfrac><mn>11</mn><mn>45</mn></mfrac></math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the probability of selecting a band member who does not play saxophone.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p>A band with <math alttext=\"45\"><mn>45</mn>\n</math> members has <math alttext=\"11\"><mn>11</mn>\n</math> members who play saxophone. If one band member is selected at random, what is the probability of selecting a band member who plays saxophone?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"one forty fifth\"><mfrac><mn>1</mn><mn>45</mn></mfrac></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"StartFraction 11 Over 45 EndFraction\"><mfrac><mn>11</mn><mn>45</mn></mfrac></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"StartFraction 34 Over 45 EndFraction\"><mfrac><mn>34</mn><mn>45</mn></mfrac></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"StartFraction 45 Over 45 EndFraction\"><mfrac><mn>45</mn><mn>45</mn></mfrac></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "79201024",
+  "skill_cd": "Q.E.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Probability and conditional probability",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

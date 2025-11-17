@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is punctuation between a supplementary phrase and a main clause. This choice correctly uses a comma to mark the boundary between the introductory supplementary phrase (&ldquo;By linking the Hudson River to Lake Erie&rdquo;), which identifies how the canal reduced transport time, and the main clause (&ldquo;the canal reduced transport time to nine days and cut costs to six dollars per ton&rdquo;). </p><p>Choice A is incorrect because a semicolon can&rsquo;t be used in this way to mark the boundary between a supplementary phrase (&ldquo;By&hellip;Erie&rdquo;) and the main clause (&ldquo;the canal...ton&rdquo;). Choice B is incorrect because an open parenthesis can&rsquo;t be used in this way to mark the boundary between a supplementary phrase (&ldquo;By&hellip;Erie&rdquo;) and the main clause (&ldquo;the canal...ton&rdquo;). Choice D is incorrect because a colon can&rsquo;t be used in this way to mark the boundary between an introductory supplementary phrase (&ldquo;By&hellip;Erie&rdquo;) and the main clause (&ldquo;the canal...ton&rdquo;). </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Before the Erie Canal was completed in 1825, transporting goods by wagon between New York City and the Midwest took up to forty-five days and cost one hundred dollars per ton. By linking the Hudson River to Lake <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> canal reduced transport time to nine days and cut costs to six dollars per ton.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Erie; the</p>"
+      },
+      {
+        "content": "<p>Erie (the</p>"
+      },
+      {
+        "content": "<p>Erie, the</p>"
+      },
+      {
+        "content": "<p>Erie: the</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "dddfa043",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 2,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because this quotation most effectively illustrates the claim that the author emphasizes the near silence of the setting where the character Valia is reading. In the quotation, the author highlights the near silence of the setting by twice using the word &ldquo;quiet&rdquo; to describe the room. The author also calls attention to the fact that Valia is reading in a nearly silent setting by noting that the only sound to be heard is that of the pages being turned. </p><p>Choice A is incorrect because this quotation suggests that Valia is in a chilly setting that causes his hand to become cold, not that he&rsquo;s in a nearly silent setting. Choice B is incorrect because this quotation emphasizes the size of the book Valia is reading, not a quality of the setting where he&rsquo;s reading it. Choice C is incorrect because this quotation describes Valia approaching a window and looking at toys, not reading in a quiet setting. </p>",
+    "stem": "<p>Which quotation from &ldquo;Valia&rdquo; most effectively illustrates the claim?</p>",
+    "stimulus": "<p>&ldquo;Valia&rdquo; is a 1907 short story by Leonid Andreyev. In the story, the author emphasizes that the setting where the character Valia is reading is nearly silent: <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>&ldquo;The hand in which he carried his book was getting stiff with cold, but he would not ask his mother to take the book from him.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;Valia was reading a huge, very huge book, almost half as large as himself.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;Valia approached the window and examined the toys.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;Everything in the room was quiet, so quiet that the only thing to be heard was the rustling of the pages he turned.&rdquo;</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "628e1305",
+  "skill_cd": "COE",
+  "score_band_range_cd": 1,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

@@ -1,0 +1,23 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"192\"><mn>192</mn>\n</math>. The measure of an angle, in degrees, can be found by multiplying its measure, in radians, by <math alttext=\"StartFraction 180 degrees Over pi radians EndFraction\"><mfrac><mrow><mn>180</mn><mo>&nbsp;</mo><mtext>degrees</mtext></mrow><mrow><mi>π</mi><mo>&nbsp;</mo><mtext>radians</mtext></mrow></mfrac></math>. Multiplying the given angle measure, <math alttext=\"StartFraction 16 pi Over 15 EndFraction radians\"><mfrac><mrow><mn>16</mn><mi>π</mi></mrow><mn>15</mn></mfrac><mtext>radians</mtext></math>, by&nbsp;<math alttext=\"StartFraction 180 degrees Over pi radians EndFraction\"><mfrac><mrow><mn>180</mn><mo>&nbsp;</mo><mtext>degrees</mtext></mrow><mrow><mi>π</mi><mo>&nbsp;</mo><mtext>radians</mtext></mrow></mfrac></math> yields <math alttext=\"left parenthesis StartFraction 16 pi Over 15 EndFraction radians right parenthesis left parenthesis StartFraction 180 degrees Over pi r a d i a n s EndFraction right parenthesis\"><mfenced><mrow><mfrac><mrow><mn>16</mn><mi>π</mi></mrow><mn>15</mn></mfrac><mtext>radians</mtext></mrow></mfenced><mfenced><mfrac><mrow><mn>180</mn><mo>&nbsp;</mo><mtext>degrees</mtext></mrow><mrow><mi>π</mi><mo>&nbsp;</mo><mi>radians</mi></mrow></mfrac></mfenced></math>, which simplifies to <math alttext=\"192\"><mn>192</mn>\n</math> degrees.</p>",
+    "stem": "<p>An angle has a measure of <math alttext=\"StartFraction 16 pi Over 15 EndFraction\"><mrow>\n\t<mfrac>\n\t\t<mrow>\n\t\t\t<mn>16</mn>\n\t\t\t<mi>&pi;</mi>\n\t\t</mrow>\n\t\t<mn>15</mn>\n\t</mfrac>\n</mrow>\n</math> radians. What is the measure of the angle, in <span style=\"text-decoration: underline;\">degrees</span>?</p>\n<p>&nbsp;</p>",
+    "type": "spr",
+    "answerOptions": [],
+    "correct_answer": [
+      "192"
+    ]
+  },
+  "questionId": "a0cacec1",
+  "skill_cd": "S.D.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Circles",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": false
+}

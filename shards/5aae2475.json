@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use of punctuation between titles and proper nouns. No punctuation is needed to offset the proper noun \"Yuree Lee\" from the title \"plant cell biologist\" that describes Lee.</p><p>Choice A is incorrect because no punctuation is needed. Choice B is incorrect because no punctuation is needed. Choice D is incorrect because no punctuation is needed around the proper noun \"Yuree Lee.\" Setting the phrase off with punctuation suggests that it could be removed without affecting the coherence of the sentence, which isn&rsquo;t the case.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Stomata, tiny pore structures in a leaf that absorb gases needed for plant growth, open when guard cells surrounding each pore swell with water. In a pivotal 2007 article, plant cell <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> showed that lipid molecules called phosphatidylinositol phosphates are responsible for signaling guard cells to open stomata.&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>biologist<span data-ssml-say-as=\"characters\">,</span> Yuree Lee</p>"
+      },
+      {
+        "content": "<p>biologist Yuree Lee<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "content": "<p>biologist Yuree Lee</p>"
+      },
+      {
+        "content": "<p>biologist<span data-ssml-say-as=\"characters\">,</span> Yuree Lee<span data-ssml-say-as=\"characters\">,</span></p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "5aae2475",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

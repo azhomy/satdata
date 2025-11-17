@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The first three sentences describe the general situation: these early films have been lost, and we only know about them from small pieces of evidence. The rest of the text offers specific examples of the small pieces of evidence. </p><p>Choice A is incorrect. This isn&rsquo;t the overall structure. The fact that we only know about these lost early films from small pieces of evidence isn&rsquo;t presented as a &ldquo;complex problem&rdquo;&mdash;that&rsquo;s too extreme. And the examples presented are not &ldquo;unsuccessful attempts&rdquo; to solve it. If anything, the examples represent a success, because we discovered that these films existed in the first place. Choice B is incorrect. This isn&rsquo;t the overall structure. There&rsquo;s no &ldquo;debate&rdquo; presented in the text, so there&rsquo;s no &ldquo;side&rdquo; for the text to support. Choice D is incorrect. This isn&rsquo;t the overall structure. The text doesn&rsquo;t discuss any &ldquo;differences&rdquo; between the filmmakers. </p>",
+    "stem": "<p>Which choice best describes the overall structure of the text?</p>",
+    "stimulus": "<p>Many films from the early 1900s have been lost. These losses include several films by the first wave of Black women filmmakers. We know about these lost movies only from small pieces of evidence. For example, an advertisement for Jennie Louise Touissant Welcome&rsquo;s documentary <em>Doing Their Bit</em> still exists. There&rsquo;s a reference in a magazine to Tressie Souders&rsquo;s film <em>A Woman&rsquo;s Error</em>. And Maria P. Williams&rsquo;s <em>The Flames of Wrath</em> is mentioned in a letter and a newspaper article, and one image from the movie was discovered in the 1990s.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>The text identifies a complex problem, then presents examples of unsuccessful attempts to solve that problem.&nbsp;</p>"
+      },
+      {
+        "content": "<p>The text summarizes a debate among researchers, then gives reasons for supporting one side in that debate.&nbsp;</p>"
+      },
+      {
+        "content": "<p>The text describes a general situation, then illustrates that situation with specific examples.</p>"
+      },
+      {
+        "content": "<p>The text discusses several notable individuals, then explains commonly overlooked differences between those individuals.&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "5e732e67",
+  "skill_cd": "TSP",
+  "score_band_range_cd": 1,
+  "skill_desc": "Text Structure and Purpose",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

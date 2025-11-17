@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. \"That is\" logically signals that the information that follows in the sentence clarifies a term used in the previous discussion of the researchers&rsquo; findings: cognate replacement.</p><p>Choice A is incorrect because \"for example\" illogically signals that the information that follows in the sentence provides a specific example of the research findings described earlier. Instead, it clarifies a term introduced earlier in the sentence. Choice B is incorrect because \"likewise\" illogically signals that the information that follows in the sentence is similar to the previous information about the researchers&rsquo; findings. Instead, it clarifies a term introduced earlier in the sentence. Choice C is incorrect because \"in addition\" illogically signals that the information that follows in the sentence merely adds to the previous information about the researchers&rsquo; findings. Instead, it clarifies a term introduced earlier in the sentence.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>In a 2022 analysis of 200 terms, researchers found a broad pattern of valence-dependent mutation for which negative words saw a faster rate of cognate replacement&mdash;<span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the rate at which a word will be replaced over time with a noncognate form. Adjectives (e.g., &ldquo;afraid&rdquo;) saw the largest effect; nouns (e.g., &ldquo;attack&rdquo;), meanwhile, saw the smallest.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>for example,</p>"
+      },
+      {
+        "content": "<p>likewise,</p>"
+      },
+      {
+        "content": "<p>in addition,</p>"
+      },
+      {
+        "content": "<p>that is,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "7c3f0145",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 5,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

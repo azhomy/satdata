@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is the use of punctuation within and between sentences. In this choice, the colon correctly introduces the name of the instrument (the flute) that novel audio technologies allowed to be added to jazz and swing. In addition, the period is used to correctly mark the boundary between one sentence (\"In&hellip;flute\") and another (\"A relatively&hellip;greats\").</p><p>Choice A is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to join two main clauses (\"In&hellip;quiet instrument\" and \"its&hellip;greats\"). Choice B is incorrect. In standard English, it&rsquo;s unconventional to form a sentence in this way with two uncoordinated subjects (\"the flute\" and \"its full range of sound\"), and the lack of a clear main subject results in an awkwardly constructed and confusing sentence. Choice C is incorrect. In standard English, it&rsquo;s unconventional to form an independent clause in this way with two uncoordinated subjects (\"the flute\" and \"its full range of sound\"), and the lack of a clear main subject results in an awkwardly constructed and confusing clause.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In the 1950s, novel audio technologies allowed the addition of another instrument to jazz and swing <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> relatively quiet instrument, its full range of sound was finally audible alongside the blaring brass instruments of the time, allowing flautists like Bennie Maupin and Bobbi Humphrey to perform with other jazz greats.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>music, the flute, a</p>"
+      },
+      {
+        "content": "<p>music. The flute, a</p>"
+      },
+      {
+        "content": "<p>music; the flute, a</p>"
+      },
+      {
+        "content": "<p>music: the flute. A</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "3a2d77d7",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

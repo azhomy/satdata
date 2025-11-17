@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. \"As such\" correctly signals that the claim in this sentence&mdash;that Ostrom&rsquo;s work is a repudiation of the \"tragedy of the commons\" view&mdash;follows logically from the information about Ostrom&rsquo;s studies in the previous sentence. According to that sentence, Ostrom&rsquo;s studies demonstrate that common pool resources can in fact be sustainably managed by the people who use them.</p><p>Choice A is incorrect because \"by contrast\" illogically signals that the information in this sentence contrasts with the information about Ostrom&rsquo;s studies in the previous sentence. Instead, the claim that Ostrom&rsquo;s work repudiates the \"tragedy of the commons\" view follows logically from that information. Choice B is incorrect because \"for example\" illogically signals that the claim in this sentence exemplifies the information about Ostrom&rsquo;s studies in the previous sentence. Instead, the claim that Ostrom&rsquo;s work repudiates the \"tragedy of the commons\" view follows logically from that information. Choice C is incorrect because \"that said\" illogically signals that the information in this sentence is an exception or caveat to the information about Ostrom&rsquo;s studies in the previous sentence. Instead, the claim that Ostrom&rsquo;s work repudiates the \"tragedy of the commons\" view follows logically from that information.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Economist Elinor Ostrom&rsquo;s studies of communities around the world have empirically demonstrated that common pool resources, such as grazing lands, can be sustainably managed by the people who use them (rather than through private entities or centralized governments). <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Ostrom&rsquo;s work is a repudiation of the &ldquo;tragedy of the commons,&rdquo; the view that individuals will inevitably overexploit a finite shared resource if given unfettered access to it. &nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>By contrast,</p>"
+      },
+      {
+        "content": "<p>For example,</p>"
+      },
+      {
+        "content": "<p>That said,&nbsp;</p>"
+      },
+      {
+        "content": "<p>As such,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "a2bff07e",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 7,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

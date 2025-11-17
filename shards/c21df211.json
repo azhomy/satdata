@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The comma appropriately separates the nonessential descriptive aside \"such as&hellip;scene\" from the independent clause \"Theaters were&hellip;movie.\" Since the descriptive example of roses isn&rsquo;t necessary for the sentence to function, it needs to be set off with punctuation.</p><p>Choice A is incorrect. This choice results in a run-on sentence. Since the example of roses isn&rsquo;t necessary for the sentence to function, the descriptive aside \"such as&hellip;scene\" needs to be separated from the preceding independent clause with some sort of punctuation. Choice B is incorrect. This choice creates a punctuation error. A semicolon can only be used to separate two independent clauses, but \"such&hellip;scene\" is not an independent clause and couldn&rsquo;t stand on its own as a sentence. Choice C is incorrect. This choice results in a sentence fragment. The descriptive aside \"Such&hellip;scene\" is not an independent clause and can&rsquo;t stand on its own as a sentence.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In 1959, the film industry debuted Smell-O-Vision. Theaters were fitted with specialized vents that emitted odors at specific points in a <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> as the scent of roses when roses appeared in a scene. Smell-O-Vision failed to impress, however, with one reviewer declaring it &ldquo;briefly weird and not very interesting.&rdquo;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>movie such</p>"
+      },
+      {
+        "content": "<p>movie; such</p>"
+      },
+      {
+        "content": "<p>movie. Such</p>"
+      },
+      {
+        "content": "<p>movie, such</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "c21df211",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 2,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

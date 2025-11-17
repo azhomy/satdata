@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It's given that the equation&nbsp;<math alttext=\"y equals 0.67 x plus 2.6\"><mi>y</mi><mo>=</mo><mn>0.67</mn><mi>x</mi><mo>+</mo><mn>2.6</mn></math>, where&nbsp;<math alttext=\"20 less than or equals x less than or equals 110\"><mn>20</mn><mo>&#8804;</mo><mi>x</mi><mo>&#8804;</mo><mn>110</mn></math>, gives the predicted number of larvae, <math alttext=\"y\"><mi>y</mi>\n</math>, in a colony of ants if the colony has <math alttext=\"x\"><mi>x</mi>\n</math> worker ants. If one of these colonies has <math alttext=\"58\"><mn>58</mn>\n</math> worker ants, the predicted number of larvae in that colony can be found by substituting <math alttext=\"58\"><mn>58</mn>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> in the given equation. Substituting <math alttext=\"58\"><mn>58</mn>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> in the given equation yields <math alttext=\"y equals 0.67 left parenthesis 58 right parenthesis plus 2.6\"><mi>y</mi><mo>=</mo><mn>0.67</mn><mfenced><mn>58</mn></mfenced><mo>+</mo><mn>2.6</mn></math>, or <math alttext=\"y equals 41.46\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mn>41.46</mn>\n</mrow>\n</math>. Of the given choices, <math alttext=\"41\"><mn>41</mn>\n</math> is closest to the predicted number of larvae in the colony.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is closest to the predicted number of larvae in a colony with <math alttext=\"87\"><mn>87</mn>\n</math> worker ants.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is closest to the number of worker ants for which the predicted number of larvae in a colony is <math alttext=\"58\"><mn>58</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is closest to the predicted number of larvae in a colony with <math alttext=\"280\"><mn>280</mn>\n</math> worker ants.</p>",
+    "stem": "<p style=\"text-align: left;\">Scientists collected fallen acorns that each housed a colony of the ant species <em>P. ohioensis</em>&nbsp;and analyzed each colony's structure. For any of these colonies, if the colony has <math alttext=\"x\"><mi>x</mi>\n</math> worker ants, the equation&nbsp;<math alttext=\"y equals 0.67 x plus 2.6\"><mi>y</mi><mo>=</mo><mn>0.67</mn><mi>x</mi><mo>+</mo><mn>2.6</mn></math>, where&nbsp;<math alttext=\"20 less than or equals x less than or equals 110\"><mn>20</mn><mo>&#8804;</mo><mi>x</mi><mo>&#8804;</mo><mn>110</mn></math>, gives the predicted number of larvae, <math alttext=\"y\"><mi>y</mi>\n</math>, in the colony. If one of these colonies has <math alttext=\"58\"><mn>58</mn>\n</math> worker ants, which of the following is closest to the predicted number of larvae in the colony?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"41\"><mn>41</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"61\"><mn>61</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"83\"><mn>83</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"190\"><mn>190</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "441558e7",
+  "skill_cd": "H.B.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Linear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

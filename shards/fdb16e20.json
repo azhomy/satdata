@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. This choice uses paired punctuation in the form of two commas to set off the nonessential phrase \"in the process.\"</p><p>Choice A is incorrect. The phrase \"in the process\" is a nonessential element and needs to be set off with paired punctuation. We need a comma after \"and\" to match the one after \"process.\" Choice C is incorrect. The phrase \"in the process\" is a nonessential element and needs to be set off with paired punctuation, so we would need a dash after \"and\" to match the one following \"process.\" Choice D is incorrect. The phrase \"in the process\" is a nonessential element and needs to be set off with paired punctuation. We would need a comma after \"process\" to match the one following \"and.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Quantum particles of light&mdash;photons&mdash;provide an unhackable means of transmitting encryption keys over networks, as attempts to observe particles in quantum states will invariably alter the particles <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> dismantle any information they transmit.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><strong> </strong>and in the process,</p>"
+      },
+      {
+        "content": "<p><strong> </strong>and, in the process,</p>"
+      },
+      {
+        "content": "<p><strong> </strong>and in the process&mdash;</p>"
+      },
+      {
+        "content": "<p><strong> </strong>and, in the process</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "fdb16e20",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

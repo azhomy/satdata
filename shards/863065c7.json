@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is subject-verb agreement. The singular verb \"identifies\" agrees in number with the singular subject \"analysis.\"</p><p>Choice A is incorrect because the plural verb \"are identifying\" doesn&rsquo;t agree in number with the singular subject \"analysis.\" Choice B is incorrect because the plural verb \"identify\" doesn&rsquo;t agree in number with the singular subject \"analysis.\" Choice C is incorrect because the plural verb \"have identified\" doesn&rsquo;t agree in number with the singular subject \"analysis.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Legal scholars James Melton and Tom Ginsburg&rsquo;s analysis of de jure judicial independence and its growth over decades <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> six constitutional features that enhance such independence, including judicial tenure and selection procedure. Albania&rsquo;s constitution contains five of these features.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>are identifying</p>"
+      },
+      {
+        "content": "<p>identify</p>"
+      },
+      {
+        "content": "<p>have identified</p>"
+      },
+      {
+        "content": "<p>identifies</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "863065c7",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 7,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

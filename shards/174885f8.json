@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. Since Jay walks at a speed of <math alttext=\"3\"><mn>3</mn>\n</math> miles per hour for <math alttext=\"w\"><mi>w</mi>\n</math> hours, Jay walks a total of <math alttext=\"3 w\"><mrow>\n\t<mn>3</mn>\n\t<mi>w</mi>\n</mrow>\n</math> miles. Since Jay runs at a speed of <math alttext=\"5\"><mn>5</mn>\n</math> miles per hour for <math alttext=\"r\"><mi>r</mi>\n</math> hours, Jay runs a total of <math alttext=\"5 r\"><mrow>\n\t<mn>5</mn>\n\t<mi>r</mi>\n</mrow>\n</math> miles. Therefore, the total number of miles Jay travels can be represented by <math alttext=\"3 w plus 5 r\"><mn>3</mn><mi>w</mi><mo>+</mo><mn>5</mn><mi>r</mi></math>. Since the combined total number of miles is <math alttext=\"14\"><mn>14</mn>\n</math>, the equation <math alttext=\"3 w plus 5 r equals 14\"><mn>3</mn><mi>w</mi><mo>+</mo><mn>5</mn><mi>r</mi><mo>=</mo><mn>14</mn></math> represents this situation.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual errors.</p>",
+    "stem": "<p style=\"text-align: left;\">Jay walks at a speed of <math alttext=\"3\"><mn>3</mn>\n</math> miles per hour and runs at a speed of <math alttext=\"5\"><mn>5</mn>\n</math> miles per hour. He walks for <math alttext=\"w\"><mi>w</mi>\n</math> hours and runs for <math alttext=\"r\"><mi>r</mi>\n</math> hours for a combined total of <math alttext=\"14\"><mn>14</mn>\n</math> miles. Which equation represents this situation?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"3 w plus 5 r equals 14\"><mn>3</mn><mi>w</mi><mo>+</mo><mn>5</mn><mi>r</mi><mo>=</mo><mn>14</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"one third w plus one fifth r equals 14\"><mfrac><mn>1</mn><mn>3</mn></mfrac><mi>w</mi><mo>+</mo><mfrac><mn>1</mn><mn>5</mn></mfrac><mi>r</mi><mo>=</mo><mn>14</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"one third w plus one fifth r equals 112\"><mfrac><mn>1</mn><mn>3</mn></mfrac><mi>w</mi><mo>+</mo><mfrac><mn>1</mn><mn>5</mn></mfrac><mi>r</mi><mo>=</mo><mn>112</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"3 w plus 5 r equals 112\"><mn>3</mn><mi>w</mi><mo>+</mo><mn>5</mn><mi>r</mi><mo>=</mo><mn>112</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "174885f8",
+  "skill_cd": "H.C.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Linear equations in two variables",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer because as used in the text, &ldquo;contracted&rdquo; most nearly means developed. The text explains that Mr. Brooke has a &ldquo;too rambling habit of mind,&rdquo; which the text likens to a disease, saying he is thought to have contracted it. To contract a disease means to acquire or develop a disease. In other words, the text indicates that Mr. Brooke is believed to have acquired, or developed, the habit of mind described in the text. </p><p>Choice A is incorrect. Although &ldquo;contracted&rdquo; can mean limited or restricted in some contexts, here Mr. Brooke is said to draw unpredictable conclusions, suggesting that he exhibits this &ldquo;too rambling habit of mind,&rdquo; not that it has been somehow limited or restricted. Choice B is incorrect. Although the text describes Mr. Brooke&rsquo;s habit of mind, nothing suggests that those are his descriptions or, indeed, that he described his habit of mind at all. Choice D is incorrect because settled means calmed or mitigated, but here Mr. Brooke is said to draw unpredictable conclusions, suggesting that he exhibits this &ldquo;too rambling habit of mind,&rdquo; not that it has been somehow calmed or mitigated. </p>",
+    "stem": "<p>As used in the text, what does the word &ldquo;contracted&rdquo; most nearly mean?</p>",
+    "stimulus": "<p>The following text is adapted from George Eliot&rsquo;s 1871&ndash;72 novel <em>Middlemarch</em>.</p>\n<blockquote>\n<p>[Mr. Brooke] had travelled in his younger years, and was held in this part of the country to have <span role=\"region\" aria-label=\"Referenced Content\"><u>contracted</u></span> a too rambling habit of mind. Mr. Brooke&rsquo;s conclusions were as difficult to predict as the weather.</p>\n</blockquote>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Restricted</p>"
+      },
+      {
+        "content": "<p>Described</p>"
+      },
+      {
+        "content": "<p>Developed</p>"
+      },
+      {
+        "content": "<p>Settled</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "e459076b",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 7,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

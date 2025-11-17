@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is subject-verb agreement. The singular verb \"is\" agrees in number with the singular subject \"village.\"</p><p>Choice A is incorrect because the plural verb \"are being\" doesn&rsquo;t agree in number with the singular subject \"village.\" Choice B is incorrect because the plural verb \"have been\" doesn&rsquo;t agree in number with the singular subject \"village.\" Choice D is incorrect because the plural verb \"are\" doesn&rsquo;t agree in number with the singular subject \"village.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The village of Panduyacu in Ecuador <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> one of the rare places in the world located almost directly on the equator.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>are being</p>"
+      },
+      {
+        "content": "<p>have been</p>"
+      },
+      {
+        "content": "<p>is</p>"
+      },
+      {
+        "content": "<p>are</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "97df6650",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 2,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer because it most logically completes the text&rsquo;s discussion of Ikeguchi&rsquo;s model of bicycle supply. In this context, &ldquo;saturated with&rdquo; means thoroughly or completely supplied with. The text explains a problem encountered by some bicycle-sharing programs: users can return bicycles to different locations than where the users picked up the bicycles to start, which can result in a mismatch between bicycle supply (that is, where the bicycles are currently located) and user demand (that is, the locations where users are hoping to pick up bicycles). The text goes on to explain that Ikeguchi developed a way to identify when this mismatch is likely to occur. This context suggests that Ikeguchi&rsquo;s method will show when it is likely that some locations have an insufficient supply and other locations, by implicit contrast, are saturated with bicycles.&nbsp;</p><p>Choice A is incorrect because nothing in the text suggests that some locations are &ldquo;susceptible to,&rdquo; or sensitive to or easily influenced by, bicycles. The text describes the phenomenon of bicycles being redistributed away from locations where users want them, not anything about those locations being influenced by the bicycles.&nbsp;Choice B is incorrect because the text describes situations in which some locations have an insufficient supply of bicycles because the bicycles have been relocated elsewhere, which suggests that the other locations have many bicycles, not that the other locations are &ldquo;contingent on,&rdquo; or dependent on, the bicycles. Nothing in the text suggests that the locations themselves depend on the bicycles for anything.&nbsp;Choice D is incorrect because it would not make sense in context to say that some locations are &ldquo;depleted of,&rdquo; or empty of, bicycles while others have an insufficient supply. The text describes situations in which bicycles have been relocated such that there is a mismatch between bicycle supply and user demand&mdash;the bicycles are no longer at the locations where users want to pick them up. This means that some locations do not have enough bicycles, while other locations must have many bicycles, not be depleted of bicycles.&nbsp;\n&nbsp;</p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Bicycle sharing systems allow users to rent a bicycle at one location within a city and return it to any other designated location in that city, which can cause serious problems of bicycle supply and user demand within the city&rsquo;s system. Tohru Ikeguchi uses open-source data and statistical modeling to identify when a high number of users making one-way trips is likely to leave some locations within the system <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> bicycles and other areas with insufficient supply.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>susceptible to</p>"
+      },
+      {
+        "content": "<p>contingent on</p>"
+      },
+      {
+        "content": "<p>saturated with</p>"
+      },
+      {
+        "content": "<p>depleted of</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "c5b1afe5",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 5,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

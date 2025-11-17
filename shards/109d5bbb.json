@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The text uses a dash to introduce a nonessential element that explains the acronym FESTAC. The dash matches the dash that comes after &ldquo;known,&rdquo; ending the descriptive aside. </p><p>Choice A is incorrect. A colon can only come after an independent clause, which isn&rsquo;t the case here. Choice C is incorrect. While punctuation is required to set off &ldquo;or FESTAC&hellip;known&rdquo; from the rest of the sentence, nonessential elements must be separated from the sentence with matching punctuation. Since a dash appears on the other side of the element, we can&rsquo;t use a comma here. Choice D is incorrect. The descriptive aside &ldquo;or FESTAC&hellip;known&rdquo; is a nonessential element that must be separated with punctuation from the rest of the sentence. This choice fails to add the necessary punctuation before the nonessential element. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>With some 16,000 in attendance, the Second World Black and African Festival of Arts and <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> or FESTAC &lsquo;77, as the event was more commonly known&mdash;became the largest pan-African event on record. FESTAC drew people from around the world to Lagos, Nigeria, for a monthlong celebration of Black and African art, scholarship, and activism.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Culture:</p>"
+      },
+      {
+        "content": "<p>Culture&mdash;</p>"
+      },
+      {
+        "content": "<p>Culture,</p>"
+      },
+      {
+        "content": "<p>Culture</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "109d5bbb",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

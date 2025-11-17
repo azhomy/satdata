@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. This choice uses a semicolon to join two independent clauses (\"Nakalembe doesn&rsquo;t just&hellip;though\" and \"she also shares...\"). This choice also appropriately includes \"though\" in the first clause, where it logically belongs.</p><p>Choice B is incorrect. This choice results in a grammar error called a comma splice. It incorrectly joins two independent clauses with only a comma instead of a comma and a coordinating conjunction like \"and\" or \"but.\" \"Though\" is a transition word, but it&rsquo;s not a coordinating conjunction. Choice C is incorrect. This choice results in a punctuation error. A semicolon can only be used to link two independent clauses. However, if \"though\" is included in the second clause, it turns the second clause into a dependent clause, so a semicolon can&rsquo;t be used after \"information.\" Choice D is incorrect. This choice results in a grammar error called a comma splice. It incorrectly joins two independent clauses with only a comma instead of a comma and a coordinating conjunction like \"and\" or \"but.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Using satellite remote sensing, Dr. Catherine Nakalembe, director of NASA&rsquo;s Harvest Africa initiative, gathers important data on crop health. Nakalembe doesn&rsquo;t just compile the <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> she also shares her findings with African farmers, enabling them to make data-driven decisions about managing critical food crops.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>information, though;</p>"
+      },
+      {
+        "content": "<p>information, though,</p>"
+      },
+      {
+        "content": "<p>information; though</p>"
+      },
+      {
+        "content": "<p>information though,</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "790fc366",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

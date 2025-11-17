@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of the archaeologists&rsquo; study of the ancient amphitheater in Switzerland. In this context, &ldquo;provide&rdquo; means make available or supply. The text states that the archaeologists believe that the amphitheater dates to the fourth century CE. The text goes on to say that the archaeologists discovered a coin made between 337 and 341 CE (that is, made during the fourth century CE) and building materials appropriate to the era in question. This context suggests that these discoveries provide evidence for the archaeologists&rsquo; theory about the dating of the amphitheater.&nbsp;</p><p>Choice A is incorrect because the archaeologists&rsquo; discoveries are presented as supplying evidence in favor of their theory about the dating of the amphitheater, not something that would &ldquo;dismiss,&rdquo; or reject serious consideration of, evidence for that theory.&nbsp;Choice C is incorrect because nothing in the text suggests that the archaeologists&rsquo; discoveries would &ldquo;regulate,&rdquo; or govern or bring order to, evidence for the archaeologists&rsquo; theory about the dating of the amphitheater. The discoveries are presented as supplying evidence for the archaeologists&rsquo; theory, not as changing how evidence for the theory is controlled or ordered. Choice D is incorrect because the archaeologists&rsquo; discoveries are presented as supplying evidence in favor of their theory about the dating of the amphitheater, not something that would &ldquo;refuse,&rdquo; or be unwilling to accept, evidence for the archaeologists&rsquo; theory.&nbsp;</p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Archaeologists studying an ancient amphitheater in Switzerland believe that it dates back to the fourth century CE. Their discoveries of a coin made between 337 and 341 CE and era-appropriate building materials <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> evidence for this theory.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>dismiss</p>"
+      },
+      {
+        "content": "<p>provide</p>"
+      },
+      {
+        "content": "<p>regulate</p>"
+      },
+      {
+        "content": "<p>refuse</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "e7b709fc",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 2,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

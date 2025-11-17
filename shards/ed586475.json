@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer because it most effectively presents a quotation from <em>There Is Confusion </em>that illustrates the claim that the narrator portrays Joanna as admiring the quality of ambition, or the determination to achieve something, and no other qualities in other people. By describing Joanna as not being interested in people unless they have \"a &lsquo;purpose&rsquo; in life\"&mdash;that is, a goal they are determined to achieve&mdash;in which case she is very interested in them, the quotation reveals that Joanna cares only about others&rsquo; ambition.</p><p>Choice B is incorrect because this quotation indicates only that Joanna has a preference for her father, without giving a reason for that preference; therefore, it doesn&rsquo;t illustrate the claim that Joanna cares only about others&rsquo; ambition. Choice C is incorrect because this quotation doesn&rsquo;t illustrate that Joanna greatly admires the quality of ambition in others; it refers to Joanna&rsquo;s similarity to her father \"so far as ambition was concerned\" but doesn&rsquo;t reveal how she (or her father) views that quality. Choice D is incorrect because this quotation describes qualities Joanna possesses&mdash;praising her logic, concentration, and memory&mdash;instead of Joanna&rsquo;s interest in other people&rsquo;s qualities.</p>",
+    "stem": "<p>Which quotation from <em>There Is Confusion</em> most effectively illustrates the claim?</p>",
+    "stimulus": "<p><em>There Is Confusion</em> is a 1924 novel by Jessie Redmon Fauset. In the novel, the narrator portrays the character Joanna as someone who admires ambition in other people to the exclusion of all other qualities: <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>&ldquo;Joanna was mightily interested in people who had a &lsquo;purpose&rsquo; in life. Otherwise not at all.&rdquo;&nbsp;</p>"
+      },
+      {
+        "content": "<p><span>&ldquo;Indeed from the very beginning Joanna showed her preference for her father.&rdquo;&nbsp;</span></p>"
+      },
+      {
+        "content": "<p>&ldquo;Joanna was like her father not only so far as ambition was concerned but also in her willingness to work.&rdquo;&nbsp;</p>"
+      },
+      {
+        "content": "<p>&ldquo;She had a good sense of logic, a strong power of concentration, and a remarkably retentive and visualizing memory.&rdquo;</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "ed586475",
+  "skill_cd": "COE",
+  "score_band_range_cd": 5,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

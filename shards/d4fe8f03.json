@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is the use of punctuation around noun phrases. No punctuation is needed because the coordinated noun phrase \"Thomas Hart Benton and Jackson Pollock\" is a restrictive appositive, meaning that it provides essential identifying information about the noun phrase before it, \"the renowned twentieth-century US artists.\"</p><p>Choice A is incorrect because no punctuation is needed between the noun phrase \"the renowned twentieth-century US artists\" and the restrictive appositive \"Thomas Hart Benton and Jackson Pollock.\" Additionally, no punctuation is needed between the sentence&rsquo;s subject (\"paintings by the renowned twentieth-century US artists Thomas Hart Benton and Jackson Pollock\") and the main verb (\"were featured\"). Choice C is incorrect because no punctuation is needed between the coordinated elements \"Thomas Hart Benton\" and \"Jackson Pollock.\" Additionally, no punctuation is needed between the sentence&rsquo;s subject (\"paintings by the renowned twentieth-century US artists Thomas Hart Benton and Jackson Pollock\") and the main verb (\"were featured\"). Choice D is incorrect because no punctuation is needed between the noun phrase \"the renowned twentieth-century US artists\" and the restrictive appositive \"Thomas Hart Benton and Jackson Pollock.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Paintings by the renowned twentieth-century US <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> were featured in <em>Artist to Artist</em>, an exhibition at the Smithsonian Art Museum that paired the works of artists whose career trajectories intersected in meaningful ways.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>artists<span data-ssml-say-as=\"characters\">:</span> Thomas Hart Benton and Jackson Pollock<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "content": "<p>artists Thomas Hart Benton and Jackson Pollock</p>"
+      },
+      {
+        "content": "<p>artists Thomas Hart Benton<span data-ssml-say-as=\"characters\">,</span> and Jackson Pollock<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "content": "<p>artists<span data-ssml-say-as=\"characters\">,</span> Thomas Hart Benton and Jackson Pollock</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "d4fe8f03",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 6,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

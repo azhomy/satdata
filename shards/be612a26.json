@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because it most logically completes the text&rsquo;s discussion of the <em>W</em> boson. In this context, \"scale\" means size or extent. The text indicates that recent measurements of the <em>W</em> boson were remarkable because they revealed the subatomic particle&rsquo;s mass to be much greater (\"seven standard deviations higher\") than had been expected based on a standard model. This context conveys not only that the measurements differed from predictions but also that the extent of the difference was very large.</p><p>Choice A is incorrect. Although the text indicates that there was a very large difference between the predicted mass and the actual measured mass of the subatomic particle, it doesn&rsquo;t explain the cause of, or reason behind, that difference. Choice B is incorrect because it wouldn&rsquo;t make sense to say that the measurements of the subatomic particle were notable because they differed from expectations and also because a difference existed between the measurements and what had been predicted; the text would be repeating the idea that there was a difference instead of adding to that idea. Choice C is incorrect because the text doesn&rsquo;t convey any implications of, or consequences of or conclusions drawn from, the fact that the mass of the subatomic particle differed from expectations; the context indicates only that the actual measured mass was much higher than the predicted mass.</p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Recent measurements of the mass of the <em>W </em>boson (a subatomic particle) were notable not only for the mere fact that the particle&rsquo;s mass differed from expectations but for the <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> of that difference: the measured mass of the <em>W </em>boson was seven standard deviations higher than predicted by the standard model of particle physics.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>cause</p>"
+      },
+      {
+        "content": "<p>existence</p>"
+      },
+      {
+        "content": "<p>implication</p>"
+      },
+      {
+        "content": "<p>scale</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "be612a26",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 5,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

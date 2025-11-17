@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The text describes how <em>Torchy Brown</em> depicted the experiences of a young Black woman experiencing America&rsquo;s Great Migration. It further states that Ormes continued to use comics throughout her career to humorously comment on important issues impacting Black Americans. </p><p>Choice A is incorrect. The text never mentions other Black women comic strip writers. Choice B is incorrect. The text never mentions any changes in the subjects Ormes addressed. Choice D is incorrect. The text never mentions the inspiration for characters in <em>Torchy Brown</em>. </p>",
+    "stem": "<p>Which choice best states the main purpose of the text?</p>",
+    "stimulus": "<p>Jackie Ormes&rsquo;s <em>Torchy Brown in Dixie to Harlem</em> (1937&ndash;38) was the first comic strip by a Black woman to appear in a widely read newspaper. The strip tells the story of Torchy, a young woman who leaves Mississippi to become a performer in New York City. Torchy&rsquo;s story reflects the experience of the Great Migration (1910&ndash;1970), when millions of Black Americans left the South in search of opportunities in other parts of the United States. <em>Torchy Brown</em> thus shows how Ormes used comics to comment humorously on issues affecting Black Americans, which she continued to do throughout her career.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>To show how Ormes&rsquo;s <em>Torchy Brown</em> inspired other Black women to write comic strips in the 1930s</p>"
+      },
+      {
+        "content": "<p>To illustrate how the subjects Ormes addressed in her comic strips changed over the course of her career</p>"
+      },
+      {
+        "content": "<p>To give an example of how Ormes presented the experiences of Black Americans in her comic strips&nbsp;</p>"
+      },
+      {
+        "content": "<p>To claim that several characters in <em>Torchy Brown</em> were based on people that Ormes knew personally&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "0ed94d4c",
+  "skill_cd": "TSP",
+  "score_band_range_cd": 2,
+  "skill_desc": "Text Structure and Purpose",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

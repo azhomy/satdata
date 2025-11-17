@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it most accurately states the main topic of the text. The text begins by stating that archaeologists in Norway have discovered what may be the oldest known runestone (a stone with an inscription in the runic alphabets used in the region in ancient times). According to the text, the object was created between 1 and 250 CE. The text then mentions a researcher who comments on the runestone&rsquo;s significance to the study of runic alphabets. Thus, the main focus throughout the text is a runestone found in Norway.</p><p>Choice A is incorrect because the text mentions the Iron Age only to indicate the era when the runestone was created and when runic alphabets were in use; there&rsquo;s no discussion of battles during this era. Choice C is incorrect because the text mentions the carbon dating method just once and does so only to indicate the age of the runestone; moreover, the text doesn&rsquo;t suggest that this method is new. Choice D is incorrect. Although the text indicates that Zilmer is a runologist, or a scholar of runestones, it does so in a single sentence, so Zilmer&rsquo;s scholarly interests are therefore not a primary focus of the text.</p>",
+    "stem": "<p>Which choice best states the main topic of the text?</p>",
+    "stimulus": "<p>Archaeologists have discovered a runestone in Norway that may contain the earliest example of written words in Scandinavia. Carbon dating at the discovery site revealed that the stone was likely carved between 1 and 250 CE. Runologist Kristel Zilmer believes the stone will be helpful in learning more about the use of runic alphabets in early Iron Age Scandinavia.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Battles of the Iron Age</p>"
+      },
+      {
+        "content": "<p>A runestone found in Norway</p>"
+      },
+      {
+        "content": "<p>A new method for dating rock samples</p>"
+      },
+      {
+        "content": "<p>The research interests of Kristel Zilmer</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "8fb67890",
+  "skill_cd": "CID",
+  "score_band_range_cd": 4,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

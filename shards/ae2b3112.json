@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer because it most accurately describes the main purpose of the text, which is to discuss how Derksen&rsquo;s compositions incorporate elements from both Indigenous and classical music. After introducing Derksen, the text describes how the songs Derksen composed for her album <em>Orchestral Powwow</em> feature aspects of the two musical traditions. Specifically, the text notes that Derksen wrote songs in the style of traditional powwow music but accompanied them with classical arrangements played by an orchestra that followed the beat of a powwow drum rather than the directions of a conductor. In this way, Derksen&rsquo;s compositions blend different cultures. </p><p>Choice B is incorrect because although the text suggests that Derksen&rsquo;s songs contain innovative elements since they blend styles from two different musical traditions, it doesn&rsquo;t discuss whether her compositions constitute a new style of music, let alone whether Derksen should be recognized for creating a new style of music.&nbsp;Choice C is incorrect because the text doesn&rsquo;t mention any difficulties Derksen encountered when producing her album. Rather, the text describes how the songs on the album exemplify how Derksen combines music from two different cultures.\n&nbsp;Choice D is incorrect because although the text mentions Derksen&rsquo;s Cree heritage and suggests that she relies on knowledge of both Indigenous and classical music when she composes her songs, it doesn&rsquo;t discuss her musical training. Additionally, the text is primarily focused on how Derksen combines different cultural traditions, not on contrasting Derksen&rsquo;s training with her heritage. </p>",
+    "stem": "<p>Which choice best states the main purpose of the text?</p>",
+    "stimulus": "<p>By combining Indigenous and classical music, Cree composer and cellist Cris Derksen creates works that reflect the diverse cultural landscape of Canada. For her album <em>Orchestral Powwow</em>, Derksen composed new songs in the style of traditional powwow music that were accompanied by classical arrangements played by an orchestra. But where an orchestra would normally follow the directions of a conductor, the musicians on <em>Orchestral Powwow</em> are led by the beat of a powwow drum.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>To examine how Derksen&rsquo;s musical compositions blend cultures</p>"
+      },
+      {
+        "content": "<p>To argue that Derksen should be recognized for creating a new style of music</p>"
+      },
+      {
+        "content": "<p>To describe the difficulties Derksen encountered when producing her album</p>"
+      },
+      {
+        "content": "<p>To establish a contrast between Derksen&rsquo;s classical training and her Cree heritage&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "ae2b3112",
+  "skill_cd": "TSP",
+  "score_band_range_cd": 4,
+  "skill_desc": "Text Structure and Purpose",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

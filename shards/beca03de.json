@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It's given that a rectangle has a length that is <math alttext=\"15\"><mn>15</mn>\n</math> times its width. It's also given that the function <math alttext=\"y equals left parenthesis 15 w right parenthesis left parenthesis w right parenthesis\"><mi>y</mi><mo>=</mo><mfenced><mrow><mn>15</mn><mi>w</mi></mrow></mfenced><mfenced><mi>w</mi></mfenced></math> represents this situation, where <math alttext=\"y\"><mi>y</mi>\n</math> is the area, in square feet, of the rectangle and <math alttext=\"y greater than 0\"><mi>y</mi><mo>&#62;</mo><mn>0</mn></math>. The area of a rectangle can be calculated by multiplying the rectangle's length by its width. Since the rectangle has a length that is <math alttext=\"15\"><mn>15</mn>\n</math> times its width, it follows that <math alttext=\"w\"><mi>w</mi>\n</math> represents the width of the rectangle, in feet, and <math alttext=\"15 w\"><mrow>\n\t<mn>15</mn>\n\t<mi>w</mi>\n</mrow>\n</math> represents the length of the rectangle, in feet. Therefore, the best interpretation of <math alttext=\"15 w\"><mrow>\n\t<mn>15</mn>\n\t<mi>w</mi>\n</mrow>\n</math> in this context is that it's the length of the rectangle, in feet.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is the best interpretation of <math alttext=\"y\"><mi>y</mi>\n</math>, not <math alttext=\"15 w\"><mrow>\n\t<mn>15</mn>\n\t<mi>w</mi>\n</mrow>\n</math>, in the given function.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is the best interpretation of <math alttext=\"w\"><mi>w</mi>\n</math>, not <math alttext=\"15 w\"><mrow>\n\t<mn>15</mn>\n\t<mi>w</mi>\n</mrow>\n</math>, in the given function.</p>",
+    "stem": "<p style=\"text-align: left;\">A rectangle has a length that is <math alttext=\"15\"><mn>15</mn>\n</math> times its width. The function <math alttext=\"y equals left parenthesis 15 w right parenthesis left parenthesis w right parenthesis\"><mi>y</mi><mo>=</mo><mfenced><mrow><mrow><mn>15</mn></mrow><mi>w</mi></mrow></mfenced><mfenced><mi>w</mi></mfenced></math> represents this situation, where <math alttext=\"y\"><mi>y</mi>\n</math> is the area, in square feet, of the rectangle and <math alttext=\"y greater than 0\"><mi>y</mi><mo>&#62;</mo><mn>0</mn></math>. Which of the following is the best interpretation of <math alttext=\"15 w\"><mrow><mn>15</mn></mrow><mi>w</mi></math> in this context?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p style=\"text-align: left;\">The length of the rectangle, in feet</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The area of the rectangle, in square feet</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The difference between the length and the width of the rectangle, in feet</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">&nbsp;The width of the rectangle, in feet</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "beca03de",
+  "skill_cd": "P.C.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Nonlinear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

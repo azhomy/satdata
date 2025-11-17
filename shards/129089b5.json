@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. &ldquo;In addition&rdquo; logically signals that the information in this sentence&mdash;that the Twentieth Amendment requires newly elected US senators and representatives to be sworn in on January 3&mdash;is separate from and additional to the amendment&rsquo;s mandate concerning presidential inaugurations. </p><p>Choice A is incorrect because &ldquo;instead&rdquo; illogically signals that the information in the sentence presents an alternative to or substitute for the Twentieth Amendment&rsquo;s mandate concerning presidential inaugurations. Rather, the sentence presents a separate requirement in addition to that one. Choice B is incorrect because &ldquo;for instance&rdquo; illogically signals that the information in the sentence exemplifies the Twentieth Amendment&rsquo;s mandate concerning presidential inaugurations. Instead, the sentence presents a separate requirement in addition to that one. Choice C is incorrect because &ldquo;specifically&rdquo; illogically signals that the sentence provides specific, precise details elaborating on the Twentieth Amendment&rsquo;s mandate concerning presidential inaugurations. Instead, the sentence presents a separate requirement in addition to that one. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>In 1933, the Twentieth Amendment to the US Constitution was ratified. The amendment mandates that presidential inaugurations be held on January 20, approximately ten weeks after the November election. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> this amendment requires newly elected US senators and representatives to be sworn into their respective offices on January 3.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Instead,</p>"
+      },
+      {
+        "content": "<p>For instance,</p>"
+      },
+      {
+        "content": "<p>Specifically,</p>"
+      },
+      {
+        "content": "<p>In addition,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "129089b5",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 4,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

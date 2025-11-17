@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of the cover art of Virginia Woolf&rsquo;s novels. In this context, &ldquo;partnership&rdquo; means collaboration or joint effort. The text states that Woolf&rsquo;s sister Vanessa Bell was a talented painter and that Bell worked with Woolf to provide the cover art for most of Woolf&rsquo;s novels. Thus, this context suggests that Woolf and Bell pursued a creative partnership in order to produce several of Woolf&rsquo;s novels. </p><p>Choice A is incorrect because there is no indication that Woolf or Bell were undergoing a &ldquo;rebellion,&rdquo; or revolt, against anything in particular. Instead, the text focuses on how they worked together in some aspects of the production of Woolf&rsquo;s novels. Choice C is incorrect because there is nothing in the text to indicate that Woolf or Bell made a &ldquo;discovery,&rdquo; or encountered anything new for the first time as they worked together. The text suggests that Woolf had already written her novels and that Bell then assisted Woolf with the cover art for many of them. Choice D is incorrect because the text implies that Woolf and Bell had a positive relationship. According to the text, the sisters &ldquo;worked closely&rdquo; together to produce the cover art for many of Woolf&rsquo;s novels; the text doesn&rsquo;t mention whether while working together, Woolf and Bell had a &ldquo;disagreement,&rdquo; or conflict. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>The printing of Virginia Woolf&rsquo;s novels featured a creative <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> between Woolf and her sister Vanessa Bell: a talented painter, Bell worked closely with Woolf to create original cover art for most of the novels.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>rebellion</p>"
+      },
+      {
+        "content": "<p>partnership</p>"
+      },
+      {
+        "content": "<p>discovery</p>"
+      },
+      {
+        "content": "<p>disagreement</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "8d579825",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 2,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

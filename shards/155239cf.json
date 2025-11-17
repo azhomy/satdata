@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is the coordination of main clauses within a sentence. This choice correctly uses a comma and the coordinating conjunction \"but\" to join the first main clause (\"Scientists...time\") and the second main clause (\"the Lund...otherwise\").</p><p>Choice A is incorrect because when coordinating two longer main clauses such as these, it&rsquo;s conventional to use a comma before the coordinating conjunction. Choice C is incorrect because it results in a comma splice. Without a conjunction following it, a comma can&rsquo;t be used in this way to join two main clauses. Choice D is incorrect because it results in a run-on sentence. The two main clauses are fused without punctuation and/or a conjunction.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>By analyzing ice cores from Greenland and Antarctica, a research team at Sweden&rsquo;s Lund University discovered evidence of a solar storm that occurred 9,200 years ago. Scientists had previously thought the Sun to be in a relatively &ldquo;quiet&rdquo; phase at that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the Lund team&rsquo;s finding suggests otherwise.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>time but</p>"
+      },
+      {
+        "content": "<p>time, but</p>"
+      },
+      {
+        "content": "<p>time,</p>"
+      },
+      {
+        "content": "<p>time</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "155239cf",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 1,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. &ldquo;Additionally&rdquo; logically signals that the claim in this sentence&mdash;that some Supreme Court justices worry that viewers (of televised court arguments) would watch only short, misleading clips&mdash;adds to the information in the previous sentence. Specifically, the previous sentence indicates one concern raised by those opposed to televising the court&rsquo;s oral arguments, and the claim that follows indicates a second, additional concern. </p><p>Choice A is incorrect because &ldquo;however&rdquo; illogically signals that the claim in this sentence contrasts with the information in the previous sentence. Instead, the claim adds to the information, indicating a second, additional concern that some Supreme Court justices have about televising the court&rsquo;s arguments. Choice C is incorrect because &ldquo;in comparison&rdquo; illogically signals that the claim in this sentence is being compared to the information in the previous sentence. Instead, the claim adds to the information, indicating a second, additional concern that some Supreme Court justices have about televising the court&rsquo;s arguments. Choice D is incorrect because &ldquo;for example&rdquo; illogically signals that the claim in this sentence exemplifies the information in the previous sentence. Instead, the claim adds to the information, indicating a second, additional concern that some Supreme Court justices have about televising the court&rsquo;s arguments. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Some members of the US Supreme Court have resisted calls to televise the court&rsquo;s oral arguments, concerned that the participants would be tempted to perform for the cameras (and thus lower the quality of the discourse). <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the justices worry that most viewers would not even watch the full deliberations, only short clips that could be misinterpreted and mischaracterized.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>However,</p>"
+      },
+      {
+        "content": "<p>Additionally,</p>"
+      },
+      {
+        "content": "<p>In comparison,</p>"
+      },
+      {
+        "content": "<p>For example,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "601b9d18",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 4,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

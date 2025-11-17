@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. Faure redesigned the battery in 1881, and the original battery was invented &ldquo;fifteen years earlier.&rdquo; Notice that this is the only choice in the past tense. To indicate that a past occurrence took place before another past occurrence, we need to use &ldquo;had&rdquo; + the past tense form of the verb. This is called the &ldquo;past perfect&rdquo; tense. </p><p>Choice A is incorrect. This choice creates a tense error. Plant&eacute; invented the original battery in the past, so we shouldn&rsquo;t use the present tense &ldquo;is inventing.&rdquo; Choice B is incorrect. This choice creates a tense error. Plant&eacute; invented the original battery in the past, so we shouldn&rsquo;t use the future tense &ldquo;will invent.&rdquo; Choice C is incorrect. This choice creates a tense error. Plant&eacute; invented the original battery in the past, so we shouldn&rsquo;t use the present tense &ldquo;invents.&rdquo; </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In 1881, French chemist Camille Faure redesigned the rechargeable lead-acid battery. Faure&rsquo;s design greatly increased the amount of electricity that the original battery, which the French physicist Gaston Plant&eacute; <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> fifteen years earlier, could hold.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>is inventing</p>"
+      },
+      {
+        "content": "<p>will invent</p>"
+      },
+      {
+        "content": "<p>invents</p>"
+      },
+      {
+        "content": "<p>had invented</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "588887b9",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 2,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

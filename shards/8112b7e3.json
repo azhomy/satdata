@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. \"To that end\" logically signals that the activity described in this sentence&mdash;Nazareth titling his course \"Elvis as Anthology\"&mdash;is meant to further Nazareth&rsquo;s goal of helping others understand Presley&rsquo;s music as an anthology with a wide range of influences.</p><p>Choice B is incorrect. \"In sum\" illogically signals that the activity described in this sentence summarizes Nazareth&rsquo;s view of Presley&rsquo;s music as an anthology. Instead, titling his course \"Elvis as Anthology\" is a way for him to promote this view. Choice C is incorrect. \"That is\" illogically signals that the activity described in this sentence is a clarification or interpretation of Nazareth&rsquo;s view of Presley&rsquo;s music as an anthology. Instead, titling his course \"Elvis as Anthology\" is a way for him to promote this view. Choice D is incorrect. \"In addition\" illogically signals that the activity described in this sentence is merely an additional fact about Nazareth. Instead, titling his course \"Elvis as Anthology\" is a way for him to promote his view of Presley&rsquo;s music as an anthology.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Ugandan American professor Peter Nazareth believed that Elvis Presley&rsquo;s music is best understood not as a homogeneous collection but as an anthology (because Elvis showcased the contributions of a wide range of gospel, blues, and rock artists). <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Nazareth entitled his college course on Elvis and his music, which focused on Elvis&rsquo;s many musical influences, &ldquo;Elvis as Anthology.&rdquo;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>To that end,</p>"
+      },
+      {
+        "content": "<p>In sum,</p>"
+      },
+      {
+        "content": "<p>That is,</p>"
+      },
+      {
+        "content": "<p>In addition,</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "8112b7e3",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 6,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

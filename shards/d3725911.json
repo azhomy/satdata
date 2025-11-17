@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. \"Instead\" logically signals that the idea in this sentence&mdash;that researchers should use the word \"lyfe\"&mdash;is an alternative to the idea mentioned in the previous sentence (scientists&rsquo; use of the word \"life\").</p><p>Choice A is incorrect because \"previously\" illogically signals that the idea in this sentence occurs before the action in the first sentence. Instead, the use of \"lyfe\" is an alternative to the previously mentioned use of \"life.\" Choice B is incorrect because \"regardless\" illogically signals that the idea in this sentence is true despite the information in the first sentence. Instead, the use of \"lyfe\" is an alternative to the previously mentioned use of \"life.\" Choice C is incorrect because \"there\" illogically signals that the idea in this sentence occurs in a place mentioned in the previous sentence. Instead, the use of \"lyfe\" is an alternative to the previously mentioned use of \"life.\"</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>In the search for extraterrestrial life, astrobiologists Stuart Bartlett and Michael L. Wong propose that scientists avoid using the term &ldquo;life.&rdquo; <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> researchers should use another word: &ldquo;lyfe.&rdquo; This new term, they argue, could be used to draw distinctions between the known characteristics of life on Earth and the potentially differing characteristics of lyfe on other planets.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Previously,</p>"
+      },
+      {
+        "content": "<p>Regardless,</p>"
+      },
+      {
+        "content": "<p>There,</p>"
+      },
+      {
+        "content": "<p>Instead,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "d3725911",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 2,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The text says that <em>N.pudica</em>&rsquo;s prey-catching pitchers are underground. It also says that the ridges where <em>N. pudica</em> lives don&rsquo;t have many plants and animals on the surface. This suggests that <em>N. pudica</em> evolved underground pitchers in order to catch more prey. </p><p>Choice A is incorrect. This inference isn&rsquo;t supported. The text never mentions the possibility of other undiscovered carnivorous plant species in Indonesia, so there&rsquo;s no basis to make this inference. Choice B is incorrect. This inference isn&rsquo;t supported. The text does say that the ridges where <em>N. pudica</em> lives are dry, but it also says that the purpose of carnivorous plant pitchers is to capture prey. It never suggests that these pitchers also absorb moisture, so there&rsquo;s no basis to make this inference. Choice C is incorrect. This inference isn&rsquo;t supported. The text never suggests that <em>N. pudica</em>&rsquo;s underground pitcher can catch animals on the surface, so there&rsquo;s no basis to make this inference. </p>",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>Martin Danč&aacute;k, Wewin Tjiasmanto, and colleagues have identified a new carnivorous plant species (<em>Nepenthes pudica</em>) in Indonesia. Like other carnivorous plants, <em>N. pudica</em> has pitfall traps, or pitchers, that capture prey, but unlike others, the pitchers of <em>N. pudica</em> are located underground. The researchers unearthed the new species on fairly dry ridges with surfaces that host few other plants and animals. Therefore, the researchers hypothesize that the <em>N. pudica</em> species likely <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>represents one of many undiscovered carnivorous plant species in the region.</p>"
+      },
+      {
+        "content": "<p>formed pitchers early in development to absorb more moisture.</p>"
+      },
+      {
+        "content": "<p>is buried by nearby animals as they forage along the ridges for food.</p>"
+      },
+      {
+        "content": "<p>evolved to have underground traps to access more prey than would surface traps.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "787729be",
+  "skill_cd": "INF",
+  "score_band_range_cd": 3,
+  "skill_desc": "Inferences",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

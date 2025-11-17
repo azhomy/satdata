@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. \"Indeed\" logically signals that the description of the art installation in this sentence&mdash;its blue room and preening unicorn that leave visitors \"dazzled and confused\"&mdash;offers additional emphasis in support of the previous sentence&rsquo;s claim about the installation&rsquo;s \"whimsical yet perplexing experience.\"</p><p>Choice A is incorrect because \"second\" illogically signals that the description in this sentence is a second, separate claim from the previous sentence&rsquo;s claim about the installation&rsquo;s \"whimsical yet perplexing experience.\" Instead, the specific details describing the installation emphasize and support the previous claim. Choice B is incorrect because \"instead\" illogically signals that the description in this sentence is an alternative to the previous sentence&rsquo;s claim about the installation&rsquo;s \"whimsical yet perplexing experience.\" Rather, the specific details describing the installation emphasize and support that claim. Choice D is incorrect because \"nevertheless\" illogically signals that the description in this sentence is true despite the previous sentence&rsquo;s claim about the installation&rsquo;s \"whimsical yet perplexing experience.\" Instead, the specific details describing the installation emphasize and support that claim.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>With his room-sized installation <em>Unicorn/My Private Sky</em>, Norwegian artist B&oslash;rre S&aelig;thre succeeds in creating a whimsical yet perplexing experience. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> when visitors set foot inside the fantastically blue room and encounter the life-sized stuffed unicorn preening at the far end of it, they are both dazzled and confused&mdash;as if stepping into a strange and enchanting new world.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Second,</p>"
+      },
+      {
+        "content": "<p>Instead,</p>"
+      },
+      {
+        "content": "<p>Indeed,</p>"
+      },
+      {
+        "content": "<p>Nevertheless,</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "249508d9",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 5,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

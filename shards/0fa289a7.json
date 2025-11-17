@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is punctuation use between sentences. In this choice, the period is used correctly to mark the boundary between one sentence (\"In&hellip;<em>Panchali</em>\") and another (\"A quiet&hellip;time\"). The phrase beginning with \"a quiet\" modifies the subject of the next sentence, \"Ray&rsquo;s film.\"</p><p>Choice A is incorrect because it results in a run-on sentence. The sentences are fused without punctuation and/or a conjunction. Choice B is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to mark the boundary between sentences. Choice C is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to mark the boundary between sentences.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In 1955, Indian Bengali filmmaker Satyajit Ray released his first movie, <em>Pather</em> <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> quiet black-and-white drama about a family in rural India, Ray&rsquo;s film was quite different from the loud, colorful action-romance movies that were popular at the time.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><em>Panchali</em>&nbsp;a</p>"
+      },
+      {
+        "content": "<p><em>Panchali</em>, which was a</p>"
+      },
+      {
+        "content": "<p><em>Panchali</em>, a</p>"
+      },
+      {
+        "content": "<p><em>Panchali</em>. A</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "0fa289a7",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

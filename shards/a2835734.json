@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. \"Vivid\" can mean \"colorful\" or \"bright-colored.\" This definition fits the context clues about Alem&aacute;n&rsquo;s fascination with and passion for bold colors.</p><p>Choice B is incorrect. This doesn&rsquo;t fit the logic of the text. Nothing in the text indicates that Alem&aacute;n&rsquo;s artworks are \"unknown.\" Choice C is incorrect. This doesn&rsquo;t fit the logic of the text. \"Definite\" means \"certain\" or \"decided.\" It wouldn&rsquo;t make sense to describe artwork as \"definite.\" Choice D is incorrect. This doesn&rsquo;t fit the logic of the text. \"Reserved\" can either mean \"slow to reveal emotions\" or \"booked.\" But the clues suggest that Alem&aacute;n&rsquo;s artworks are boldly colorful&mdash;almost the opposite of \"reserved.\"</p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Visual artist Gabriela Alem&aacute;n states that the bold colors of comics, pop art, and Latinx culture have always fascinated her. This passion for the rich history and colors of her Latinx community translates into the <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> artworks she produces.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>vivid</p>"
+      },
+      {
+        "content": "<p>unknown</p>"
+      },
+      {
+        "content": "<p>definite</p>"
+      },
+      {
+        "content": "<p>reserved</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "a2835734",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 2,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

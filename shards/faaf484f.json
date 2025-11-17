@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer because it most effectively uses data from the table to complete the statement about the bike path survey. The table presents the percent of residents from five city areas who are in favor of adding more bike paths. With 88 percent of residents in favor of adding bike paths, the city&rsquo;s South West area has the highest level of demand.&nbsp;</p><p>Choice B is incorrect because, according to the data in the table, 33 percent of residents in the South Central area of the city are in favor of additional bike paths. The area of the city that has 88 percent of its surveyed residents in favor of additional bike paths will best complete the statement. Choice C is incorrect because, according to the data in the table, 12 percent of residents in the North East area of the city are in favor of additional bike paths. The area of the city that has 88 percent of its surveyed residents in favor of additional bike paths will best complete the statement. Choice D is incorrect because, according to the data in the table, 26 percent of residents in the North Central area of the city are in favor of additional bike paths. The area of the city that has 88 percent of its surveyed residents in favor of additional bike paths will best complete the statement. </p>",
+    "stem": "<p>Which choice most effectively uses data from the table to complete the statement?</p>",
+    "stimulus": "<p><figure class=\"table\"><table class=\"gdr\"><caption style=\"caption-side: top;\"><p style=\"text-align: center;\">Percent of Residents of City Areas in Favor of Adding More Bike Paths</p></caption><thead><tr><th scope=\"col\" style=\"text-align: center; vertical-align: bottom;\">City Area</th><th scope=\"col\" style=\"text-align: center; vertical-align: bottom;\">Percent of area&rsquo;s residents in favor of adding more bike paths</th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align: left;\">North East</th><td style=\"text-align: center;\">12%</td></tr><tr><th scope=\"row\" style=\"text-align: left;\">North Central</th><td style=\"text-align: center;\">26%</td></tr><tr><th scope=\"row\" style=\"text-align: left;\">North West</th><td style=\"text-align: center;\">46%</td></tr><tr><th scope=\"row\" style=\"text-align: left;\">South West</th><td style=\"text-align: center;\">88%</td></tr><tr><th scope=\"row\" style=\"text-align: left;\">South Central</th><td style=\"text-align: center;\">33%</td></tr></tbody></table></figure></p>\n<p>A city&rsquo;s Parks and Recreation department is interested in providing residents with more opportunities for bicycling in their neighborhoods. They&rsquo;re considering adding more bike paths and conducted a survey to understand where demand for more bike paths is highest. The survey indicated the highest level of demand, with 88 percent of the residents interested in adding more bike paths, is in the city&rsquo;s <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>South West area.</p>"
+      },
+      {
+        "content": "<p>South Central area.</p>"
+      },
+      {
+        "content": "<p>North East area.</p>"
+      },
+      {
+        "content": "<p>North Central area.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "faaf484f",
+  "skill_cd": "COE",
+  "score_band_range_cd": 1,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

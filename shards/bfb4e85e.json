@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. \"However\" logically signals that the information in this sentence&mdash;that nothing in Copeland&rsquo;s career matches her accomplishment of being the first African American woman named principal dancer at the American Ballet Theatre&mdash;offers a contrast or exception to the previous information about Copeland&rsquo;s accomplishments.</p><p>Choice A is incorrect because \"thus\" illogically signals that the information that follows is a result of the previous information about Copeland&rsquo;s accomplishments. Instead, the statement that nothing in Copeland&rsquo;s career matches this accomplishment offers a contrast or exception to that information. Choice C is incorrect because \"for example\" illogically signals that Copeland&rsquo;s statement about her greatest accomplishment exemplifies the claim about her accomplishments in the previous sentence. Instead, it offers a contrast or exception to that information. Choice D is incorrect because \"second of all\" illogically signals that the information in this sentence is a second, separate claim from the previous sentence&rsquo;s information about her accomplishments. Instead, the statement that nothing in Copeland&rsquo;s career matches this accomplishment offers a contrast or exception to that information.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Ballet dancer Misty Copeland has accomplished a lot. She has appeared on Broadway, toured with Prince, and even served on the President&rsquo;s Council on Sports, Fitness &amp; Nutrition. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> according to Copeland, nothing in her career matches the honor of being the first African American woman named principal dancer at the prestigious American Ballet Theatre.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Thus,</p>"
+      },
+      {
+        "content": "<p>However,</p>"
+      },
+      {
+        "content": "<p>For example,</p>"
+      },
+      {
+        "content": "<p>Second of all,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "bfb4e85e",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 1,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

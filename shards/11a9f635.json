@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The text says that the formation at Mistaken Point contains fossils of &ldquo;the earliest multicellular organisms,&rdquo; which implies that these fossils are from an older time period than the fossils of &ldquo;prehistoric human ancestors&rdquo; found in the Minatogawa quarry. </p><p>Choice A is incorrect. The text says that the formation at Mistake Point contains &ldquo;more than 10,000 fossils,&rdquo; but it doesn&rsquo;t compare this number to the number of fossils in the Minatogawa quarry. It also doesn&rsquo;t say anything about the variety of species in either formation. Choice B is incorrect. The text says that the formation at Mistaken Point contains fossils of &ldquo;the earliest multicellular organisms,&rdquo; but it never says that the site contains early human fossils too. Rather, the early human fossils mentioned in the text were found in the formation at Minatogawa quarry. Choice C is incorrect. The text says that the fossils at Mistaken Point &ldquo;document a critical moment in evolutionary history,&rdquo; but it never says that Mistaken Point is the most valuable source of information about prehistoric life forms. </p>",
+    "stem": "<p>What does the text indicate about the geological formation at Mistaken Point?&nbsp;</p>",
+    "stimulus": "<p>Paleontologists searching for signs of ancient life have found many fossilized specimens of prehistoric human ancestors, including several from the Pleistocene era discovered in a geological formation in the Minatogawa quarry in Japan. However, to study the emergence of the earliest multicellular organisms to appear on Earth, researchers must turn elsewhere, such as to the Ediacaran geological formation at Mistaken Point in Canada. A UNESCO World Heritage Site, the 146-hectare reserve contains more than 10,000 fossils that together document a critical moment in evolutionary history.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>It holds a greater number of fossils but from a smaller variety of species than the formation in the Minatogawa quarry does.</p>"
+      },
+      {
+        "content": "<p>It has provided evidence that the earliest human species may have emerged before the Pleistocene era.</p>"
+      },
+      {
+        "content": "<p>It is widely considered by paleontologists to be the most valuable source of information about prehistoric life forms.</p>"
+      },
+      {
+        "content": "<p>It contains specimens from an older time period than those found in the formation in the Minatogawa quarry.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "11a9f635",
+  "skill_cd": "CID",
+  "score_band_range_cd": 4,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

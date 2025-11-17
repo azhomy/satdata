@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It's given that the cost of renting a carpet cleaner is&nbsp;<math alttext=\"dollar sign 52\"><mo>$</mo><mn>52</mn></math> for the first day and&nbsp;<math alttext=\"dollar sign 26\"><mo>$</mo><mn>26</mn></math> for each additional day. Therefore, the cost <math alttext=\"upper C left parenthesis d right parenthesis\"><mi>C</mi><mfenced><mi>d</mi></mfenced></math>, in dollars, of renting the carpet cleaner for <math alttext=\"d\"><mi>d</mi>\n</math> days is the sum of the cost for the first day, <math alttext=\"dollar sign 52\"><mo>$</mo><mn>52</mn></math>, and the cost for the additional <math alttext=\"d minus 1\"><mrow>\n<mi>d</mi>\n<mo>-</mo>\n<mn>1</mn>\n</mrow>\n</math> days, <math alttext=\"dollar sign 26 left parenthesis d minus 1 right parenthesis\"><mo>$</mo><mn>26</mn><mfenced><mrow><mi>d</mi><mo>-</mo><mn>1</mn></mrow></mfenced></math>. It follows that <math alttext=\"upper C left parenthesis d right parenthesis equals 52 plus 26 left parenthesis d minus 1 right parenthesis\"><mi>C</mi><mfenced><mi>d</mi></mfenced><mo>=</mo><mn>52</mn><mo>+</mo><mn>26</mn><mfenced><mrow><mi>d</mi><mo>-</mo><mn>1</mn></mrow></mfenced></math>, which is equivalent to <math alttext=\"upper C left parenthesis d right parenthesis equals 52 plus 26 d minus 26\"><mi>C</mi><mfenced><mi>d</mi></mfenced><mo>=</mo><mn>52</mn><mo>+</mo><mn>26</mn><mi>d</mi><mo>-</mo><mn>26</mn></math>, or <math alttext=\"upper C left parenthesis d right parenthesis equals 26 d plus 26\"><mi>C</mi><mfenced><mi>d</mi></mfenced><mo>=</mo><mn>26</mn><mi>d</mi><mo>+</mo><mn>26</mn></math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This function gives the cost of renting a carpet cleaner for <math alttext=\"d\"><mi>d</mi>\n</math> days if the cost is <math alttext=\"dollar sign 78\"><mo>$</mo><mn>78</mn></math>, not <math alttext=\"dollar sign 52\"><mo>$</mo><mn>52</mn></math>, for the first day and&nbsp;<math alttext=\"dollar sign 26\"><mo>$</mo><mn>26</mn></math> for each additional day.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This function gives the cost of renting a carpet cleaner for <math alttext=\"d\"><mi>d</mi>\n</math> days if the cost is <math alttext=\"dollar sign 26\"><mo>$</mo><mn>26</mn></math>, not <math alttext=\"dollar sign 52\"><mo>$</mo><mn>52</mn></math>, for the first day and <math alttext=\"dollar sign 52\"><mo>$</mo><mn>52</mn></math>, not <math alttext=\"dollar sign 26\"><mo>$</mo><mn>26</mn></math>, for each additional day.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This function gives the cost of renting a carpet cleaner for <math alttext=\"d\"><mi>d</mi>\n</math> days if the cost is <math alttext=\"dollar sign 130\"><mo>$</mo><mn>130</mn></math>, not <math alttext=\"dollar sign 52\"><mo>$</mo><mn>52</mn></math>, for the first day and <math alttext=\"dollar sign 52\"><mo>$</mo><mn>52</mn></math>, not <math alttext=\"dollar sign 26\"><mo>$</mo><mn>26</mn></math>, for each additional day.</p>",
+    "stem": "<p style=\"text-align: left;\">The cost of renting a carpet cleaner is <math alttext=\"dollar sign 52\"><mo>$</mo><mn>52</mn>\n</math> for the first day and <math alttext=\"dollar sign 26\"><mo>$</mo><mn>26</mn>\n</math> for each additional day. Which of the following functions gives the cost <math alttext=\"upper C left parenthesis d right parenthesis\"><mi>C</mi><mfenced><mi>d</mi></mfenced></math>, in dollars, of renting the carpet cleaner for <math alttext=\"d\"><mi>d</mi>\n</math> days, where <math alttext=\"d\"><mi>d</mi>\n</math> is a positive integer?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"upper C left parenthesis d right parenthesis equals 26 d plus 26\"><mi>C</mi><mo>(</mo><mi>d</mi><mo>)</mo><mo>=</mo><mn>26</mn><mi>d</mi><mo>+</mo><mn>26</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"upper C left parenthesis d right parenthesis equals 26 d plus 52\"><mi>C</mi><mo>(</mo><mi>d</mi><mo>)</mo><mo>=</mo><mn>26</mn><mi>d</mi><mo>+</mo><mn>52</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"upper C left parenthesis d right parenthesis equals 52 d minus 26\"><mi>C</mi><mo>(</mo><mi>d</mi><mo>)</mo><mo>=</mo><mn>52</mn><mi>d</mi><mo>-</mo><mn>26</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"upper C left parenthesis d right parenthesis equals 52 d plus 78\"><mi>C</mi><mo>(</mo><mi>d</mi><mo>)</mo><mo>=</mo><mn>52</mn><mi>d</mi><mo>+</mo><mn>78</mn></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "67d63e19",
+  "skill_cd": "H.B.",
+  "score_band_range_cd": 7,
+  "skill_desc": "Linear functions",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

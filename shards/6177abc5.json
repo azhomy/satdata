@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it most effectively uses data from the table to complete the statement about video game availability. The text states that just a few games released in the past are available today and then indicates that there is a period of years from which only 14.22 percent of the games released are available. The table shows that 14.22 percent of games are still available from the years 1995&ndash;1999.</p><p>Choice A is incorrect because the years 2000&ndash;2004 are not represented in the table. Choice C is incorrect because the years 1970&ndash;1974 are not represented in the table. Choice D is incorrect because the years 1985&ndash;1989 correspond to a percentage of games still available of 15.38 percent, not 14.22 percent.</p>",
+    "stem": "<p>Which choice most effectively uses data from the table to complete the statement?</p>",
+    "stimulus": "<p><figure class=\"table\"><table class=\"gdr\"><caption style=\"caption-side: top;\"><p style=\"text-align: center;\">Video Game Availability by Initial Release Years</p></caption><thead><tr><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Initial release years</th><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Percentage of games still available</th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align: center;\">1975&ndash;1979</th><td style=\"text-align: center;\">0.89</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">1980&ndash;1984</th><td style=\"text-align: center;\">3.65</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">1985&ndash;1989</th><td style=\"text-align: center;\">15.38</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">1990&ndash;1994</th><td style=\"text-align: center;\">19.33</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">1995&ndash;1999</th><td style=\"text-align: center;\">14.22</td></tr></tbody></table></figure></p>\n<p>&nbsp;</p>\n<p>In a recent study, researchers found that relatively few video games released over the decades remain available today. For example, only 14.22 percent of games are still available that were initially released in <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>2000&ndash;2004.</p>"
+      },
+      {
+        "content": "<p>1995&ndash;1999.</p>"
+      },
+      {
+        "content": "<p>1970&ndash;1974.</p>"
+      },
+      {
+        "content": "<p>1985&ndash;1989.</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "6177abc5",
+  "skill_cd": "COE",
+  "score_band_range_cd": 1,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

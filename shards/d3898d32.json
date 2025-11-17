@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The second sentence provides more specific information about the fieldwork mentioned in the first sentence&mdash;that the paleontological digs took place in Utah, Montana, and Wyoming. Therefore, &ldquo;specifically&rdquo; fits perfectly in this context. </p><p>Choice A is incorrect. This choice uses a disagreement transition. But this sentence doesn&rsquo;t disagree with the previous sentence. Rather, this sentence agrees with and elaborates on the last sentence by providing more specifics about the fieldwork Black does. Choice B is incorrect. This choice uses a transition that indicates that an event took place after another event. But the two sentences are not describing different events&mdash;instead, this sentence gives more details about the fieldwork discussed in the first sentence. Choice D is incorrect. This choice uses a disagreement transition. But this sentence doesn&rsquo;t disagree with the previous sentence. Rather, this sentence agrees with and elaborates on the last sentence by providing more specifics about the fieldwork Black does. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Riley Black&mdash;the author of critically acclaimed books such as <em>My Beloved Brontosaurus</em> (2013)&mdash;is best known for writing about dinosaurs, but she has also conducted hands-on fieldwork. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> her fieldwork has included paleontological digs in Utah, Montana, and Wyoming, and her dinosaur fossil discoveries can be seen at places such as the Carnegie Museum of Natural History.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Regardless,&nbsp;</p>"
+      },
+      {
+        "content": "<p>Subsequently,</p>"
+      },
+      {
+        "content": "<p>Specifically,&nbsp;</p>"
+      },
+      {
+        "content": "<p>Conversely,</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "d3898d32",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 3,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

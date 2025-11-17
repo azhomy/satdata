@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer because it most logically completes the text&rsquo;s discussion of the relative appeal of different kinds of plays by Shakespeare to today&rsquo;s audiences. According to the text, Shakespeare&rsquo;s tragedies address broad themes that continue to appeal to today&rsquo;s audiences. Indeed, the text suggests that these themes are timeless, as illustrated by the example of <em>Romeo and Juliet</em>, which the text states is still read and widely performed despite being set in the Italy of Shakespeare&rsquo;s time. In contrast, the text indicates that audiences and readers may need to be familiar with several centuries of English history in order to understand Shakespeare&rsquo;s history plays. Because many theatergoers and readers are unlikely to possess such extensive historical knowledge, it follows that they are likely to find Shakespeare&rsquo;s history plays less engaging than his more accessible tragedies. </p><p>Choice B is incorrect because the text never introduces a comparison between Shakespeare&rsquo;s tragedies and twentieth-century plays, only between Shakespeare&rsquo;s tragedies and his history plays. Since twentieth-century plays aren&rsquo;t mentioned, there&rsquo;s no basis in the text for the idea that some of Shakespeare&rsquo;s tragedies are more relevant than twentieth-century plays to today&rsquo;s audiences. Choice C is incorrect. Although the text indicates that <em>Romeo and Juliet </em>is thematically accessible to today&rsquo;s audiences, it doesn&rsquo;t suggest that <em>Romeo and Juliet</em> is more accessible than Shakespeare&rsquo;s other tragedies. Rather, the text presents <em>Romeo and Juliet </em>as an example to support the idea that Shakespeare&rsquo;s tragedies hold continued appeal for today&rsquo;s readers and theatergoers. Choice D is incorrect. Although experts in English history would likely possess the knowledge needed to understand Shakespeare&rsquo;s history plays, the text never mentions such experts or suggests that they would enjoy the history plays more than Shakespeare&rsquo;s other works. </p>",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>Many of William Shakespeare&rsquo;s tragedies address broad themes that still appeal to today&rsquo;s audiences. For instance, <em>Romeo and Juliet</em>, which is set in the Italy of Shakespeare&rsquo;s time, tackles the themes of parents versus children and love versus hate, and the play continues to be read and produced widely around the world. But understanding Shakespeare&rsquo;s so-called history plays can require a knowledge of several centuries of English history. Consequently, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>many theatergoers and readers today are likely to find Shakespeare&rsquo;s history plays less engaging than the tragedies.</p>"
+      },
+      {
+        "content": "<p>some of Shakespeare&rsquo;s tragedies are more relevant to today&rsquo;s audiences than twentieth-century plays.</p>"
+      },
+      {
+        "content": "<p><em>Romeo and Juliet </em>is the most thematically accessible of all Shakespeare&rsquo;s tragedies.</p>"
+      },
+      {
+        "content": "<p>experts in English history tend to prefer Shakespeare&rsquo;s history plays to his other works.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "a68fd3e7",
+  "skill_cd": "INF",
+  "score_band_range_cd": 6,
+  "skill_desc": "Inferences",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

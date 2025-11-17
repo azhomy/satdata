@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. It's given that the equation <math alttext=\"40 x plus 20 y equals 160\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>40</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mrow>\n\t\t\t<mn>20</mn>\n\t\t\t<mi>y</mi>\n\t\t</mrow>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>160</mn>\n</mrow>\n</math> represents the number of sweaters, <math alttext=\"x\"><mi>x</mi>\n</math>, and the number of shirts, <math alttext=\"y\"><mi>y</mi>\n</math>, that Yesenia purchased for <math alttext=\"dollar sign 160\"><mo>$</mo><mn>160</mn></math>. If Yesenia purchased <math alttext=\"2\"><mn>2</mn>\n</math> sweaters, the number of shirts she purchased can be calculated by substituting <math alttext=\"2\"><mn>2</mn>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> in the given equation, which yields <math alttext=\"40 left parenthesis 2 right parenthesis plus 20 y equals 160\"><mn>40</mn><mfenced><mn>2</mn></mfenced><mo>+</mo><mn>20</mn><mi>y</mi><mo>=</mo><mn>160</mn></math>, or <math alttext=\"80 plus 20 y equals 160\"><mn>80</mn><mo>+</mo><mn>20</mn><mi>y</mi><mo>=</mo><mn>160</mn></math>. Subtracting <math alttext=\"80\"><mn>80</mn>\n</math> from both sides of this equation yields <math alttext=\"20 y equals 80\"><mrow>\n\t<mrow>\n\t\t<mn>20</mn>\n\t\t<mi>y</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>80</mn>\n</mrow>\n</math>. Dividing both sides of this equation by <math alttext=\"20\"><mn>20</mn>\n</math> yields <math alttext=\"y equals 4\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mn>4</mn>\n</mrow>\n</math>. Therefore, if Yesenia purchased <math alttext=\"2\"><mn>2</mn>\n</math> sweaters, she purchased <math alttext=\"4\"><mn>4</mn>\n</math> shirts.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect. This is the number of shirts Yesenia purchased if she purchased <math alttext=\"0\"><mn>0</mn>\n</math> sweaters.</p>\n<p>Choice D is incorrect. This is the price, in dollars, for each sweater, not the number of shirts Yesenia purchased.&nbsp;</p>",
+    "stem": "<p style=\"text-align: left;\">The equation <math alttext=\"40 x plus 20 y equals 160\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>40</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mrow>\n\t\t\t<mn>20</mn>\n\t\t\t<mi>y</mi>\n\t\t</mrow>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>160</mn>\n</mrow>\n</math> represents the number of sweaters, <math alttext=\"x\"><mi>x</mi>\n</math>, and number of shirts, <math alttext=\"y\"><mi>y</mi>\n</math>, that Yesenia purchased for <math alttext=\"dollar sign 160\"><mo>$</mo><mn>160</mn></math>. If Yesenia purchased <math alttext=\"2\"><mn>2</mn>\n</math> sweaters, how many shirts did she purchase? &nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"3\"><mn>3</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"4\"><mn>4</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"8\"><mn>8</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"40\"><mn>40</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "52a8ef85",
+  "skill_cd": "H.C.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Linear equations in two variables",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

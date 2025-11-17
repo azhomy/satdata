@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. Since <math alttext=\"1\"><mn>1</mn>\n</math> yard is equal to <math alttext=\"3\"><mn>3</mn>\n</math> feet, <math alttext=\"64\"><mn>64</mn>\n</math> yards is equal to <math alttext=\"64 yards left parenthesis StartFraction 3 feet Over 1 yard EndFraction right parenthesis\"><mn>64</mn><mo>&nbsp;</mo><mtext>yards</mtext><mfenced><mfrac><mrow><mn>3</mn><mo>&nbsp;</mo><mtext>feet</mtext></mrow><mrow><mn>1</mn><mo>&nbsp;</mo><mtext>yard</mtext></mrow></mfrac></mfenced></math>, or <math alttext=\"192\"><mn>192</mn>\n</math> feet. It follows that <math alttext=\"64\"><mn>64</mn>\n</math> yards per second is equivalent to <math alttext=\"192\"><mn>192</mn>\n</math> feet per second. Therefore, the object's speed is <math alttext=\"192\"><mn>192</mn>\n</math> feet per second.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. A speed of <math alttext=\"61\"><mn>61</mn>\n</math> feet per second is equivalent to&nbsp;<math alttext=\"StartFraction 61 Over 3 EndFraction\"><mfrac><mn>61</mn><mn>3</mn></mfrac></math>, not <math alttext=\"64\"><mn>64</mn>\n</math>, yards per second.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. A speed of <math alttext=\"67\"><mn>67</mn>\n</math> feet per second is equivalent to&nbsp;<math alttext=\"StartFraction 67 Over 3 EndFraction\"><mfrac><mn>67</mn><mn>3</mn></mfrac></math>, not <math alttext=\"64\"><mn>64</mn>\n</math>, yards per second.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. A speed of <math alttext=\"94\"><mn>94</mn>\n</math> feet per second is equivalent to&nbsp;<math alttext=\"StartFraction 94 Over 3 EndFraction\"><mfrac><mn>94</mn><mn>3</mn></mfrac></math>, not <math alttext=\"64\"><mn>64</mn>\n</math>, yards per second.</p>",
+    "stem": "<p>An object's speed is <math alttext=\"64 yards\"><mrow><mn>64</mn></mrow><mo>&#160;</mo><mtext>yards</mtext></math> per second. What is the object's speed, in <span style=\"text-decoration: underline;\">feet</span> per second? <math alttext=\"left parenthesis 1 yard  equals 3 feet right parenthesis\"><mfenced><mrow><mn>1</mn><mo>&#160;</mo><mtext>yard</mtext><mo>=</mo><mn>3</mn><mo>&#160;</mo><mtext>feet</mtext></mrow></mfenced></math></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"61\"><mn>61</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"67\"><mn>67</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"94\"><mn>94</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"192\"><mn>192</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "c47256ca",
+  "skill_cd": "Q.A.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Ratios, rates, proportional relationships, and units",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

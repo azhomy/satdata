@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. If a number from the data set is selected at random, the probability of selecting a negative number is the count of negative numbers in the data set divided by the total count of numbers in the data set. It's given that a data set of three numbers is shown. It follows that the total count of numbers in the data set is <math alttext=\"3\"><mn>3</mn>\n</math>. In the data set shown, <math alttext=\"negative 13\"><mrow>\n\t<mo>-</mo>\n\t<mn>13</mn>\n</mrow>\n</math> is the only negative number. It follows that the count of negative numbers in the data set is <math alttext=\"1\"><mn>1</mn>\n</math>. Therefore, if a number from the data set is selected at random, the probability of selecting a negative number is <math alttext=\"one third\"><mfrac><mn>1</mn><mn>3</mn></mfrac></math>.</p>\n<p>Choice A is incorrect. This is the probability of selecting a negative number from a data set that doesn&rsquo;t contain any negative numbers.</p>\n<p>Choice C is incorrect. This is the probability of selecting a positive number, not a negative number, from the data set.</p>\n<p>Choice D is incorrect. This is the probability of selecting a negative number from a data set that contains only negative numbers.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"negative 13\"><mo>-</mo><mn>13</mn>\n</math>, <math alttext=\"4\"><mn>4</mn>\n</math>, <math alttext=\"23\"><mn>23</mn>\n</math></p>\n<p style=\"text-align: left;\">A data set of three numbers is shown. If a number from this data set is selected at random, what is the probability of selecting a negative number?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"0\"><mn>0</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"one third\"><mfrac>\n\t<mn>1</mn>\n\t<mn>3</mn>\n</mfrac>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"two thirds\"><mfrac>\n\t<mn>2</mn>\n\t<mn>3</mn>\n</mfrac>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"1\"><mn>1</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "0a99e5bb",
+  "skill_cd": "Q.E.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Probability and conditional probability",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

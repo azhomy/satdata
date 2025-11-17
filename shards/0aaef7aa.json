@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is correct. It's given that <math alttext=\"p left parenthesis n right parenthesis equals 7 n cubed\"><mi>p</mi><mfenced><mi>n</mi></mfenced><mo>=</mo><mn>7</mn><msup><mi>n</mi><mn>3</mn></msup></math>. Substituting <math alttext=\"56\"><mn>56</mn>\n</math> for <math alttext=\"p left parenthesis n right parenthesis\"><mi>p</mi><mfenced><mi>n</mi></mfenced></math> in this equation yields <math alttext=\"56 equals 7 n cubed\"><mn>56</mn><mo>=</mo><mn>7</mn><msup><mi>n</mi><mn>3</mn></msup></math>. Dividing each side of this equation by <math alttext=\"7\"><mn>7</mn>\n</math> yields <math alttext=\"8 equals n cubed\"><mn>8</mn><mo>=</mo><msup><mi>n</mi><mn>3</mn></msup></math>. Taking the cube root of each side of this equation yields <math alttext=\"2 equals n\"><mn>2</mn><mo>=</mo><mi>n</mi></math>. Therefore, when <math alttext=\"p left parenthesis n right parenthesis\"><mi>p</mi><mfenced><mi>n</mi></mfenced></math> is equal to <math alttext=\"56\"><mn>56</mn>\n</math>, the value of <math alttext=\"n\"><mi>n</mi>\n</math> is <math alttext=\"2\"><mn>2</mn>\n</math>.</p>\n<p>Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p>The function <math alttext=\"p\"><mi>p</mi>\n</math> is defined by <math alttext=\"p left parenthesis n right parenthesis equals 7 n cubed\"><mi>p</mi><mfenced><mi>n</mi></mfenced><mo>=</mo><mrow><mn>7</mn></mrow><msup><mi>n</mi><mrow><mn>3</mn></mrow></msup></math>. What is the value of <math alttext=\"n\"><mi>n</mi>\n</math> when <math alttext=\"p left parenthesis n right parenthesis\"><mi>p</mi><mo>(</mo><mi>n</mi><mo>)</mo></math> is equal to <math alttext=\"56\"><mn>56</mn>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"2\"><mn>2</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"eight thirds\"><mfrac>\n\t<mn>8</mn>\n\t<mn>3</mn>\n</mfrac>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"7\"><mn>7</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"8\"><mn>8</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "0aaef7aa",
+  "skill_cd": "P.C.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Nonlinear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": false
+}

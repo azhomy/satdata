@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. If the object travels <math alttext=\"108\"><mn>108</mn>\n</math> centimeters at a speed of <math alttext=\"12\"><mn>12</mn>\n</math> centimeters per second, the time of travel can be determined by dividing the total distance by the speed. This results in <math alttext=\"StartFraction 108 centimeters Over 12 centimeters slash second EndFraction\"><mfrac><mrow><mn>108</mn><mo>&nbsp;</mo><mtext>centimeters</mtext></mrow><mrow><mn>12</mn><mo>&nbsp;</mo><mtext>centimeters</mtext><mo>/</mo><mtext>second</mtext></mrow></mfrac></math>, which is <math alttext=\"9\"><mn>9</mn>\n</math> seconds.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">An object travels at a constant speed of <math alttext=\"12\"><mn>12</mn>\n</math> centimeters per second. At this speed, what is the time, in seconds, that it would take for the object to travel <math alttext=\"108\"><mn>108</mn>\n</math> centimeters?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"9\"><mn>9</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"96\"><mn>96</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"120\"><mn>120</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"972\"><mn>972</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "7cd1c6db",
+  "skill_cd": "Q.A.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Ratios, rates, proportional relationships, and units",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": false
+}

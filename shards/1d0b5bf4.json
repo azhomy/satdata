@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of Nikki Grimes&rsquo;s poetry collection <em>One Last Word</em>. The text explains that Grimes used a writing method called the golden shovel to create the poems in her book. According to the text, the method involves basing a new poem on a line from an existing poem. The text then mentions Langston Hughes and Georgia Douglas Johnson as examples of important Black poets whose lines of poetry form the basis of Grimes&rsquo;s poems. The text goes on to say that this writing method is difficult and that the resulting poems can be awkward, but reviewers have positively reviewed Grimes&rsquo;s book. If the reviewers of <em>One Last Word</em> specifically note that the work is a &ldquo;beautiful and powerful tribute to the poets who inspired it,&rdquo; then they must have appreciated how Grimes used the golden shovel method to pay tribute to other poets. This suggests that Grimes was successful in using the golden shovel method to achieve her goal of honoring Black poets in her book. </p><p>Choice A is incorrect because the reaction suggests that most reviewers did understand Grimes&rsquo;s goal for her book. According to the text, the reviewers noted that the poems in her book were a &ldquo;beautiful and powerful tribute to the poets who inspired it.&rdquo; Earlier, the text claims that Grimes intended the poems &ldquo;to honor important Black poets of the past,&rdquo; so in their praise of her book, the reviewers clearly indicated that they understood Grimes&rsquo;s goal. Choice C is incorrect. Although it&rsquo;s likely that Grimes sought to honor Hughes and Johnson in her book of poetry because they&rsquo;re among her favorite poets, this fact isn&rsquo;t suggested by the reviewers&rsquo; positive reaction to her book. Instead, the reaction suggests that Grimes was successful in her use of the golden shovel method.&nbsp;Choice D is incorrect because the text doesn&rsquo;t discuss whether other writers were inspired by Grimes to use the golden shovel method in their poetry. The text mentions the poets Hughes and Johnson as examples of poets honored in Grimes&rsquo;s book and describes reviewers&rsquo; positive reception of her book, but it doesn&rsquo;t detail Grimes&rsquo;s impact on other writers. </p>",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>To create the poems in her 2017 collection <em>One Last Word</em>, poet Nikki Grimes used a writing method called the golden shovel. This method often involves choosing a line from an existing poem and then using each word from that line as the last word of each line in a new poem. Grimes wanted the poems in <em>One Last Word</em> to honor important Black poets of the past, so she chose lines by poets such as Langston Hughes and Georgia Douglas Johnson. Writing in this way can be challenging and might seem as though it would produce awkward poems. However, reviewers praised <em>One Last Word</em> as a beautiful and powerful tribute to the poets who inspired it. This reaction suggests that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>most reviewers didn&rsquo;t understand Grimes&rsquo;s goal for <em>One Last Word</em>.</p>"
+      },
+      {
+        "content": "<p>Grimes successfully used the golden shovel method to achieve her goal for <em>One Last Word</em>.</p>"
+      },
+      {
+        "content": "<p>Langston Hughes and Georgia Douglas Johnson are two of Grimes&rsquo;s favorite poets.</p>"
+      },
+      {
+        "content": "<p>Grimes inspired many other writers to create poems using the golden shovel method.</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "1d0b5bf4",
+  "skill_cd": "INF",
+  "score_band_range_cd": 3,
+  "skill_desc": "Inferences",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

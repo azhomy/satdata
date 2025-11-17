@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. It's given that Ty plans to walk at an average speed of <math alttext=\"4\"><mn>4</mn>\n</math> kilometers per hour. The number of kilometers Ty will walk is determined by the expression <math alttext=\"4 s\"><mrow>\n\t<mn>4</mn>\n\t<mi>s</mi>\n</mrow>\n</math>, where <math alttext=\"s\"><mi>s</mi>\n</math> is the number of hours Ty walks. The given goal of at least <math alttext=\"24\"><mn>24</mn>\n</math> kilometers means that the inequality <math alttext=\"4 s greater than or equals 24\"><mn>4</mn><mi>s</mi><mo>≥</mo><mn>24</mn></math> represents the situation. Dividing both sides of this inequality by <math alttext=\"4\"><mn>4</mn>\n</math> gives&nbsp;<math alttext=\"s greater than or equals 6\"><mi>s</mi><mo>≥</mo><mn>6</mn></math> , which corresponds to a minimum of <math alttext=\"6\"><mn>6</mn>\n</math> hours Ty must walk.&nbsp;</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">Ty set a goal to walk at least <math alttext=\"24\"><mn>24</mn>\n</math> kilometers every day to prepare for a multiday hike. On a certain day, Ty plans to walk at an average speed of <math alttext=\"4\"><mn>4</mn>\n</math> kilometers per hour. What is the minimum number of hours Ty must walk on that day to fulfill the daily goal?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"4\"><mn>4</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"6\"><mn>6</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"20\"><mn>20</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"24\"><mn>24</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "68f2cbaf",
+  "skill_cd": "H.E.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Linear inequalities in one or two variables",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

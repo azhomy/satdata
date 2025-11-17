@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The past tense of \"suspended\" matches the past tense of \"applied,\" which has the same subject (\"he\") and takes place in the same context: \"He applied&hellip;and [he] suspended.\"</p><p>Choice A is incorrect. The perfect infinitive \"to have suspended\" doesn&rsquo;t match the past tense of \"applied,\" and it can&rsquo;t serve as a verb on its own. These are both verbs with the same subject and in the same context, so there&rsquo;s no need to shift tenses. Choice B is incorrect. The present participle \"suspending\" doesn&rsquo;t match the past tense of \"applied,\" and it can&rsquo;t serve as a verb on its own. These are both verbs with the same subject and in the same context, so there&rsquo;s no need to shift tenses. Choice C is incorrect. The infinitive \"to suspend\" doesn&rsquo;t match the past tense of \"applied,\" and it can&rsquo;t serve as a verb on its own. These are both verbs with the same subject and in the same context, so there&rsquo;s no need to shift tenses.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In the late 1960s, inspired in part by the sight of laundry hanging on a clothesline, African American abstract painter Sam Gilliam began to create his iconic &ldquo;Drape&rdquo; paintings. He applied bold, saturated hues to large canvases and <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> them from ceilings or walls, causing the drooping fabric to cascade in dramatic loops and curves.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>to have suspended</p>"
+      },
+      {
+        "content": "<p>suspending</p>"
+      },
+      {
+        "content": "<p>to suspend</p>"
+      },
+      {
+        "content": "<p>suspended</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "7c48a6dd",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 2,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

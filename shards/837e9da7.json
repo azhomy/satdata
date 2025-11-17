@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. It's given that <math alttext=\"f left parenthesis x right parenthesis equals StartFraction 1 Over 6 x EndFraction\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mfrac><mn>1</mn><mrow><mn>6</mn><mi>x</mi></mrow></mfrac></math>. Substituting <math alttext=\"3\"><mn>3</mn>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> in this equation yields&nbsp;<math alttext=\"f left parenthesis 3 right parenthesis equals StartFraction 1 Over 6 left parenthesis 3 right parenthesis EndFraction\"><mi>f</mi><mfenced><mn>3</mn></mfenced><mo>=</mo><mfrac><mn>1</mn><mrow><mn>6</mn><mfenced><mn>3</mn></mfenced></mrow></mfrac></math>, or&nbsp;<math alttext=\"f left parenthesis 3 right parenthesis equals one eighteenth\"><mi>f</mi><mfenced><mn>3</mn></mfenced><mo>=</mo><mfrac><mn>1</mn><mn>18</mn></mfrac></math>. Therefore, when <math alttext=\"x equals 3\"><mrow>\n\t<mi>x</mi>\n\t<mo>=</mo>\n\t<mn>3</mn>\n</mrow>\n</math>, the value of <math alttext=\"f left parenthesis x right parenthesis\"><mi>f</mi><mfenced><mi>x</mi></mfenced></math> is&nbsp;<math alttext=\"one eighteenth\"><mfrac><mn>1</mn><mn>18</mn></mfrac></math>.</p>\n<p>Choice A is incorrect. This is the value of <math alttext=\"f left parenthesis x right parenthesis\"><mi>f</mi><mfenced><mi>x</mi></mfenced></math> when <math alttext=\"x equals 0.5\"><mi>x</mi><mo>=</mo><mn>0.5</mn></math>.</p>\n<p>Choice B is incorrect. This is the value of <math alttext=\"f left parenthesis x right parenthesis\"><mi>f</mi><mfenced><mi>x</mi></mfenced></math> when <math alttext=\"x equals 1\"><mrow>\n\t<mi>x</mi>\n\t<mo>=</mo>\n\t<mn>1</mn>\n</mrow>\n</math>.&nbsp;</p>\n<p>Choice C is incorrect. This is the value of <math alttext=\"f left parenthesis x right parenthesis\"><mi>f</mi><mfenced><mi>x</mi></mfenced></math> when <math alttext=\"x equals 1.5\"><mi>x</mi><mo>=</mo><mn>1.5</mn></math>.</p>",
+    "stem": "<p>The function <math alttext=\"f\"><mi>f</mi>\n</math> is defined by <math alttext=\"f left parenthesis x right parenthesis equals StartFraction 1 Over 6 x EndFraction\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mfrac><mn>1</mn><mrow><mn>6</mn><mi>x</mi></mrow></mfrac></math>. What is the value of <math alttext=\"f left parenthesis x right parenthesis\"><mi>f</mi><mfenced><mi>x</mi></mfenced></math> when <math alttext=\"x equals 3\"><mrow>\n\t<mi>x</mi>\n\t<mo>=</mo>\n\t<mn>3</mn>\n</mrow>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"one third\"><mfrac>\n\t<mn>1</mn>\n\t<mn>3</mn>\n</mfrac>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"one sixth\"><mfrac>\n\t<mn>1</mn>\n\t<mn>6</mn>\n</mfrac>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"one ninth\"><mfrac>\n\t<mn>1</mn>\n\t<mn>9</mn>\n</mfrac>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"one eighteenth\"><mfrac>\n\t<mn>1</mn>\n\t<mn>18</mn>\n</mfrac>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "837e9da7",
+  "skill_cd": "P.C.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Nonlinear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

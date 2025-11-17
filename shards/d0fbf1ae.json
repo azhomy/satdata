@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The text says that corals produce bright colors to block sunlight and encourage algae to recolonize after &ldquo;an environmental stressor.&rdquo; From this, we can infer that corals that produce bright colors have probably been subjected to an environmental stressor. </p><p>Choice B is incorrect. The text says that corals produce bright colors to block intense sunlight, which protects the light-sensitive algae that keep the coral healthy. In other words, bright colors make the coral&rsquo;s health less vulnerable to intense sunlight. Choice C is incorrect. The text says that corals produce bright colors to encourage algae to recolonize, not that they have recovered without the assistance of algae colonies. Choice D is incorrect. The text never compares the likelihood of differently colored corals surviving without algae colonies. </p>",
+    "stem": "<p>What does the text most strongly suggest about corals that produce bright colors?</p>",
+    "stimulus": "<p>Algae living within the tissues of corals play a critical role in keeping corals, and the marine ecosystems they are part of, thriving. Some coral species appear brown in color when healthy due to the algae colonies living in their tissues. In the event of an environmental stressor, the algae can die or be expelled, causing the corals to appear white. To recover the algae, the bleached corals then begin to produce bright colors, which block intense sunlight, encouraging the light-sensitive algae to recolonize the corals.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>These corals have likely been subjected to stressful environmental conditions.</p>"
+      },
+      {
+        "content": "<p>These corals are likely more vulnerable to exposure from intense sunlight than white corals are.</p>"
+      },
+      {
+        "content": "<p>These corals have likely recovered from an environmental event without the assistance of algae colonies.</p>"
+      },
+      {
+        "content": "<p>These corals are more likely to survive without algae colonies than brown corals are.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "d0fbf1ae",
+  "skill_cd": "CID",
+  "score_band_range_cd": 6,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

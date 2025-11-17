@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The first sentence makes the claim that using grime-eating bacteria has led to &ldquo;impressive results.&rdquo; This sentence supports that claim by describing the specific findings of the biologists&rsquo; experimentation. The transition &ldquo;in many cases&rdquo; fits the context perfectly. </p><p>Choice A is incorrect. This choice uses a disagreement transition. But this sentence actually agrees with the previous sentence. Both claim that grime-eating bacteria are better at cleaning artworks than chemicals. Choice C is incorrect. This choice uses a cause-and-effect transition, which doesn&rsquo;t make sense in context. The fact that the results of the experimentation have been impressive overall doesn&rsquo;t cause the bacteria to have proven more effective. Choice D is incorrect. This choice uses a transition that indicates the addition of a new idea. But this sentence doesn&rsquo;t introduce a new idea. Instead, it elaborates on the same idea laid out in the previous sentence by describing the &ldquo;impressive results&rdquo; in more detail. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>For years, biologists have experimented with using grime-eating bacteria rather than harsh chemicals to clean artworks, and results have been impressive overall. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> these bacterial strains&mdash;which can metabolize centuries&rsquo; worth of oil, glue, dirt, and other surface impurities without creating harmful byproducts&mdash;have proven more effective than traditional chemical cleaning methods.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>However,</p>"
+      },
+      {
+        "content": "<p>In many cases,</p>"
+      },
+      {
+        "content": "<p>As a result,</p>"
+      },
+      {
+        "content": "<p>Additionally,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "326017ce",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 5,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

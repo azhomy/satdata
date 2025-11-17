@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because as used in the text, &ldquo;receiving&rdquo; most nearly means hearing, or perceiving sound. The text describes Mr. Spring Fragrance as he reads a newspaper, focusing on his eyes and ears. While his eyes look at the newspaper, he is unwillingly distracted by words coming through a nearby open window (that is, &ldquo;his ears could not help receiving the words&rdquo;). The words are being perceived specifically by his ears and not his eyes, and ears are the organs of sense with which one hears, so therefore Mr. Spring Fragrance is hearing the words through the open window. </p><p>Choice A is incorrect because there is no indication in the text that Mr. Spring Fragrance is denying, or refusing the truth of, the words coming to him through the window. He is merely distracted by them. Choice B is incorrect because it wouldn&rsquo;t make sense to say that Mr. Spring Fragrance&rsquo;s ears couldn&rsquo;t help entering, or coming into, the words coming to him through the window. Instead, the text indicates that the opposite occurs: that is, when Mr. Spring Fragrance hears the words, they enter his ears, but his ears don&rsquo;t enter the words. Choice C is incorrect because it doesn&rsquo;t make sense in this context to think of Mr. Spring Fragrance as carrying the words coming to him through the window, even though the word &ldquo;carry&rdquo; can have a number of different meanings depending on context: for example, he is not lifting them, he is not supporting them, and he is not accepting blame for them (as one &ldquo;carries the blame&rdquo; for a mistake). </p>",
+    "stem": "<p>As used in the text, what does the word &ldquo;receiving&rdquo; most nearly mean?</p>",
+    "stimulus": "<p>The following text is adapted from Sui Sin Far&rsquo;s 1912 short story &ldquo;Mrs. Spring Fragrance.&rdquo; Mr. and Mrs. Spring Fragrance immigrated to the United States from China.</p>\n<blockquote>\n<p>Mrs. Spring Fragrance was unaware that Mr. Spring Fragrance, tired with the day&rsquo;s business, had thrown himself down on the bamboo settee on the veranda, and that although his eyes were engaged in scanning the pages of the&nbsp;<em>Chinese World</em>, his ears could not help <span role=\"region\" aria-label=\"Referenced Content\"><u>receiving</u></span> the words which were borne to him through the open window.</p>\n</blockquote>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Denying</p>"
+      },
+      {
+        "content": "<p>Entering</p>"
+      },
+      {
+        "content": "<p>Carrying</p>"
+      },
+      {
+        "content": "<p>Hearing</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "4480fae9",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 2,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

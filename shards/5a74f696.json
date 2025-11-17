@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice C is correct. It's given that <math alttext=\"t\"><mi>t</mi>\n</math> represents the number of years since the account was opened. Therefore, <math alttext=\"StartFraction t Over 10 EndFraction\"><mfrac><mi>t</mi><mn>10</mn></mfrac></math> represents the number of <math alttext=\"10\"><mn>10</mn>\n</math>-year periods since the account was opened. Since the value of the account doubles during each of these <math alttext=\"10\"><mn>10</mn>\n</math>-year periods, the value of the account can be found by multiplying the initial value by <math alttext=\"StartFraction t Over 10 EndFraction\"><mfrac><mi>t</mi><mn>10</mn></mfrac></math> factors of <math alttext=\"2\"><mn>2</mn>\n</math>. This is equivalent to <math alttext=\"2 Superscript StartFraction t Over 10 EndFraction\"><msup><mn>2</mn><mfrac><mi>t</mi><mn>10</mn></mfrac></msup></math>. It's given that the initial value of the account is <math alttext=\"dollar sign 890\"><mo>$</mo><mn>890</mn></math>. Therefore, the value of the account <math alttext=\"upper M left parenthesis t right parenthesis\"><mi>M</mi><mfenced><mi>t</mi></mfenced></math>, in dollars, <math alttext=\"t\"><mi>t</mi>\n</math> years after the account was opened can be represented by <math alttext=\"upper M left parenthesis t right parenthesis equals 890 left parenthesis 2 right parenthesis Superscript StartFraction t Over 10 EndFraction\"><mi>M</mi><mfenced><mi>t</mi></mfenced><mo>=</mo><mn>890</mn><msup><mfenced><mn>2</mn></mfenced><mfrac><mi>t</mi><mn>10</mn></mfrac></msup></math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This equation represents the value of an account if the value of the account halves, not doubles, every <math alttext=\"10\"><mn>10</mn>\n</math> years.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This equation represents the value of an account if the value of the account decreases by <math alttext=\"90 percent sign\"><mn>90</mn><mo>%</mo></math>, not doubles, every <math alttext=\"2\"><mn>2</mn>\n</math>, not <math alttext=\"10\"><mn>10</mn>\n</math>, years.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This equation represents the value of an account if the value of the account increases by a factor of <math alttext=\"10\"><mn>10</mn>\n</math>, not doubles, every <math alttext=\"2\"><mn>2</mn>\n</math>, not <math alttext=\"10\"><mn>10</mn>\n</math>, years.</p>",
+    "stem": "<p style=\"text-align: left;\">An investment account was opened with an initial value of <math alttext=\"dollar sign 890\"><mo>$</mo><mn>890</mn></math>. The value of the account doubled every <math alttext=\"10\"><mn>10</mn>\n</math> years. Which equation represents the value of the account <math alttext=\"upper M left parenthesis t right parenthesis\"><mi>M</mi><mfenced><mi>t</mi></mfenced></math>, in dollars, <math alttext=\"t\"><mi>t</mi>\n</math> years after the account was opened?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"upper M left parenthesis t right parenthesis equals 890 left parenthesis one half right parenthesis Superscript StartFraction t Over 10 EndFraction\"><mi>M</mi><mfenced><mi>t</mi></mfenced><mo>=</mo><mn>890</mn><msup><mfenced><mfrac><mn>1</mn><mn>2</mn></mfrac></mfenced><mfrac><mi>t</mi><mn>10</mn></mfrac></msup></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"upper M left parenthesis t right parenthesis equals 890 left parenthesis one tenth right parenthesis Superscript StartFraction t Over 2 EndFraction\"><mi>M</mi><mfenced><mi>t</mi></mfenced><mo>=</mo><mn>890</mn><msup><mfenced><mfrac><mn>1</mn><mn>10</mn></mfrac></mfenced><mfrac><mi>t</mi><mn>2</mn></mfrac></msup></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"upper M left parenthesis t right parenthesis equals 890 left parenthesis 2 right parenthesis Superscript StartFraction t Over 10 EndFraction\"><mi>M</mi><mfenced><mi>t</mi></mfenced><mo>=</mo><mn>890</mn><msup><mfenced><mn>2</mn></mfenced><mfrac><mi>t</mi><mn>10</mn></mfrac></msup></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"upper M left parenthesis t right parenthesis equals 890 left parenthesis 10 right parenthesis Superscript StartFraction t Over 2 EndFraction\"><mi>M</mi><mfenced><mi>t</mi></mfenced><mo>=</mo><mn>890</mn><msup><mfenced><mn>10</mn></mfenced><mfrac><mi>t</mi><mn>2</mn></mfrac></msup></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "5a74f696",
+  "skill_cd": "P.C.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Nonlinear functions",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

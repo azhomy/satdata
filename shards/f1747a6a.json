@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is correct. The sum of the angle measures of a triangle is <math alttext=\"180 degree\"><mn>180</mn><mo>°</mo></math>. Adding the measures of angles <math alttext=\"upper B\"><mi>B</mi>\n</math> and <math alttext=\"upper C\"><mi>C</mi>\n</math> gives <math alttext=\"52 plus 17 equals 69 degree\"><mn>52</mn><mo>+</mo><mn>17</mn><mo>=</mo><mn>69</mn><mo>°</mo></math>. Therefore, the measure of angle <math alttext=\"upper A\"><mi>A</mi>\n</math> is <math alttext=\"180 minus 69 equals 111 degree\"><mn>180</mn><mo>-</mo><mn>69</mn><mo>=</mo><mn>111</mn><mo>°</mo></math>.</p>\n<p>Choice A is incorrect and may result from subtracting the sum of the measures of angles <math alttext=\"upper B\"><mi>B</mi>\n</math> and <math alttext=\"upper C\"><mi>C</mi>\n</math> from <math alttext=\"90 degree\"><mn>90</mn><mo>°</mo></math>, instead of from <math alttext=\"180 degree\"><mn>180</mn><mo>°</mo></math>.</p>\n<p>Choice B is incorrect and may result from subtracting the measure of angle <math alttext=\"upper C\"><mi>C</mi>\n</math> from the measure of angle <math alttext=\"upper B\"><mi>B</mi>\n</math>.</p>\n<p>Choice C is incorrect and may result from adding the measures of angles <math alttext=\"upper B\"><mi>B</mi>\n</math> and <math alttext=\"upper C\"><mi>C</mi>\n</math> but not subtracting the result from <math alttext=\"180 degree\"><mn>180</mn><mo>°</mo></math>.</p>",
+    "stem": "<p style=\"text-align: left;\">In triangle <math alttext=\"upper A upper B upper C\"><mrow>\n\t<mi>A</mi>\n\t<mi>B</mi>\n\t<mi>C</mi>\n</mrow>\n</math>, the measure of angle <math alttext=\"upper B\"><mi>B</mi>\n</math> is <math alttext=\"52 degree\"><mrow><mn>52</mn></mrow><mo>&#176;</mo></math> and the measure of angle <math alttext=\"upper C\"><mi>C</mi>\n</math> is <math alttext=\"17 degree\"><mrow><mn>17</mn></mrow><mo>&#176;</mo></math>. What is the measure of angle <math alttext=\"upper A\"><mi>A</mi>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"21 degree\"><mn>21</mn>\n<mo>&#176;</mo></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"35 degree\"><mn>35</mn>\n<mo>&#176;</mo></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"69 degree\"><mn>69</mn>\n<mo>&#176;</mo></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"111 degree\"><mn>111</mn>\n<mo>&#176;</mo></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "f1747a6a",
+  "skill_cd": "S.B.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Lines, angles, and triangles",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": false
+}

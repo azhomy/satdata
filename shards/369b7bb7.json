@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice C is correct. It&rsquo;s given that the function <math alttext=\"g\"><mi>g</mi>\n</math> is defined by <math alttext=\"g left parenthesis x right parenthesis equals StartRoot 8 x plus 1 EndRoot\"><mi>g</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><msqrt><mn>8</mn><mi>x</mi><mo>+</mo><mn>1</mn></msqrt></math>. Substituting <math alttext=\"3\"><mn>3</mn>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> in the given function yields <math alttext=\"g left parenthesis 3 right parenthesis equals StartRoot 8 left parenthesis 3 right parenthesis plus 1 EndRoot\"><mi>g</mi><mfenced><mn>3</mn></mfenced><mo>=</mo><msqrt><mn>8</mn><mfenced><mn>3</mn></mfenced><mo>+</mo><mn>1</mn></msqrt></math>, which is equivalent to <math alttext=\"g left parenthesis 3 right parenthesis equals StartRoot 25 EndRoot\"><mi>g</mi><mfenced><mn>3</mn></mfenced><mo>=</mo><msqrt><mn>25</mn></msqrt></math>, or <math alttext=\"g left parenthesis 3 right parenthesis equals 5\"><mi>g</mi><mfenced><mn>3</mn></mfenced><mo>=</mo><mn>5</mn></math>. Therefore, the value of <math alttext=\"g left parenthesis 3 right parenthesis\"><mi>g</mi><mfenced><mn>3</mn></mfenced></math> is <math alttext=\"5\"><mn>5</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is the value of <math alttext=\"8 left parenthesis 3 right parenthesis plus 1\"><mn>8</mn><mfenced><mn>3</mn></mfenced><mo>+</mo><mn>1</mn></math>, not <math alttext=\"StartRoot 8 left parenthesis 3 right parenthesis plus 1 EndRoot\"><msqrt><mn>8</mn><mfenced><mn>3</mn></mfenced><mo>+</mo><mn>1</mn></msqrt></math>.</p>",
+    "stem": "<p style=\"text-align: left;\">The function <math alttext=\"g\"><mi>g</mi>\n</math> is defined by&nbsp;<math alttext=\"g left parenthesis x right parenthesis equals StartRoot 8 x plus 1 EndRoot\"><mi>g</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><msqrt><mrow><mn>8</mn></mrow><mi>x</mi><mo>+</mo><mrow><mn>1</mn></mrow></msqrt></math>. What is the value of&nbsp;<math alttext=\"g left parenthesis 3 right parenthesis\"><mi>g</mi><mfenced><mrow><mn>3</mn></mrow></mfenced></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"five eighths\"><mfrac>\n\t<mn>5</mn>\n\t<mn>8</mn>\n</mfrac>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"StartFraction 25 Over 8 EndFraction\"><mfrac>\n\t<mn>25</mn>\n\t<mn>8</mn>\n</mfrac>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"5\"><mn>5</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"25\"><mn>25</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "369b7bb7",
+  "skill_cd": "P.C.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Nonlinear functions",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

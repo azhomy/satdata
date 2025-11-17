@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The passage tells us that the declaration was written in a language important to European diplomacy but not most Haitians, states that the declaration included \"a reassurance to the United States,\" and made implicit references to colonies in the Americas. Because of the messages within the declaration that were largely irrelevant to the Haitian people, we can assume that the Haitian people were not the only audience for this document.</p><p>Choice A is incorrect. There&rsquo;s no mention in the passage of similar documents in other countries, so there&rsquo;s no basis for this inference. Choice B is incorrect. Although there&rsquo;s an implicit reference to European governments when the passage discusses how the declaration was written in French, \"which was used throughout Europe as the language of international diplomacy,\" there is no discussion of the French government&rsquo;s response to the declaration. Therefore, there&rsquo;s no basis for this inference. Choice C is incorrect. The passage doesn&rsquo;t mention the popularity of the revolution and declaration among the Haitian people, so there&rsquo;s no basis for this inference.</p>",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>The Haitian Declaration of Independence was issued in 1804, bringing to an end the revolution against colonial France that began in 1791. Written in French, which was not the first language of most Haitians but which was used throughout Europe as the language of international diplomacy, the declaration notes that Haiti will not bring rebellion to other Caribbean nations, promises to respect the sovereignty of its neighbors&mdash;widely understood as a reassurance to the United States&mdash;and sets up Haiti as an example for future struggles against colonizers (an implicit reference to the many colonies then found in the Americas). So even though the declaration is explicitly addressed to the Haitian people, it&rsquo;s reasonable to conclude that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>aspects of the declaration were modeled on similar documents from other countries.</p>"
+      },
+      {
+        "content": "<p>the French government may have been surprised by the declaration.</p>"
+      },
+      {
+        "content": "<p>many Haitian people opposed the revolution and the declaration.</p>"
+      },
+      {
+        "content": "<p>the declaration actually had several intended audiences.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "350e2336",
+  "skill_cd": "INF",
+  "score_band_range_cd": 5,
+  "skill_desc": "Inferences",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. It's given that <math alttext=\"20 percent sign\"><mn>20</mn><mo>%</mo></math> of the original number of marbles were removed from the group. Let <math alttext=\"x\"><mi>x</mi>\n</math> represent the original number of marbles in the group. It follows that <math alttext=\"StartFraction 20 Over 100 EndFraction x\"><mfrac><mn>20</mn><mn>100</mn></mfrac><mi>x</mi></math>, or <math alttext=\"0.20 x\"><mn>0.20</mn><mi>x</mi></math>, marbles were removed from the group. Therefore, <math alttext=\"x minus 0.20 x\"><mi>x</mi><mo>-</mo><mn>0.20</mn><mi>x</mi></math> marbles remained in the group. It's also given that <math alttext=\"360\"><mn>360</mn>\n</math> marbles remained in the group. Thus, <math alttext=\"x minus 0.20 x equals 360\"><mi>x</mi><mo>-</mo><mn>0.20</mn><mi>x</mi><mo>=</mo><mn>360</mn></math>, or <math alttext=\"0.80 x equals 360\"><mn>0.80</mn><mi>x</mi><mo>=</mo><mn>360</mn></math>. Dividing both sides of this equation by <math alttext=\"0.80\"><mn>0.80</mn></math> yields <math alttext=\"x equals 450\"><mrow>\n\t<mi>x</mi>\n\t<mo>=</mo>\n\t<mn>450</mn>\n</mrow>\n</math>. Substituting <math alttext=\"450\"><mn>450</mn>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> in the expression <math alttext=\"0.20 x\"><mn>0.20</mn><mi>x</mi></math> yields <math alttext=\"0.20 left parenthesis 450 right parenthesis\"><mn>0.20</mn><mo>(</mo><mn>450</mn><mo>)</mo></math>, or <math alttext=\"90\"><mn>90</mn>\n</math>. Therefore, <math alttext=\"90\"><mn>90</mn>\n</math> marbles were removed from the group.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This is <math alttext=\"20 percent sign\"><mn>20</mn><mo>%</mo></math> of the remaining number of marbles.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the original number of marbles, not the number of marbles that were removed.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">After <math alttext=\"20 percent sign\"><mn>20</mn><mo>%</mo></math> of the original number of marbles in a group were removed from the group, <math alttext=\"360\"><mn>360</mn>\n</math> marbles remained in the group. How many marbles were removed from the group?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"72\"><mn>72</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"90\"><mn>90</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"450\"><mn>450</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"1,800\"><mn>1,800</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "2afd3cec",
+  "skill_cd": "Q.B.",
+  "score_band_range_cd": 7,
+  "skill_desc": "Percentages",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

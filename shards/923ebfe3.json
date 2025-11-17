@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer because it most accurately states the main idea of the text. The text explains that fashion retailers face challenges in forecasting product demand due to rapidly changing tastes and lengthy manufacturing times. It then presents research by Fu and Fisher showing that combining retailers&rsquo; own data with social media information significantly improves forecast accuracy. The text concludes by noting that better predictions help retailers meet demand without becoming overstocked. Thus, the main idea is that using multiple data sources (retailers&rsquo; own data combined with social media information) can enhance fashion retailers&rsquo; ability to anticipate demand.</p><p>Choice B is incorrect because the text doesn&rsquo;t claim that social media is revolutionizing, or fundamentally changing, how sellers and researchers view the fashion industry. The text never addresses the way the fashion industry is viewed; rather, it discusses a practical approach sellers in the industry can take to better match production with demand. Choice C is incorrect. Although avoiding overstocking is mentioned as a benefit of an approach that can help fashion sellers better predict demand, the text doesn&rsquo;t focus on overstocking or characterize it as the main concern of sellers. Rather, the text is focused on discussing the approach itself. Choice D is incorrect because the text suggests that fashion sellers encounter obstacles when using their own data to try to forecast demand as tastes and styles change; the text focuses on the idea that instead of using their own data alone, retailers should combine their own data with social media information to more accurately forecast demand.</p>",
+    "stem": "<p>Which choice best states the main idea of the text?</p>",
+    "stimulus": "<p>Businesses selling clothing and other fashion items face obstacles in trying to forecast how much product to order: tastes and styles change quickly, while manufacturing clothing takes a significant amount of time. Researchers Youran Fu and Marshall Fisher have found that combining sellers&rsquo; own data with information gathered from social media can dramatically improve the accuracy of such forecasts&mdash;by 24 to 57 percent in the cases they directly studied. Better predictions mean demand is easier to meet without retailers becoming overstocked.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Using multiple data sources can enhance the ability of sellers in the fashion industry to anticipate demand.</p>"
+      },
+      {
+        "content": "<p>Social media is revolutionizing how both sellers and researchers view the fashion industry.</p>"
+      },
+      {
+        "content": "<p>Becoming overstocked is the main preoccupation of sellers trying to forecast demand for fashion items.</p>"
+      },
+      {
+        "content": "<p>Retailers can use their own data to accurately predict how tastes and styles are evolving.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "923ebfe3",
+  "skill_cd": "CID",
+  "score_band_range_cd": 4,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

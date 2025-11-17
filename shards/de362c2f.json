@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. It's given that the function <math alttext=\"f\"><mi>f</mi>\n</math> is defined by <math alttext=\"f left parenthesis x right parenthesis equals 5 x squared\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup></math>. Substituting <math alttext=\"8\"><mn>8</mn>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> in <math alttext=\"f left parenthesis x right parenthesis equals 5 x squared\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>5</mn><msup><mi>x</mi><mn>2</mn></msup></math> yields&nbsp;<math alttext=\"f left parenthesis 8 right parenthesis equals 5 left parenthesis 8 right parenthesis squared\"><mi>f</mi><mfenced><mn>8</mn></mfenced><mo>=</mo><mn>5</mn><msup><mfenced><mn>8</mn></mfenced><mn>2</mn></msup></math>, which is equivalent to <math alttext=\"f left parenthesis 8 right parenthesis equals 5 left parenthesis 64 right parenthesis\"><mi>f</mi><mfenced><mn>8</mn></mfenced><mo>=</mo><mn>5</mn><mfenced><mn>64</mn></mfenced></math>, or&nbsp;<math alttext=\"f left parenthesis 8 right parenthesis equals 320\"><mi>f</mi><mfenced><mn>8</mn></mfenced><mo>=</mo><mn>320</mn></math>. Therefore, the value of&nbsp;<math alttext=\"f left parenthesis 8 right parenthesis\"><mi>f</mi><mfenced><mn>8</mn></mfenced></math> is <math alttext=\"320\"><mn>320</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This is the value of&nbsp;<math alttext=\"f left parenthesis 8 right parenthesis\"><mi>f</mi><mfenced><mn>8</mn></mfenced></math> if&nbsp;<math alttext=\"f left parenthesis x right parenthesis equals 5 x\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>5</mn><mi>x</mi></math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is the value of&nbsp;<math alttext=\"f left parenthesis 8 right parenthesis\"><mi>f</mi><mfenced><mn>8</mn></mfenced></math> if&nbsp;<math alttext=\"f left parenthesis x right parenthesis equals 5 left parenthesis x plus 2 right parenthesis\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>5</mn><mfenced><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow></mfenced></math>.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the value of&nbsp;<math alttext=\"f left parenthesis 8 right parenthesis\"><mi>f</mi><mfenced><mn>8</mn></mfenced></math> if&nbsp;<math alttext=\"f left parenthesis x right parenthesis equals left parenthesis 5 x right parenthesis left parenthesis 2 right parenthesis\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mfenced><mrow><mn>5</mn><mi>x</mi></mrow></mfenced><mfenced><mn>2</mn></mfenced></math>.</p>",
+    "stem": "<p style=\"text-align: left;\">The function <math alttext=\"f\"><mi>f</mi>\n</math> is defined by <math alttext=\"f left parenthesis x right parenthesis equals 5 x squared\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mrow><mn>5</mn></mrow><msup><mi>x</mi><mn>2</mn></msup></math>. What is the value of&nbsp;<math alttext=\"f left parenthesis 8 right parenthesis\"><mi>f</mi><mfenced><mrow><mn>8</mn></mrow></mfenced></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"40\"><mn>40</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"50\"><mn>50</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"80\"><mn>80</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"320\"><mn>320</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "de362c2f",
+  "skill_cd": "P.C.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Nonlinear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. This finding would support the conclusion. If stream banks are collapsing into the water at multiple points, then sediment is getting into the water at those various points. This supports the conclusion that the inflow of sediment is very spread out. </p><p>Choice B is incorrect. This finding wouldn&rsquo;t support the conclusion. The conclusion is about the influx of sediment being &ldquo;spatially diffuse,&rdquo; meaning spread out over a large area. The type of sediment wouldn&rsquo;t have an impact on the conclusions. Choice C is incorrect. This finding wouldn&rsquo;t support the conclusion. It doesn&rsquo;t say anything about the influx of sediment being &ldquo;spatially diffuse&rdquo; (spread out). Choice D is incorrect. This finding wouldn&rsquo;t support the conclusion. Any sediment that enters downstream of the sampling sites wouldn&rsquo;t end up in the samples, so it wouldn&rsquo;t affect the findings or the conclusion. </p>",
+    "stem": "<p>Which finding about the streams in the study, if true, would most directly support Litty and Schlunegger&rsquo;s conclusion?</p>",
+    "stimulus": "<p>Several studies of sediment (e.g., dirt, pieces of rock, etc.) in streams have shown an inverse correlation between sediment grain size and downstream distance from the primary sediment source, suggesting that stream length has a sorting effect on sediment. In a study of sediment sampled at more than a dozen sites in Alpine streams, however, geologists Camille Litty and Fritz Schlunegger found that cross-site variations in grain size were not associated with differences in downstream distance, though they did not conclude that downstream distance is irrelevant to grain size. Rather, they concluded that sediment influx in these streams may have been sufficiently spatially diffuse to prevent the typical sorting effect from being observed.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>The streams regularly experience portions of their banks collapsing into the water at multiple points upstream of the sampling sites.&nbsp;</p>"
+      },
+      {
+        "content": "<p>The streams contain several types of sediment that are not typically found in streams where the sorting effect has been demonstrated.</p>"
+      },
+      {
+        "content": "<p>The streams mostly originate from the same source, but their lengths vary considerably due to the different courses they take.</p>"
+      },
+      {
+        "content": "<p>The streams are fed by multiple tributaries that carry significant volumes of sediment and that enter the streams downstream of the sampling sites.&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "a44bbd6b",
+  "skill_cd": "COE",
+  "score_band_range_cd": 7,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

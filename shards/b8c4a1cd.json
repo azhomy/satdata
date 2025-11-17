@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is correct. To express <math alttext=\"j\"><mi>j</mi>\n</math> in terms of <math alttext=\"k\"><mi>k</mi>\n</math> and <math alttext=\"m\"><mi>m</mi>\n</math>, the given equation must be solved for <math alttext=\"j\"><mi>j</mi>\n</math>. Dividing each side of the given equation by <math alttext=\"8\"><mn>8</mn>\n</math> yields &nbsp;<math alttext=\"j equals StartFraction k plus 15 m Over 8 EndFraction\"><mi>j</mi><mo>=</mo><mfrac><mrow><mi>k</mi><mo>+</mo><mn>15</mn><mi>m</mi></mrow><mn>8</mn></mfrac></math>.</p>\n<p>Choice A is incorrect. This is equivalent to <math alttext=\"8 j equals k plus 120 m\"><mn>8</mn><mi>j</mi><mo>=</mo><mi>k</mi><mo>+</mo><mn>120</mn><mi>m</mi></math>.</p>\n<p>Choice B is incorrect. This is equivalent to <math alttext=\"8 j equals 8 k plus 15 m\"><mn>8</mn><mi>j</mi><mo>=</mo><mn>8</mn><mi>k</mi><mo>+</mo><mn>15</mn><mi>m</mi></math>.</p>\n<p>Choice C is incorrect. This is equivalent to <math alttext=\"StartFraction j Over 8 EndFraction equals k plus 15 m\"><mfrac><mi>j</mi><mn>8</mn></mfrac><mo>=</mo><mi>k</mi><mo>+</mo><mn>15</mn><mi>m</mi></math>.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"8 j equals k plus 15 m\"><mrow><mn>8</mn></mrow><mi>j</mi><mo>=</mo><mi>k</mi><mo>+</mo><mrow><mn>15</mn></mrow><mi>m</mi></math></p>\n<p style=\"text-align: left;\">The given equation relates the distinct positive numbers <math alttext=\"j\"><mi>j</mi>\n</math>, <math alttext=\"k\"><mi>k</mi>\n</math>, and <math alttext=\"m\"><mi>m</mi>\n</math>. Which equation correctly expresses <math alttext=\"j\"><mi>j</mi>\n</math> in terms of <math alttext=\"k\"><mi>k</mi>\n</math> and <math alttext=\"m\"><mi>m</mi>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"j equals StartFraction k Over 8 EndFraction plus 15 m\"><mi>j</mi><mo>=</mo><mfrac><mi>k</mi><mrow><mn>8</mn></mrow></mfrac><mo>+</mo><mrow><mn>15</mn></mrow><mi>m</mi></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"j equals k plus StartFraction 15 m Over 8 EndFraction\"><mi>j</mi><mo>=</mo><mi>k</mi><mo>+</mo><mfrac><mrow><mrow><mn>15</mn></mrow><mi>m</mi></mrow><mrow><mn>8</mn></mrow></mfrac></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"j equals 8 left parenthesis k plus 15 m right parenthesis\"><mi>j</mi><mo>=</mo><mrow><mn>8</mn></mrow><mo>(</mo><mi>k</mi><mo>+</mo><mrow><mn>15</mn></mrow><mi>m</mi><mo>)</mo></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"j equals StartFraction k plus 15 m Over 8 EndFraction\"><mi>j</mi><mo>=</mo><mfrac><mrow><mi>k</mi><mo>+</mo><mrow><mn>15</mn></mrow><mi>m</mi></mrow><mrow><mn>8</mn></mrow></mfrac></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "b8c4a1cd",
+  "skill_cd": "P.B.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Nonlinear equations in one variable and systems of equations in two variables ",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": false
+}

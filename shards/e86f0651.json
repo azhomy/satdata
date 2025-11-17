@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. The area, <math alttext=\"upper A\"><mi>A</mi>\n</math>, of a circle is given by the formula <math alttext=\"upper A equals pi r squared\"><mi>A</mi><mo>=</mo><mi>&#960;</mi><msup><mi>r</mi><mn>2</mn></msup></math>, where <math alttext=\"r\"><mi>r</mi>\n</math> is the radius of the circle. It&rsquo;s given that the circle has a radius of <math alttext=\"43\"><mn>43</mn>\n</math> meters. Substituting <math alttext=\"43\"><mn>43</mn>\n</math> for <math alttext=\"r\"><mi>r</mi>\n</math> in the formula&nbsp;<math alttext=\"upper A equals pi r squared\"><mi>A</mi><mo>=</mo><mi>&#960;</mi><msup><mi>r</mi><mn>2</mn></msup></math> yields <math alttext=\"upper A equals pi left parenthesis 43 right parenthesis squared\"><mi>A</mi><mo>=</mo><mi>&#960;</mi><msup><mfenced><mn>43</mn></mfenced><mn>2</mn></msup></math>, or <math alttext=\"upper A equals 1,849 pi\"><mi>A</mi><mo>=</mo><mn>1,849</mn><mi>&#960;</mi></math>. Therefore, the area, in square meters, of the circle is <math alttext=\"1,849 pi\"><mn>1,849</mn><mi>&#960;</mi></math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This is the area, in square meters, of a circle with a radius of <math alttext=\"StartRoot StartFraction 43 Over 2 EndFraction EndRoot\"><msqrt><mfrac><mn>43</mn><mn>2</mn></mfrac></msqrt></math> meters.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is the area, in square meters, of a circle with a radius of&nbsp;<math alttext=\"StartRoot 43 EndRoot\"><msqrt><mn>43</mn></msqrt></math> meters.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the circumference, in meters, of the circle.</p>",
+    "stem": "<p>A circle has a radius of <math alttext=\"43\"><mn>43</mn>\n</math> meters. What is the area, in square meters, of the circle?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"StartFraction 43 pi Over 2 EndFraction\"><mrow>\n\t<mfrac>\n\t\t<mrow>\n\t\t\t<mn>43</mn>\n\t\t\t<mi>&pi;</mi>\n\t\t</mrow>\n\t\t<mn>2</mn>\n\t</mfrac>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"43 pi\"><mrow>\n\t<mn>43</mn>\n\t<mi>&pi;</mi>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"86 pi\"><mrow>\n\t<mn>86</mn>\n\t<mi>&pi;</mi>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"1,849 pi\"><mrow>\n\t<mn>1,849</mn>\n\t<mi>&pi;</mi>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "e86f0651",
+  "skill_cd": "S.A.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Area and volume",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of the art installation <em>Anthem</em>. In this context, &ldquo;inventive&rdquo; means characterized by invention and creativity. The text explains that critics&rsquo; responses to the installation involved praise for Tsang&rsquo;s creative transformation of a space into a dynamic exhibit with huge images and lots of sound. This context conveys that the critics found the piece particularly creative. </p><p>Choice A is incorrect because the text indicates that critics praised the installation for being dynamic and including huge images and lots of sound, and it wouldn&rsquo;t make sense to describe such an exhibit as &ldquo;restrained,&rdquo; or limited and not extravagant or showy. Choice C is incorrect because it wouldn&rsquo;t make sense to say that critics found the installation &ldquo;inexplicable,&rdquo; or incapable of being explained or interpreted, since the critics were able to explain their praise for the installation&rsquo;s transformation of a space with huge images and lots of sound. Choice D is incorrect because the text focuses on the idea that critics praised Tsang for creatively transforming a space into a dynamic exhibit, not that they found the installation &ldquo;mystifying,&rdquo; or bewildering and hard to understand. Nothing in the text suggests that the critics couldn&rsquo;t understand the piece. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>For her 2021 art installation <em>Anthem</em>, Wu Tsang joined forces with singer and composer Beverly Glenn-Copeland to produce a piece that critics found truly <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span>: they praised Tsang for creatively transforming a museum rotunda into a dynamic exhibit by projecting filmed images of Glenn-Copeland onto a massive 84-foot curtain and filling the space with the sounds of his and other voices singing.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>restrained</p>"
+      },
+      {
+        "content": "<p>inventive</p>"
+      },
+      {
+        "content": "<p>inexplicable</p>"
+      },
+      {
+        "content": "<p>mystifying</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "f99847ed",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 6,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

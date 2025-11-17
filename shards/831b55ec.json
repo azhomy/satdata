@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is punctuation use between a verb and an object. No punctuation is needed between the verb \"popularized\" and its object \"the use of Jamaican Creole.\" The object helps complete the idea of the verb&mdash;in this case, it explains what Louise Bennett popularized&mdash;and any punctuation between the two results in an ungrammatical sentence.</p><p>Choice A is incorrect because no punctuation is needed between the verb and its object. Choice B is incorrect because no punctuation is needed between the verb and its object. Choice D is incorrect because no punctuation is needed between the verb and its object.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Louise Bennett (1919&ndash;2006), also known as &ldquo;Miss Lou,&rdquo; was an influential Jamaican poet and folklorist. Her innovative poems <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the use of Jamaican Creole (a spoken language) in literature.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>popularized;&nbsp;</p>"
+      },
+      {
+        "content": "<p>popularized,</p>"
+      },
+      {
+        "content": "<p>popularized</p>"
+      },
+      {
+        "content": "<p>popularized:</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "831b55ec",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 2,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

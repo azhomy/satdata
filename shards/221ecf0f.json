@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. This sentence compares two examples of Posey&rsquo;s tone: the &ldquo;heartfelt language&rdquo; he used in his poetry versus the &ldquo;humor and satire&rdquo; he used in his journalism. We know from these descriptions and from the claim in the previous sentence that the two tones are very different from each other. So the transition &ldquo;by contrast&rdquo; fits the context perfectly. </p><p>Choice A is incorrect. This choice uses a transition that indicates a restatement of the same idea in other words. But the text isn&rsquo;t restating the first example here. Instead, it&rsquo;s offering a second, totally different example. Choice B is incorrect. This choice uses a transition that means &ldquo;admittedly.&rdquo; But the text isn&rsquo;t admitting or conceding anything here. Instead, these two examples work together to support the claim made in the first sentence. Choice C is incorrect. This choice uses a transition that indicates the addition of an agreeing idea. But these two examples are intentionally very different from each other, so &ldquo;similarly&rdquo; doesn&rsquo;t make sense here. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Alexander Lawrence Posey (1873&ndash;1908) varied his focus and tone depending on the genre in which he was writing. In his poetry, he used heartfelt language to evoke the beauty and peacefulness of his natural surroundings; in his journalism, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> he employed humor and satire to comment on political issues affecting his Muskogee Creek community.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>that is,</p>"
+      },
+      {
+        "content": "<p>granted,</p>"
+      },
+      {
+        "content": "<p>similarly,</p>"
+      },
+      {
+        "content": "<p>by contrast,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "221ecf0f",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 4,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The text metaphorically likens humans to animals in a zoo, suggesting that humans have dreams that they cannot fulfill because they are trapped. </p><p>Choice A is incorrect. The speaker says that the lion has an &ldquo;untamed heart,&rdquo; but the speaker doesn&rsquo;t actually mention anything about humans taming wild animals or a lack of compassion. Choice B is incorrect. The speaker doesn&rsquo;t suggest that humans lack motivation. Rather, the speaker thinks that humans are &ldquo;trapped&rdquo; and prevented from achieving their dreams. Choice C is incorrect. The speaker doesn&rsquo;t mention anything about humans becoming frustrated or lacking self-control. Rather, the speaker thinks that humans are &ldquo;trapped&rdquo; and prevented from achieving their dreams. </p>",
+    "stem": "<p>Based on the text, what challenge do humans sometimes experience?</p>",
+    "stimulus": "<p>The following text is adapted from Countee Cullen&rsquo;s 1926 poem &ldquo;Thoughts in a Zoo.&rdquo;&nbsp;</p>\n<blockquote class=\"dap_poemexcerpt\">\n<p>They in their cruel traps, and we in ours,&nbsp;&nbsp;</p>\n<p>Survey each other&rsquo;s rage, and pass the hours&nbsp;&nbsp;</p>\n<p>Commiserating each the other&rsquo;s woe,&nbsp;&nbsp;</p>\n<p>To mitigate his own pain&rsquo;s fiery glow.&nbsp;&nbsp;</p>\n<p>Man could but little proffer in exchange&nbsp;&nbsp;</p>\n<p>Save that his cages have a larger range.&nbsp;&nbsp;</p>\n<p>That lion with his lordly, untamed heart&nbsp;&nbsp;</p>\n<p>Has in some man his human counterpart,</p>\n<p>Some lofty soul in dreams and visions wrapped,&nbsp;&nbsp;</p>\n<p>But in the stifling flesh securely trapped.</p>\n</blockquote>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>They cannot effectively tame certain wild animals because of a lack of compassion.</p>"
+      },
+      {
+        "content": "<p>They cannot focus on setting attainable goals because of a lack of motivation.</p>"
+      },
+      {
+        "content": "<p>They quickly become frustrated when faced with difficult tasks because of a lack of self-control.</p>"
+      },
+      {
+        "content": "<p>They have aspirations that cannot be fulfilled because of certain limitations.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "2fdfe002",
+  "skill_cd": "CID",
+  "score_band_range_cd": 6,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

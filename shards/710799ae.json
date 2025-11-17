@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because it most logically completes the text&rsquo;s discussion of self-control in cuttlefish. In this context, \"competent\" means capable. The text describes a study in which cuttlefish demonstrated an ability to exercise restraint by waiting for a favorite treat instead of eating a meal that was already available to them. That is, by delaying gratification, the cuttlefish in the study demonstrated that they were capable of, or competent at, exercising self-control.</p><p>Choice A is incorrect because nothing in the text suggests that in demonstrating self-control, cuttlefish are \"awkward,\" or lacking skill or grace. If anything, the text indicates that cuttlefish appear to be surprisingly skilled at exercising self-control. Choice B is incorrect because in this context, \"imaginative\" would mean creative, and there&rsquo;s nothing in the text to suggest that cuttlefish demonstrate creativity. Instead, the text focuses on the fact that cuttlefish seem to be capable of exercising restraint and self-control. Choice C is incorrect because in this context, \"manageable\" would mean capable of being controlled. Although the text indicates that the cuttlefish in the study demonstrated restraint by waiting for a favorite treat instead of devouring a readily available meal (which suggests their ability to control themselves), it doesn&rsquo;t suggest that cuttlefish are thus also able to be managed or controlled by others.</p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Cuttlefish appear to be surprisingly <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> at exercising self-control: in a 2021 study conducted by behavioral ecologist Alexandra Schnell, these cephalopods routinely demonstrated restraint by delaying gratification, waiting for a favorite treat instead of instantly devouring a readily available meal.&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>awkward</p>"
+      },
+      {
+        "content": "<p>imaginative</p>"
+      },
+      {
+        "content": "<p>manageable</p>"
+      },
+      {
+        "content": "<p>competent</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "710799ae",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 4,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. &ldquo;Indicator&rdquo; means &ldquo;something that shows or suggests,&rdquo; which matches Taleb&rsquo;s argument that an item&rsquo;s age can suggest how much longer it will last. </p><p>Choice A is incorrect. The passage tells us that examining an item&rsquo;s age is the best way to predict how much longer it will last. Therefore, according to Taleb&rsquo;s theory, an item&rsquo;s age should add more certainty about how much longer it will last. Choice C is incorrect. A &ldquo;motivation&rdquo; is &ldquo;a reason for doing.&rdquo; Items don&rsquo;t have feelings and motivations, so it wouldn&rsquo;t make sense to say that their age is a motivation for how much longer they will last. Choice D is incorrect. &ldquo;Criticism&rdquo; can mean &ldquo;describing faults or problems&rdquo; or &ldquo;an analysis of an artistic work.&rdquo; Neither of these definitions makes sense here. An item&rsquo;s age can&rsquo;t criticize how much longer it will last. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>According to statistician Nassim Nicholas Taleb, the best way to predict the amount of time a nonperishable entity (such as a building or a technology) will continue to exist is to examine how long it has survived so far. In this view, an item&rsquo;s age is the strongest <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> how much longer it will last.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>uncertainty about</p>"
+      },
+      {
+        "content": "<p>indicator of</p>"
+      },
+      {
+        "content": "<p>motivation for</p>"
+      },
+      {
+        "content": "<p>criticism of</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "b92c13fa",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 3,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

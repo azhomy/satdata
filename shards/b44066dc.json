@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer because it logically completes the text&rsquo;s discussion of imported goods and consumer prices. In this context, \"nullify\" most nearly means negate or undermine. The text indicates that importing goods to a country can reduce consumer prices in that country, then cautions that the costs of transporting goods within the country is also a factor. These transportation costs likely raise the prices that must be paid by people who live far from the ports of entry. Therefore, the intranational transportation costs could nullify the price advantages to consumers of importing goods.</p><p>Choice B is incorrect. In this context, \"denigrate\" would most nearly mean disparage or deny the importance of. Since transportation costs would not be capable of denying the importance of price advantages, it would not make sense to state that intranational transportation costs denigrate the price advantages of importing goods. Choice C is incorrect. In this context, \"underestimate\" would most nearly mean predict a lower value for, or to undervalue, someone or something. Though transportation costs might be undervalued, they cannot themselves undervalue something else, so it would not make sense to state that intranational transportation costs underestimate the price advantages of importing goods. Choice D is incorrect. In this context, \"misconstrue\" would most nearly mean misunderstand. Since transport costs are not capable of understanding, it would not make sense to claim that intranational transportation costs misconstrue the price advantages of importing goods.</p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Economist Jingting Fan argues that the effects of international trade may display spatial variation at sub-national levels. For instance, imported goods may reduce expenses for a country&rsquo;s average consumer, but for consumers living far from ports, high intranational transport costs could <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the price advantages associated with imports.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>nullify</p>"
+      },
+      {
+        "content": "<p>denigrate</p>"
+      },
+      {
+        "content": "<p>underestimate</p>"
+      },
+      {
+        "content": "<p>misconstrue</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "b44066dc",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 5,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer because it best states the main idea of the text. According to the text, jalis&rsquo; traditional role has been to maintain information about families&rsquo; histories and significant events. The text goes on to say that although technological changes have altered jalis&rsquo; role somewhat, jalis are still valued for preserving the histories of their communities.&nbsp;</p><p>Choice B is incorrect because the text says nothing about jalis&rsquo; views of the various tasks they perform. There is no information to support the idea that many jalis prefer teaching to other tasks.&nbsp;Choice C is incorrect because the text doesn&rsquo;t describe jalis as being sources of entertainment. Rather, jalis are presented as valued sources of knowledge. Additionally, the text gives no indication of how long jalis have been serving their communities. Choice D is incorrect because the main focus of the text is on jalis&rsquo; role and their continued value despite the effects of technology, not on what technology can now do. Although the text indicates that jalis&rsquo; role has changed as a result of technological changes, the text doesn&rsquo;t present any specific information about technology performing tasks that jalis once performed.&nbsp;</p>",
+    "stem": "<p>Which choice best states the main idea of the text?</p>",
+    "stimulus": "<p>In West Africa, jalis have traditionally been keepers of information about family histories and records of important events. They have often served as teachers and advisers, too. New technologies may have changed some aspects of the role today, but jalis continue to be valued for knowing and protecting their peoples&rsquo; stories.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Even though there have been some changes in their role, jalis continue to preserve their communities&rsquo; histories.</p>"
+      },
+      {
+        "content": "<p>Although jalis have many roles, many of them like teaching best.</p>"
+      },
+      {
+        "content": "<p>Jalis have been entertaining the people within their communities for centuries.</p>"
+      },
+      {
+        "content": "<p>Technology can now do some of the things jalis used to be responsible for.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "b7d51f84",
+  "skill_cd": "CID",
+  "score_band_range_cd": 4,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

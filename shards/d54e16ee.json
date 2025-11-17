@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. &ldquo;Similarly&rdquo; logically signals that the information in this sentence about a labor monopsony is similar to the information in the previous sentence about a product monopsony. In both types of markets, one party (an employer or a buyer) has the power to force another party (a worker or seller) to accept less money (for labor or products). &nbsp;</p><p>Choice A is incorrect because &ldquo;earlier&rdquo; illogically signals that the information in this sentence about a labor monopsony occurs earlier (in a chronological sequence) than the information about a product monopsony. Instead, it is similar to the information about a product monopsony.&nbsp;Choice B is incorrect because &ldquo;instead&rdquo; illogically signals that the information in this sentence about a labor monopsony is an alternative to the previous information about a product monopsony. Instead, it is similar to the information about a product monopsony. &nbsp;Choice D is incorrect because &ldquo;in particular&rdquo; illogically signals that the information in this sentence about a labor monopsony provides specific details elaborating on the previous information about a product monopsony. Instead, it is similar to the information about a product monopsony. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Originally coined by economist Joan Robinson to refer to markets with multiple sellers of a product but only one buyer, the term &ldquo;monopsony&rdquo; can also refer to markets where demand for labor is limited. In a product monopsony, the single buyer can force sellers to lower their prices. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> in a labor monopsony, employers can force workers to accept lower wages.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Earlier,</p>"
+      },
+      {
+        "content": "<p>Instead,</p>"
+      },
+      {
+        "content": "<p>Similarly,</p>"
+      },
+      {
+        "content": "<p>In particular,</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "d54e16ee",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 4,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

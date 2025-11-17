@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is the use of verbs to express tense in a sentence. In this choice, the past tense verb \"affected,\" used in conjunction with the phrase \"during this time,\" correctly indicates that the dust storms occurred in the 1930s.</p><p>Choice A is incorrect because the present progressive tense verb \"are affecting\" doesn&rsquo;t indicate that the dust storms occurred in the 1930s. Choice B is incorrect because the future perfect tense verb \"will have affected\" doesn&rsquo;t indicate that the dust storms occurred in the 1930s. Choice C is incorrect because the future tense verb \"will affect\" doesn&rsquo;t indicate that the dust storms occurred in the 1930s.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The Dust Bowl was a period of severe drought that plagued the Great Plains of the US during the 1930s. During this time, dust storms <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> over 100 million acres of land. They even reached as far east as New York City.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>are affecting</p>"
+      },
+      {
+        "content": "<p>will have affected</p>"
+      },
+      {
+        "content": "<p>will affect</p>"
+      },
+      {
+        "content": "<p>affected</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "028752cd",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 2,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

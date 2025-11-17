@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. The number of harvested potatoes Isabel saved to plant next year can be calculated by multiplying the total number of potatoes Isabel harvested, <math alttext=\"760\"><mn>760</mn>\n</math>, by the proportion of potatoes she saved. Since she saved&nbsp;<math alttext=\"10 percent sign\"><mn>10</mn><mo>%</mo></math> of the potatoes she harvested, the proportion of potatoes she saved is&nbsp;<math alttext=\"StartFraction 10 Over 100 EndFraction\"><mfrac><mn>10</mn><mn>100</mn></mfrac></math>, or <math alttext=\"0.1\"><mn>0.1</mn>\n</math>. Multiplying <math alttext=\"760\"><mn>760</mn>\n</math> by this proportion gives <math alttext=\"760 left parenthesis 0.1 right parenthesis\"><mn>760</mn><mfenced><mn>0.1</mn></mfenced></math>, or <math alttext=\"76\"><mn>76</mn>\n</math>, potatoes that she saved to plant next year.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">Isabel grows potatoes in her garden. This year, she harvested <math alttext=\"760\"><mn>760</mn>\n</math> potatoes and saved&nbsp;<math alttext=\"10 percent sign\"><mn>10</mn><mo>%</mo></math> of them to plant next year. How many of the harvested potatoes did Isabel save to plant next year?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"66\"><mn>66</mn>\n</math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"76\"><mn>76</mn>\n</math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"84\"><mn>84</mn>\n</math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"86\"><mn>86</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "273b7f37",
+  "skill_cd": "Q.B.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Percentages",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

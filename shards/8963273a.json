@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer because it accurately describes the organization of the elements within the text. The text begins with the claim that Joni Mitchell&rsquo;s album covers use images she creates in order to emphasize ideas embedded in her albums. It then goes on to provide an example of how Mitchell&rsquo;s self-portrait on the cover of <em>Turbulent Indigo&nbsp;</em>resembles a painting by Van Gogh, which the text indicates helps emphasize the strong connection Mitchell feels toward Van Gogh, a connection that is also expressed in the album&rsquo;s title song. </p><p>Choice B is incorrect because there are no references in the text to artists other than Joni Mitchell and Van Gogh. Choice C is incorrect because there is nothing in the text that calls attention to any similarities or differences between Joni Mitchell and Van Gogh. Instead, it mentions that Mitchell feels a strong &ldquo;artistic connection&rdquo; to Van Gogh. Choice D is incorrect because the text discusses the cover before referring to any songs, and it only references one song from the album not all the songs. </p>",
+    "stem": "<p>Which choice best describes the overall structure of the text?</p>",
+    "stimulus": "<p>Musician Joni Mitchell, who is also a painter, uses images she creates for her album covers to emphasize ideas expressed in her music. For the cover of her album <em>Turbulent Indigo</em> (1994), Mitchell painted a striking self-portrait that closely resembles Vincent van Gogh&rsquo;s <em>Self-Portrait with Bandaged Ear</em> (1889). The image calls attention to the album&rsquo;s title song, in which Mitchell sings about the legacy of the postimpressionist painter. In that song, Mitchell also hints that she feels a strong artistic connection to Van Gogh&mdash;an idea that is reinforced by her imagery on the cover.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>It presents a claim about Mitchell, then gives an example supporting that claim.</p>"
+      },
+      {
+        "content": "<p>It discusses Van Gogh&rsquo;s influence on Mitchell, then considers Mitchell&rsquo;s influence on other artists.</p>"
+      },
+      {
+        "content": "<p>It describes a similarity between two artists, then notes a difference between them.</p>"
+      },
+      {
+        "content": "<p>It describes the songs on <em>Turbulent Indigo</em>, then explains how they relate to the album&rsquo;s cover.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "8963273a",
+  "skill_cd": "TSP",
+  "score_band_range_cd": 5,
+  "skill_desc": "Text Structure and Purpose",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It&rsquo;s given that the function <math alttext=\"g\"><mi>g</mi>\n</math> is defined by <math alttext=\"g left parenthesis x right parenthesis equals 4 x minus 6\"><mi>g</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>4</mn><mi>x</mi><mo>-</mo><mn>6</mn></math>. Substituting <math alttext=\"negative 7\"><mrow>\n\t<mo>-</mo>\n\t<mn>7</mn>\n</mrow>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> into the given equation yields <math alttext=\"g left parenthesis negative 7 right parenthesis equals 4 left parenthesis negative 7 right parenthesis minus 6\"><mi>g</mi><mfenced><mrow><mo>-</mo><mn>7</mn></mrow></mfenced><mo>=</mo><mn>4</mn><mfenced><mrow><mo>-</mo><mn>7</mn></mrow></mfenced><mo>-</mo><mn>6</mn></math>,&nbsp;or <math alttext=\"g left parenthesis negative 7 right parenthesis equals negative 34\"><mi>g</mi><mfenced><mrow><mo>-</mo><mn>7</mn></mrow></mfenced><mo>=</mo><mo>-</mo><mn>34</mn></math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is the value of <math alttext=\"x\"><mi>x</mi>\n</math> for which <math alttext=\"g left parenthesis x right parenthesis equals negative 7\"><mi>g</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mo>-</mo><mn>7</mn></math>, not the value of <math alttext=\"g left parenthesis negative 7 right parenthesis\"><mi>g</mi><mfenced><mrow><mo>-</mo><mn>7</mn></mrow></mfenced></math>.</p>",
+    "stem": "<p style=\"text-align: left;\">The function <math alttext=\"g\"><mi>g</mi>\n</math> is defined by <math alttext=\"g left parenthesis x right parenthesis equals 4 x minus 6\"><mi>g</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>4</mn><mi>x</mi><mo>-</mo><mn>6</mn></math>. What is the value of <math alttext=\"g left parenthesis negative 7 right parenthesis\"><mi>g</mi><mfenced><mrow><mo>-</mo><mn>7</mn></mrow></mfenced></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"negative 34\"><mo>-</mo><mn>34</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"negative 22\"><mo>-</mo><mn>22</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"negative StartFraction 13 Over 4 EndFraction\"><mrow>\n\t<mo>-</mo>\n\t<mfrac>\n\t\t<mn>13</mn>\n\t\t<mn>4</mn>\n\t</mfrac>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"negative one fourth\"><mrow>\n\t<mo>-</mo>\n\t<mfrac>\n\t\t<mn>1</mn>\n\t\t<mn>4</mn>\n\t</mfrac>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "2e379126",
+  "skill_cd": "H.B.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Linear functions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

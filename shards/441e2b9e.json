@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer because it most logically completes the text&rsquo;s discussion of how biodiversity loss due to invasive species can be avoided. As used in this context, &ldquo;preventable&rdquo; means able to be stopped or kept from happening. The text indicates that &ldquo;people can take simple steps&rdquo; to avoid bringing possible invasive species into new environments. It presents these steps as an example of how biodiversity loss due to invasive species is preventable. </p><p>Choice B is incorrect because it wouldn&rsquo;t make sense to say that a simple step like washing your shoes after traveling is an example of biodiversity loss due to invasive species being &ldquo;undeniable,&rdquo; or something that can&rsquo;t be proved to be wrong. Although the text may suggest that biodiversity loss due to invasive species is something that really happens, the word that completes the text must make the first sentence into an assertion that is illustrated by the second sentence, and the second sentence illustrates the idea that biodiversity loss due to invasive species is preventable, not undeniable. Choice C is incorrect because it wouldn&rsquo;t make sense to say that a simple step like washing your shoes after traveling is an example of biodiversity loss due to invasive species being &ldquo;common,&rdquo; or something that happens regularly. Additionally, the text doesn&rsquo;t provide any information about how frequently invasive species cause biodiversity loss.&nbsp;Choice D is incorrect because it wouldn&rsquo;t make sense to say that a simple step like washing your shoes after traveling is an example of biodiversity loss due to invasive species being &ldquo;concerning,&rdquo; or something that is troubling or causes worry. Although the text implies that the phenomenon of biodiversity loss due to invasive species is itself a concerning phenomenon, the word that completes the text must make the first sentence into an assertion that is illustrated by the second sentence, and the second sentence illustrates the idea that biodiversity loss due to invasive species is preventable, not concerning. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Researchers and conservationists stress that biodiversity loss due to invasive species is <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span>. For example, people can take simple steps such as washing their footwear after travel to avoid introducing potentially invasive organisms into new environments.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>preventable</p>"
+      },
+      {
+        "content": "<p>undeniable</p>"
+      },
+      {
+        "content": "<p>common</p>"
+      },
+      {
+        "content": "<p>concerning</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "441e2b9e",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 3,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The text first describes hagfish slime and its properties, then it transitions to talking about the possibilities of using lab-made equivalents to use in eco-friendly fabrics. </p><p>Choice B is incorrect. The text says the opposite of this choice. The researchers are developing an alternative to petroleum-based fabric. Choice C is incorrect. This choice is too narrow to be the main point of the text. Only one line describes how farming would be &ldquo;potentially harmful&rdquo; to the hagfish. Choice D is incorrect. This choice isn&rsquo;t supported by the text. We don&rsquo;t know from the text whether being jawless makes the hagfish more vulnerable. </p>",
+    "stem": "<p>Which choice best states the text&rsquo;s main idea?</p>",
+    "stimulus": "<p>To protect themselves when being attacked, hagfish&mdash;jawless marine animals that resemble eels&mdash;will release large quantities of slimy, mucus-like threads. Because these threads are unusually strong and elastic, scientist Atsuko Negishi and her colleagues have been trying to recreate them in a lab as an eco-friendly alternative to petroleum-based fibers that are often used in fabrics. The researchers want to reproduce the threads in the lab because farming hagfish for their slime would be expensive and potentially harmful to the hagfish.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>The slimy threads that hagfish release might help researchers create a new kind of fabric.</p>"
+      },
+      {
+        "content": "<p>Hagfish have inspired researchers to develop a new petroleum-based fabric.</p>"
+      },
+      {
+        "content": "<p>Hagfish are not well suited to being raised in captivity.</p>"
+      },
+      {
+        "content": "<p>The ability of hagfish to slime their attackers compensates for their being jawless.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "409058ee",
+  "skill_cd": "CID",
+  "score_band_range_cd": 5,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

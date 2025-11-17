@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is punctuation use between sentences. In this choice, the period is used correctly to mark the boundary between one sentence (\"For&hellip;work\") and another (\"That&hellip;parchment\").</p><p>Choice A is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to mark the boundary between sentences. Choice B is incorrect because it results in a run-on sentence. The sentences (\"For&hellip;work\" and \"that&hellip;parchment\") are fused without punctuation and/or a conjunction. Choice D is incorrect. Without a comma preceding it, the conjunction \"and\" can&rsquo;t be used in this way to join sentences.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In his <em>Naturalis historia</em>, Pliny the Elder praised Hipparchus&rsquo;s star catalog, a second-century BCE list of roughly 850 different stars&rsquo; celestial positions. For centuries, scholars dreamed about locating a copy of this legendary lost <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> fantasy (partially) became reality in 2022, when researchers uncovered traces of the star catalog on a palimpsest, a reused parchment.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>work<span data-ssml-say-as=\"characters\">,</span> that</p>"
+      },
+      {
+        "content": "<p>work that</p>"
+      },
+      {
+        "content": "<p>work<span data-ssml-say-as=\"characters\">.</span> That</p>"
+      },
+      {
+        "content": "<p>work and that</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "fcab3630",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 5,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

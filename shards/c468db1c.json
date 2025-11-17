@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is punctuation use between a main clause and a supplementary phrase. In this choice, a colon is correctly used to mark the boundary between the main clause (&ldquo;A group&hellip;plant&rdquo;) and the supplementary element (&ldquo;TN57&hellip;pests&rdquo;) and to introduce the following elaboration on the specific varieties of sweet potato plants that were examined. </p><p>Choice A is incorrect because it results in a rhetorically unacceptable sentence fragment beginning with &ldquo;TN57.&rdquo;&nbsp;&nbsp;Choice B is incorrect because a semicolon can&rsquo;t be used in this way to join the main clause (&ldquo;A group&hellip;plant&rdquo;) and the supplementary element (&ldquo;TN57&hellip;pests&rdquo;). A semicolon is conventionally used to join two main clauses, whereas a colon is conventionally used to introduce an element that explains or amplifies the information in the preceding clause. Choice C is incorrect because it fails to mark the boundary between the main clause (&ldquo;A group...plant&rdquo;) and the supplementary element (&ldquo;TN57...pests&rdquo;) with appropriate punctuation. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>A group of ecologists led by Axel Mith&ouml;fer at the Max Planck Institute for Chemical Ecology in Germany examined the defensive responses of two varieties of the sweet potato <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> TN57, which is known for its insect resistance, and TN66, which is much more susceptible to pests.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>plant.&nbsp;</p>"
+      },
+      {
+        "content": "<p>plant;</p>"
+      },
+      {
+        "content": "<p>plant&nbsp;</p>"
+      },
+      {
+        "content": "<p>plant:</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "c468db1c",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 6,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The underline phrase qualifies (meaning adds limits or conditions to) the description of Mr. Verloc as &ldquo;steady like a rock,&rdquo; adding that he is a &ldquo;soft&rdquo; rock. </p><p>Choice B is incorrect. In fact, the passage never mentions Mr. Verloc experiencing any internal struggles. Choice C is incorrect. The underlined phrase doesn&rsquo;t contrast Mr. Verloc with his surroundings, but is instead modifying the description of him as a rock. Choice D is incorrect. The underlined phrase doesn&rsquo;t reveal a private opinion Mr. Verloc holds: instead, it further describes his character for the reader. </p>",
+    "stem": "<p>Which choice best describes the function of the underlined phrase in the text as a whole?</p>",
+    "stimulus": "<p>The following text is from Joseph Conrad&rsquo;s 1907 novel <em>The Secret Agent: A Simple Tale. </em>Mr. Verloc is navigating the London streets on his way to a meeting.</p>\n<p>Before reaching Knightsbridge, Mr. Verloc took a turn to the left out of the busy main thoroughfare, uproarious with the traffic of swaying omnibuses and trotting vans, in the almost silent, swift flow of hansoms [horse-drawn carriages]. Under his hat, worn with a slight backward tilt, his hair had been carefully brushed into respectful sleekness; for his business was with an Embassy. And Mr. Verloc, steady like a rock&mdash;<u>a soft kind of rock</u>&mdash;marched now along a street which could with every propriety be described as private.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>It qualifies an earlier description of Mr. Verloc.</p>"
+      },
+      {
+        "content": "<p>It emphasizes an internal struggle Mr. Verloc experiences.&nbsp;</p>"
+      },
+      {
+        "content": "<p>It contrasts Mr. Verloc with his surroundings.</p>"
+      },
+      {
+        "content": "<p>It reveals a private opinion Mr. Verloc holds.&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "df46a2ee",
+  "skill_cd": "TSP",
+  "score_band_range_cd": 5,
+  "skill_desc": "Text Structure and Purpose",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

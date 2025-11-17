@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is the use of punctuation within a sentence. This choice uses a semicolon in a conventional way to join the first main clause (\"That the...involved\") and the second main clause (\"establishing...divisive\"). Further, the semicolon is the most appropriate choice when joining two separate, parallel statements, such as here, where the information following the semicolon contrasts with the information before.</p><p>Choice A is incorrect because placing a colon after \"involved\" illogically indicates that the information in the second main clause (the precise location was the subject of disagreement) explains or amplifies the information in the previous main clause (the general location was agreed upon by all). Instead, the information in the second clause contrasts with the previous information. Choice B is incorrect because it results in a comma splice. Without a conjunction following it, a comma can&rsquo;t be used in this way to join two main clauses. Choice C is incorrect because it results in a run-on sentence. The two main clauses are fused without punctuation and/or a conjunction.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>That the geographic center of North America lay in the state of North Dakota was conceded by all <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> establishing its precise coordinates proved more divisive.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>involved<span data-ssml-say-as=\"characters\">:</span></p>"
+      },
+      {
+        "content": "<p>involved<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "content": "<p>involved</p>"
+      },
+      {
+        "content": "<p>involved<span data-ssml-say-as=\"characters\">;</span></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "7e37affc",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is subject-verb agreement. The plural verb \"underlie\" agrees in number with the plural subject \"frameworks.\"</p><p>Choice A is incorrect because the singular verb \"underlies\" doesn&rsquo;t agree in number with the plural subject \"frameworks.\" Choice B is incorrect because the singular verb \"is underlying\" doesn&rsquo;t agree in number with the plural subject \"frameworks.\" Choice D is incorrect because the singular verb \"has been underlying\" doesn&rsquo;t agree in number with the plural subject \"frameworks.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In her 1983 book <em>The Managed Heart: Commercialization of Human Feeling</em>, sociologist Arlie Russell Hochschild first explored at length her conception of a &ldquo;sociology of emotions&rdquo;&mdash;the idea that the various cultural and ideological frameworks a person has internalized (class, gender, political affiliation, etc.) <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> each emotional reaction that person has within a situation.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>underlies</p>"
+      },
+      {
+        "content": "<p>is underlying</p>"
+      },
+      {
+        "content": "<p>underlie</p>"
+      },
+      {
+        "content": "<p>has been underlying</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "ae439895",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 7,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The first sentence describes an experience that the viewer has when they&rsquo;re looking at the photos: they imagine other planets. This sentence describes an experience that the viewer has afterward: the title reminds them that the photos are of frying pans, bringing them back to reality. &ldquo;Ultimately&rdquo; is a transition that means &ldquo;eventually&rdquo; or &ldquo;in the end,&rdquo; so it fits the context perfectly. </p><p>Choice A is incorrect. This choice uses a cause-and-effect transition, which doesn&rsquo;t make sense here. The viewer imagining other planets when they&rsquo;re looking at the photos doesn&rsquo;t cause the title to bring them back to reality. Choice B is incorrect. This choice uses a transition that indicates another option or possibility, which doesn&rsquo;t make sense here. Rather, the viewer has both experiences: first the viewer imagines that they&rsquo;re looking at another planet, and then the title reminds them that it&rsquo;s just a frying pan. Choice D is incorrect. This choice uses a transition that indicates the addition of an agreeing idea. But the viewer&rsquo;s experience in the second sentence is actually the opposite of the viewer&rsquo;s experience in the first sentence. In the first sentence, the viewer is imagining that they&rsquo;re seeing a landscape from another planet. In the second sentence, the viewer is reminded that they&rsquo;re looking at a frying pan. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>When one looks at the dark craggy vistas in Hitoshi Fugo&rsquo;s evocative photo series, one&rsquo;s mind might wander off to the cratered surfaces of faraway planets. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> it&rsquo;s the series&rsquo; title, <em>Flying Frying Pan</em>, that brings one back to Earth, reminding the viewer that each photo is actually a close-up view of a familiar household object: a frying pan.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Consequently,</p>"
+      },
+      {
+        "content": "<p>Alternatively,</p>"
+      },
+      {
+        "content": "<p>Ultimately,</p>"
+      },
+      {
+        "content": "<p>Additionally,</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "6e0c60da",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 6,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

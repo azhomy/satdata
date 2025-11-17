@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is the use of plural and possessive nouns. The plural possessive noun &ldquo;people&rsquo;s&rdquo; and the plural noun &ldquo;stories&rdquo; correctly indicate that there are multiple stories from multiple people.&nbsp;</p><p>Choice B is incorrect because the context requires the plural possessive noun &ldquo;people&rsquo;s&rdquo; and the plural noun &ldquo;stories,&rdquo; not the plural noun &ldquo;peoples&rdquo; and the singular possessive noun &ldquo;story&rsquo;s.&rdquo; Choice C is incorrect because the context requires the plural possessive noun &ldquo;people&rsquo;s,&rdquo; not the plural noun &ldquo;peoples.&rdquo; Choice D is incorrect because the context requires the plural noun &ldquo;stories,&rdquo; not the singular possessive noun &ldquo;story&rsquo;s.&rdquo; </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Literary agents estimate that more than half of all nonfiction books credited to a celebrity or other public figure are in fact written by ghostwriters, professional authors who are paid to write other <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> but whose names never appear on book covers.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>people&rsquo;s stories</p>"
+      },
+      {
+        "content": "<p>peoples story&rsquo;s</p>"
+      },
+      {
+        "content": "<p>peoples stories</p>"
+      },
+      {
+        "content": "<p>people&rsquo;s story&rsquo;s</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "15d6d837",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 3,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

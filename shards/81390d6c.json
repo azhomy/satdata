@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. Substituting <math alttext=\"50\"><mn>50</mn>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> in the given function&nbsp;yields <math alttext=\"h left parenthesis 50 right parenthesis equals 50 plus 200\"><mi>h</mi><mfenced><mn>50</mn></mfenced><mo>=</mo><mn>50</mn><mo>+</mo><mn>200</mn></math>, or <math alttext=\"h left parenthesis 50 right parenthesis equals 250\"><mi>h</mi><mfenced><mn>50</mn></mfenced><mo>=</mo><mn>250</mn></math>. Therefore, the value of&nbsp;<math alttext=\"h left parenthesis 50 right parenthesis\"><mi>h</mi><mfenced><mn>50</mn></mfenced></math> is <math alttext=\"250\"><mn>250</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This is the value of <math alttext=\"h left parenthesis 0 right parenthesis\"><mi>h</mi><mfenced><mn>0</mn></mfenced></math>.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the value of <math alttext=\"h left parenthesis 9,800 right parenthesis\"><mi>h</mi><mfenced><mn>9,800</mn></mfenced></math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is the value of <math alttext=\"h left parenthesis 50,000 right parenthesis\"><mi>h</mi><mfenced><mn>50,000</mn></mfenced></math>.</p>",
+    "stem": "<p style=\"text-align: left;\">The function <math alttext=\"h\"><mi>h</mi>\n</math> is defined by <math alttext=\"h left parenthesis x right parenthesis equals x plus 200\"><mi>h</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mi>x</mi><mo>+</mo><mrow><mn>200</mn></mrow></math>. What is the value of <math alttext=\"h left parenthesis 50 right parenthesis\"><mi>h</mi><mfenced><mrow><mn>50</mn></mrow></mfenced></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"200\"><mn>200</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"250\"><mn>250</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"10,000\"><mn>10,000</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"50,200\"><mn>50,200</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "81390d6c",
+  "skill_cd": "H.B.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Linear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

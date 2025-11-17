@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is the use of verb forms within a sentence. The nonfinite to-infinitive verb &ldquo;to study&rdquo; is correctly used to form a subordinate clause that indicates what Dr. Caballero-Gill uses chemistry and fossil evidence for (to study oceans as they were in the past). </p><p>Choice A is incorrect because it results in an ungrammatical sentence. The finite verb &ldquo;has studied&rdquo; can&rsquo;t be used in this way to form a subordinate clause that indicates what Dr. Caballero-Gill uses the evidence for. Choice C is incorrect because it results in an ungrammatical sentence. The finite verb &ldquo;studied&rdquo; can&rsquo;t be used in this way to form a subordinate clause that indicates what Dr. Caballero-Gill uses the evidence for. Choice D is incorrect because it results in an ungrammatical sentence. The finite verb &ldquo;studies&rdquo; can&rsquo;t be used in this way to form a subordinate clause that indicates what Dr. Caballero-Gill uses the evidence for. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Dr. Roc&iacute;o Paola Caballero-Gill is a paleoceanographer. This means that Dr. Caballero-Gill doesn&rsquo;t just study oceans as they are today. She uses chemistry and fossil evidence <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> oceans as they were in the past.&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>has studied</p>"
+      },
+      {
+        "content": "<p>to study</p>"
+      },
+      {
+        "content": "<p>studied</p>"
+      },
+      {
+        "content": "<p>studies</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "bd11fe93",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 1,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

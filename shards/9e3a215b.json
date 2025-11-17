@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. \"Specifically\" logically signals that the information in this sentence&mdash;that the researchers examined the overhead costs and attendance at events of 22,328 nonprofits&mdash;provides specific, precise details elaborating on how the researchers investigated the relationship between nonprofits&rsquo; spending and performance.</p><p>Choice A is incorrect. \"Thus\" illogically signals that the information in this sentence is a result or consequence of the researchers&rsquo; investigation of nonprofits&rsquo; spending and performance. Instead, it specifies how they examined that correlation. Choice B is incorrect. \"In addition\" illogically signals that the information in this sentence is merely an additional fact about the researchers&rsquo; investigation of nonprofits&rsquo; spending and performance. Instead, it specifies how they examined that correlation. Choice C is incorrect. \"By comparison\" illogically signals that the information in this sentence is being compared to the researchers&rsquo; investigation of nonprofits&rsquo; spending and performance. Instead, it specifies how they examined that correlation.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>A 2022 study by researchers Hala Altamimi and Qiaozhen Liu investigated the relationship between nonprofit arts organizations&rsquo; spending and performance. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the researchers examined the correlation between how much 22,328 US arts nonprofits spent on overhead&mdash;operational costs such as equipment and fundraising&mdash;and how many people attended their events (a measure of overall success).</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Thus,</p>"
+      },
+      {
+        "content": "<p>In addition,&nbsp;</p>"
+      },
+      {
+        "content": "<p>By comparison,&nbsp;</p>"
+      },
+      {
+        "content": "<p>Specifically,&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "9e3a215b",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 5,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

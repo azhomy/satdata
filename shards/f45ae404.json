@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is punctuation use between sentences. In this choice, the period is used correctly to mark the boundary between one sentence (\"The city&hellip;system\") and another (\"Analyzing&hellip;footage\"). The participial phrase beginning with \"analyzing\" modifies the subject of the second sentence, \"the AI algorithm.\"</p><p>Choice A is incorrect. Placing a dash before \"analyzing\" creates a confusing and ambiguous modifying element (\"analyzing...areas\") and a comma splice between \"areas\" and \"the AI algorithm.\" (A comma can&rsquo;t be used in this way to mark the boundary between sentences.) Choice B is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to mark the boundary between sentences. Choice D is incorrect because it results in a run-on sentence. The sentences (\"The city&hellip;system\" and \"analyzing&hellip;footage\") are fused without punctuation and/or a conjunction.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The city of Amsterdam partnered with consultants to develop Public Eye&mdash;an ethical AI-powered crowd-monitoring <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> video streamed from cameras in heavily touristed areas, the AI algorithm determines crowd sizes without, in the interest of protecting individuals&rsquo; privacy, retaining the footage.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>&nbsp;system&mdash;analyzing</p>"
+      },
+      {
+        "content": "<p>system, analyzing</p>"
+      },
+      {
+        "content": "<p>system. Analyzing</p>"
+      },
+      {
+        "content": "<p>system analyzing</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "f45ae404",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

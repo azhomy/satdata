@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use of nonfinite verb forms within a sentence. Working together with the finite verb \"need,\" the nonfinite to-infinitive verb \"to digest\" is correctly used to form a subordinate clause that describes what the reindeer need.</p><p>Choice A is incorrect because the verb \"digest\" (in either its finite or nonfinite form) can&rsquo;t be used in this way with the finite verb \"need.\" Choice B is incorrect because the finite verb \"will digest\" can&rsquo;t be used in this way with the finite verb \"need.\" Choice D is incorrect because the nonfinite participle \"digesting\" can&rsquo;t be used in this way with the finite verb \"need.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The sun never sets during the Arctic summer in the Far North. In response, reindeer in this region must change their sleep habits. Instead of resting when it gets dark, they rest when they need <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> their food.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>digest</p>"
+      },
+      {
+        "content": "<p>will digest</p>"
+      },
+      {
+        "content": "<p>to digest</p>"
+      },
+      {
+        "content": "<p>digesting</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "843f92af",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 2,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

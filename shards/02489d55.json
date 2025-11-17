@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. The expression&nbsp;<math alttext=\"19 left parenthesis x squared minus 7 right parenthesis\"><mn>19</mn><mfenced><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>7</mn></mrow></mfenced></math> can be rewritten as&nbsp;<math alttext=\"19 left parenthesis x squared right parenthesis minus 19 left parenthesis 7 right parenthesis\"><mn>19</mn><mfenced><msup><mi>x</mi><mn>2</mn></msup></mfenced><mo>-</mo><mn>19</mn><mfenced><mn>7</mn></mfenced></math>, which is equivalent to <math alttext=\"19 x squared minus 133\"><mrow>\n\t<mrow>\n\t\t<mn>19</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>-</mo>\n\t<mn>133</mn>\n</mrow>\n</math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect&nbsp;and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect&nbsp;and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">Which expression is equivalent to <math alttext=\"19 left parenthesis x squared minus 7 right parenthesis\"><mrow><mn>19</mn></mrow><mfenced><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mrow><mn>7</mn></mrow></mrow></mfenced></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"19 x squared minus 133\"><mrow>\n\t<mrow>\n\t\t<mn>19</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>-</mo>\n\t<mn>133</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"19 x squared minus 26\"><mrow>\n\t<mrow>\n\t\t<mn>19</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>-</mo>\n\t<mn>26</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"19 x squared minus 7\"><mrow>\n\t<mrow>\n\t\t<mn>19</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>-</mo>\n\t<mn>7</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"19 x squared plus 12\"><mrow>\n\t<mrow>\n\t\t<mn>19</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>+</mo>\n\t<mn>12</mn>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "02489d55",
+  "skill_cd": "P.A.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Equivalent expressions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

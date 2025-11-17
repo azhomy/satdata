@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The text says that off-off-Broadway theaters allowed artists to create more experimental shows, and then discusses how Forn&eacute;s was free to direct her own &ldquo;strange&rdquo; plays however she wanted. This suggests that Forn&eacute;s exemplifies the artistic freedom of off-off Broadway theaters. </p><p>Choice A is incorrect. This inference isn&rsquo;t supported. The text never discusses the costs of production, so we can&rsquo;t logically make this claim. Choice B is incorrect. This inference isn&rsquo;t supported. The text never discusses the complexity of staging plays either on Broadway or off-off Broadway, so there&rsquo;s no basis to make this inference. Choice C is incorrect. This inference isn&rsquo;t supported. The text never discusses fame at all, so there&rsquo;s no basis to make this inference. </p>",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>Off-off-Broadway theaters emerged in the late 1950s as a rebellion against mainstream Broadway theaters in New York, freeing artists to create productions that were more experimental than typical Broadway shows. One such artist was playwright Mar&iacute;a Irene Forn&eacute;s. Working with off-off Broadway theaters enabled Forn&eacute;s not only to direct her own plays but also to direct them exactly as she intended them to be staged, regardless of how strange the results might have seemed to audiences accustomed to Broadway shows. In this way, Forn&eacute;s <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>wrote plays that would have been too expensive to produce if someone else had directed the production.</p>"
+      },
+      {
+        "content": "<p>recognized that staging an off-off-Broadway play was more complicated than staging a Broadway play.</p>"
+      },
+      {
+        "content": "<p>would have been more famous if she had created plays that were mainstream instead of experimental.</p>"
+      },
+      {
+        "content": "<p>illustrates the artistic opportunity offered by off-off Broadway theaters.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "dbbbc5dd",
+  "skill_cd": "INF",
+  "score_band_range_cd": 3,
+  "skill_desc": "Inferences",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. The given function <math alttext=\"f\"><mi>f</mi></math> is a linear function. Therefore, the graph of <math alttext=\"y equals f left parenthesis x right parenthesis\"><mi>y</mi><mo>=</mo><mi>f</mi><mfenced><mi>x</mi></mfenced></math> in the <em>xy</em>-plane has one <em>x</em>-intercept at the point <math alttext=\"left parenthesis k comma 0 right parenthesis\"><mfenced><mrow><mi>k</mi><mo>,</mo><mn>0</mn></mrow></mfenced></math>, where <math alttext=\"k\"><mi>k</mi>\n</math> is a constant. Substituting <math alttext=\"0\"><mn>0</mn>\n</math> for&nbsp;<math alttext=\"f left parenthesis x right parenthesis\"><mi>f</mi><mfenced><mi>x</mi></mfenced></math> and <math alttext=\"k\"><mi>k</mi>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> in the given function yields <math alttext=\"0 equals 7 k minus 84\"><mn>0</mn><mo>=</mo><mn>7</mn><mi>k</mi><mo>-</mo><mn>84</mn></math>. Adding <math alttext=\"84\"><mn>84</mn>\n</math> to both sides of this equation yields <math alttext=\"84 equals 7 k\"><mn>84</mn><mo>=</mo><mn>7</mn><mi>k</mi></math>. Dividing both sides of this equation by <math alttext=\"7\"><mn>7</mn>\n</math> yields <math alttext=\"12 equals k\"><mn>12</mn><mo>=</mo><mi>k</mi></math>. Therefore, the <em>x</em>-intercept of the graph of&nbsp;<math alttext=\"y equals f left parenthesis x right parenthesis\"><mi>y</mi><mo>=</mo><mi>f</mi><mfenced><mi>x</mi></mfenced></math> in the <em>xy</em>-plane&nbsp;is <math alttext=\"left parenthesis 12 comma 0 right parenthesis\"><mfenced><mrow><mn>12</mn><mo>,</mo><mn>0</mn></mrow></mfenced></math>.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">The function <math alttext=\"f\"><mi>f</mi>\n</math> is defined by <math alttext=\"f left parenthesis x right parenthesis equals 7 x minus 84\"><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mrow><mn>7</mn></mrow><mi>x</mi><mo>-</mo><mrow><mn>84</mn></mrow></math>. What is the <em>x</em>-intercept of the graph of <math alttext=\"y equals f left parenthesis x right parenthesis\"><mi>y</mi><mo>=</mo><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo></math> in the <em>xy</em>-plane?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"left parenthesis negative 12 comma 0 right parenthesis\"><mfenced><mrow><mrow><mo>-</mo><mn>12</mn></mrow><mo>,</mo><mn>0</mn></mrow></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"left parenthesis negative 7 comma 0 right parenthesis\"><mfenced><mrow><mrow><mo>-</mo><mn>7</mn></mrow><mo>,</mo><mn>0</mn></mrow></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"left parenthesis 7 comma 0 right parenthesis\"><mfenced><mrow><mrow><mn>7</mn></mrow><mo>,</mo><mn>0</mn></mrow></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"left parenthesis 12 comma 0 right parenthesis\"><mfenced><mrow><mrow><mn>12</mn></mrow><mo>,</mo><mn>0</mn></mrow></mfenced></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "e470e19d",
+  "skill_cd": "H.B.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Linear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

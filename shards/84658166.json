@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is the use of punctuation to mark boundaries between supplements and clauses. The comma after &ldquo;equations&rdquo; is used to separate the independent clause (&ldquo;Hopper&rsquo;s&hellip;equation&rdquo;) from the supplementary adverb phrase &ldquo;though.&rdquo; The colon after &ldquo;though&rdquo; is used to mark the boundary between the clause ending with &ldquo;though&rdquo; and the following clause (&ldquo;as&hellip;age&rdquo;). A colon used in this way introduces information that illustrates or explains information that has come before it. In this case, the colon after &ldquo;though&rdquo; introduces the following explanation of how Hopper&rsquo;s subsequent career would involve more than just solving equations: she would become a pioneering computer programmer. </p><p>Choice B is incorrect because&nbsp;it results in a comma splice. A comma can&rsquo;t be used in this way to join two independent clauses (&ldquo;Hopper&rsquo;s&hellip;though&rdquo; and &ldquo;as&hellip;age&rdquo;) such as these. Choice C is incorrect because&nbsp;it results in an illogical sequence of sentences. Placing the period after &ldquo;equations&rdquo; and beginning the next sentence with &ldquo;Though&rdquo; illogically suggests that the following information (that Hopper would help usher in the digital age) is contrary to the information in the previous sentence (Hopper&rsquo;s subsequent career would involve more than just solving equations). Instead, the information that follows supports the information from the previous sentence by explaining how her work and influence extended beyond solely solving equations. Choice D is incorrect because it results in a run-on sentence. The two independent clauses (&ldquo;Hopper&rsquo;s&hellip;though&rdquo; and &ldquo;as&hellip;age&rdquo;) are fused without punctuation. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In 1943, in the midst of World War II, mathematics professor Grace Hopper was recruited by the US military to help the war effort by solving complex equations. Hopper&rsquo;s subsequent career would involve more than just <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> as a pioneering computer programmer, Hopper would help usher in the digital age.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>equations, though:</p>"
+      },
+      {
+        "content": "<p>equations, though,</p>"
+      },
+      {
+        "content": "<p>equations. Though,</p>"
+      },
+      {
+        "content": "<p>equations though</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "84658166",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

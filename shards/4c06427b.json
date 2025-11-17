@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use of verb forms within a sentence. The plural verb \"study\" agrees in number with the plural subject \"many.\"</p><p>Choice A is incorrect because the singular verb \"is studying\" doesn&rsquo;t agree in number with the plural subject \"many.\" Choice B is incorrect because the singular verb \"has studied\" doesn&rsquo;t agree in number with the plural subject \"many.\" Choice D is incorrect because the singular verb \"studies\" doesn&rsquo;t agree in number with the plural subject \"many.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Interest in mechanotransduction, the mechanism by which cells sense and convert mechanical stimuli into biochemical signals, is expanding because of innovative work by biomedical scientists&mdash;many of whom, like neuroscience and biophysics expert Elba Serrano, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> this mechanism to better understand how the body&rsquo;s neurological and biomechanical systems interact.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>is studying</p>"
+      },
+      {
+        "content": "<p>has studied</p>"
+      },
+      {
+        "content": "<p>study</p>"
+      },
+      {
+        "content": "<p>studies</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "4c06427b",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 5,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

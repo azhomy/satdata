@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is correct. The given expression can be rewritten as <math alttext=\"11 x cubed plus left parenthesis negative 5 right parenthesis x cubed\"><mn>11</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mfenced><mrow><mo>-</mo><mn>5</mn></mrow></mfenced><msup><mi>x</mi><mn>3</mn></msup></math>. Since the two terms of this expression are both constant multiples of <math alttext=\"x cubed\"><msup><mi>x</mi><mn>3</mn></msup></math>, they are like terms and can, therefore, be combined through addition. Adding like terms in the expression <math alttext=\"11 x cubed plus left parenthesis negative 5 right parenthesis x cubed\"><mn>11</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mfenced><mrow><mo>-</mo><mn>5</mn></mrow></mfenced><msup><mi>x</mi><mn>3</mn></msup></math> yields <math alttext=\"6 x cubed\"><mn>6</mn><msup><mi>x</mi><mn>3</mn></msup></math>.</p>\n<p>Choice A is incorrect. This is equivalent to&nbsp;<math alttext=\"11 x cubed plus 5 x cubed\"><mn>11</mn><msup><mi>x</mi><mn>3</mn></msup><mo>+</mo><mn>5</mn><msup><mi>x</mi><mn>3</mn></msup></math>, not&nbsp;<math alttext=\"11 x cubed minus 5 x cubed\"><mn>11</mn><msup><mi>x</mi><mn>3</mn></msup><mo>-</mo><mn>5</mn><msup><mi>x</mi><mn>3</mn></msup></math>.</p>\n<p>Choice C is incorrect. This is equivalent to&nbsp;<math alttext=\"11 x Superscript 6 minus 5 x Superscript 6\"><mn>11</mn><msup><mi>x</mi><mn>6</mn></msup><mo>-</mo><mn>5</mn><msup><mi>x</mi><mn>6</mn></msup></math>, not&nbsp;<math alttext=\"11 x cubed minus 5 x cubed\"><mn>11</mn><msup><mi>x</mi><mn>3</mn></msup><mo>-</mo><mn>5</mn><msup><mi>x</mi><mn>3</mn></msup></math>.&nbsp;</p>\n<p>Choice D is incorrect. This is equivalent to&nbsp;<math alttext=\"11 x Superscript 6 plus 5 x Superscript 6\"><mn>11</mn><msup><mi>x</mi><mn>6</mn></msup><mo>+</mo><mn>5</mn><msup><mi>x</mi><mn>6</mn></msup></math>, not&nbsp;<math alttext=\"11 x cubed minus 5 x cubed\"><mn>11</mn><msup><mi>x</mi><mn>3</mn></msup><mo>-</mo><mn>5</mn><msup><mi>x</mi><mn>3</mn></msup></math>.&nbsp;</p>",
+    "stem": "<p>Which expression is equivalent to <math alttext=\"11 x cubed minus 5 x cubed\"><mrow><mn>11</mn></mrow><msup><mi>x</mi><mn>3</mn></msup><mo>-</mo><mrow><mn>5</mn></mrow><msup><mi>x</mi><mn>3</mn></msup></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"16 x cubed\"><mrow>\n\t<mn>16</mn>\n\t<msup>\n\t\t<mi>x</mi>\n\t\t<mn>3</mn>\n\t</msup>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"6 x cubed\"><mrow>\n\t<mn>6</mn>\n\t<msup>\n\t\t<mi>x</mi>\n\t\t<mn>3</mn>\n\t</msup>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"6 x Superscript 6\"><mrow>\n\t<mn>6</mn>\n\t<msup>\n\t\t<mi>x</mi>\n\t\t<mn>6</mn>\n\t</msup>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"16 x Superscript 6\"><mrow>\n\t<mn>16</mn>\n\t<msup>\n\t\t<mi>x</mi>\n\t\t<mn>6</mn>\n\t</msup>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "70482e20",
+  "skill_cd": "P.A.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Equivalent expressions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": false
+}

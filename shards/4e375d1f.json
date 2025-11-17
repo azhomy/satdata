@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is correct. It's given that <math alttext=\"100\"><mn>100</mn>\n</math> centimeters is equal to <math alttext=\"1\"><mn>1</mn>\n</math> meter. Therefore, <math alttext=\"2,300\"><mn>2,300</mn>\n</math> centimeters is equivalent to <math alttext=\"left parenthesis 2,300 centimeters right parenthesis left parenthesis StartFraction 1 meter Over 100 centimeters EndFraction right parenthesis\"><mfenced><mrow><mn>2,300</mn><mo>&#160;</mo><mtext>centimeters</mtext></mrow></mfenced><mfenced><mfrac><mrow><mn>1</mn><mo>&#160;</mo><mtext>meter</mtext></mrow><mrow><mn>100</mn><mo>&#160;</mo><mtext>centimeters</mtext></mrow></mfrac></mfenced></math>, or <math alttext=\"23\"><mn>23</mn>\n</math> meters.</p>\n<p>Choice A is incorrect. <math alttext=\"0.043\"><mn>0.043</mn>\n</math> meters is equivalent to <math alttext=\"4.3\"><mn>4.3</mn>\n</math>, not <math alttext=\"2,300\"><mn>2,300</mn>\n</math>, centimeters.</p>\n<p>Choice C is incorrect. <math alttext=\"2,400\"><mn>2,400</mn>\n</math> meters is equivalent to <math alttext=\"240,000\"><mn>240,000</mn>\n</math>, not <math alttext=\"2,300\"><mn>2,300</mn>\n</math>, centimeters.</p>\n<p>Choice D is incorrect. <math alttext=\"230,000\"><mn>230,000</mn>\n</math> meters is equivalent to <math alttext=\"23,000,000\"><mn>23,000,000</mn>\n</math>, not <math alttext=\"2,300\"><mn>2,300</mn>\n</math>, centimeters.</p>",
+    "stem": "<p style=\"text-align: left;\">How many <span style=\"text-decoration: underline;\">meters</span> are equivalent to <math alttext=\"2,300\"><mn>2,300</mn>\n</math> centimeters? <math alttext=\"left parenthesis 100 centimeters  equals 1 meter right parenthesis\"><mfenced><mrow><mn>100</mn><mo>&#160;</mo><mtext>centimeters</mtext><mo>=</mo><mn>1</mn><mo>&#160;</mo><mtext>meter</mtext></mrow></mfenced></math></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"0.043\"><mn>0.043</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"23\"><mn>23</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"2,400\"><mn>2,400</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"230,000\"><mn>230,000</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "4e375d1f",
+  "skill_cd": "Q.A.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Ratios, rates, proportional relationships, and units",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

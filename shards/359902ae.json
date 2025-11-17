@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because as used in the text, &ldquo;singular&rdquo; most nearly means extraordinary. The text portrays an experiment in which a character rehydrates a dried rose by infusing it with moisture. After prolonged contact with the liquid, the rose begins to absorb it, undergoing an exceptional transformation: its color deepens, its previously &ldquo;crushed and dried&rdquo; petals shift, and the entire flower revives &ldquo;from a deathlike slumber.&rdquo; In other words, an extraordinary change is visible in the flower. </p><p>Choice A is incorrect. Although in some contexts &ldquo;singular&rdquo; can mean of or relating to an individual or to a single instance of something, this usage doesn&rsquo;t imply loneliness or an otherwise unsatisfactory condition of isolation. Moreover, the text doesn&rsquo;t attribute such a condition to the rose. Choice B is incorrect. Although &ldquo;singular&rdquo; has several related meanings, none of them relate to being disagreeable or unpleasant. Moreover, the text doesn&rsquo;t portray the change undergone by the rose as necessarily disagreeable. Choice C is incorrect because &ldquo;singular&rdquo; means extraordinary, not acceptable. The change is portrayed as striking, not barely satisfactory. </p>",
+    "stem": "<p>As used in the text, what does the phrase &ldquo;a singular&rdquo; most nearly mean?</p>",
+    "stimulus": "<p>The following text is adapted from Nathaniel Hawthorne&rsquo;s 1837 story &ldquo;Dr. Heidegger&rsquo;s Experiment.&rdquo; The main character, a physician, is experimenting with rehydrating a dried flower.</p>\n<blockquote>\n<p>At first [the rose] lay lightly on the surface of the fluid, appearing to imbibe none of its moisture. Soon, however, <span role=\"region\" aria-label=\"Referenced Content\"><u>a singular</u></span> change began to be visible. The crushed and dried petals stirred and assumed a deepening tinge of crimson, as if the flower were reviving from a deathlike slumber.</p>\n</blockquote>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>A lonely</p>"
+      },
+      {
+        "content": "<p>A disagreeable</p>"
+      },
+      {
+        "content": "<p>An acceptable</p>"
+      },
+      {
+        "content": "<p>An extraordinary</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "359902ae",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 4,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

@@ -1,0 +1,23 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"9\"><mn>9</mn>\n</math>. It's given that the <em>y</em>-intercept of the graph of <math alttext=\"12 x plus 2 y equals 18\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>12</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mrow>\n\t\t\t<mn>2</mn>\n\t\t\t<mi>y</mi>\n\t\t</mrow>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>18</mn>\n</mrow>\n</math> in the <em>xy</em>-plane is <math alttext=\"left parenthesis 0 comma y right parenthesis\"><mfenced><mrow><mn>0</mn><mo>,</mo><mi>y</mi></mrow></mfenced></math>. Substituting <math alttext=\"0\"><mn>0</mn>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> in the equation <math alttext=\"12 x plus 2 y equals 18\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>12</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mrow>\n\t\t\t<mn>2</mn>\n\t\t\t<mi>y</mi>\n\t\t</mrow>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>18</mn>\n</mrow>\n</math> yields&nbsp;<math alttext=\"12 left parenthesis 0 right parenthesis plus 2 y equals 18\"><mn>12</mn><mfenced><mn>0</mn></mfenced><mo>+</mo><mn>2</mn><mi>y</mi><mo>=</mo><mn>18</mn></math>, or <math alttext=\"2 y equals 18\"><mrow>\n\t<mrow>\n\t\t<mn>2</mn>\n\t\t<mi>y</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>18</mn>\n</mrow>\n</math>. Dividing both sides of this equation by <math alttext=\"2\"><mn>2</mn>\n</math> yields <math alttext=\"y equals 9\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mn>9</mn>\n</mrow>\n</math>. Therefore, the value of <math alttext=\"y\"><mi>y</mi>\n</math> is <math alttext=\"9\"><mn>9</mn>\n</math>.</p>",
+    "stem": "<p style=\"text-align: left;\">The <em>y</em>-intercept of the graph of <math alttext=\"12 x plus 2 y equals 18\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>12</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mrow>\n\t\t\t<mn>2</mn>\n\t\t\t<mi>y</mi>\n\t\t</mrow>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>18</mn>\n</mrow>\n</math> in the <em>xy</em>-plane is <math alttext=\"left parenthesis 0 comma y right parenthesis\"><mfenced><mrow><mn>0</mn><mo>,</mo><mi>y</mi></mrow></mfenced></math>. What is the value of <math alttext=\"y\"><mi>y</mi>\n</math>?</p>",
+    "type": "spr",
+    "answerOptions": [],
+    "correct_answer": [
+      "9"
+    ]
+  },
+  "questionId": "db0107df",
+  "skill_cd": "H.C.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Linear equations in two variables",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

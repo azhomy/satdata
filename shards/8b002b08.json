@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the coordination of main clauses within a sentence. This choice correctly uses a comma before the coordinating conjunction \"but\" to join the first main clause (\"This bat-and-ball game was derived from cricket\") and the second main clause (\"kilikiti differs from cricket in a few key ways\").</p><p>Choice A is incorrect. When coordinating two main clauses such as these, it&rsquo;s not conventional to use a colon in this way after the coordinating conjunction. Choice B is incorrect. When coordinating two main clauses such as these, it&rsquo;s not conventional to use a comma in this way after the coordinating conjunction. Choice D is incorrect. When coordinating two main clauses such as these, it&rsquo;s not conventional to use a comma in this way after the coordinating conjunction.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Many Samoans enjoy a sport called kilikiti. This bat-and-ball game was derived from <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> kilikiti differs from cricket in a few key ways.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>cricket but:</p>"
+      },
+      {
+        "content": "<p>cricket but,</p>"
+      },
+      {
+        "content": "<p>cricket, but</p>"
+      },
+      {
+        "content": "<p>cricket, but,</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "8b002b08",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 3,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

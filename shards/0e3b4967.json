@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is correct. The text describes how Alspaugh&rsquo;s scrapbook is both a record of her life and a historical record of nineteenth-century textiles and dressmaking. </p><p>Choice A is incorrect. The text says that it was common for American women to keep scrapbooks of fabric pieces in the nineteenth century, and it says that Alspaugh was one of these women. However, it never says that other women were inspired by Alspaugh. Choice B is incorrect. This is too general and too strong. The text says that Alspaugh&rsquo;s scrapbook is a historical record of nineteenth-century textiles and dressmaking, but it never says that historians rely on such scrapbooks in general to understand how fashions changed throughout that time period. This choice also fails to even mention Alspaugh, who is the real focus of the text. Choice C is incorrect. The text does say this, but it&rsquo;s a detail&mdash;not the main idea. The text is mainly about one woman&rsquo;s scrapbook (Alspaugh&rsquo;s), and this choice doesn&rsquo;t even mention her. </p>",
+    "stem": "<p>Which choice best states the main idea of the text?</p>",
+    "stimulus": "<p>Scrapbooks of saved fabric pieces were commonly kept by women in the nineteenth-century United States, but few are as meticulously detailed as Hannah Ditzler Alspaugh&rsquo;s work. Alongside each piece of fabric, Alspaugh recorded intimate memories, such as dressmaking with her sister. Additionally, she listed the prices and how she used the fabric. Historians note that by representing fifty years of changing textures, patterns, and dress styles, the scrapbook is a record of nineteenth-century textiles and dressmaking as well as Alspaugh&rsquo;s life.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Alspaugh inspired other women to save pieces of fabric in scrapbooks and provide historical records of nineteenth-century fashions in the United States.</p>"
+      },
+      {
+        "content": "<p>Historians rely on fabric scrapbooks to understand how fashions changed throughout the nineteenth-century United States.</p>"
+      },
+      {
+        "content": "<p>Fabric scrapbooks were a popular hobby for many women in the nineteenth-century United States.</p>"
+      },
+      {
+        "content": "<p>Alspaugh&rsquo;s scrapbook provides a detailed account of her life and historical record of fashion trends in the nineteenth-century United States.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "0e3b4967",
+  "skill_cd": "CID",
+  "score_band_range_cd": 3,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is punctuation use between sentences. This choice correctly uses a period to mark the boundary between one sentence (\"The pedagogy...tenets\") and another (\"Developed...&lsquo;March in G&rsquo;\"). The participial phrase \"developed by Japanese violinist Shinichi Suzuki\" modifies the subject of the next sentence, \"the method.\"</p><p>Choice B is incorrect because it results in a run-on sentence. The sentences (\"The pedagogy...tenets\" and \"Developed...&lsquo;March in G&rsquo;\") are fused without punctuation and/or a conjunction. Choice C is incorrect because it creates a confusing and illogical sentence structure. The relative pronoun \"that\" followed by a comma can&rsquo;t be used in this way to mark the boundary between sentences. Choice D is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to mark the boundary between sentences.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The pedagogy of the Suzuki method is rooted in several central <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> by Japanese violinist Shinichi Suzuki, who sought to parallel the linguistic learning environment, the method emphasizes playing instruments from a very young age and teaches students as young as three to play simple classical pieces such as &ldquo;March in G.&rdquo;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>tenets<span data-ssml-say-as=\"characters\">.</span> Developed</p>"
+      },
+      {
+        "content": "<p>tenets developed</p>"
+      },
+      {
+        "content": "<p>tenets that<span data-ssml-say-as=\"characters\">,</span> developed</p>"
+      },
+      {
+        "content": "<p>tenets<span data-ssml-say-as=\"characters\">,</span> developed</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "a872c60a",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

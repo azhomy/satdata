@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is the use of verb forms within a sentence. A main clause requires a finite (tensed) verb to perform the action of the subject (in this case, Nery and her colleagues), and this choice supplies the finite past tense verb \"published\" to indicate that these biologists shared their findings about changes in whale genes associated with body size.</p><p>Choice B is incorrect because it results in an ungrammatical sentence. The nonfinite participle \"publishing\" doesn&rsquo;t supply the main clause with a finite verb. Choice C is incorrect because it results in an ungrammatical sentence. The nonfinite participle \"having published\" doesn&rsquo;t supply the main clause with a finite verb. Choice D is incorrect because it results in an ungrammatical sentence. The nonfinite to-infinitive \"to publish\" doesn&rsquo;t supply the main clause with a finite verb.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>How did whales, once no bigger than seals, evolve to become the largest animals on Earth? Brazilian biologist Mariana Nery believes the answer might be found in whales&rsquo; DNA. In January 2023, Nery and her colleagues <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> a study showing changes over time in four whale genes associated with body size.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>published</p>"
+      },
+      {
+        "content": "<p>publishing</p>"
+      },
+      {
+        "content": "<p>having published</p>"
+      },
+      {
+        "content": "<p>to publish</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "cd4b1a7e",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 2,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

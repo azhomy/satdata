@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use of punctuation and verb forms within a sentence. This choice leaves the verb \"admired\" in its nonfinite past participle form to function within a supplementary element (\"much&hellip;followed\"). Offset by commas after \"works\" and \"followed,\" this supplementary element interrupts the main clause (\"English poet and Shakespeare contemporary John Donne&rsquo;s works&hellip;had&hellip;been essentially gathering dust&hellip;\") with additional information about the works&rsquo; reception during Donne&rsquo;s lifetime.</p><p>Choice A is incorrect because it fails to offset the supplementary element (\"much&hellip;followed\") with appropriate punctuation, and using the finite verb \"were much admired\" results in an ungrammatical sentence. Choice B is incorrect because using the finite verb \"were much admired\" results in an ungrammatical sentence. Choice D is incorrect because it fails to offset the supplementary element (\"much&hellip;followed\") with appropriate punctuation, and using the finite verb \"had been much admired\" results in an ungrammatical sentence.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>English poet and Shakespeare contemporary John Donne&rsquo;s <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> much admired during his lifetime (1572&ndash;1631) and in the decades that followed, had, at the time of their enthusiastic rediscovery by the early twentieth-century modernists, been essentially gathering dust for the intervening 250 years.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>works were</p>"
+      },
+      {
+        "content": "<p>works<span data-ssml-say-as=\"characters\">,</span> were</p>"
+      },
+      {
+        "content": "<p>works<span data-ssml-say-as=\"characters\">,</span>&nbsp;</p>"
+      },
+      {
+        "content": "<p>works had been</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "1a61e2ae",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 7,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

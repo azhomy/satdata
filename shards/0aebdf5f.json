@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is subject-verb agreement. The plural verb \"use\" agrees in number with the plural subject \"speakers.\"</p><p>Choice B is incorrect because the singular verb \"is using\" doesn&rsquo;t agree in number with the plural subject \"speakers.\" Choice C is incorrect because the singular verb \"uses\" doesn&rsquo;t agree in number with the plural subject \"speakers.\" Choice D is incorrect because the singular verb \"has used\" doesn&rsquo;t agree in number with the plural subject \"speakers.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>According to linguist Martin Joos, speakers of the English language <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> five main registers&mdash;frozen, formal, consultative, casual, and intimate&mdash;which they rotate between depending on the situation.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>use</p>"
+      },
+      {
+        "content": "<p>is using</p>"
+      },
+      {
+        "content": "<p>uses</p>"
+      },
+      {
+        "content": "<p>has used</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "0aebdf5f",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 3,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

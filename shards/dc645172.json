@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The subject \"talents\" is plural, and so is the verb \"aren&rsquo;t\": \"the artistic talents&hellip;aren&rsquo;t limited.\"</p><p>Choice A is incorrect. The subject \"talents\" is plural, but the verb \"hasn&rsquo;t been\" is singular. Choice B is incorrect. The subject \"talents\" is plural, but the verb \"wasn&rsquo;t\" is singular. Choice C is incorrect. The subject \"talents\" is plural, but the verb \"isn&rsquo;t\" is singular.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The artistic talents of Barbara Chase-Riboud, most known for her 1979 historical novel <em>Sally Hemings</em> and the conversation it inspired, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> limited to the realm of prose: she first excelled in sculpture, where her affinity for bronze&mdash;a material she described as &ldquo;timeless&rdquo; due to its use across eras and cultures&mdash;became part of her artistic identity.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>hasn&rsquo;t been</p>"
+      },
+      {
+        "content": "<p>wasn&rsquo;t</p>"
+      },
+      {
+        "content": "<p>isn&rsquo;t</p>"
+      },
+      {
+        "content": "<p>aren&rsquo;t</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "dc645172",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 7,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

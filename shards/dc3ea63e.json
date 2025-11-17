@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. It best states the main idea of the text. The text opens with the statement that Taylor uses local plants and vegetables to dye wool. The rest of the text describes how she does this. </p><p>Choice A is incorrect. This doesn&rsquo;t state the main idea of the text. The text only mentions one rug: <em>In the Path of the Four Seasons</em>, in which reds and browns <em>are</em> featured. It never mentions whether or not these colors are featured in her other rugs. Choice C is incorrect. This doesn&rsquo;t state the main idea of the text. The text never says that Taylor finds it difficult to locate Arizona dock roots. Choice D is incorrect. This doesn&rsquo;t state the main idea of the text. The text never says that <em>In the Path of the Four Seasons</em> is widely acclaimed. Rather, it discusses the rug to illustrate the point made earlier in the passage: that Taylor uses local plants and vegetables to dye wool. </p>",
+    "stem": "<p>Which choice best states the main idea of the text?</p>",
+    "stimulus": "<p>To dye wool, Navajo (Din&eacute;) weaver Lillie Taylor uses plants and vegetables from Arizona, where she lives. For example, she achieved the deep reds and browns featured in her 2003 rug <em>In the Path of the Four Seasons</em> by using Arizona dock roots, drying and grinding them before mixing the powder with water to create a dye bath. To intensify the appearance of certain colors, Taylor also sometimes mixes in clay obtained from nearby soil.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Reds and browns are not commonly featured in most of Taylor&rsquo;s rugs.</p>"
+      },
+      {
+        "content": "<p>Taylor draws on local resources in the approach she uses to dye wool.</p>"
+      },
+      {
+        "content": "<p>Taylor finds it difficult to locate Arizona dock root in the desert.</p>"
+      },
+      {
+        "content": "<p><em>In the Path of the Four Seasons</em>&nbsp;is widely acclaimed for its many colors and innovative weaving techniques.&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "dc3ea63e",
+  "skill_cd": "CID",
+  "score_band_range_cd": 4,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

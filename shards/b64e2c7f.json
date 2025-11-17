@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. It's given that monarch butterflies can fly only with a body temperature of at least&nbsp;<math alttext=\"55.0 degrees Fahrenheit left parenthesis degree upper F right parenthesis\"><mn>55.0</mn><mo>&#160;</mo><mtext>degrees</mtext><mo>&#160;</mo><mtext>Fahrenheit</mtext><mo>&#160;</mo><mfenced><mrow><mo>&#176;</mo><mtext>F</mtext></mrow></mfenced></math>. Let <math alttext=\"x\"><mi>x</mi>\n</math> represent the minimum increase needed in the monarch butterfly's body temperature to fly. If the monarch butterfly's body temperature is <math alttext=\"51.3 degree upper F\"><mn>51.3</mn><mo>&#176;</mo><mtext>F</mtext></math>, the inequality <math alttext=\"51.3 plus x greater than or equals 55.0\"><mn>51.3</mn><mo>+</mo><mi>x</mi><mo>&#8805;</mo><mn>55.0</mn></math> represents this situation. Subtracting <math alttext=\"51.3\"><mn>51.3</mn></math> from both sides of this inequality yields <math alttext=\"x greater than or equals 3.7\"><mi>x</mi><mo>&#8805;</mo><mn>3.7</mn></math>. Therefore, if the monarch butterfly's body temperature is <math alttext=\"51.3 degree upper F\"><mn>51.3</mn><mo>&#176;</mo><mtext>F</mtext></math>, the minimum increase needed in its body temperature, in <math alttext=\"degree upper F\"><mo>&#176;</mo><mtext>F</mtext></math>, so that it can fly is&nbsp;<math alttext=\"3.7\"><mn>3.7</mn></math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This is the minimum increase needed in body temperature&nbsp;if the monarch butterfly's body temperature is <math alttext=\"53.7 degree upper F\"><mtext>53.7</mtext><mo>&#176;</mo><mtext>F</mtext></math>, not&nbsp;<math alttext=\"51.3 degree upper F\"><mn>51.3</mn><mo>&#176;</mo><mtext>F</mtext></math>.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the minimum increase needed in body temperature if the monarch butterfly's body temperature is <math alttext=\"50.0 degree upper F\"><mn>50.0</mn><mo>&#176;</mo><mtext>F</mtext></math>, not <math alttext=\"51.3 degree upper F\"><mn>51.3</mn><mo>&#176;</mo><mtext>F</mtext></math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is the minimum increase needed in body temperature if the monarch butterfly's body temperature is <math alttext=\"48.7 degree upper F\"><mn>48.7</mn><mo>&#176;</mo><mtext>F</mtext></math>, not <math alttext=\"51.3 degree upper F\"><mn>51.3</mn><mo>&#176;</mo><mtext>F</mtext></math>.</p>",
+    "stem": "<p>Monarch butterflies can fly only with a body temperature of at least <math alttext=\"55.0 degrees Fahrenheit left parenthesis degree upper F right parenthesis\"><mn>55.0</mn><mo>&#160;</mo><mtext>degrees</mtext><mo>&#160;</mo><mtext>Fahrenheit</mtext><mo>&#160;</mo><mfenced><mrow><mo>&#176;</mo><mtext>F</mtext></mrow></mfenced></math>. If a monarch butterfly's body temperature is <math alttext=\"51.3 degree upper F\"><mn>51.3</mn>\n<mo>&#176;</mo><mtext>F</mtext></math>, what is the minimum increase needed in its body temperature, in <math alttext=\"degree upper F\"><mo>&#176;</mo><mtext>F</mtext></math>, so that it can fly?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"1.3\"><mn>1.3</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"3.7\"><mn>3.7</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"5.0\"><mn>5.0</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"6.3\"><mn>6.3</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "b64e2c7f",
+  "skill_cd": "H.E.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Linear inequalities in one or two variables",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

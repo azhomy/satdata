@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It’s given that the equation <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"15,000 equals 2.00 x minus 4,500\"><mn>15,000</mn><mo>=</mo><mn>2.00</mn><mi>x</mi><mo>-</mo><mn>4,500</mn></math> represents this situation for a month where <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math> tape dispensers are created and sold. It’s also given that the company calculates its monthly profit, in dollars, by subtracting its fixed monthly costs, in dollars, from its monthly sales revenue, in dollars. It follows that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2.00 x\"><mn>2.00</mn><mi>x</mi></math> represents the monthly sales revenue, in dollars. Therefore, the best interpretation of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2.00 x\"><mn>2.00</mn><mi>x</mi></math> in this context is the monthly sales revenue from selling <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math> tape dispensers.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is the best interpretation of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2.00\"><mn>2.00</mn></math>, not <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2.00 x\"><mn>2.00</mn><mi>x</mi></math>.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is the best interpretation of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4,500\"><mn>4,500</mn></math>, not <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2.00 x\"><mn>2.00</mn><mi>x</mi></math>.</p>",
+    "stem": "<p style=\"text-align: left;\">A company that creates and sells tape dispensers calculates its monthly profit, in dollars, by subtracting its fixed monthly costs, in dollars, from its monthly sales revenue, in dollars. The equation <math alttext=\"15,000 equals 2.00 x minus 4,500\"><mn>15,000</mn><mo>=</mo><mn>2.00</mn><mi>x</mi><mo>-</mo><mn>4,500</mn></math> represents this situation for a month where <math alttext=\"x\"><mi>x</mi>\n</math> tape dispensers are created and sold. Which statement is the best interpretation of <math alttext=\"2.00 x\"><mn>2.00</mn><mi>x</mi></math> in this context?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p style=\"text-align: left;\">The monthly sales revenue, in dollars, from selling <math alttext=\"x\"><mi>x</mi>\n</math> tape dispensers</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The monthly sales revenue, in dollars, from each tape dispenser sold</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The monthly cost, in dollars, of creating each tape dispenser</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The monthly cost, in dollars, of creating <math alttext=\"x\"><mi>x</mi>\n</math> tape dispensers</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "9d4270fe",
+  "skill_cd": "H.A.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Linear equations in one variable",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": false
+}

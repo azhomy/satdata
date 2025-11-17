@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is correct. The total number of possible outcomes for rolling a fair <math alttext=\"14\"><mn>14</mn>\n</math>-sided die is <math alttext=\"14\"><mn>14</mn>\n</math>. The number of possible outcomes for rolling a <math alttext=\"2\"><mn>2</mn>\n</math> is <math alttext=\"1\"><mn>1</mn>\n</math>. The probability of rolling a <math alttext=\"2\"><mn>2</mn>\n</math> is the number of possible outcomes for rolling a <math alttext=\"2\"><mn>2</mn>\n</math> divided by the total number of possible outcomes, or <math alttext=\"one fourteenth\"><mfrac><mn>1</mn><mn>14</mn></mfrac></math>.</p>\n<p>Choice B is incorrect. This is the probability of rolling a number no greater than <math alttext=\"2\"><mn>2</mn>\n</math>.</p>\n<p>Choice C is incorrect. This is the probability of rolling a number greater than <math alttext=\"2\"><mn>2</mn>\n</math>.</p>\n<p>Choice D is incorrect. This is the probability of rolling a number other than <math alttext=\"2\"><mn>2</mn>\n</math>.</p>",
+    "stem": "<p style=\"text-align: left;\">Each face of a fair <math alttext=\"14\"><mn>14</mn>\n</math>-sided die is labeled with a number from <math alttext=\"1\"><mn>1</mn>\n</math> through <math alttext=\"14\"><mn>14</mn>\n</math>, with a different number appearing on each face. If the die is rolled one time, what is the probability of rolling a <math alttext=\"2\"><mn>2</mn>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"one fourteenth\"><mfrac>\n\t<mn>1</mn>\n\t<mn>14</mn>\n</mfrac>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"two fourteenths\"><mfrac><mrow><mn>2</mn></mrow><mrow><mn>14</mn></mrow></mfrac></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"StartFraction 12 Over 14 EndFraction\"><mfrac><mrow><mn>12</mn></mrow><mrow><mn>14</mn></mrow></mfrac></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"StartFraction 13 Over 14 EndFraction\"><mfrac>\n\t<mn>13</mn>\n\t<mn>14</mn>\n</mfrac>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "eccbf957",
+  "skill_cd": "Q.E.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Probability and conditional probability",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

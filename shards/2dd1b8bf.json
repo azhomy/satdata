@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is subject-modifier placement. This choice makes &ldquo;silica glass&rsquo;s atomic arrangement&rdquo; the subject of the sentence and places it immediately after the modifying phrase &ldquo;compared to that of alumina glass.&rdquo; In doing so, this choice clearly establishes that silica glass&rsquo;s atomic arrangement&mdash;and not another noun in the sentence&mdash;is being compared to the atomic arrangement (&ldquo;that&rdquo;) of alumina glass. </p><p>Choice A is incorrect because it results in a dangling modifier. The placement of the noun phrase &ldquo;silica glass&rdquo; immediately after the modifying phrase illogically suggests that silica glass itself (rather than its atomic arrangement) is being compared to alumina glass&rsquo;s atomic arrangement. Choice B is incorrect because it results in a dangling modifier. The placement of the noun phrase &ldquo;silica glass&rdquo; immediately after the modifying phrase illogically suggests that silica glass itself (rather than its atomic arrangement) is being compared to alumina glass&rsquo;s atomic arrangement. Choice C is incorrect because it results in a dangling modifier. The placement of the noun phrase &ldquo;a significant disadvantage&rdquo; immediately after the modifying phrase illogically suggests that &ldquo;a significant disadvantage&rdquo; is being compared to alumina glass&rsquo;s atomic arrangement. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Compared to that of alumina glass, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> silica glass atoms are so far apart that they are unable to re-form bonds after being separated.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>silica glass is at a significant disadvantage due to its more dispersed atomic arrangement:</p>"
+      },
+      {
+        "content": "<p>silica glass has a more dispersed atomic arrangement, resulting in a significant disadvantage:</p>"
+      },
+      {
+        "content": "<p>a significant disadvantage of silica glass is that its atomic arrangement is more dispersed:</p>"
+      },
+      {
+        "content": "<p>silica glass&rsquo;s atomic arrangement is more dispersed, resulting in a significant disadvantage:</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "2dd1b8bf",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 7,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

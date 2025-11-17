@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. &ldquo;As a result&rdquo; logically signals that the claim in this sentence&mdash;that spiders can cling to and climb almost any surface&mdash;is because of the previous information about the bonding properties of spiders&rsquo; spatulae. </p><p>Choice A is incorrect because &ldquo;for instance&rdquo; illogically signals that the claim in this sentence exemplifies the information in the previous sentences. Instead, the claim is because of the previous information about the bonding properties of spiders&rsquo; spatulae. Choice B is incorrect because &ldquo;however&rdquo; illogically signals that the claim in this sentence contrasts with the information in the previous sentences. Instead, the claim is because of the previous information about the bonding properties of spiders&rsquo; spatulae. Choice C is incorrect because &ldquo;similarly&rdquo; illogically signals that the claim in this sentence is similar to, but separate from, the information in the previous sentences. Instead, the claim is because of the previous information about the bonding properties of spiders&rsquo; spatulae. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Small, flat structures called spatulae are found at the tips of the hairs on a spider&rsquo;s leg. These spatulae temporarily bond with the atoms of whatever they touch. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> spiders are able to cling to and climb almost any surface.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>For instance,</p>"
+      },
+      {
+        "content": "<p>However,</p>"
+      },
+      {
+        "content": "<p>Similarly,</p>"
+      },
+      {
+        "content": "<p>As a result,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "a773f069",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 3,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

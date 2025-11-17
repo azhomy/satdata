@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. Text 2 states that the researchers used cosmogenic nuclide dating to \"avoid the potential for misdating\" caused by the geology of Sterkfontein, which Text 1 describes as \"challenging\" and unreliable.</p><p>Choice A is incorrect. Neither text suggests that the <em>A.</em> <em>africanus</em> fossils have been \"corrupted,\" but only that traditional dating methods are difficult in Sterkfontein because of floods and soil mixing where the fossils were found. Nothing is implied to have compromised the fossils themselves. Choice B is incorrect. This choice misreads Text 2. Text 2 agrees that stratigraphy and other methods are prone to error in the context of Sterkfontein: there&rsquo;s a \"potential for misdating\" when evaluating age based on soil layers and bones. Choice D is incorrect. Text 2 does not state that cosmogenic nuclide dating is applied to the fossils directly but rather to the breccia that surrounds them.</p>",
+    "stem": "<p>Based on the texts, how would the researchers in Text 2 most likely respond to the underlined portion in Text 1?</p>",
+    "stimulus": "<p><strong>Text 1</strong></p>\n<p>Fossils of the hominin <em>Australopithecus africanus</em> have been found in the Sterkfontein Caves of South Africa, but <span style=\"text-decoration: underline;\">assigning an age to the fossils is challenging because of the unreliability of dating methods in this context.</span> The geology of Sterkfontein has caused soil layers from different periods to mix, impeding stratigraphic dating, and dates cannot be reliably imputed from those of nearby animal bones since the bones may have been relocated by flooding.</p>\n<p><strong>Text 2</strong></p>\n<p>Archaeologists used new cosmogenic nuclide dating techniques to reevaluate the ages of <em>A. africanus</em> fossils found in the Sterkfontein Caves. This technique involves analyzing the cosmogenic nucleotides in the breccia&mdash;the matrix of rock fragments immediately surrounding the fossils. The researchers assert that this approach avoids the potential for misdating associated with assigning ages based on Sterkfontein&rsquo;s soil layers or animal bones.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>They would emphasize the fact that the <em>A. africanus</em> fossils found in the Sterkfontein Caves may have been corrupted in some way over the years.</p>"
+      },
+      {
+        "content": "<p>They would contend that if analyses of surrounding layers and bones in the Sterkfontein Caves were combined, then the dating of the fossils there would be more accurate.&nbsp;</p>"
+      },
+      {
+        "content": "<p>They would argue that their techniques are better suited than other methods to the unique challenges posed by the Sterkfontein Caves.</p>"
+      },
+      {
+        "content": "<p>They would claim that cosmogenic nuclide dating is reliable in the context of the Sterkfontein Caves because it is applied to the fossils directly.</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "f3c45b4f",
+  "skill_cd": "CTC",
+  "score_band_range_cd": 6,
+  "skill_desc": "Cross-Text Connections",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

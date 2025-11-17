@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use of verb forms in a sentence. The nonfinite past participle phrase \"highly prized\" is correctly used to form a supplementary element that modifies the main clause \"this&hellip;artistry,\" describing memorable features of Brass Era automotive design.</p><p>Choice A is incorrect because it results in a comma splice. Using the finite present tense verb phrase \"are highly prized\" creates a second main clause in the sentence, and two main clauses can&rsquo;t be joined in this way with only a comma after \"artistry.\" Choice B is incorrect because it results in a comma splice. Using the finite past perfect tense verb phrase \"had been highly prized\" creates a second main clause in the sentence, and two main clauses can&rsquo;t be joined in this way with only a comma after \"artistry.\" Choice D is incorrect because it results in a comma splice. Using the finite past tense verb phrase \"were highly prized\" creates a second main clause in the sentence, and two main clauses can&rsquo;t be joined in this way with only a comma after \"artistry.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In the late nineteenth and early twentieth centuries, automobiles were commonly referred to as horseless carriages after the older technology they still resembled. Known as the Brass Era, this period in automotive design is remembered for its grandeur and artistry, its vehicles <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> by collectors for their ornate detailing and gleaming brass fittings.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>are highly prized</p>"
+      },
+      {
+        "content": "<p>had been highly prized</p>"
+      },
+      {
+        "content": "<p>highly prized</p>"
+      },
+      {
+        "content": "<p>were highly prized</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "c88ba1b7",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 7,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

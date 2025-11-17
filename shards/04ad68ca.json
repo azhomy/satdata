@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. &ldquo;As a result&rdquo; logically signals that the thinner, higher walls in this sentence were a result of the invention of flying buttresses in the previous sentence. </p><p>Choice A is incorrect because &ldquo;similarly&rdquo; illogically signals that the thinner, higher walls in this sentence are similar to the invention of flying buttresses in the previous sentence. Instead, the walls were a result of that invention. Choice B is incorrect because &ldquo;for instance&rdquo; illogically signals that the thinner, higher walls in this sentence are an example supporting the statement about the invention of flying buttresses in the previous sentence. Instead, the walls were a result of that invention. Choice C is incorrect because &ldquo;nevertheless&rdquo; illogically signals that the thinner, higher walls in this sentence occurred despite the invention of flying buttresses in the previous sentence. Instead, the walls were a result of that invention. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>In Gothic architecture, flying buttresses are large arches that help support a building&rsquo;s exterior walls. Before the Gothic era, cathedrals&rsquo; heavy ceilings had to be supported by thick, short walls, but the invention of flying buttresses eliminated this need. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Gothic cathedrals could be built with thinner, higher walls.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Similarly,</p>"
+      },
+      {
+        "content": "<p>For instance,</p>"
+      },
+      {
+        "content": "<p>Nevertheless,</p>"
+      },
+      {
+        "content": "<p>As a result,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "04ad68ca",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 3,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

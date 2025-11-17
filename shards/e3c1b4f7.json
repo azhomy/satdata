@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is the use of punctuation within a sentence. The comma after \"work\" pairs with the comma after \"though\" to separate the supplementary element \"though\" from the rest of the sentence. This supplementary element signals that what follows is an exception to Chen using software tools to create illustrations, and the pair of commas indicates that this element could be removed without affecting the grammatical coherence of the sentence.</p><p>Choice B is incorrect because the comma after \"work\" must be paired with a comma after \"though\" to separate the supplementary element from the rest of the sentence. Choice C is incorrect because a semicolon can&rsquo;t be paired with a comma in this way to separate the supplementary element from the rest of the sentence. Choice D is incorrect because a semicolon can&rsquo;t be paired with a comma in this way to separate the supplementary element from the rest of the sentence.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Digital artist Jung (Lulu) Chen primarily uses a suite of software tools to create illustrations for children&rsquo;s books. To manifest the warm and welcoming atmospheres that are a signature of her <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> she occasionally relies on more traditional art techniques, such as painting with watercolors.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>work<span data-ssml-say-as=\"characters\">,</span> though<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "content": "<p>work<span data-ssml-say-as=\"characters\">,</span> though</p>"
+      },
+      {
+        "content": "<p>work<span data-ssml-say-as=\"characters\">;</span> though<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "content": "<p>work<span data-ssml-say-as=\"characters\">,</span> though<span data-ssml-say-as=\"characters\">;</span></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "e3c1b4f7",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

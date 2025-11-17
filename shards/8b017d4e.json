@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is subject-modifier placement. This choice makes the noun phrase \"findings from a 2022 study\" the subject of the sentence and places it immediately after the modifying phrase \"supported...Ages.\" In doing so, this choice clearly establishes that the findings&mdash;and not another noun in the sentence&mdash;are supported by the biochemical analyses.</p><p>Choice A is incorrect because it results in a dangling modifier. The placement of \"vegetables and grains\" immediately after the modifying phrase illogically suggests that vegetables and grains are supported by biochemical analyses. Choice B is incorrect because it results in a dangling modifier. The placement of \"early medieval rulers&rsquo; diets\" immediately after the modifying phrase illogically suggests that the rulers&rsquo; diets are supported by biochemical analyses. Choice C is incorrect because it results in a dangling modifier. The placement of \"the primary components\" immediately after the modifying phrase illogically suggests that the primary components are supported by biochemical analyses.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Supported by biochemical analyses of over 2,000 skeletons from the Middle Ages, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>vegetables and grains were, a 2022 study found, the primary components of early medieval rulers&rsquo; diets.</p>"
+      },
+      {
+        "content": "<p>early medieval rulers&rsquo; diets were found, in a 2022 study, to have primarily consisted of vegetables and grains.</p>"
+      },
+      {
+        "content": "<p>the primary components of early medieval rulers&rsquo; diets were vegetables and grains, according to a 2022 study.</p>"
+      },
+      {
+        "content": "<p>findings from a 2022 study suggested that vegetables and grains were the primary components of early medieval rulers&rsquo; diets.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "8b017d4e",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 7,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

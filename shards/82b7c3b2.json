@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The text suggests that Mrs. Adam&rsquo;s typical Christmas present from her husband was a vase that cost, or was \"priced at,\" about twelve or fourteen dollars.</p><p>Choice A is incorrect. This isn&rsquo;t the meaning of \"marked\" as used here. It wouldn&rsquo;t make sense to say that a vase was \"staged at twelve or fourteen dollars.\" Choice C is incorrect. This isn&rsquo;t the meaning of \"marked\" as used here. It wouldn&rsquo;t make sense to say that a vase was \"stained at twelve or fourteen dollars.\" Choice D is incorrect. This isn&rsquo;t the meaning of \"marked\" as used here. It wouldn&rsquo;t make sense to say that a vase was \"watched at twelve or fourteen dollars.\"</p>",
+    "stem": "<p>As used in the text, what does the word &ldquo;marked&rdquo; most nearly mean?</p>",
+    "stimulus": "<p>The following text is from Booth Tarkington&rsquo;s 1921 novel <em>Alice Adams</em>.</p>\n<blockquote>\n<p>Mrs. Adams had always been fond of vases, she said, and every year her husband&rsquo;s Christmas present to her was a vase of one sort or another&mdash;whatever the clerk showed him, <span role=\"region\" aria-label=\"Referenced Content\"><u>marked</u></span> at about twelve or fourteen dollars.</p>\n</blockquote>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Staged</p>"
+      },
+      {
+        "content": "<p>Priced</p>"
+      },
+      {
+        "content": "<p>Stained</p>"
+      },
+      {
+        "content": "<p>Watched</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "82b7c3b2",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 1,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

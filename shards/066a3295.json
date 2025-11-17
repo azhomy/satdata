@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The text describes how a new discovery expands our understanding of Denisovans. The underlined portion describes what we used to believe about Denisovans, which helps the reader understand the significance of the discovery of the molar: it suggests that they lived in more places than we&rsquo;d previously thought. </p><p>Choice A is incorrect. The underlined portion doesn&rsquo;t do this. Instead, it explains what we used to believe about Denisovans before the discovery&mdash;it doesn&rsquo;t dismiss the new discovery as false. Choice B is incorrect. The underlined portion doesn&rsquo;t do this. No term is defined here. Choice C is incorrect. The underlined portion doesn&rsquo;t do this. The text never tells us what the &ldquo;goal&rdquo; of the research was, just what its discovery was. </p>",
+    "stem": "<p>Which choice best states the function of the underlined portion in the text as a whole?</p>",
+    "stimulus": "<p>Researchers have found a nearly 164,000-year-old molar from a member of the archaic human species known as Denisovans in a cave in Laos, suggesting that Denisovans lived in a wider range of environments than indicated by earlier evidence. <span role=\"region\" aria-label=\"Referenced Content\"><u>Before the discovery, Denisovans were thought to have lived only at high altitudes in relatively cold climates in what are now Russia and China</u></span>, but the discovery of the tooth in Laos suggests that they may have lived at low altitudes in relatively warm climates in Southeast Asia as well.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>It dismisses as untrue the research presented in the previous sentence.</p>"
+      },
+      {
+        "content": "<p>It defines a term used in the description that follows in the rest of the sentence.</p>"
+      },
+      {
+        "content": "<p>It emphasizes the main goal of the research introduced in the previous sentence.</p>"
+      },
+      {
+        "content": "<p>It provides context that clarifies the significance of the information that follows in the rest of the sentence.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "066a3295",
+  "skill_cd": "TSP",
+  "score_band_range_cd": 3,
+  "skill_desc": "Text Structure and Purpose",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

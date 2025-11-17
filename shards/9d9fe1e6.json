@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It’s given that the function&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"f left parenthesis x right parenthesis equals 39 minus 0.18 x\"><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mn>39</mn><mo>−</mo><mn>0.18</mn><mi>x</mi></math>&nbsp;gives the estimated height, in centimeters (cm), of the fluid in the beaker&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math> days after the start of the experiment. For a function defined by an equation of the form <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"f left parenthesis x right parenthesis equals b plus m x\"><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><mi>b</mi><mo>+</mo><mi>m</mi><mi>x</mi></math>, where <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"m\"><mi>m</mi></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math> are constants,&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math> represents the value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"f left parenthesis x right parenthesis\"><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo></math> when <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x equals 0\"><mi>x</mi><mo>=</mo><mn>0</mn></math>. It follows that in the given function, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"39\"><mn>39</mn></math> represents the value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"f left parenthesis x right parenthesis\"><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo></math> when <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x equals 0\"><mi>x</mi><mo>=</mo><mn>0</mn></math>. Since <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x equals 0\"><mi>x</mi><mo>=</mo><mn>0</mn></math> represents the start of the experiment, then the best interpretation of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"39\"><mn>39</mn></math> in this context is that the estimated height, in cm, of the fluid was <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"39\"><mn>39</mn></math> at the start of the experiment.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. The estimated change in the height, in cm, of the fluid each day is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0.18\"><mn>0.18</mn></math>, not <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"39\"><mn>39</mn></math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual errors.</p>",
+    "stem": "<p style=\"text-align: left;\">In science class, Diego conducted an experiment to learn about evaporation. Diego measured the height of fluid in a beaker over a period of time. The function <math alttext=\"f left parenthesis x right parenthesis equals 39 minus 0.18 x\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>39</mn><mo>-</mo><mn>0.18</mn><mi>x</mi></math> gives the estimated height, <math alttext=\"in centimeters left parenthesis cm right parenthesis\"><mtext>in</mtext><mo>&#160;</mo><mtext>centimeters</mtext><mo>&#160;</mo><mfenced><mtext>cm</mtext></mfenced></math>, of the fluid in the beaker <math alttext=\"x\"><mi>x</mi>\n</math> days after the start of the experiment. Which of the following is the best interpretation of <math alttext=\"39\"><mn>39</mn>\n</math> in this context?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p style=\"text-align: left;\">The estimated height, <math alttext=\"in cm\"><mtext>in</mtext><mo>&#160;</mo><mtext>cm</mtext></math>, of the fluid at the start of the experiment</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The estimated height, <math alttext=\"in cm\"><mtext>in</mtext><mo>&#160;</mo><mtext>cm</mtext></math>, of the fluid at the end of the experiment</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The estimated change in the height, <math alttext=\"in cm\"><mtext>in</mtext><mo>&#160;</mo><mtext>cm</mtext></math>, of the fluid each day</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The estimated number of days for all the fluid to evaporate</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "9d9fe1e6",
+  "skill_cd": "H.B.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Linear functions",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": false
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. &ldquo;Currently&rdquo; logically signals that the archaeologists&rsquo; use of drones (a current technology) to photograph the lines is the present-day continuation of the ongoing archaeological research described in the previous sentence. </p><p>Choice B is incorrect because &ldquo;in comparison&rdquo; illogically signals that the action described in this sentence offers a comparison to the ongoing archaeological research described in the previous sentence. Instead, the use of drones is the present-day continuation of that research. Choice C is incorrect because &ldquo;still&rdquo; illogically signals that the action described in this sentence occurs despite the ongoing archaeological research described in the previous sentence. Instead, the use of drones is the present-day continuation of that research. Choice D is incorrect because &ldquo;however&rdquo; illogically signals that the action described in this sentence occurs either despite or in contrast to the ongoing archaeological research described in the previous sentence. Instead, the use of drones is the present-day continuation of that research. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Etched into Peru&rsquo;s Nazca Desert are line drawings so large that they can only be fully seen from high above. Archaeologists have known of the lines since the 1920s, when a researcher spotted some from a nearby foothill, and they have been studying the markings ever since. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> archaeologists&rsquo; efforts are aided by drones that capture high-resolution aerial photographs of the lines.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Currently,</p>"
+      },
+      {
+        "content": "<p>In comparison,</p>"
+      },
+      {
+        "content": "<p>Still,</p>"
+      },
+      {
+        "content": "<p>However,</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "57bcd0d6",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 3,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

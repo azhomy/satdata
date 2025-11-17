@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. &ldquo;For example&rdquo; logically signals that the information in this sentence&mdash;that <em>The Emperor&rsquo;s Babe</em> is a novel conveyed in lines of poetry&mdash;exemplifies the claim in the previous sentence about hybrid works that incorporate elements of both novels and poems. </p><p>Choice A is incorrect because &ldquo;by contrast&rdquo; illogically signals that the information in this sentence contrasts with the claim about hybrid works in the previous sentence. Instead, the information demonstrates that Evaristo&rsquo;s novel is an example of a hybrid work.&nbsp;Choice B is incorrect because &ldquo;consequently&rdquo; illogically signals that the information in this sentence is a consequence, or result, of the claim about hybrid works in the previous sentence. Instead, the information demonstrates that Evaristo&rsquo;s novel is an example of a hybrid work. Choice C is incorrect because &ldquo;secondly&rdquo; illogically signals that the information in this sentence is a second, separate claim from the previous sentence&rsquo;s claim about hybrid works. Instead, the information demonstrates that Evaristo&rsquo;s novel is an example of a hybrid work. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Although novels and poems are considered distinct literary forms, many authors have created hybrid works that incorporate elements of both. Bernardine Evaristo&rsquo;s <em>The Emperor&rsquo;s Babe</em>, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> is a verse novel, a book-length narrative complete with characters and a plot but conveyed in short, crisp lines of poetry rather than prose.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>by contrast,</p>"
+      },
+      {
+        "content": "<p>consequently,</p>"
+      },
+      {
+        "content": "<p>secondly,</p>"
+      },
+      {
+        "content": "<p>for example,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "f33f0892",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 3,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

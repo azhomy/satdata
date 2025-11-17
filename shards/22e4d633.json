@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The text says that LINE transposons are important in the human hippocampus, which supports complex cognition. If the LINE transposon found in octopuses is active in a similar part of their brain, that would suggest that LINE transposons support complex cognition in octopuses too, which in turn supports the hypothesis that LINE transposons are linked to advanced cognition in general. </p><p>Choice B is incorrect. This choice doesn&rsquo;t support the hypothesis. It doesn&rsquo;t include anything about how LINE transposons function in species other than humans. Choice C is incorrect. This choice doesn&rsquo;t support the hypothesis. It doesn&rsquo;t include anything about how the LINE transposon in octopuses might support advanced cognition. Choice D is incorrect. This choice doesn&rsquo;t support the hypothesis. It doesn&rsquo;t include anything about how the LINE transposon in octopuses might support advanced cognition. </p>",
+    "stem": "<p>Which finding, if true, would most directly support the researchers&rsquo; hypothesis?</p>",
+    "stimulus": "<p>Although many transposons, DNA sequences that move within an organism&rsquo;s genome through shuffling or duplication, have become corrupted and inactive over time, those from the long interspersed nuclear elements (LINE) family appear to remain active in the genomes of some species. In humans, they are functionally important within the hippocampus, a brain structure that supports complex cognitive processes. When the results of molecular analysis of two species of octopus&mdash;an animal known for its intelligence&mdash;were announced in 2022, the confirmation of a LINE transposon in <em>Octopus vulgaris</em> and <em>Octopus bimaculoides</em> genomes prompted researchers to hypothesize that that transposon family is tied to a species&rsquo; capacity for advanced cognition.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>The LINE transposon in <em>O. vulgaris </em>and <em>O. bimaculoides</em> genomes is active in an octopus brain structure that functions similarly to the human hippocampus.</p>"
+      },
+      {
+        "content": "<p>The human genome contains multiple transposons from the LINE family that are all primarily active in the hippocampus.</p>"
+      },
+      {
+        "content": "<p>A consistent number of copies of LINE transposons is present across the genomes of most octopus species, with few known corruptions.</p>"
+      },
+      {
+        "content": "<p><em>O. vulgaris </em>and <em>O. bimaculoides</em> have smaller brains than humans do relative to body size, but their genomes contain sequences from a wider variety of transposon families.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "22e4d633",
+  "skill_cd": "COE",
+  "score_band_range_cd": 5,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

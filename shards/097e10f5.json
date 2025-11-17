@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. Subtracting <math alttext=\"180\"><mn>180</mn>\n</math> from both sides of the given equation yields <math alttext=\"5 p equals 70\"><mrow>\n\t<mrow>\n\t\t<mn>5</mn>\n\t\t<mi>p</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>70</mn>\n</mrow>\n</math>. Dividing both sides of this equation by <math alttext=\"5\"><mn>5</mn>\n</math> yields <math alttext=\"p equals 14\"><mrow>\n\t<mi>p</mi>\n\t<mo>=</mo>\n\t<mn>14</mn>\n</mrow>\n</math>. Therefore, the value of <math alttext=\"p\"><mi>p</mi>\n</math> that satisfies the equation&nbsp;<math alttext=\"5 p plus 180 equals 250\"><mn>5</mn><mi>p</mi><mo>+</mo><mn>180</mn><mo>=</mo><mn>250</mn></math> is <math alttext=\"14\"><mn>14</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This value of <math alttext=\"p\"><mi>p</mi>\n</math> satisfies the equation <math alttext=\"5 p plus 180 equals 505\"><mn>5</mn><mi>p</mi><mo>+</mo><mn>180</mn><mo>=</mo><mn>505</mn></math>.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This value of <math alttext=\"p\"><mi>p</mi>\n</math> satisfies the equation <math alttext=\"5 p plus 180 equals 610\"><mn>5</mn><mi>p</mi><mo>+</mo><mn>180</mn><mo>=</mo><mn>610</mn></math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This value of <math alttext=\"p\"><mi>p</mi>\n</math> satisfies the equation <math alttext=\"5 p plus 180 equals 1,430\"><mn>5</mn><mi>p</mi><mo>+</mo><mn>180</mn><mo>=</mo><mn>1,430</mn></math>.</p>",
+    "stem": "<p>What value of <math alttext=\"p\"><mi>p</mi>\n</math> satisfies the equation <math alttext=\"5 p plus 180 equals 250\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>5</mn>\n\t\t\t<mi>p</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>180</mn>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>250</mn>\n</mrow>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"14\"><mn>14</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"65\"><mn>65</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"86\"><mn>86</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"250\"><mn>250</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "097e10f5",
+  "skill_cd": "H.A.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Linear equations in one variable",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

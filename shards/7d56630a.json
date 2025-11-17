@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. &ldquo;First&rdquo; logically signals that the question in this sentence&mdash;whether there is a daily period during which jellyfish pulse rates decline&mdash;is the first in a sequence of three questions the researchers attempted to answer about jellyfish sleep behavior. </p><p>Choice A is incorrect because &ldquo;as a result&rdquo; illogically signals that the question in this sentence is a result of the three questions the researchers attempted to answer. Instead, it is the first of those three questions. Choice C is incorrect because &ldquo;additionally&rdquo; illogically signals that the question in this sentence is an additional question related to the three questions the researchers attempted to answer. Instead, it is the first of those three questions. Choice D is incorrect because &ldquo;however&rdquo; illogically signals that the question in this sentence contrasts with the three questions the researchers attempted to answer. Instead, it is the first of those three questions. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>In studying whether jellyfish sleep, researchers Michael Abrams, Claire Bedbrook, and Ravi Nath attempted to answer three questions. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> is there a period each day when the pulse rates of jellyfish decline? Second, do jellyfish respond more slowly to stimuli during that period? Finally, if prevented from sleeping, are jellyfish adversely affected?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>As a result,</p>"
+      },
+      {
+        "content": "<p>First,</p>"
+      },
+      {
+        "content": "<p>Additionally,</p>"
+      },
+      {
+        "content": "<p>However,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "7d56630a",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 2,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

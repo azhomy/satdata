@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. A comma is the appropriate way to link the dependent clause &ldquo;While...not&rdquo; and the independent clause that follows. </p><p>Choice A is incorrect. This choice creates a run-on sentence error. &ldquo;While...not&rdquo; is a dependent clause, which must be separated from the independent clause that follows with some sort of punctuation. Choice B is incorrect. This choice creates a sentence fragment. &ldquo;While one requires oxygen and one does not&rdquo; isn&rsquo;t an independent clause, so it can&rsquo;t stand alone as a complete sentence. Choice D is incorrect. This choice creates a punctuation error. &ldquo;While one requires oxygen and one does not&rdquo; isn&rsquo;t an independent clause, so it can&rsquo;t be linked to the clause that follows with a semicolon. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>While one requires oxygen and one does <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> and anaerobic respiration are both forms of cellular respiration&mdash;that is, they are processes by which cells break down glucose to use as energy.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>not aerobic</p>"
+      },
+      {
+        "content": "<p>&nbsp;not. Aerobic</p>"
+      },
+      {
+        "content": "<p>not, aerobic</p>"
+      },
+      {
+        "content": "<p>&nbsp;not; aerobic</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "333b2b65",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 2,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

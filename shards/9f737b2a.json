@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use of plural and possessive nouns. The singular possessive noun &ldquo;playa&rsquo;s&rdquo; and the plural possessive noun &ldquo;rocks&rsquo;&rdquo; correctly indicate that the sediment is that of one playa (the Racetrack Playa) and that there are multiple rocks that have mysteriously migrated across the sediment. </p><p>Choice A is incorrect because the context requires the singular possessive noun &ldquo;playa&rsquo;s&rdquo; and the plural possessive noun &ldquo;rocks&rsquo;,&rdquo; not the plural noun &ldquo;playas&rdquo; and the singular possessive noun &ldquo;rock&rsquo;s.&rdquo; Choice B is incorrect because the context requires the plural possessive noun &ldquo;rocks&rsquo;,&rdquo; not the plural noun &ldquo;rocks.&rdquo; Choice D is incorrect because the context requires the singular possessive noun &ldquo;playa&rsquo;s,&rdquo; not the plural possessive noun &ldquo;playas&rsquo;.&rdquo;&nbsp;</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In Death Valley National Park&rsquo;s Racetrack Playa, a flat, dry lakebed, are 162 rocks&mdash;some weighing less than a pound but others almost 700 pounds&mdash;that move periodically from place to place, seemingly of their own volition. Racetrack-like trails in the <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> mysterious migration.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>playas sediment mark the rock&rsquo;s</p>"
+      },
+      {
+        "content": "<p>playa&rsquo;s sediment mark the rocks</p>"
+      },
+      {
+        "content": "<p>playa&rsquo;s sediment mark the rocks&rsquo;</p>"
+      },
+      {
+        "content": "<p>playas&rsquo; sediment mark the rocks&rsquo;&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "9f737b2a",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 5,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

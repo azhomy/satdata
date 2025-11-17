@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer because it most logically completes the text&rsquo;s discussion of the evidence found in Queen Merneith&rsquo;s tomb. The text begins by mentioning archaeologists&rsquo; efforts to excavate the tomb of Queen Merneith, the wife of a pharaoh who some scholars think was actually the first female pharaoh. The text states that a tablet discovered in her tomb suggests she \"was in charge of the country&rsquo;s treasury and other central offices,\" which supports the idea that she had an important role in Egypt&rsquo;s government.</p><p>Choice B is incorrect because since the text explicitly states that Merneith&rsquo;s husband was a First Dynasty pharaoh, it can be inferred that she lived during the First Dynasty, not after it. Choice C is incorrect because the text does not provide any evidence that Merneith traveled beyond Egypt&rsquo;s borders often. The text is focused on the archaeological discovery in her tomb and the implications about her potential role as a ruler in Egypt but does not mention anything about her traveling habits. Choice D is incorrect because the text does not mention anything about Merneith creating a new form of writing in Egypt. The text discusses the discovery of a tablet with writing suggesting her governmental role but does not imply that this writing represented a new form created by Merneith.</p>",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>Archaeologist Christiana Kohler and her team excavated the Egyptian tomb of Queen Merneith, the wife of a First Dynasty pharaoh. Some scholars claim that she also ruled Egypt on her own and was actually the first female pharaoh. The team found a tablet in Merneith&rsquo;s tomb with writing suggesting that she was in charge of the country&rsquo;s treasury and other central offices. Whether Merneith was a pharaoh or not, this discovery supports the idea that Merneith likely <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>had an important role in Egypt&rsquo;s government.</p>"
+      },
+      {
+        "content": "<p>lived after rather than before the First Dynasty of Egypt.</p>"
+      },
+      {
+        "content": "<p>traveled beyond Egypt&rsquo;s borders often.</p>"
+      },
+      {
+        "content": "<p>created a new form of writing in Egypt.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "fc1259dd",
+  "skill_cd": "INF",
+  "score_band_range_cd": 2,
+  "skill_desc": "Inferences",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

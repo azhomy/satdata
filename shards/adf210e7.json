@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is punctuation use between a main clause and a supplementary phrase. This choice correctly uses a comma to mark the boundary between the main clause (&ldquo;The haiku-like&hellip;writers&rdquo;) and the supplementary phrase (&ldquo;among&hellip;Cole&rdquo;) that specifies a contemporary writer who has praised Tomas Transtr&ouml;mer&rsquo;s haiku-like poems.&nbsp;</p><p>Choice A is incorrect because it results in a rhetorically unacceptable sentence fragment beginning with &ldquo;among.&rdquo; Choice B is incorrect because it fails to mark the boundary between the main clause and the supplementary phrase with appropriate punctuation. Choice C is incorrect because a semicolon can&rsquo;t be used in this way to join the main clause (&ldquo;The haiku-like&hellip;writers&rdquo;) and the supplementary phrase (&ldquo;among&hellip;Cole&rdquo;).&nbsp;</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The haiku-like poems of Tomas Transtr&ouml;mer, which present nature- and dream-influenced images in crisp, spare language, have earned the Swedish poet praise from leading contemporary <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> them Nigerian American essayist and novelist Teju Cole, who has written that Transtr&ouml;mer&rsquo;s works &ldquo;contain a luminous simplicity.&rdquo;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>writers. Among&nbsp;</p>"
+      },
+      {
+        "content": "<p>writers among&nbsp;</p>"
+      },
+      {
+        "content": "<p>writers; among&nbsp;</p>"
+      },
+      {
+        "content": "<p>writers, among&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "adf210e7",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because it most accurately states the main idea of the text. According to the text, conceptual artists Gins and Arakawa have designed an apartment building that is disorienting because of several unconventional elements, such as uneven kitchen counters and &ldquo;a door to nowhere.&rdquo; The text goes on to suggest that there may be benefits to this kind of design because filmmaker Yamaoka lived in the apartment building for four years and reported health benefits. Thus, although the design is impractical, it may improve the well-being of the apartment building&rsquo;s residents.&nbsp;</p><p>Choice A is incorrect. Although the text mentions that Yamaoka lived in the apartment for four years, it doesn&rsquo;t address how long someone can beneficially live in a home surrounded by fanciful features or whether doing so can be sustained.&nbsp;Choice B is incorrect. Although the text mentions the potential benefits of living in a home with disorienting design features, it doesn&rsquo;t suggest that this is the most effective method to create a physically stimulating environment.&nbsp;Choice C is incorrect because the text refers to Yamaoka to support the claim that Gins and Arakawa&rsquo;s apartment building design may be beneficial, but the text doesn&rsquo;t indicate that Yamaoka supports the designs of other conceptual artists.&nbsp;</p>",
+    "stem": "<p>Which choice best states the main idea of the text?</p>",
+    "stimulus": "<p>Believing that living in an impractical space can heighten awareness and even improve health, conceptual artists Madeline Gins and Shusaku Arakawa designed an apartment building in Japan to be more fanciful than functional. A kitchen counter is chest-high on one side and knee-high on the other; a ceiling has a door to nowhere. The effect is disorienting but invigorating: after four years there, filmmaker Nobu Yamaoka reported significant health benefits.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Although inhabiting a home surrounded by fanciful features such as those designed by Gins and Arakawa can be rejuvenating, it is unsustainable.</p>"
+      },
+      {
+        "content": "<p>Designing disorienting spaces like those in the Gins and Arakawa building is the most effective way to create a physically stimulating environment.&nbsp;</p>"
+      },
+      {
+        "content": "<p>As a filmmaker, Yamaoka has long supported the designs of conceptual artists such as Gins and Arakawa.</p>"
+      },
+      {
+        "content": "<p>Although impractical, the design of the apartment building by Gins and Arakawa may improve the well-being of the building&rsquo;s residents.&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "d73a908a",
+  "skill_cd": "CID",
+  "score_band_range_cd": 5,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

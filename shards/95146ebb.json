@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. A \"particularly warm summer\" revealed the sandal, and centuries of ice kept it \"well preserved.\"</p><p>Choice B is incorrect. This choice doesn&rsquo;t reflect the information in the text. The sandal is similar to Roman sandals, but there is no indication that it was a result of Roman influence. Choice C is incorrect. The text doesn&rsquo;t support this choice. We don&rsquo;t have enough information to know whether or not archaeologists would have found the sandal without people like the treasure-hunting mountaineer. Choice D is incorrect. The text says the opposite of this choice. The sandal was preserved by the ice for centuries.</p>",
+    "stem": "<p>What does the text indicate about the discovery of the sandal?</p>",
+    "stimulus": "<p>The ice melted on a Norwegian mountain during a particularly warm summer in 2019, revealing a 1,700-year-old sandal to a mountaineer looking for artifacts. The sandal would normally have degraded quickly, but it was instead well preserved for centuries by the surrounding ice. According to archaeologist Espen Finstad and his team, the sandal, like those worn by imperial Romans, wouldn&rsquo;t have offered any protection from the cold in the mountains, so some kind of insulation, like fabric or animal skin, would have needed to be worn on the feet with the sandal.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Temperatures contributed to both protecting and revealing the sandal.</p>"
+      },
+      {
+        "content": "<p>The discovery revealed that the Roman Empire had more influence on Norway than archaeologists previously assumed.</p>"
+      },
+      {
+        "content": "<p>Archaeologists would have found the sandal eventually without help from the general public.</p>"
+      },
+      {
+        "content": "<p>The sandal would have degraded if it hadn&rsquo;t been removed from the ice.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "95146ebb",
+  "skill_cd": "CID",
+  "score_band_range_cd": 4,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

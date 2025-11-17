@@ -1,0 +1,23 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"50\"><mn>50</mn>\n</math>. Substituting <math alttext=\"8\"><mn>8</mn>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> in the given equation&nbsp;yields <math alttext=\"y equals 5 left parenthesis 8 right parenthesis plus 10\"><mi>y</mi><mo>=</mo><mn>5</mn><mfenced><mn>8</mn></mfenced><mo>+</mo><mn>10</mn></math>, or <math alttext=\"y equals 50\"><mi>y</mi><mo>=</mo><mn>50</mn></math>. Therefore, the value of <math alttext=\"y\"><mi>y</mi>\n</math> is <math alttext=\"50\"><mn>50</mn>\n</math> when <math alttext=\"x equals 8\"><mi>x</mi><mo>=</mo><mn>8</mn></math>.</p>",
+    "stem": "<p style=\"text-align: left;\">If <math alttext=\"y equals 5 x plus 10\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>5</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>10</mn>\n\t</mrow>\n</mrow>\n</math>, what is the value of <math alttext=\"y\"><mi>y</mi>\n</math> when <math alttext=\"x equals 8\"><mrow>\n\t<mi>x</mi>\n\t<mo>=</mo>\n\t<mn>8</mn>\n</mrow>\n</math>?</p>",
+    "type": "spr",
+    "answerOptions": [],
+    "correct_answer": [
+      "50"
+    ]
+  },
+  "questionId": "a4d6fbec",
+  "skill_cd": "H.B.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Linear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": false
+}

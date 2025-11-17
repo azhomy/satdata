@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. \"In addition\" logically signals that Naff&rsquo;s artifact collecting was separate from, and in addition to, her interviewing.</p><p>Choice A is incorrect because \"in other words\" illogically signals that the information about Naff&rsquo;s artifact collecting restates the previous information about her interviewing. Instead, Naff collected artifacts in addition to conducting interviews. Choice B is incorrect because \"on the contrary\" illogically signals that Naff&rsquo;s artifact collecting was contrary to her interviewing. Instead, Naff collected artifacts in addition to conducting interviews. Choice D is incorrect because \"today\" illogically signals that Naff&rsquo;s artifact collecting is occurring in the present day. Instead, this activity occurred in the past, as indicated by the past tense verb \"collected.\"</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>As a young historian in the 1950s, Alixa Naff began interviewing fellow Arab American immigrants about their experiences straddling two cultures. Over the next few decades, Naff conducted more than 450 such interviews, also known as oral histories. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> she collected photographs and other artifacts that represented her subjects&rsquo; experiences.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>In other words,</p>"
+      },
+      {
+        "content": "<p>On the contrary,</p>"
+      },
+      {
+        "content": "<p>In addition,</p>"
+      },
+      {
+        "content": "<p>Today,</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "1b219d14",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 3,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

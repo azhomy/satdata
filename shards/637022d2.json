@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. The number of birds can be found by calculating the value of <math alttext=\"b\"><mi>b</mi>\n</math> when <math alttext=\"r equals 16\"><mrow>\n\t<mi>r</mi>\n\t<mo>=</mo>\n\t<mn>16</mn>\n</mrow>\n</math> in the given equation. Substituting <math alttext=\"16\"><mn>16</mn>\n</math> for <math alttext=\"r\"><mi>r</mi>\n</math> in the given equation yields <math alttext=\"2.5 b plus 5 left parenthesis 16 right parenthesis equals 80\"><mn>2.5</mn><mi>b</mi><mo>+</mo><mn>5</mn><mfenced><mn>16</mn></mfenced><mo>=</mo><mn>80</mn></math>, or <math alttext=\"2.5 b plus 80 equals 80\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>2.5</mn>\n\t\t\t<mi>b</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>80</mn>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>80</mn>\n</mrow>\n</math>. Subtracting <math alttext=\"80\"><mn>80</mn>\n</math> from both sides of this equation yields <math alttext=\"2.5 b equals 0\"><mrow>\n\t<mrow>\n\t\t<mn>2.5</mn>\n\t\t<mi>b</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>0</mn>\n</mrow>\n</math>. Dividing both sides of this equation by <math alttext=\"2.5\"><mn>2.5</mn>\n</math> yields <math alttext=\"b equals 0\"><mrow>\n\t<mi>b</mi>\n\t<mo>=</mo>\n\t<mn>0</mn>\n</mrow>\n</math>. Therefore, if the business cares for <math alttext=\"16\"><mn>16</mn>\n</math> reptiles on a given day, it can care for <math alttext=\"0\"><mn>0</mn>\n</math> birds on this day.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"2.5 b plus 5 r equals 80\"><mn>2.5</mn><mi>b</mi><mo>+</mo><mn>5</mn><mi>r</mi><mo>=</mo><mn>80</mn></math></p>\n<p style=\"text-align: left;\">The given equation describes the relationship between the number of birds, <math alttext=\"b\"><mi>b</mi>\n</math>, and the number of reptiles, <math alttext=\"r\"><mi>r</mi>\n</math>, that can be cared for at a pet care business on a given day. If the business cares for <math alttext=\"16\"><mn>16</mn>\n</math> reptiles on a given day, how many birds can it care for on this day?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"0\"><mn>0</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"5\"><mn>5</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"40\"><mn>40</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"80\"><mn>80</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "637022d2",
+  "skill_cd": "H.C.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Linear equations in two variables",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

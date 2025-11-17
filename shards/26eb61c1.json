@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is correct. Since each term of the given expression has a common factor of <math alttext=\"6 x squared y squared\"><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup><msup><mi>y</mi><mn>2</mn></msup></math>, it may be rewritten as <math alttext=\"6 x squared y squared left parenthesis x Superscript 6 Baseline right parenthesis plus 6 x squared y squared left parenthesis 2 right parenthesis\"><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup><msup><mi>y</mi><mn>2</mn></msup><mo>(</mo><msup><mi>x</mi><mn>6</mn></msup><mo>)</mo><mo>+</mo><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup><msup><mi>y</mi><mn>2</mn></msup><mo>(</mo><mn>2</mn><mo>)</mo></math>, or <math alttext=\"6 x squared y squared left parenthesis x Superscript 6 Baseline plus 2 right parenthesis\"><mn>6</mn><msup><mi>x</mi><mn>2</mn></msup><msup><mi>y</mi><mn>2</mn></msup><mo>(</mo><msup><mi>x</mi><mn>6</mn></msup><mo>+</mo><mn>2</mn><mo>)</mo></math>.</p>\n<p>Choice A is incorrect. This expression is equivalent to <math alttext=\"12 x Superscript 8 Baseline y squared\"><mn>12</mn><msup><mi>x</mi><mn>8</mn></msup><msup><mi>y</mi><mn>2</mn></msup></math>, not <math alttext=\"6 x Superscript 8 Baseline y squared plus 12 x squared y squared\"><mn>6</mn><msup><mi>x</mi><mn>8</mn></msup><msup><mi>y</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup><msup><mi>y</mi><mn>2</mn></msup></math>.</p>\n<p>Choice B is incorrect. This expression is equivalent to <math alttext=\"6 x Superscript 6 Baseline y squared\"><mn>6</mn><msup><mi>x</mi><mn>6</mn></msup><msup><mi>y</mi><mn>2</mn></msup></math>, not <math alttext=\"6 x Superscript 8 Baseline y squared plus 12 x squared y squared\"><mn>6</mn><msup><mi>x</mi><mn>8</mn></msup><msup><mi>y</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup><msup><mi>y</mi><mn>2</mn></msup></math>.</p>\n<p>Choice D is incorrect. This expression is equivalent to <math alttext=\"6 x Superscript 6 Baseline y squared plus 12 x squared y squared\"><mn>6</mn><msup><mi>x</mi><mn>6</mn></msup><msup><mi>y</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup><msup><mi>y</mi><mn>2</mn></msup></math>, not <math alttext=\"6 x Superscript 8 Baseline y squared plus 12 x squared y squared\"><mn>6</mn><msup><mi>x</mi><mn>8</mn></msup><msup><mi>y</mi><mn>2</mn></msup><mo>+</mo><mn>12</mn><msup><mi>x</mi><mn>2</mn></msup><msup><mi>y</mi><mn>2</mn></msup></math>.</p>",
+    "stem": "<p>Which expression is equivalent to <math alttext=\"6 x Superscript 8 Baseline y squared plus 12 x squared y squared\"><mrow>\n\t<mrow>\n\t\t<mn>6</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>8</mn>\n\t\t</msup>\n\t\t<msup>\n\t\t\t<mi>y</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>+</mo>\n\t<mrow>\n\t\t<mn>12</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t\t<msup>\n\t\t\t<mi>y</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t</mrow>\n</mrow>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"6 x squared y squared left parenthesis 2 x Superscript 6 Baseline right parenthesis\"><mrow><mn>6</mn></mrow><msup><mi>x</mi><mn>2</mn></msup><msup><mi>y</mi><mn>2</mn></msup><mfenced><mrow><mrow><mn>2</mn></mrow><msup><mi>x</mi><mrow><mn>6</mn></mrow></msup></mrow></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"6 x squared y squared left parenthesis x Superscript 4 Baseline right parenthesis\"><mrow><mn>6</mn></mrow><msup><mi>x</mi><mn>2</mn></msup><msup><mi>y</mi><mn>2</mn></msup><mfenced><msup><mi>x</mi><mrow><mn>4</mn></mrow></msup></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"6 x squared y squared left parenthesis x Superscript 6 Baseline plus 2 right parenthesis\"><mrow>\n\t<mn>6</mn>\n\t<msup>\n\t\t<mi>x</mi>\n\t\t<mn>2</mn>\n\t</msup>\n\t<msup>\n\t\t<mi>y</mi>\n\t\t<mn>2</mn>\n\t</msup>\n\t<mfenced>\n\t\t<mrow>\n\t\t\t<msup>\n\t\t\t\t<mi>x</mi>\n\t\t\t\t<mn>6</mn>\n\t\t\t</msup>\n\t\t\t<mo>+</mo>\n\t\t\t<mn>2</mn>\n\t\t</mrow>\n\t</mfenced>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"6 x squared y squared left parenthesis x Superscript 4 Baseline plus 2 right parenthesis\"><mrow>\n\t<mn>6</mn>\n\t<msup>\n\t\t<mi>x</mi>\n\t\t<mn>2</mn>\n\t</msup>\n\t<msup>\n\t\t<mi>y</mi>\n\t\t<mn>2</mn>\n\t</msup>\n\t<mfenced>\n\t\t<mrow>\n\t\t\t<msup>\n\t\t\t\t<mi>x</mi>\n\t\t\t\t<mn>4</mn>\n\t\t\t</msup>\n\t\t\t<mo>+</mo>\n\t\t\t<mn>2</mn>\n\t\t</mrow>\n\t</mfenced>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "26eb61c1",
+  "skill_cd": "P.A.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Equivalent expressions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": false
+}

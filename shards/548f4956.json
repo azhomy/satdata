@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the coordination of main clauses within a sentence. This choice uses a semicolon in a conventional way to join the first main clause (&ldquo;It is&hellip;ones&rdquo;) and the second main clause &nbsp;(&ldquo;even so&hellip;needs&rdquo;). Furthermore, the placement of the semicolon after &ldquo;ones&rdquo; indicates that the supplementary phrase &ldquo;even so&rdquo; modifies the following clause (&ldquo;the reawakening...needs&rdquo;), resulting in the most logical and grammatically complete sentence. With this punctuation, the sentence logically indicates that the recent interest in an old technology like steam engines is despite the fact that technological change typically seeks out new technologies. </p><p>Choice A is incorrect because it results in a confusing and illogical sentence. Placing the semicolon after &ldquo;so&rdquo; indicates that the supplementary element &ldquo;even so&rdquo; modifies the first clause of the sentence, which doesn&rsquo;t make sense in this context. Choice B is incorrect because it results in a run-on sentence. It fails to mark the boundary between the two main clauses with appropriate punctuation. Choice D is incorrect because it results in a comma splice. Without a conjunction following it, a comma can&rsquo;t be used in this way to join the two main clauses of the sentence. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>It is generally true that technological change is a linear process, in which once-useful technologies are replaced by new and better <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the reawakening of interest in the steam engine (from advocates of carbon-neutral rail travel) reminds us that ostensibly obsolete technologies may be brought back into service to address society&rsquo;s changing needs.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>ones, even so;&nbsp;</p>"
+      },
+      {
+        "content": "<p>ones even so,&nbsp;</p>"
+      },
+      {
+        "content": "<p>ones; even so,&nbsp;</p>"
+      },
+      {
+        "content": "<p>ones, even so,&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "548f4956",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 4,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

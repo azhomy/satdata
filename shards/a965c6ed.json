@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. \"Hence\" logically signals that the information in this sentence about turtle shells&mdash;that people incorrectly assume they are exoskeletons&mdash;is a consequence of the shells appearing external to the animal.</p><p>Choice A is incorrect because \"that being said\" illogically signals that this sentence qualifies or contrasts with the previous information about turtle shells appearing external to the animal. Instead, it presents a consequence of that information. Choice B is incorrect because \"however\" illogically signals that this sentence contrasts with the previous information about turtle shells appearing external to the animal. Instead, it presents a consequence of that information. Choice C is incorrect because \"for instance\" illogically signals that this sentence provides an example supporting the previous information about turtle shells appearing external to the animal. Instead, it presents a consequence of that information.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>A turtle shell appears external to the animal, protecting its body like armor. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the shell is often incorrectly assumed to be an exoskeleton, a rigid outer casing like that of a crustacean or an insect, when in fact it is an endoskeleton, a part of the turtle&rsquo;s internal bone structure, more akin to a spine or a pair of ribs.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>That being said,</p>"
+      },
+      {
+        "content": "<p>However,</p>"
+      },
+      {
+        "content": "<p>For instance,</p>"
+      },
+      {
+        "content": "<p>Hence,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "a965c6ed",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 7,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is the punctuation of a supplementary element within a sentence. The dash after &ldquo;Ecuador&rdquo; and the closing parenthesis pairs with the dash after &ldquo;territories&rdquo; to separate the supplementary element (&ldquo;New&hellip;Ecuador&rdquo;) from the rest of the sentence. The supplementary element specifies the three South American territories that Sim&oacute;n Bol&iacute;var liberated, and the pair of dashes indicates that this element could be removed without affecting the grammatical coherence of the sentence. </p><p>Choice A is incorrect because it fails to use appropriate punctuation to separate the supplementary element from the rest of the sentence. Furthermore, punctuation isn&rsquo;t needed between &ldquo;Ecuador&rdquo; and the closing parenthesis.&nbsp;Choice B is incorrect because it fails to use appropriate punctuation to separate the supplementary element from the rest of the sentence.&nbsp;Choice C is incorrect because a comma can&rsquo;t be paired with a dash to separate the supplementary element from the rest of the sentence. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In addition to advocating for South America&rsquo;s independence in two political treatises, the <em>Cartagena Manifesto</em> and the <em>Letter from Jamaica,</em> Sim&oacute;n Bol&iacute;var personally led armies against the Spanish, liberating three South American territories&mdash;New Granada (present-day Colombia and Panama), Venezuela, and Quito (present-day <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> from colonial rule.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Ecuador,)</p>"
+      },
+      {
+        "content": "<p>Ecuador)</p>"
+      },
+      {
+        "content": "<p>Ecuador),</p>"
+      },
+      {
+        "content": "<p>Ecuador)&mdash;</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "83898524",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

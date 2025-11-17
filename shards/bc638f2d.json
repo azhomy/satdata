@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. It's given that the function <math alttext=\"f\"><mi>f</mi>\n</math> defined by <math alttext=\"f left parenthesis t right parenthesis equals 14 t plus 9\"><mi>f</mi><mfenced><mi>t</mi></mfenced><mo>=</mo><mn>14</mn><mi>t</mi><mo>+</mo><mn>9</mn></math> gives the estimated length, in inches, of a vine plant <math alttext=\"t\"><mi>t</mi>\n</math> months after Tavon purchased it. For a function defined by an equation of the form <math alttext=\"f left parenthesis t right parenthesis equals m t plus b\"><mi>f</mi><mfenced><mi>t</mi></mfenced><mo>=</mo><mi>m</mi><mi>t</mi><mo>+</mo><mi>b</mi></math>, where <math alttext=\"m\"><mi>m</mi>\n</math> and <math alttext=\"b\"><mi>b</mi>\n</math> are constants, <math alttext=\"b\"><mi>b</mi>\n</math> represents the value of <math alttext=\"f left parenthesis 0 right parenthesis\"><mi>f</mi><mfenced><mn>0</mn></mfenced></math>, or the value of <math alttext=\"f left parenthesis t right parenthesis\"><mi>f</mi><mfenced><mi>t</mi></mfenced></math> when the value of <math alttext=\"t\"><mi>t</mi>\n</math> is <math alttext=\"0\"><mn>0</mn>\n</math>. Therefore, for the function defined by <math alttext=\"f left parenthesis t right parenthesis equals 14 t plus 9\"><mi>f</mi><mfenced><mi>t</mi></mfenced><mo>=</mo><mn>14</mn><mi>t</mi><mo>+</mo><mn>9</mn></math>, <math alttext=\"9\"><mn>9</mn>\n</math> represents the value of <math alttext=\"f left parenthesis t right parenthesis\"><mi>f</mi><mfenced><mi>t</mi></mfenced></math> when the value of <math alttext=\"t\"><mi>t</mi>\n</math> is <math alttext=\"0\"><mn>0</mn>\n</math>. This means that <math alttext=\"0\"><mn>0</mn>\n</math> months after the vine plant was purchased, the estimated length of the vine plant was <math alttext=\"9\"><mn>9</mn>\n</math> inches. Therefore, the best interpretation of <math alttext=\"9\"><mn>9</mn>\n</math> in this context is the estimated length of the vine plant was <math alttext=\"9\"><mn>9</mn>\n</math> inches when Tavon purchased it.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. The vine plant is expected to grow <math alttext=\"14\"><mn>14</mn>\n</math> inches, not <math alttext=\"9\"><mn>9</mn>\n</math> inches, each month.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">The function <math alttext=\"f\"><mi>f</mi>\n</math> defined by&nbsp;<math alttext=\"f left parenthesis t right parenthesis equals 14 t plus 9\"><mi>f</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>14</mn><mi>t</mi><mo>+</mo><mn>9</mn></math> gives the estimated length, in inches, of a vine plant <math alttext=\"t\"><mi>t</mi>\n</math> months after Tavon purchased it. Which of the following is the best interpretation of <math alttext=\"9\"><mn>9</mn>\n</math> in this context?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p style=\"text-align: left;\">Tavon will keep the vine plant for <math alttext=\"9\"><mn>9</mn>\n</math> months.</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The vine plant is expected to grow <math alttext=\"9\"><mn>9</mn>\n</math> inches each month.</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The vine plant is expected to grow to a maximum length of <math alttext=\"9\"><mn>9</mn>\n</math> inches.</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The estimated length of the vine plant was <math alttext=\"9\"><mn>9</mn>\n</math> inches when Tavon purchased it.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "bc638f2d",
+  "skill_cd": "H.B.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Linear functions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

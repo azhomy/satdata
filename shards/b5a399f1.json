@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. \"Next\" logically signals that the information in this sentence&mdash;which explains how Celado builds the pot&rsquo;s walls&mdash;is the next step in Celado&rsquo;s pot creation process. The sentences that follow further signal this information by completing the process.</p><p>Choice A is incorrect because \"for example\" illogically signals that the information about Celado building pot walls in this sentence exemplifies the information in the previous sentence about how Celado&rsquo;s pot creation process begins. Instead, it is the next step in this process. Choice B is incorrect because \"however\" illogically signals that the information in this sentence contrasts with the information in the previous sentence about how Celado&rsquo;s pot creation process begins. Instead, it is the next step in this process. Choice C is incorrect because \"by contrast\" illogically signals that the information in this sentence contrasts with the information in the previous sentence about how Celado&rsquo;s pot creation process begins. Instead, it is the next step in this process.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Following the Mata Ortiz pottery technique, Mexican sculptor Juan Quezada Celado starts by creating the base of the pot with a slab of clay. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> he builds the pot walls by layering coils of clay around the perimeter of the base. Celado then smooths out the pot&rsquo;s walls with a hacksaw blade. At last, the pot is ready to be painted.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>For example,</p>"
+      },
+      {
+        "content": "<p>However,</p>"
+      },
+      {
+        "content": "<p>By contrast,</p>"
+      },
+      {
+        "content": "<p>Next,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "b5a399f1",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 3,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it most effectively illustrates the claim that Amal imagines the people he sees are carefree even when engaged in work. In the quotation, Amal observes that the flower seller&rsquo;s daughter is &ldquo;flower gathering,&rdquo; or working, as the text indicates. Moreover, Amal notes that the daughter&rsquo;s feet &ldquo;seem so glad&rdquo; and her &ldquo;anklets jingle so merrily,&rdquo; suggesting that Amal believes that the flower seller&rsquo;s daughter is cheerful. </p><p>Choice A is incorrect because the quotation makes no observation about the cheerful mood of the flower seller&rsquo;s daughter. Choice C is incorrect because the quotation discusses how Amal envisions his future, not the feelings of the flower seller&rsquo;s daughter. Choice D is incorrect because the quotation discusses Amal&rsquo;s wishes, not the feelings of the flower seller&rsquo;s daughter. </p>",
+    "stem": "<p>Which quotation from <em>The Post Office </em>most effectively illustrates the claim?</p>",
+    "stimulus": "<p><em>The Post Office </em>is a 1912 play by Rabindranath Tagore, originally written in Bengali. The character Amal is a young boy who imagines that the people he sees passing the window of his home are carefree even when engaged in work or chores, as is evident when he says to the daughter of a flower seller, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>&ldquo;I see, you don&rsquo;t wish to stop; I don&rsquo;t care to stay on here either.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;Oh, flower gathering? That is why your feet seem so glad and your anklets jingle so merrily as you walk.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;I&rsquo;ll pay when I grow up&mdash;before I leave to look for work out on the other side of that stream there.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;Wish I could be out too. Then I would pick some flowers for you from the very topmost branches right out of sight.&rdquo;</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "39de2206",
+  "skill_cd": "COE",
+  "score_band_range_cd": 5,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

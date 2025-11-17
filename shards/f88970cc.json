@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. A solution to a system of equations in the <em>xy</em>-plane is a point&nbsp;<math alttext=\"left parenthesis x comma y right parenthesis\"><mfenced><mrow><mi>x</mi><mo>,</mo><mi>y</mi></mrow></mfenced></math> that lies on the graph of each equation in the system. The first equation given is <math alttext=\"x equals 5\"><mrow>\n\t<mi>x</mi>\n\t<mo>=</mo>\n\t<mn>5</mn>\n</mrow>\n</math>. Substituting <math alttext=\"5\"><mn>5</mn>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> in the second given equation yields <math alttext=\"y equals 5 minus 8\"><mi>y</mi><mo>=</mo><mn>5</mn><mo>-</mo><mn>8</mn></math>, or <math alttext=\"y equals negative 3\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mo>-</mo><mn>3</mn>\n</mrow>\n</math>. It follows that in the <em>xy</em>-plane, the point&nbsp;<math alttext=\"left parenthesis 5 comma negative 3 right parenthesis\"><mfenced><mrow><mn>5</mn><mo>,</mo><mo>-</mo><mn>3</mn></mrow></mfenced></math> lies on the graph of each equation in the system. Therefore, the solution to the given system of equations in the <em>xy</em>-plane is <math alttext=\"left parenthesis 5 comma negative 3 right parenthesis\"><mfenced><mrow><mn>5</mn><mo>,</mo><mo>-</mo><mn>3</mn></mrow></mfenced></math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. The point&nbsp;<math alttext=\"left parenthesis 0 comma 0 right parenthesis\"><mfenced><mrow><mn>0</mn><mo>,</mo><mn>0</mn></mrow></mfenced></math> doesn't lie on the graph of either equation in the given system.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. The point <math alttext=\"left parenthesis 5 comma negative 8 right parenthesis\"><mfenced><mrow><mn>5</mn><mo>,</mo><mo>-</mo><mn>8</mn></mrow></mfenced></math> doesn't lie on the graph of the second equation in the given system.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. The point&nbsp;<math alttext=\"left parenthesis 5 comma 8 right parenthesis\"><mfenced><mrow><mn>5</mn><mo>,</mo><mn>8</mn></mrow></mfenced></math> doesn't lie on the graph of the second equation in the given system.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"x equals 5\"><mrow>\n\t<mi>x</mi>\n\t<mo>=</mo>\n\t<mn>5</mn>\n</mrow>\n</math></p>\n<p style=\"text-align: center;\"><math alttext=\"y equals x minus 8\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mi>x</mi>\n\t\t<mo>-</mo>\n\t\t<mn>8</mn>\n\t</mrow>\n</mrow>\n</math></p>\n<p>Which of the following points <math alttext=\"left parenthesis x comma y right parenthesis\"><mfenced><mrow><mi>x</mi><mo>,</mo><mi>y</mi></mrow></mfenced></math> is the solution to the given system of equations in the <em>xy</em>-plane?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"left parenthesis 0 comma 0 right parenthesis\"><mfenced><mrow><mn>0</mn><mo>,</mo><mn>0</mn></mrow></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"left parenthesis 5 comma negative 3 right parenthesis\"><mfenced><mrow><mrow><mn>5</mn></mrow><mo>,</mo><mrow><mo>-</mo><mn>3</mn></mrow></mrow></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"left parenthesis 5 comma negative 8 right parenthesis\"><mfenced><mrow><mrow><mn>5</mn></mrow><mo>,</mo><mrow><mo>-</mo><mn>8</mn></mrow></mrow></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"left parenthesis 5 comma 8 right parenthesis\"><mfenced><mrow><mrow><mn>5</mn></mrow><mo>,</mo><mrow><mn>8</mn></mrow></mrow></mfenced></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "f88970cc",
+  "skill_cd": "H.D.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Systems of two linear equations in two variables",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

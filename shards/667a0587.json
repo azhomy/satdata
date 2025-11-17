@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is the use of punctuation between a main clause and a supplementary element. In this choice, the comma is used correctly to mark the boundary between the main clause (\"This...Act\") and the supplementary relative clause (\"which...designs\") that provides additional information about the Engravers&rsquo; Copyright Act.</p><p>Choice B is incorrect because a semicolon can&rsquo;t be used in this way to mark the boundary between a main clause and a supplementary relative clause. A semicolon is conventionally used to join two main clauses, and \"which...designs\" isn&rsquo;t a main clause. Choice C is incorrect because it results in a rhetorically unacceptable sentence fragment. Choice D is incorrect. Joining the main clause and the additional information about the Engravers&rsquo; Copyright Act (\"gave...designs\") without the comma and relative pronoun \"which\" results in a confusing and ungrammatical sentence.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In early 1700s England, it was legal for shops to sell prints of artists&rsquo; engravings without the artists&rsquo; permission. This changed in <span data-ssml-say-as=\"date\">1735</span> with the passage of the Engravers&rsquo; Copyright <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> gave engravers control over the distribution and sale of all prints made from their designs.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Act<span data-ssml-say-as=\"characters\">,</span> which</p>"
+      },
+      {
+        "content": "<p>Act<span data-ssml-say-as=\"characters\">;</span> which</p>"
+      },
+      {
+        "content": "<p>Act<span data-ssml-say-as=\"characters\">.</span> Which</p>"
+      },
+      {
+        "content": "<p>Act&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "667a0587",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 3,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

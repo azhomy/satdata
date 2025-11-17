@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. &ldquo;A combination of fiction and memoir, poetry and prose&rdquo; is a nonessential supplement, so it needs to be set off from the rest of the sentence with a pair of matching punctuation marks. We already have a dash at the beginning of the supplement, so we need to add a dash at the end of the supplement to match.&nbsp;</p><p>Choice A is incorrect. This doesn&rsquo;t complete the text in a way that conforms to the conventions of Standard English. &ldquo;A combination of fiction and memoir, poetry and prose&rdquo; is a nonessential supplement, so it needs to be set off from the rest of the sentence with a pair of matching punctuation marks. We already have a dash at the beginning of the supplement, so we need to add a dash at the end of the supplement to match.&nbsp;Choice B is incorrect. This doesn&rsquo;t complete the text in a way that conforms to the conventions of Standard English. &ldquo;A combination of fiction and memoir, poetry and prose&rdquo; is a nonessential supplement, so it needs to be set off from the rest of the sentence with a pair of matching punctuation marks. We already have a dash at the beginning of the supplement, so we need to add a dash at the end of the supplement to match.&nbsp;Choice C is incorrect. This doesn&rsquo;t complete the text in a way that conforms to the conventions of Standard English. &ldquo;A combination of fiction and memoir, poetry and prose&rdquo; is a nonessential supplement, so it needs to be set off from the rest of the sentence with a pair of matching punctuation marks. We already have a dash at the beginning of the supplement, so we need to add a dash at the end of the supplement to match.&nbsp;</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Luci Tapahonso is the inaugural poet laureate of the Navajo Nation. Her book <em>S&aacute;anii Dahataal/The Women Are Singing</em>&mdash;a combination of fiction and memoir, poetry and <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> serves as a testament to her versatility as a writer.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>prose;</p>"
+      },
+      {
+        "content": "<p>prose</p>"
+      },
+      {
+        "content": "<p>prose,</p>"
+      },
+      {
+        "content": "<p>prose&mdash;</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "40c3589d",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 5,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

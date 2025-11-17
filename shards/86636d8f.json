@@ -1,0 +1,23 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"9\"><mn>9</mn>\n</math>. It&rsquo;s given that the customer spent&nbsp;<math alttext=\"dollar sign 27\"><mo>$</mo><mn>27</mn></math> to purchase oranges at <math alttext=\"dollar sign 3\"><mo>$</mo><mn>3</mn></math> per pound. Therefore, the number of pounds of oranges the customer purchased is <math alttext=\"dollar sign 27 left parenthesis StartFraction 1 pound Over dollar sign 3 EndFraction right parenthesis\"><mo>$</mo><mn>27</mn><mfenced><mfrac><mrow><mn>1</mn><mo>&nbsp;</mo><mtext>pound</mtext></mrow><mrow><mo>$</mo><mn>3</mn></mrow></mfrac></mfenced></math>, or <math alttext=\"9\"><mn>9</mn>\n</math> pounds.</p>",
+    "stem": "<p style=\"text-align: left;\">A customer spent&nbsp;<math alttext=\"dollar sign 27\"><mo>$</mo><mrow><mn>27</mn></mrow></math> to purchase oranges at <math alttext=\"dollar sign 3\"><mo>$</mo><mrow><mn>3</mn></mrow></math> per pound. How many pounds of oranges did the customer purchase?</p>",
+    "type": "spr",
+    "answerOptions": [],
+    "correct_answer": [
+      "9"
+    ]
+  },
+  "questionId": "86636d8f",
+  "skill_cd": "Q.A.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Ratios, rates, proportional relationships, and units",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is punctuation use between sentences. In this choice, the period is used to correctly mark the boundary between one sentence (\"A ray...works\") and another (\"Because...image\").</p><p>Choice A is incorrect because it results in a run-on sentence. The two sentences (\"A ray&hellip;works\" and \"Because&hellip;image\") are fused without punctuation and/or a conjunction. Choice C is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to mark the boundary between sentences. Choice D is incorrect because it results in a comma splice. Since the contraction \"it&rsquo;s\" creates a main clause, the comma after \"single ray\" can&rsquo;t be used in this way to mark the boundary between two main clauses (\"it&rsquo;s...ray\" and \"all light&hellip;image\").</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Consider the mechanics of the pinhole camera: light passes through a small hole, resulting in a focused projected image. A ray diagram reveals how this <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the hole&rsquo;s small size restricts light to a single ray, all light passing through the hole can only arrive at a single destination, eliminating diffraction and ensuring a clear image.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>works because</p>"
+      },
+      {
+        "content": "<p>works. Because</p>"
+      },
+      {
+        "content": "<p>works, it&rsquo;s because</p>"
+      },
+      {
+        "content": "<p>works: it&rsquo;s because</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "615f001e",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

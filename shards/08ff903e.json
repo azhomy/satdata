@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. This choice clearly states that <em>Yao Drum</em> was inspired by a ceremonial dance of the Yao people. This directly supports the curator&rsquo;s claim that some of Dai&rsquo;s pieces &ldquo;represent the dances of local communities&rdquo; she visited. </p><p>Choice A is incorrect. This choice discusses the sound and music in <em>Yao Drum</em>, but it doesn&rsquo;t connect these elements to &ldquo;the dances of local communities,&rdquo; which is the focus of the claim. Choice B is incorrect. This choice doesn&rsquo;t mention the dances of local communities, but instead discusses how <em>Yao Drum</em> is different from some of Dai&rsquo;s earlier works. Choice D is incorrect. This choice describes the choreography of <em>Yao Drum</em>, but it doesn&rsquo;t connect these elements to &ldquo;the dances of local communities,&rdquo; which is the focus of the claim. </p>",
+    "stem": "<p>Which quotation from a work by a dance historian would be the most effective evidence for the curator to include in support of this claim?</p>",
+    "stimulus": "<p>A museum curator is writing a biographical statement about Trinidadian-born Chinese dancer, choreographer, and teacher Dai Ailian for a new exhibit on Chinese dance. The curator claims that some of the pieces Dai created shortly after arriving in mainland China in 1941, such as the solo dance&nbsp;<em>Yao Drum</em>, reflect a desire to represent the dances of local communities Dai visited during her travels through China.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>&ldquo;There is no sound or music accompanying Dai&rsquo;s movements in <em>Yao Drum</em>, aside from the sounds of drumsticks beating against a drum and against each other.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;Unlike some of the works Dai created in the early 1940s, <em>Yao Drum</em> does not feature a narrative structure, humorous elements, or references to real-life events.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;<em>Yao Drum</em> was inspired by a ceremonial dance Dai witnessed during her time performing field research among the Yao people in the province of Guizhou in 1941 or 1942.&rdquo;&nbsp;</p>"
+      },
+      {
+        "content": "<p>&ldquo;<em>Yao Drum</em> is notable for its intense physicality, with Dai performing sharp jumps, swift turns, and dramatic sweeps of her legs through the air as she moves in circles on the stage.&rdquo;</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "08ff903e",
+  "skill_cd": "COE",
+  "score_band_range_cd": 3,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

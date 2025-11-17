@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is the use of plural nouns in a sentence. The plural noun \"hands\" and the plural noun \"antennas\" correctly indicate that two hands are placed between two antennas when playing the theremin.</p><p>Choice A is incorrect because the context requires the plural nouns \"hands\" and \"antennas,\" not the singular possessive nouns \"hand&rsquo;s\" and \"antenna&rsquo;s.\" Choice C is incorrect because the context requires the plural nouns \"hands\" and \"antennas,\" not the plural possessive nouns \"hands&rsquo;\" and \"antennas&rsquo;.\" Choice D is incorrect because the context requires the plural noun \"hands,\" not the plural possessive noun \"hands&rsquo;.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>What makes the theremin a unique musical instrument? You play it without touching it. When you place your <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the pitch will shift as your hands move through the air.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>hand&rsquo;s between the two antenna&rsquo;s,</p>"
+      },
+      {
+        "content": "<p>hands between the two antennas,</p>"
+      },
+      {
+        "content": "<p>hands&rsquo; between the two antennas&rsquo;,</p>"
+      },
+      {
+        "content": "<p>hands&rsquo; between the two antennas,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "60a4c088",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 3,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. \"By contrast\" logically signals that the information in this sentence&mdash;that isolating molybdenum was a relatively long process&mdash;contrasts with the previous information that isolating selenium was a short process.</p><p>Choice B is incorrect because \"thus\" illogically signals that the information in this sentence is a result of the previous information about selenium&rsquo;s short isolation process. Instead, the sentence presents contrasting information about molybdenum&rsquo;s longer isolation process. Choice C is incorrect because \"similarly\" illogically signals that the information in this sentence is similar to the previous information about selenium&rsquo;s short isolation process. Instead, the sentence presents contrasting information about molybdenum&rsquo;s longer isolation process. Choice D is incorrect because \"for instance\" illogically signals that the information in this sentence exemplifies the previous information about selenium&rsquo;s short isolation process. Instead, the sentence presents contrasting information about molybdenum&rsquo;s longer isolation process.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Scientists were able to isolate a relatively pure sample of selenium in 1817, the same year they first discovered the element&rsquo;s existence. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the isolation process took longer for molybdenum, which was isolated in its pure form three years after scientists first discovered it.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>By contrast,</p>"
+      },
+      {
+        "content": "<p>Thus,</p>"
+      },
+      {
+        "content": "<p>Similarly,</p>"
+      },
+      {
+        "content": "<p>For instance,</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "cf11282b",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 4,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

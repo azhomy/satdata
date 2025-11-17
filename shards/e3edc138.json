@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. &ldquo;That is&rdquo; logically signals that this sentence clarifies the terms of the scientific debate introduced in the previous sentence by explaining the difference between dispersalists and vicariancists. </p><p>Choice A is incorrect because &ldquo;furthermore&rdquo; illogically signals that the information in this sentence is merely additional to (and separate from) the information in the previous sentence about the scientific debate. Instead, the information about dispersalists and vicariancists clarifies the terms of that debate. Choice B is incorrect because &ldquo;by contrast&rdquo; illogically signals that the information in this sentence contrasts with the information in the previous sentence about the scientific debate. Instead, the information about dispersalists and vicariancists clarifies the terms of that debate. Choice C is incorrect because &ldquo;similarly&rdquo; illogically signals that the information in this sentence is merely similar to the information in the previous sentence about the scientific debate. Instead, the information about dispersalists and vicariancists clarifies the terms of that debate. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>In a heated debate in biogeography, the field is divided between dispersalists and vicariancists. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> there are those who argue that dispersal is the most crucial determining factor in a species&rsquo; distribution, and those who insist that vicariance (separation due to geographic barriers) is. Biogeographer Isabel Sanmart&iacute;n counts herself among neither.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Furthermore,</p>"
+      },
+      {
+        "content": "<p>By contrast,</p>"
+      },
+      {
+        "content": "<p>Similarly,</p>"
+      },
+      {
+        "content": "<p>That is,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "e3edc138",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 6,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

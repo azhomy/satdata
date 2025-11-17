@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. The sum of the measures of the angles of a triangle is <math alttext=\"180 degree\"><mn>180</mn><mo>&#176;</mo></math>. Therefore, the sum of the measures of <math alttext=\"angle upper R\"><mo>&#8736;</mo><mi>R</mi></math>, <math alttext=\"angle upper S\"><mo>&#8736;</mo><mi>S</mi></math>, and <math alttext=\"angle upper T\"><mo>&#8736;</mo><mi>T</mi></math> is <math alttext=\"180 degree\"><mn>180</mn><mo>&#176;</mo></math>. It's given that the measure of <math alttext=\"angle upper R\"><mo>&#8736;</mo><mi>R</mi></math> is <math alttext=\"63 degree\"><mn>63</mn><mo>&#176;</mo></math>. It follows that the sum of the measures of <math alttext=\"angle upper S\"><mo>&#8736;</mo><mi>S</mi></math> and <math alttext=\"angle upper T\"><mo>&#8736;</mo><mi>T</mi></math> is <math alttext=\"left parenthesis 180 minus 63 right parenthesis degree\"><mfenced><mrow><mn>180</mn><mo>-</mo><mn>63</mn></mrow></mfenced><mo>&#176;</mo></math>, or <math alttext=\"117 degree\"><mn>117</mn><mo>&#176;</mo></math>. Therefore, the measure of <math alttext=\"angle upper S\"><mo>&#8736;</mo><mi>S</mi></math>, in degrees, must be less than <math alttext=\"117\"><mn>117</mn>\n</math>. Of the given choices, only <math alttext=\"116\"><mn>116</mn>\n</math> is less than <math alttext=\"117\"><mn>117</mn>\n</math>. Thus, the measure, in degrees, of <math alttext=\"angle upper S\"><mo>&#8736;</mo><mi>S</mi></math> could be <math alttext=\"116\"><mn>116</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. If the measure of&nbsp;<math alttext=\"angle upper S\"><mo>&#8736;</mo><mi>S</mi></math> is&nbsp;<math alttext=\"118 degree\"><mn>118</mn><mo>&#176;</mo></math>, then the sum of the measures of the angles of the triangle is greater than, not equal to,&nbsp;<math alttext=\"180 degree\"><mn>180</mn><mo>&#176;</mo></math>.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. If the measure of&nbsp;<math alttext=\"angle upper S\"><mo>&#8736;</mo><mi>S</mi></math> is&nbsp;<math alttext=\"126 degree\"><mn>126</mn><mo>&#176;</mo></math>, then the sum of the measures of the angles of the triangle is greater than, not equal to,&nbsp;<math alttext=\"180 degree\"><mn>180</mn><mo>&#176;</mo></math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is the sum of the measures of the angles of a triangle, in degrees.</p>",
+    "stem": "<p style=\"text-align: left;\">In&nbsp;<math alttext=\"triangle upper R upper S upper T\"><mo>&#9651;</mo><mi>R</mi><mi>S</mi><mi>T</mi></math>, the measure of <math alttext=\"angle upper R\"><mo>&#8736;</mo><mi>R</mi></math> is&nbsp;<math alttext=\"63 degree\"><mrow><mn>63</mn></mrow><mo>&#176;</mo></math>. Which of the following could be the measure, in degrees, of <math alttext=\"angle upper S\"><mo>&#8736;</mo><mi>S</mi></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"116\"><mn>116</mn>\n</math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"118\"><mn>118</mn>\n</math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"126\"><mn>126</mn>\n</math></p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\"><math alttext=\"180\"><mn>180</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "b434e103",
+  "skill_cd": "S.B.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Lines, angles, and triangles",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": true
+}

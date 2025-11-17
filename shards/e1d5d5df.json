@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because it most logically completes the text&rsquo;s discussion of damage to viburnum plants. In this context, &ldquo;healthy&rdquo; would mean not distressed or diseased. The text states that insect damage may cause viburnum plants to be discolored and have abnormal growths. In the next sentence, the phrase &ldquo;on the other hand&rdquo; indicates a contrast with the description of plants suffering from damage. Thus, the context contrasts the appearance of healthy, undamaged plants with the appearance of damaged plants. </p><p>Choice A is incorrect because in this context, &ldquo;struggling&rdquo; would mean working against difficulties. The text first describes viburnum plants experiencing damage by insects, and the phrase &ldquo;on the other hand&rdquo; then establishes a contrast with that description. It wouldn&rsquo;t make sense to contrast struggling viburnum plants with those being damaged by insects, because in both cases the plants would be experiencing difficulties. Choice B is incorrect because in this context, &ldquo;beneficial&rdquo; would mean producing good or helpful effects. The text doesn&rsquo;t discuss how viburnum plants affect other things or suggest that the plants are helpful in some way; rather, it focuses on how viburnum plants are affected by certain conditions. Choice C is incorrect because in this context &ldquo;simple&rdquo; would mean plain or uncomplicated. The text doesn&rsquo;t discuss whether certain viburnum plants are complicated or uncomplicated; rather, it focuses on how viburnum plants are affected by certain conditions. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>According to botanists, a viburnum plant experiencing insect damage may develop erineum&mdash;a discolored, felty growth&mdash;on its leaf blades. A <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> viburnum plant, on the other hand, will have leaves with smooth surfaces and uniformly green coloration.  </p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>struggling</p>"
+      },
+      {
+        "content": "<p>beneficial</p>"
+      },
+      {
+        "content": "<p>simple</p>"
+      },
+      {
+        "content": "<p>healthy</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "e1d5d5df",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 2,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

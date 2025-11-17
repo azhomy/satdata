@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. The probability of selecting a positive number is the number of positive numbers in the data set divided by the total number of numbers in the data set. There is <math alttext=\"1\"><mn>1</mn>\n</math> positive number in this data set. There are <math alttext=\"3\"><mn>3</mn>\n</math> total numbers in this data set. Thus, if a number from this data set is selected at random, the probability of selecting a positive number is <math alttext=\"one third\"><mfrac>\n<mn>1</mn>\n<mn>3</mn>\n</mfrac>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the probability of selecting a negative number from this data set.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"negative 11\"><mo>-</mo><mn>11</mn>\n</math>, <math alttext=\"negative 9\"><mo>-</mo><mn>9</mn>\n</math>, <math alttext=\"26\"><mn>26</mn>\n</math></p>\n<p style=\"text-align: left;\">A data set of three numbers is shown. If a number from this data set is selected at random, what is the probability of selecting a positive number?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"0\"><mn>0</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"one third\"><mfrac>\n\t<mn>1</mn>\n\t<mn>3</mn>\n</mfrac>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"two thirds\"><mfrac>\n\t<mn>2</mn>\n\t<mn>3</mn>\n</mfrac>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"1\"><mn>1</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "1b8e412e",
+  "skill_cd": "Q.E.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Probability and conditional probability",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

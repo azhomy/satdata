@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice D is correct. The <em>y</em>-intercept of a graph in the <em>xy</em>-plane is the point where <math alttext=\"x equals 0\"><mrow>\n\t<mi>x</mi>\n\t<mo>=</mo>\n\t<mn>0</mn>\n</mrow>\n</math>. For the given function <math alttext=\"f\"><mi>f</mi></math>, the<em>&nbsp;y</em>-intercept of the graph of <math alttext=\"y equals f left parenthesis x right parenthesis\"><mi>y</mi><mo>=</mo><mi>f</mi><mfenced><mi>x</mi></mfenced></math> in the <em>xy</em>-plane can be found by substituting <math alttext=\"0\"><mn>0</mn>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> in the equation <math alttext=\"y equals 9,000 left parenthesis 0.66 right parenthesis Superscript x\"><mi>y</mi><mo>=</mo><mn>9,000</mn><msup><mfenced><mn>0.66</mn></mfenced><mi>x</mi></msup></math>, which gives <math alttext=\"y equals 9,000 left parenthesis 0.66 right parenthesis Superscript 0\"><mi>y</mi><mo>=</mo><mn>9,000</mn><msup><mfenced><mn>0.66</mn></mfenced><mn>0</mn></msup></math>. This is equivalent to <math alttext=\"y equals 9,000 left parenthesis 1 right parenthesis\"><mi>y</mi><mo>=</mo><mn>9,000</mn><mfenced><mn>1</mn></mfenced></math>, or <math alttext=\"y equals 9,000\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mn>9,000</mn>\n</mrow>\n</math>. Therefore, the <em>y</em>-intercept of the graph of <math alttext=\"y equals f left parenthesis x right parenthesis\"><mi>y</mi><mo>=</mo><mi>f</mi><mfenced><mi>x</mi></mfenced></math> is <math alttext=\"left parenthesis 0 comma 9,000 right parenthesis\"><mfenced><mrow><mn>0</mn><mo>,</mo><mn>9,000</mn></mrow></mfenced></math>. It&rsquo;s given that the function&nbsp;<math alttext=\"f\"><mi>f</mi></math> models the number of advertisements a company sent to its clients each year. Therefore, <math alttext=\"f left parenthesis x right parenthesis\"><mi>f</mi><mfenced><mi>x</mi></mfenced></math> represents the estimated number of advertisements the company sent to its clients each year. It's also given that <math alttext=\"x\"><mi>x</mi>\n</math> represents the number of years since <math alttext=\"1997\"><mn>1997</mn></math>. Therefore, <math alttext=\"x equals 0\"><mrow>\n\t<mi>x</mi>\n\t<mo>=</mo>\n\t<mn>0</mn>\n</mrow>\n</math> represents <math alttext=\"0\"><mn>0</mn>\n</math> years since <math alttext=\"1997\"><mn>1997</mn></math>, or <math alttext=\"1997\"><mn>1997</mn></math>. Thus, the best interpretation of the <em>y</em>-intercept of the graph of&nbsp;<math alttext=\"y equals f left parenthesis x right parenthesis\"><mi>y</mi><mo>=</mo><mi>f</mi><mfenced><mi>x</mi></mfenced></math> is that the estimated number of advertisements the company sent to its clients in <math alttext=\"1997\"><mn>1997</mn></math> was <math alttext=\"9,000\"><mn>9,000</mn>\n</math>.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"f left parenthesis x right parenthesis equals 9,000 left parenthesis 0.66 right parenthesis Superscript x\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>9,000</mn><msup><mfenced><mn>0.66</mn></mfenced><mi>x</mi></msup></math></p>\n<p style=\"text-align: left;\">The given function <math alttext=\"f\"><mi>f</mi>\n</math> models the number of advertisements a company sent to its clients each year, where <math alttext=\"x\"><mi>x</mi>\n</math> represents the number of years since <math alttext=\"1997\"><mn>1997</mn></math>, and <math alttext=\"0 less than or equals x less than or equals 5\"><mn>0</mn><mo>&#8804;</mo><mi>x</mi><mo>&#8804;</mo><mn>5</mn></math>. If <math alttext=\"y equals f left parenthesis x right parenthesis\"><mi>y</mi><mo>=</mo><mi>f</mi><mfenced><mi>x</mi></mfenced></math> is graphed in the <em>xy</em>-plane, which of the following is the best interpretation of the <em>y</em>-intercept of the graph in this context?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p style=\"text-align: left;\">The minimum estimated number of advertisements the company sent to its clients during the <math alttext=\"5\"><mn>5</mn>\n</math> years was <math alttext=\"1,708\"><mn>1,708</mn>\n</math>.</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The minimum estimated number of advertisements the company sent to its clients during the <math alttext=\"5\"><mn>5</mn>\n</math> years was <math alttext=\"9,000\"><mn>9,000</mn>\n</math>.</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The estimated number of advertisements the company sent to its clients in <math alttext=\"1997\"><mn>1997</mn></math> was <math alttext=\"1,708\"><mn>1,708</mn>\n</math>.</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The estimated number of advertisements the company sent to its clients in <math alttext=\"1997\"><mn>1997</mn></math> was <math alttext=\"9,000\"><mn>9,000</mn>\n</math>.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "a9084ca4",
+  "skill_cd": "P.C.",
+  "score_band_range_cd": 6,
+  "skill_desc": "Nonlinear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": false
+}

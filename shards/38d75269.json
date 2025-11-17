@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer because it presents the quotation that most effectively illustrates the claim that Echelman&rsquo;s sculptures appear delicate but are in fact quite durable. The text explains that Echelman&rsquo;s sculptures include flowing shapes that mimic the wind. If it is true that the materials she uses are both flexible and strong, that would help explain why the works are durable even though they appear delicate.</p><p>Choice A is incorrect because the claim in the text is not about how Echelman models her work before sculpting. Choice B is incorrect because the claim in the text is not about the planning and design phases of Echelman&rsquo;s work. Choice D is incorrect because the claim in the text is not about how the sculptures relate to their locations.</p>",
+    "stem": "<p>Which quotation from an article about Echelman&rsquo;s sculptures, if true, would most effectively illustrate the underlined claim?</p>",
+    "stimulus": "<p>Janet Echelman is a sculptor and fiber artist. She has installed giant sculptures all over the world. Echelman uses bright and flowing materials, which mimic the wind. <span style=\"text-decoration: underline;\" role=\"region\" aria-label=\"Referenced Content\">However, while her sculptures appear as delicate as a breeze, they are actually very durable.</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>&ldquo;Echelman uses a special program that makes a 3D model of the sculpture.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;The first part of planning a new sculpture is done using paper and pencil, and then a digital program is used to finalize the design.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;The materials that Echelman uses to build her sculptures are both flexible and strong.&rdquo;</p>"
+      },
+      {
+        "content": "<p>&ldquo;Each sculpture is designed to reflect local landmarks from the area in which it is eventually installed.&rdquo;</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "38d75269",
+  "skill_cd": "COE",
+  "score_band_range_cd": 2,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

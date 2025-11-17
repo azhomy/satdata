@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It&rsquo;s given that a total of <math alttext=\"165\"><mn>165</mn>\n</math> people contributed to a charity event as either a donor or a volunteer. It&rsquo;s also given that <math alttext=\"130\"><mn>130</mn>\n</math> people contributed as a donor. It follows that <math alttext=\"165 minus 130\"><mn>165</mn><mo>-</mo><mn>130</mn></math>, or <math alttext=\"35\"><mn>35</mn>\n</math>, people contributed as a volunteer.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is the number of people who contributed as a donor, not a volunteer.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the total number of people who contributed as either a donor or a volunteer, not the number of people who contributed as a volunteer.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">A total of <math alttext=\"165\"><mn>165</mn>\n</math> people contributed to a charity event as either a donor or a volunteer. <math alttext=\"130\"><mn>130</mn>\n</math> people contributed as a donor. How many people contributed as a volunteer?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"35\"><mn>35</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"130\"><mn>130</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"165\"><mn>165</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"330\"><mn>330</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "12b04e68",
+  "skill_cd": "H.A.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Linear equations in one variable",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

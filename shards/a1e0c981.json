@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. &ldquo;Themes of childhood&rdquo; is one noun phrase, with &ldquo;themes of&rdquo; implicitly carrying over to the other items on the list (&ldquo;themes of childhood, [themes of] womanhood, and [themes of] Chinese American identity&rdquo;). &nbsp;</p><p>Choice A is incorrect. This choice inappropriately breaks up the introduction of a list. Also, &ldquo;In her book&hellip;themes of&rdquo; is not an independent clause, thanks to the dangling &ldquo;of&rdquo; at the end, so it can&rsquo;t precede a colon.&nbsp;Choice C is incorrect. This choice inappropriately breaks up the introduction of a list. Also, &ldquo;In her book&hellip;themes of&rdquo; is not an independent clause, thanks to the dangling &ldquo;of&rdquo; at the end, so it can&rsquo;t precede a single dash.&nbsp;Choice D is incorrect. This choice inappropriately breaks up the introduction of a list. &ldquo;Themes of&rdquo; implicitly carries over to each item on the list (&ldquo;themes of childhood, [themes of] womanhood, and [themes of] Chinese American identity&rdquo;), so we don&rsquo;t want to use a comma to separate it.&nbsp;</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In her book <em>The Woman Warrior: Memoirs of a Girlhood Among Ghosts</em>, author Maxine Hong Kingston examines themes <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> childhood, womanhood, and Chinese American identity by intertwining autobiography and mythology.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>of:</p>"
+      },
+      {
+        "content": "<p>&nbsp;of</p>"
+      },
+      {
+        "content": "<p>of&mdash;</p>"
+      },
+      {
+        "content": "<p>of,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "a1e0c981",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 2,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

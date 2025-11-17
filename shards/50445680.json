@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use of finite and nonfinite verb forms within a sentence. The nonfinite present participle &ldquo;forcing&rdquo; is correctly used to form a participial phrase that supplements the main clause &ldquo;those...cover,&rdquo; describing the effects on monkeys of the lack of food sources. </p><p>Choice A is incorrect because the finite present tense verb &ldquo;forces&rdquo; can&rsquo;t be used in this way to supplement the main clause (&ldquo;those...cover&rdquo;). Choice B is incorrect. While the nonfinite to-infinitive &ldquo;to force&rdquo; could be used to form a subordinate clause that supplements the main clause (&ldquo;those...cover&rdquo;), to-infinitives conventionally express purpose, and nothing in the sentence suggests that the food sources become unavailable for the purpose of forcing monkeys to hunt marine animals. Choice D is incorrect because the finite past tense verb &ldquo;forced&rdquo; can&rsquo;t be used in this way to supplement the main clause (&ldquo;those...cover&rdquo;). </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In winter, the diets of Japanese macaques, also known as snow monkeys, are influenced more by food availability than by food preference. Although the monkeys prefer to eat vegetation and land-dwelling invertebrates, those food sources may become unavailable because of extensive snow and ice cover, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the monkeys to hunt for marine animals in any streams that have not frozen over.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>forces</p>"
+      },
+      {
+        "content": "<p>to force</p>"
+      },
+      {
+        "content": "<p>forcing</p>"
+      },
+      {
+        "content": "<p>forced</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "50445680",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 3,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

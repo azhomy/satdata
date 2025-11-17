@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is the use of punctuation within a sentence. This choice correctly completes the parenthetical element \"as many as 200,000, by some estimates\" with a closing parenthesis, pairing with the opening parenthesis that appears earlier in the sentence. This parenthetical element functions to specify the number of residents, and the use of parentheses indicates that this element could be removed without affecting the grammatical coherence of the sentence.</p><p>Choice B is incorrect. While this choice completes the parenthetical element with a closing parenthesis, no comma is needed before the prepositional phrases (\"in...size\") that provide essential information about where the residents were housed. Choice C is incorrect because a dash can&rsquo;t be paired with an opening parenthesis in this way to separate the parenthetical element from the rest of the sentence. Choice D is incorrect because it doesn&rsquo;t close the parenthetical element that was opened earlier in the sentence.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The Mesoamerican city of Teotihuacan featured a uniquely egalitarian urban housing infrastructure. Built between the first and seventh centuries CE, Teotihuacan housed its residents (as many as 200,000, by some <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> in a complex of comfortable apartments of comparable size.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>estimates<span data-ssml-say-as=\"characters\">)</span></p>"
+      },
+      {
+        "content": "<p>estimates<span data-ssml-say-as=\"characters\">),</span></p>"
+      },
+      {
+        "content": "<p>estimates<span data-ssml-say-as=\"characters\">&mdash;</span></p>"
+      },
+      {
+        "content": "<p>estimates</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "1aa3f174",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 4,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

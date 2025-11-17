@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The text says that the glass beads get the \"focus\" of the light beams so that the particles don&rsquo;t overheat. From this, we can infer that the beads allow the particles to be manipulated without being directly heated by the light beams.</p><p>Choice A is incorrect. The text never says that attaching the glass beads saves time in any way. Choice C is incorrect. The text never says that attaching the glass beads allows researchers to use weaker light beams. Choice D is incorrect. The text doesn&rsquo;t say that the particles can transfer heat to the glass beads&mdash;rather, it says the heat from the light focuses on the glass beads instead of the particles.</p>",
+    "stem": "<p>Based on the text, what is one advantage of attaching glass beads to particles when using optical tweezers?</p>",
+    "stimulus": "<p>Optical tweezers are specialized scientific tools&mdash;particularly useful in biology and medicine&mdash;that use high-powered beams of light to trap and manipulate minuscule particles for study. Use of the tool has led to several scientific and medical breakthroughs over the last few decades, but the particles are often under prolonged exposure to the intense heat of the light beams. To overcome the risk of overheating, and thereby damage, researchers sometimes attach nano-sized glass beads to particles, allowing the light to focus on the beads instead of the particles.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>It decreases the time it takes for the optical tweezers to locate and capture the particles.</p>"
+      },
+      {
+        "content": "<p>It facilitates the maneuvering of particles without directly heating the particles themselves.</p>"
+      },
+      {
+        "content": "<p>It allows researchers to use weaker light beams to manipulate particles.</p>"
+      },
+      {
+        "content": "<p>It adds a material to which particles can transfer any heat absorbed from the optical tweezers&rsquo; light beam.</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "7c9a65bb",
+  "skill_cd": "CID",
+  "score_band_range_cd": 7,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

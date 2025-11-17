@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is correct. It's given that the number of students enrolled in an interior design program this year is&nbsp;<math alttext=\"147 percent sign\"><mn>147</mn><mo>%</mo></math> of last year's number, which is <math alttext=\"200\"><mn>200</mn>\n</math>.&nbsp;<math alttext=\"147 percent sign\"><mn>147</mn><mo>%</mo></math> of <math alttext=\"200\"><mn>200</mn>\n</math> can be expressed as <math alttext=\"left parenthesis StartFraction 147 Over 100 EndFraction right parenthesis left parenthesis 200 right parenthesis\"><mfenced><mfrac><mn>147</mn><mn>100</mn></mfrac></mfenced><mfenced><mn>200</mn></mfenced></math>, or&nbsp;<math alttext=\"left parenthesis 1.47 right parenthesis left parenthesis 200 right parenthesis\"><mfenced><mn>1.47</mn></mfenced><mfenced><mn>200</mn></mfenced></math>, which is equivalent to <math alttext=\"294\"><mn>294</mn>\n</math>. Therefore, <math alttext=\"294\"><mn>294</mn>\n</math> students are enrolled in the interior design program this year.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p>Last year, <math alttext=\"200\"><mn>200</mn>\n</math> students enrolled in an interior design program. This year, the number of students enrolled is <math alttext=\"147 percent sign\"><mn>147</mn><mo>%</mo></math> of last year&rsquo;s number. How many students are enrolled in the interior design program this year?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"247\"><mn>247</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"294\"><mn>294</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"347\"><mn>347</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"394\"><mn>394</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "191d167b",
+  "skill_cd": "Q.B.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Percentages",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": false
+}

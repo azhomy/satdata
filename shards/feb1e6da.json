@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. \"In fact\" logically signals that the critics&rsquo; claim at the end of this sentence&mdash;that the two editions are essentially two different novels altogether&mdash;offers additional emphasis in support of the previous claim that the differences between the editions are extreme.</p><p>Choice A is incorrect because \"by contrast\" illogically signals that the claim at the end of this sentence contrasts with the previous claim about the differences between the editions. Instead, the critics&rsquo; opinion offers additional emphasis in support of that claim. Choice C is incorrect because \"nevertheless\" illogically signals that the claim at the end of this sentence is true despite the previous claim about the differences between the two editions. Instead, the critics&rsquo; opinion offers additional emphasis in support of that claim. Choice D is incorrect because \"in other words\" illogically signals that the claim at the end of this sentence is merely paraphrasing the previous claim about the differences between the two editions. The critics&rsquo; opinion adds new information to the previous claim rather than simply paraphrasing it.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Biographer Michael Gorra notes that the novelist Henry James &ldquo;lived in a world of second thoughts,&rdquo; frequently tinkering with his novels and stories after their initial publication. However, the differences between the 1881 first edition and the 1908 edition of his novel <em>A Portrait of a Lady</em> are extreme, even by James&rsquo;s standards; <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> some critics regard the two editions as two different novels altogether.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>by contrast,</p>"
+      },
+      {
+        "content": "<p>in fact,&nbsp;</p>"
+      },
+      {
+        "content": "<p>nevertheless,</p>"
+      },
+      {
+        "content": "<p>in other words,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "feb1e6da",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 4,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

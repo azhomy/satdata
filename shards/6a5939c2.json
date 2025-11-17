@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. \"In comparison\" logically signals that the description of savannas in this sentence&mdash;that they are drier and their trees are spaced further apart&mdash;forms a comparison with the description of tropical forests in the previous sentence.</p><p>Choice A is incorrect because \"for instance\" illogically signals that the description of savannas in this sentence exemplifies the description of tropical forests in the previous sentence. Instead, this description forms a comparison with the description of tropical forests. Choice C is incorrect because \"firstly\" illogically signals that the description of savannas in this sentence indicates the first in a series of things. Instead, this description forms a comparison with the description of tropical forests in the previous sentence. Choice D is incorrect because \"in conclusion\" illogically signals that the description of savannas in this sentence concludes or summarizes information in the previous sentences. Instead, this description forms a comparison with the description of tropical forests in the previous sentence.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Paleontologists once thought that early apes lived in tropical forests, but recent research suggests that they may have actually lived in savannas. Tropical forests are humid and have many trees spaced close together. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> savannas are drier, and their trees are spaced further apart.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>For instance,</p>"
+      },
+      {
+        "content": "<p>In comparison,</p>"
+      },
+      {
+        "content": "<p>Firstly,</p>"
+      },
+      {
+        "content": "<p>In conclusion,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "6a5939c2",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 3,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

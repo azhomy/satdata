@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. \"However\" logically signals that the information in this sentence about butterfly species&mdash;that some have colorless, transparent wings&mdash;contrasts with the previous information about butterfly species with bold, colorful wings.</p><p>Choice A is incorrect because \"similarly\" illogically signals that the information in this sentence is similar to the previous information about butterfly species. Instead, it contrasts with the previous information. Choice B is incorrect because \"previously\" illogically signals that this sentence describes an event that occurred before another event. Instead, the sentence provides information about butterfly species that contrasts with the information in the first sentence. Choice C is incorrect because \"in other words\" illogically signals that the information in this sentence is a paraphrase or restatement of the previous information about butterfly species. Instead, it contrasts with the previous information.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Many butterfly species have bold, brightly colored wings. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> some butterfly species have wings that are almost completely colorless and transparent. Glasswing butterflies, for example, have see-through wings that make them nearly invisible.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Similarly,</p>"
+      },
+      {
+        "content": "<p>Previously,</p>"
+      },
+      {
+        "content": "<p>In other words,</p>"
+      },
+      {
+        "content": "<p>However,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "c4f7f726",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 2,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

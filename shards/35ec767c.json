@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The table provides evidence that the words for corn in the Cherokee and Muskogean languages appear unrelated to those in Caddo language, which is described as closely related to the Totozoquean language family. This supports the claim that corn cultivation spread across the Southeast without necessarily spreading Totozoquean vocabulary along with it. </p><p>Choice B is incorrect. This choice emphasizes the diversity of Southeastern languages in general, but we&rsquo;re specifically looking for information about words associated with corn. Choice C is incorrect. This choice shows how words for corn can change and evolve, but we&rsquo;re looking for an example that shows how some words for corn can be completely unrelated. Choice D is incorrect. This choice shows words for corn that share a common root, but we&rsquo;re looking for an example that shows how some words for corn can be unrelated. </p>",
+    "stem": "<p>Which choice most effectively uses data from the table to complete the statement?</p>",
+    "stimulus": "<p><figure class=\"table\"><table class=\"gdr\"><caption style=\"caption-side: top;\"><p style=\"text-align: center;\">Corn-Related Vocabulary in Various Southeastern Languages</p></caption><thead><tr><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Language family</th><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Word (language)</th><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">English translation</th><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Proposed origin in vocabulary of the Totozoquean language family</th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align: left;\">Muskogean</th><td>tanchi&rsquo; (Chickasaw); tanchi (Choctaw); vce (Muscogee, pronounced &ldquo;uh-chi&rdquo;)</td><td>corn</td><td>no</td></tr><tr><th scope=\"row\" style=\"text-align: left;\">Iroquoian</th><td>se-lu (Cherokee)</td><td>corn</td><td>no</td></tr><tr><th scope=\"row\" style=\"text-align: left;\">Caddoan</th><td>-k&rsquo;as- (Caddo)</td><td>dried corn</td><td>yes</td></tr><tr><th scope=\"row\" style=\"text-align: left;\">Chitimacha</th><td>k&rsquo;asma (Chitimacha)</td><td>corn</td><td>yes</td></tr></tbody></table></figure></p>\n<p>In Caddo, a language from what is now the US Southeast, vocabulary pertaining to corn cultivation resembles equivalent vocabulary in the Totozoquean language family in Mexico. This resemblance is perhaps attributable to cultural contact: such words could have entered Caddo through the intermediary of the neighboring but unrelated Chitimacha language, concurrent with the dissemination of corn itself from Mexico into the Southeast after 700 CE. That the vocabulary pertaining to domestic crops accompanies them as they diffuse into new regions is an established phenomenon globally. Crops may also be decoupled from vocabulary altogether: corn cultivation became ubiquitous among the Southeastern tribes, yet <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>the origins of vocabulary pertaining to the crop vary across languages in the region, with the words for corn in Cherokee and the Muskogean languages showing no demonstrable relationship to Totozoquean vocabulary.</p>"
+      },
+      {
+        "content": "<p>the region is linguistically diverse, being home not only to Chitimacha and Caddo, but also to the Muskogean language family (including Chickasaw, Choctaw, and Muscogee) and to one Iroquoian language (Cherokee).</p>"
+      },
+      {
+        "content": "<p>corn-related vocabulary underwent changes when entering other, unrelated languages, as can be seen by the divergence of the Caddo word from the Chitimacha word it originated in.</p>"
+      },
+      {
+        "content": "<p>words for corn in the languages of the Muskogean family evolved from a common root, with the Muscogee word having lost certain consonant sounds still present in the Chickasaw and Choctaw words.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "35ec767c",
+  "skill_cd": "COE",
+  "score_band_range_cd": 6,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

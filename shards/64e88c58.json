@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. It describes what a &ldquo;Sonic Meditation&rdquo; is, and then gives an example in the form of Meditation XVIII. </p><p>Choice B is incorrect. This choice describes what a &ldquo;Sonic Meditation&rdquo; is, but doesn&rsquo;t give an example of one. Choice C is incorrect. This choice gives an example of a &ldquo;Sonic Meditation,&rdquo; but doesn&rsquo;t explain what the meditations are. Choice D is incorrect. This choice doesn&rsquo;t describe what a &ldquo;Sonic Meditation&rdquo; is. </p>",
+    "stem": "<p>The student wants to provide an explanation and an example of Oliveros&rsquo;s <em>Sonic Meditations</em>. Which choice most effectively uses relevant information from the notes to accomplish this goal?</p>",
+    "stimulus": "<p>While researching a topic, a student has taken the following notes:</p>\n<ul>\n<li>In 1971, experimental musician Pauline Oliveros created <em>Sonic Meditations</em>.</li>\n<li><em>Sonic Meditations</em> is not music but rather a series of sound-based exercises called meditations.</li>\n<li>Each meditation consists of instructions for participants to make, imagine, listen to, or remember sounds.</li>\n<li>The instructions for Meditation V state, &ldquo;walk so silently that the bottoms of your feet become ears.&rdquo;</li>\n<li>Those for Meditation XVIII state, &ldquo;listen to a sound until you no longer recognize it.&rdquo;</li>\n</ul>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><em>Sonic Meditations</em> is not music but rather a series of sound-based meditations that consist of instructions; Meditation XVIII, for instance, instructs participants to &ldquo;listen to a sound until you no longer recognize it.&rdquo;</p>"
+      },
+      {
+        "content": "<p>In 1971, Oliveros created <em>Sonic Meditations</em>, a series of meditations that consist of instructions for participants to make, imagine, listen to, or remember sounds.</p>"
+      },
+      {
+        "content": "<p>&ldquo;Walk so silently that the bottoms of your feet become ears&rdquo; is one example of the instructions found in Oliveros&rsquo;s <em>Sonic Meditations</em>.</p>"
+      },
+      {
+        "content": "<p>While both meditations consist of instructions, Meditation XVIII instructs participants to &ldquo;listen,&rdquo; whereas Meditation V instructs participants to &ldquo;walk.&rdquo;</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "64e88c58",
+  "skill_cd": "SYN",
+  "score_band_range_cd": 7,
+  "skill_desc": "Rhetorical Synthesis",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

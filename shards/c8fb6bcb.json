@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. It's given that <math alttext=\"f left parenthesis x right parenthesis equals 2 x plus 244\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>244</mn></math> represents the perimeter, in <math alttext=\"centimeters left parenthesis cm right parenthesis\"><mtext>centimeters</mtext><mo>&#160;</mo><mo>(</mo><mtext>cm</mtext><mo>)</mo></math>, of a rectangle with a length of <math alttext=\"x\"><mi>x</mi>\n</math>&nbsp;<math alttext=\"c m\"><mi>cm</mi></math> and a fixed width. If <math alttext=\"w\"><mi>w</mi>\n</math> represents a fixed width, in <math alttext=\"cm\"><mtext>cm</mtext></math>, then the perimeter, in <math alttext=\"cm\"><mtext>cm</mtext></math>, of a rectangle with a length of <math alttext=\"x\"><mi>x</mi>\n</math> <math alttext=\"cm\"><mtext>cm</mtext></math> and a fixed width of <math alttext=\"w\"><mi>w</mi>\n</math> <math alttext=\"cm\"><mtext>cm</mtext></math> can be given by the function <math alttext=\"f left parenthesis x right parenthesis equals 2 x plus 2 w\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>2</mn><mi>w</mi></math>. Therefore, <math alttext=\"2 x plus 2 w equals 2 x plus 244\"><mn>2</mn><mi>x</mi><mo>+</mo><mn>2</mn><mi>w</mi><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>244</mn></math>. Subtracting <math alttext=\"2 x\"><mrow>\n\t<mn>2</mn>\n\t<mi>x</mi>\n</mrow>\n</math> from both sides of this equation yields <math alttext=\"2 w equals 244\"><mn>2</mn><mi>w</mi><mo>=</mo><mn>244</mn></math>. Dividing both sides of this equation by <math alttext=\"2\"><mn>2</mn>\n</math> yields <math alttext=\"w equals 122\"><mi>w</mi><mo>=</mo><mn>122</mn></math>. Therefore, the width, in <math alttext=\"cm\"><mtext>cm</mtext></math>, of the rectangle is <math alttext=\"122\"><mn>122</mn>\n</math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"f left parenthesis x right parenthesis equals 2 x plus 244\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>2</mn><mi>x</mi><mo>+</mo><mrow><mn>244</mn></mrow></math></p>\n<p style=\"text-align: left;\">The given function <math alttext=\"f\"><mi>f</mi>\n</math> represents the perimeter, in <math alttext=\"centimeters left parenthesis cm right parenthesis\"><mtext>centimeters</mtext><mo>&#160;</mo><mfenced><mtext>cm</mtext></mfenced></math>, of a rectangle with a length of <math alttext=\"x cm\"><mi>x</mi><mo>&#160;</mo><mtext>cm</mtext></math> and a fixed width. What is the width, in <math alttext=\"cm\"><mtext>cm</mtext></math>, of the rectangle?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"2\"><mn>2</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"122\"><mn>122</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"244\"><mn>244</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"488\"><mn>488</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "c8fb6bcb",
+  "skill_cd": "H.B.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Linear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

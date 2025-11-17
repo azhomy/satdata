@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is subject-verb agreement. The singular verb \"ensures\" agrees in number with the singular subject \"using.\"</p><p>Choice A is incorrect because the plural verb \"are ensuring\" doesn&rsquo;t agree in number with the singular subject \"using.\" Choice B is incorrect because the plural verb \"have ensured\" doesn&rsquo;t agree in number with the singular subject \"using.\" Choice C is incorrect because the plural verb \"ensure\" doesn&rsquo;t agree in number with the singular subject \"using.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>An online content creator who uses copyrighted songs without permission risks being demonetized (prohibited from including paid advertisements in content). The best way to avoid demonetization is to choose music from the public domain. Using one of these noncopyrighted songs <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> a creator won&rsquo;t lose advertising revenue.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>are ensuring</p>"
+      },
+      {
+        "content": "<p>have ensured</p>"
+      },
+      {
+        "content": "<p>ensure</p>"
+      },
+      {
+        "content": "<p>ensures</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "acf454af",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 3,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

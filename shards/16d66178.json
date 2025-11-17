@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice C is correct. The sine of an angle is equal to the cosine of its complementary angle. Since angles with measures <math alttext=\"24 degree\"><mn>24</mn><mo>&deg;</mo></math> and&nbsp;<math alttext=\"66 degree\"><mn>66</mn><mo>&deg;</mo></math> are complementary to each other, <math alttext=\"sine 24 degree\"><mi>sin</mi><mn>24</mn><mo>&deg;</mo></math> is equal to&nbsp;<math alttext=\"cosine 66 degree\"><mi>cos</mi><mn>66</mn><mo>&deg;</mo></math> and&nbsp;<math alttext=\"sine 66 degree\"><mi>sin</mi><mn>66</mn><mo>&deg;</mo></math> is equal to&nbsp;<math alttext=\"cosine 24 degree\"><mi>cos</mi><mn>24</mn><mo>&deg;</mo></math>. Substituting&nbsp;<math alttext=\"cosine 66 degree\"><mi>cos</mi><mn>66</mn><mo>&deg;</mo></math> for&nbsp;<math alttext=\"sine 24 degree\"><mi>sin</mi><mn>24</mn><mo>&deg;</mo></math> and&nbsp;<math alttext=\"cosine 24 degree\"><mi>cos</mi><mn>24</mn><mo>&deg;</mo></math> for&nbsp;<math alttext=\"sine 66 degree\"><mi>sin</mi><mn>66</mn><mo>&deg;</mo></math> in the given expression yields&nbsp;<math alttext=\"left parenthesis cosine 66 degree right parenthesis left parenthesis cosine 66 degree right parenthesis plus left parenthesis cosine 24 degree right parenthesis left parenthesis cosine 24 degree right parenthesis\"><mfenced><mrow><mi>cos</mi><mn>66</mn><mo>&deg;</mo></mrow></mfenced><mfenced><mrow><mi>cos</mi><mn>66</mn><mo>&deg;</mo></mrow></mfenced><mo>+</mo><mfenced><mrow><mi>cos</mi><mn>24</mn><mo>&deg;</mo></mrow></mfenced><mfenced><mrow><mi>cos</mi><mn>24</mn><mo>&deg;</mo></mrow></mfenced></math>, or&nbsp;<math alttext=\"left parenthesis cosine 66 degree right parenthesis squared plus left parenthesis cosine 24 degree right parenthesis squared\"><msup><mfenced><mrow><mi>cos</mi><mn>66</mn><mo>&deg;</mo></mrow></mfenced><mn>2</mn></msup><mo>+</mo><msup><mfenced><mrow><mi>cos</mi><mn>24</mn><mo>&deg;</mo></mrow></mfenced><mn>2</mn></msup></math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">Which of the following expressions is equivalent to&nbsp;<math alttext=\"left parenthesis sine 24 degree right parenthesis left parenthesis cosine 66 degree right parenthesis plus left parenthesis cosine 24 degree right parenthesis left parenthesis sine 66 degree right parenthesis\"><mfenced><mrow><mi>sin</mi><mrow><mn>24</mn></mrow><mo>&#176;</mo></mrow></mfenced><mfenced><mrow><mi>cos</mi><mrow><mn>66</mn></mrow><mo>&#176;</mo></mrow></mfenced><mo>+</mo><mfenced><mrow><mi>cos</mi><mrow><mn>24</mn></mrow><mo>&#176;</mo></mrow></mfenced><mfenced><mrow><mi>sin</mi><mrow><mn>66</mn></mrow><mo>&#176;</mo></mrow></mfenced></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"2 left parenthesis cosine 66 degree right parenthesis left parenthesis sine 24 degree right parenthesis\"><mn>2</mn><mfenced><mrow><mi>cos</mi><mrow><mn>66</mn></mrow><mo>&#176;</mo></mrow></mfenced><mfenced><mrow><mi>sin</mi><mrow><mn>24</mn></mrow><mo>&#176;</mo></mrow></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"2 left parenthesis cosine 66 degree right parenthesis plus 2 left parenthesis cosine 24 degree right parenthesis\"><mn>2</mn><mfenced><mrow><mi>cos</mi><mrow><mn>66</mn></mrow><mo>&#176;</mo></mrow></mfenced><mo>+</mo><mn>2</mn><mfenced><mrow><mi>cos</mi><mrow><mn>24</mn></mrow><mo>&#176;</mo></mrow></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"left parenthesis cosine 66 degree right parenthesis squared plus left parenthesis cosine 24 degree right parenthesis squared\"><msup><mfenced><mrow><mi>cos</mi><mrow><mn>66</mn></mrow><mo>&#176;</mo></mrow></mfenced><mn>2</mn></msup><mo>+</mo><msup><mfenced><mrow><mi>cos</mi><mrow><mn>24</mn></mrow><mo>&#176;</mo></mrow></mfenced><mn>2</mn></msup></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"left parenthesis cosine 66 degree right parenthesis squared plus left parenthesis sine 24 degree right parenthesis squared\"><msup><mfenced><mrow><mi>cos</mi><mrow><mn>66</mn></mrow><mo>&#176;</mo></mrow></mfenced><mn>2</mn></msup><mo>+</mo><msup><mfenced><mrow><mi>sin</mi><mrow><mn>24</mn></mrow><mo>&#176;</mo></mrow></mfenced><mn>2</mn></msup></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "16d66178",
+  "skill_cd": "S.C.",
+  "score_band_range_cd": 7,
+  "skill_desc": "Right triangles and trigonometry",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": true
+}

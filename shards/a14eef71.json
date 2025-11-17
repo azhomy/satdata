@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The subject of the modifier &ldquo;a nearly frictionless state&rdquo; is &ldquo;superlubricity.&rdquo; Subject-modifier placement requires a modifier and its subject to be next to one another, so &ldquo;superlubricity&rdquo; must be the first word in the missing clause. </p><p>Choice A is incorrect. This choice creates a subject-modifier placement error. The subject of the modifier &ldquo;a nearly frictionless state&rdquo; is &ldquo;superlubricity.&rdquo; Subject-modifier placement requires a modifier and its subject to be next to one another, so &ldquo;superlubricity&rdquo; must be the first word in the missing clause. Choice B is incorrect. This choice creates a subject-modifier placement error. The subject of the modifier &ldquo;a nearly frictionless state&rdquo; is &ldquo;superlubricity.&rdquo; Subject-modifier placement requires a modifier and its subject to be next to one another, so &ldquo;superlubricity&rdquo; must be the first word in the missing clause. Choice C is incorrect. This choice creates a subject-modifier placement error. The subject of the modifier &ldquo;a nearly frictionless state&rdquo; is &ldquo;superlubricity.&rdquo; Subject-modifier placement requires a modifier and its subject to be next to one another, so &ldquo;superlubricity&rdquo; must be the first word in the missing clause. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In 2015, a team led by materials scientists Anirudha Sumant and Diana Berman succeeded in reducing the coefficient of friction (COF) between two surfaces to the lowest possible level&mdash;superlubricity. A nearly frictionless (and, as its name suggests, extremely slippery) state, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>when their COF drops below 0.01, two surfaces reach superlubricity.</p>"
+      },
+      {
+        "content": "<p>two surfaces, when their COF drops below 0.01, reach superlubricity.</p>"
+      },
+      {
+        "content": "<p>reaching superlubricity occurs when two surfaces&rsquo; COF drops below 0.01.</p>"
+      },
+      {
+        "content": "<p>superlubricity is reached when two surfaces&rsquo; COF drops below 0.01.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "a14eef71",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 6,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

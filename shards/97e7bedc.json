@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is subject-verb agreement. The plural verb \"come\" agrees in number with the plural subject \"nematodes.\"</p><p>Choice A is incorrect because the singular verb \"has come\" doesn&rsquo;t agree in number with the plural subject \"nematodes.\" Choice B is incorrect because the singular verb \"comes\" doesn&rsquo;t agree in number with the plural subject \"nematodes.\" Choice C is incorrect because the singular verb \"is coming\" doesn&rsquo;t agree in number with the plural subject \"nematodes.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Oyster mushrooms typically get their nutrients from the damp logs on which they grow, but the fungi are also carnivorous, with the ability to kill and consume microscopic worms known as nematodes. As researcher Yen-Ping Hsueh has shown, the mushrooms release a toxin that is deadly to nematodes that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> in contact with it.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>has come</p>"
+      },
+      {
+        "content": "<p>comes</p>"
+      },
+      {
+        "content": "<p>is coming</p>"
+      },
+      {
+        "content": "<p>come</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "97e7bedc",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 4,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

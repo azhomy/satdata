@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. Each given equation is written in slope-intercept form, <math alttext=\"y equals m x plus b\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mi>m</mi>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mi>b</mi>\n\t</mrow>\n</mrow>\n</math>, where <math alttext=\"m\"><mi>m</mi>\n</math> is the slope and&nbsp;<math alttext=\"left parenthesis 0 comma b right parenthesis\"><mfenced><mrow><mn>0</mn><mo>,</mo><mi>b</mi></mrow></mfenced></math> is the <em>y</em>-intercept of the graph of the equation in the <em>xy</em>-plane. The graphs of two lines that have different slopes will intersect at exactly one point. The graph of the first equation is a line with slope <math alttext=\"1\"><mn>1</mn>\n</math>. The graph of the second equation is a line with slope <math alttext=\"8\"><mn>8</mn>\n</math>. Since the graphs are lines with different slopes, they will intersect at exactly one point.</p>\n<p style=\"text-align: left;\">Choice A is incorrect because two graphs of linear equations have <math alttext=\"0\"><mn>0</mn>\n</math> intersection points only if they are parallel and therefore have the same slope.</p>\n<p style=\"text-align: left;\">Choice C is incorrect because two graphs of linear equations in the <em>xy</em>-plane can have only <math alttext=\"0\"><mn>0</mn>\n</math>, <math alttext=\"1\"><mn>1</mn>\n</math>, or infinitely many points of intersection.</p>\n<p style=\"text-align: left;\">Choice D is incorrect because two graphs of linear equations in the <em>xy</em>-plane can have only <math alttext=\"0\"><mn>0</mn>\n</math>, <math alttext=\"1\"><mn>1</mn>\n</math>, or infinitely many points of intersection.</p>",
+    "stem": "<p>At how many points do the graphs of the equations <math alttext=\"y equals x plus 20\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mi>x</mi>\n\t\t<mo>+</mo>\n\t\t<mn>20</mn>\n\t</mrow>\n</mrow>\n</math> and <math alttext=\"y equals 8 x\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>8</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n</mrow>\n</math> intersect in the <em>xy</em>-plane?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"0\"><mn>0</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"1\"><mn>1</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"2\"><mn>2</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"8\"><mn>8</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "0dd6227f",
+  "skill_cd": "H.D.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Systems of two linear equations in two variables",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": false
+}

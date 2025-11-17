@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. This choice uses the singular verb \"remains\" to match the singular subject \"equation.\"</p><p>Choice A is incorrect. The singular noun \"equation\" doesn&rsquo;t match with the plural verb conjugation \"have remained.\" Choice B is incorrect. The singular noun \"equation\" doesn&rsquo;t match with the plural verb conjugation \"remain.\" Choice D is incorrect. The singular noun \"equation\" doesn&rsquo;t match with the plural verb conjugation \"are remaining.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In 1899, Swedish chemist Svante Arrhenius developed an equation to answer a long-standing question: why do chemical reactions speed up at higher temperatures? The Arrhenius equation, named for its creator, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> an important concept in modern chemistry.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>have remained</p>"
+      },
+      {
+        "content": "<p>remain</p>"
+      },
+      {
+        "content": "<p>remains</p>"
+      },
+      {
+        "content": "<p>are remaining</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "81ac953e",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 3,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

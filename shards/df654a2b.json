@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it most logically follows from the text&rsquo;s point about zines today. The text describes zines as a form of expression that goes back to the 1920s and asserts that \"this old form persists.\" The text then indicates that multiple zines exist in the US today and that they are popular enough to support annual festivals, a point that suggests that people continue to view zines as a meaningful form of expression.</p><p>Choice A is incorrect because the text&rsquo;s point about current interest in zines in the US doesn&rsquo;t logically suggest that zine creators can reach a larger audience by posting online. The text indicates that zines have long had an audience, and there&rsquo;s no indication that online posts have caused that audience to grow; there&rsquo;s no mention of zine creators&rsquo; use of the internet at all. Choice C is incorrect because the idea that zine creators can explore new art forms&mdash;while objectively true&mdash;isn&rsquo;t logically connected to the text&rsquo;s discussion of zines as an existing form of expression (one that often includes art) or the point that zines are still popular enough in the US to support annual festivals. Choice D is incorrect because the point that zines are popular enough in the US today to support annual festivals doesn&rsquo;t logically suggest that zines present mainstream culture (or are themselves mainstream); moreover, the text states that zine creators often \"challenge mainstream culture.\"</p>",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>Zines are small-scale, self-printed magazines. They have been around since the Black literary zine <em>Fire!!</em> was created in the 1920s. Since then, zines have appealed to creators looking for an inexpensive form of expression to share with a select audience. Zine creators often mix art with social commentary and challenge mainstream culture. At first, the internet appeared to replace the zine, but this old form persists. Today, there are enough zines in the United States to support annual zine festivals. This suggests that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>creators can reach a larger audience by posting online.</p>"
+      },
+      {
+        "content": "<p>zines are still a meaningful form of expression.</p>"
+      },
+      {
+        "content": "<p>creators can continue to explore new art forms.</p>"
+      },
+      {
+        "content": "<p>zines are good sources of mainstream culture.</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "df654a2b",
+  "skill_cd": "INF",
+  "score_band_range_cd": 4,
+  "skill_desc": "Inferences",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

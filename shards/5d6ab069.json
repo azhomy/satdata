@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. This finding would most strongly support the hypothesis. The hypothesis is that the sail improved the dinosaur&rsquo;s ability to chase quick, evasive prey. This finding suggests that the sail helped the dinosaur make sharp turns more quickly, which supports that hypothesis.&nbsp;</p><p>Choice B is incorrect. This finding wouldn&rsquo;t necessarily support the hypothesis. The hypothesis is that the sail improved the dinosaur&rsquo;s ability to chase quick, evasive prey. It&rsquo;s unclear how the sail displacing more water would relate to that hypothesis&mdash;it doesn&rsquo;t seem to be relevant.&nbsp;Choice C is incorrect. This finding wouldn&rsquo;t necessarily support the hypothesis. The hypothesis is that the sail improved the dinosaur&rsquo;s ability to chase quick, evasive prey. It&rsquo;s unclear how the difference in battery power between the models would relate to that hypothesis&mdash;it doesn&rsquo;t seem to be relevant.&nbsp;Choice D is incorrect. This finding would actually weaken the hypothesis. The hypothesis is that the sail improved the dinosaur&rsquo;s ability to chase quick, evasive prey. This finding suggests that the sail slowed the dinosaur down&mdash;which would probably make it worse at catching quick, evasive prey.&nbsp;</p>",
+    "stem": "<p>Which finding from the model tests, if true, would most strongly support Gimsa and colleagues&rsquo; hypothesis?</p>",
+    "stimulus": "<p>Jan Gimsa, Robert Sleigh, and Ulrike Gimsa have hypothesized that the sail-like structure running down the back of the dinosaur <em>Spinosaurus aegyptiacus</em> improved the animal&rsquo;s success in underwater pursuits of prey species capable of making quick, evasive movements. To evaluate their hypothesis, a second team of researchers constructed two battery-powered mechanical models of <em>S. aegyptiacus</em>, one with a sail and one without, and subjected the models to a series of identical tests in a water-filled tank.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>The model with a sail took significantly less time to complete a sharp turn while submerged than the model without a sail did.</p>"
+      },
+      {
+        "content": "<p>The model with a sail displaced significantly more water while submerged than the model without a sail did.</p>"
+      },
+      {
+        "content": "<p>The model with a sail had significantly less battery power remaining after completing the tests than the model without a sail did.&nbsp;</p>"
+      },
+      {
+        "content": "<p>The model with a sail took significantly longer to travel a specified distance while submerged than the model without a sail did.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "5d6ab069",
+  "skill_cd": "COE",
+  "score_band_range_cd": 5,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

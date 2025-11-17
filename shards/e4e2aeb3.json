@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The author of Text 2 argues that Morrison&rsquo;s use of the sermon is not only influenced by Ellison, but also by a &ldquo;community-wide strategy of resistance&rdquo; to literary conventions practiced by Black American authors. Ellison, Text 2 alleges, is only one of many influences on Morrison. </p><p>Choice B is incorrect. Neither text specifically mentions sermons in works by authors other than Morrison or Ellison, only a tendency towards eroding &ldquo;the division between oral and written forms&rdquo; among Black American writers. Choice C is incorrect. Both texts describe similarities between the works of Ellison and Morrison, and neither points out instances of divergence. Text 2 simply suggests that Morrison was influenced by more than just Ellison. Choice D is incorrect. While Text 2 does discuss Morrison&rsquo;s resistance to certain literary conventions, it&rsquo;s unclear what it would mean for the underlined claim to be &ldquo;indebted&rdquo; to that tradition. This choice recycles language from the text, but not in a way that makes any coherent point. </p>",
+    "stem": "<p>Based on the texts, how would the author of Text 2 most likely characterize the underlined claim in Text 1?</p>",
+    "stimulus": "<p>Text 1</p>\n<p>Like the work of Ralph Ellison before her, Toni Morrison&rsquo;s novels feature scenes in which characters deliver sermons of such length and verbal dexterity that for a time, the text exchanges the formal parameters of fiction for those of oral literature. Given the many other echoes of Ellison in Morrison&rsquo;s novels, both in structure and prose style, <span style=\"text-decoration: underline;\">these scenes suggest Ellison&rsquo;s direct influence on Morrison.</span></p>\n<p>Text 2</p>\n<p>In their destabilizing effect on literary form, the sermons in Morrison&rsquo;s works recall those in Ellison&rsquo;s. Yet literature by Black Americans abounds in moments where interpolated speech erodes the division between oral and written forms that literature in English has traditionally observed. Morrison&rsquo;s use of the sermon is attributable not only to the influence of Ellison but also to a community-wide strategy of resistance to externally imposed literary conventions.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>As failing to consider Ellison&rsquo;s and Morrison&rsquo;s equivalent uses of the sermon within the wider cultural context in which they wrote</p>"
+      },
+      {
+        "content": "<p>As misunderstanding the function of sermons in novels by Black American writers other than Ellison and Morrison</p>"
+      },
+      {
+        "content": "<p>As disregarding points of structural and stylistic divergence between the works of Ellison and those of Morrison</p>"
+      },
+      {
+        "content": "<p>As being indebted to the tradition of resisting literary conventions that privilege written forms, such as novels, over sermons and other oral forms</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "e4e2aeb3",
+  "skill_cd": "CTC",
+  "score_band_range_cd": 6,
+  "skill_desc": "Cross-Text Connections",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

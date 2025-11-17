@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The conventions being tested are punctuation use between titles and proper nouns and between verbs and integrated quotations. No punctuation is needed to set off the proper noun &ldquo;Stina Chyn&rdquo; from the title that describes Chyn, &ldquo;critic.&rdquo; Because &ldquo;Stina Chyn&rdquo; is essential information identifying the &ldquo;critic,&rdquo; no punctuation is necessary. Further, no punctuation is needed between the verb &ldquo;claims&rdquo; and the following quotation because the quotation is integrated into the structure of the sentence. </p><p>Choice A is incorrect because no punctuation is needed before or after the proper noun &ldquo;Stina Chyn.&rdquo; Setting the critic&rsquo;s name off with commas suggests that it could be removed without affecting the coherence of the sentence, which isn&rsquo;t the case. Choice B is incorrect because no punctuation is needed before or after the proper noun &ldquo;Stina Chyn.&rdquo; Setting the critic&rsquo;s name off with commas suggests that it could be removed without affecting the coherence of the sentence, which isn&rsquo;t the case. Additionally, no punctuation is needed between &ldquo;claims&rdquo; and the integrated quotation. Choice D is incorrect because no punctuation is needed between the verb &ldquo;claims&rdquo; and its subject, &ldquo;critic Stina Chyn.&rdquo; Additionally, no punctuation is needed between the verb &ldquo;claims&rdquo; and the integrated quotation. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In 1937, Chinese American screen actor Anna May Wong, who had portrayed numerous villains and secondary characters but never a heroine, finally got a starring role in Paramount Pictures&rsquo; <em>Daughter of Shanghai</em>, a film that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> &ldquo;expanded the range of possibilities for Asian images on screen.&rdquo;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>critic, Stina Chyn, claims</p>"
+      },
+      {
+        "content": "<p>critic, Stina Chyn, claims,</p>"
+      },
+      {
+        "content": "<p>critic Stina Chyn claims</p>"
+      },
+      {
+        "content": "<p>critic Stina Chyn, claims,</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "0a114526",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 7,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

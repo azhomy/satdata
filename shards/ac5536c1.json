@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is punctuation use between two supplementary phrases following the coordinate clause (&ldquo;but she&hellip;mycology&rdquo;). This choice correctly uses a comma to mark the boundary between the supplementary noun phrase (&ldquo;the study of fungi&rdquo;) that defines the term &ldquo;mycology&rdquo; and the supplementary participial phrase (&ldquo;producing...London&rdquo;) that provides additional information about the extent to which Potter dedicated herself to mycology. </p><p>Choice A is incorrect because a semicolon can&rsquo;t be used in this way to join two supplementary phrases following a coordinate clause. Choice B is incorrect because it results in a rhetorically unacceptable sentence fragment beginning with &ldquo;producing.&rdquo; Choice C is incorrect. The lack of punctuation results in a sentence that illogically suggests that the study of fungi is producing more than 350 paintings. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Beatrix Potter is perhaps best known for writing and illustrating children&rsquo;s books such as <em>The Tale of Peter Rabbit </em>(1902), but she also dedicated herself to mycology, the study of <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> more than 350 paintings of the fungal species she observed in nature and submitting her research on spore germination to the Linnean Society of London.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>fungi; producing</p>"
+      },
+      {
+        "content": "<p>fungi. Producing</p>"
+      },
+      {
+        "content": "<p>fungi producing</p>"
+      },
+      {
+        "content": "<p>fungi, producing</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "ac5536c1",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 5,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

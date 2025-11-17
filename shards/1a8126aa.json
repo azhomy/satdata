@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. \"Therefore\" logically signals that the action described in this sentence&mdash;the researchers theorizing that the dish was named for its effect on diners&mdash;is a result or consequence of the previous observation that the dish had a calming effect.</p><p>Choice B is incorrect because \"alternately\" illogically signals that the action described in this sentence offers an alternative or contrast to the previous observation that the dish had a calming effect. Instead, the action is a result or consequence of that observation. Choice C is incorrect because \"nevertheless\" illogically signals that the action described in this sentence occurs despite the previous observation that the dish had a calming effect. Instead, the action is a result or consequence of that observation. Choice D is incorrect because \"likewise\" illogically signals that this sentence merely adds a second, similar detail to the previous observation that the dish had a calming effect. Instead, this sentence describes an action that is a result or consequence of that observation.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>In 2019, researcher Patricia Jurado Gonzalez and food historian Nawal Nasrallah prepared a stew from a 4,000-year-old recipe found on a Mesopotamian clay tablet. When they tasted the dish, known as <em>pa&scaron;rūtum </em>(&ldquo;unwinding&rdquo;), they found that it had a mild taste and inspired a sense of calm. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the researchers, knowing that dishes were sometimes named after their intended effects, theorized that the dish&rsquo;s name, &ldquo;unwinding,&rdquo; referred to its function: to help ancient diners relax.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Therefore,</p>"
+      },
+      {
+        "content": "<p>Alternately,</p>"
+      },
+      {
+        "content": "<p>Nevertheless,</p>"
+      },
+      {
+        "content": "<p>Likewise,</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "1a8126aa",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 4,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

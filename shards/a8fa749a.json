@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is the punctuation of items in a complex series (a series including internal punctuation). In this choice, the semicolon after &ldquo;Lagos&rdquo; is conventionally used to separate the first item (&ldquo;<em>The Joys</em>&hellip;Lagos&rdquo;) and the second item (&ldquo;<em>A Kind</em>&hellip;Nigeria&rdquo;) in the series. Further, the comma after &ldquo;<em>Marriage</em>&rdquo; correctly separates the title &ldquo;<em>A Kind of Marriage</em>&rdquo; from the supplementary phrase (&ldquo;a television&hellip;Nigeria&rdquo;) that describes it. </p><p>Choice A is incorrect because the comma after &ldquo;Lagos&rdquo; doesn&rsquo;t match the semicolon used later in the series to separate the second item (&ldquo;<em>A Kind</em>&hellip;Nigeria&rdquo;) from the third item (&ldquo;and&hellip;autobiography&rdquo;). Choice C is incorrect because the comma after &ldquo;Lagos&rdquo; doesn&rsquo;t match the semicolon used later in the series to separate the second item (&ldquo;<em>A Kind</em>&hellip;Nigeria&rdquo;) from the third item (&ldquo;and&hellip;autobiography&rdquo;). Additionally, a colon can&rsquo;t be used in this way to separate the title &ldquo;<em>A Kind of Marriage</em>&rdquo; from the supplementary phrase (&ldquo;a television&hellip;Nigeria&rdquo;) that describes it. Choice D is incorrect because it fails to use appropriate punctuation to separate the title &ldquo;<em>A Kind of Marriage</em>&rdquo; from the supplementary phrase (&ldquo;a television&hellip;Nigeria&rdquo;) that describes it. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Nigerian author Buchi Emecheta&rsquo;s celebrated literary oeuvre includes <em>The Joys of Motherhood</em>, a novel about the changing roles of women in 1950s <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> a television play about the private struggles of a newlywed couple in Nigeria; and <em>Head Above Water</em>, her autobiography.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Lagos, <em>A Kind of Marriage</em>,</p>"
+      },
+      {
+        "content": "<p>Lagos; <em>A Kind of Marriage</em>,</p>"
+      },
+      {
+        "content": "<p>Lagos, <em>A Kind of Marriage</em>:</p>"
+      },
+      {
+        "content": "<p>Lagos; <em>A Kind of Marriage</em></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "a8fa749a",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 6,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

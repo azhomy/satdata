@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer because it most logically completes the text&rsquo;s discussion of Helen Liu Fong&rsquo;s architectural designs. In this context, &ldquo;traditional&rdquo; means conventional. The text states that rather than use &ldquo;standard shapes and colors,&rdquo; Fong pursued &ldquo;innovative&rdquo; and &ldquo;daring&rdquo; design choices in her work. Fong&rsquo;s style is depicted as inventive, so it therefore makes sense in this context that she avoided mainstream, traditional designs in her buildings.&nbsp;</p><p>Choice A is incorrect because the text indicates that Fong&rsquo;s work is innovative and experimental. Thus, Fong&rsquo;s design choices could reasonably be considered creative, or original. She likely would have pursued creative designs, not avoided them. Choice B is incorrect because the text indicates that Fong used &ldquo;daring&rdquo; hues in her designs. Thus, Fong likely would have pursued bold, or brave and vivid design choices; she wouldn&rsquo;t have avoided them. Choice D is incorrect because the text doesn&rsquo;t address whether Fong&rsquo;s designs are understandable, or reasonable or expected. The text focuses on certain characteristics of Fong&rsquo;s designs, not on how people received or understood them. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>As an architect in Los Angeles in the 1950s, Helen Liu Fong became known for avoiding <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> designs in her buildings. Instead of using standard shapes and colors, she typically explored innovative forms and daring hues.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>creative</p>"
+      },
+      {
+        "content": "<p>bold</p>"
+      },
+      {
+        "content": "<p>traditional</p>"
+      },
+      {
+        "content": "<p>understandable</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "80ebb189",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 2,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

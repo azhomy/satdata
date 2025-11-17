@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. \"For instance\" logically signals that the concise, witty exchange between Philip II and the Spartans is an example supporting the previous claim&mdash;that the Spartans employed wit even in the face of peril.</p><p>Choice A is incorrect because \"rather\" illogically signals that the exchange between Philip II and the Spartans contrasts with the previous claim about the Spartans&rsquo; wit. Instead, the exchange is an example of their wit. Choice B is incorrect because \"in other words\" illogically signals that the exchange between Philip II and the Spartans is a restatement of the previous claim about the Spartans&rsquo; wit. Instead, the exchange is an example of their wit. Choice C is incorrect because \"that said\" illogically signals that the exchange between Philip II and the Spartans is an exception to the previous claim about the Spartans&rsquo; wit. Instead, the exchange is an example of their wit.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>The ancient Spartans were known for their bitingly concise&mdash;or laconic&mdash;wit, a quality they maintained even in the face of great peril. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> when Philip II of Macedon threatened Laconia (the region of Greece containing Sparta), he said, &ldquo;If I invade Laconia, I shall turn you out.&rdquo; The Spartans replied with a single word: &ldquo;If.&rdquo;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Rather,</p>"
+      },
+      {
+        "content": "<p>In other words,</p>"
+      },
+      {
+        "content": "<p>That said,</p>"
+      },
+      {
+        "content": "<p>For instance,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "d10e46a2",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 3,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

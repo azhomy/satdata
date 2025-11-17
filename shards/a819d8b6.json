@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. &ldquo;Previously&rdquo; logically signals that the fused fiber theory came before Ram&oacute;n y Cajal&rsquo;s discovery. </p><p>Choice A is incorrect. &ldquo;However&rdquo; illogically signals that the fused fiber theory in this sentence contrasts with the information in the previous sentence. While this theory does contrast with Ram&oacute;n y Cajal&rsquo;s discovery, the previous sentence concludes by stating that his discovery went against prior assumptions about the brain. The fact that the fused fiber theory was one of those earlier assumptions makes &ldquo;however&rdquo; an illogical choice. Choice C is incorrect because &ldquo;as a result&rdquo; illogically signals that the fused fiber theory in this sentence was a result of the discovery in the previous sentence. Instead, the fused fiber theory came before Ram&oacute;n y Cajal&rsquo;s discovery. Choice D is incorrect because &ldquo;likewise&rdquo; illogically signals that the fused fiber theory in this sentence was similar to the discovery in the previous sentence. Instead, the fused fiber theory, which came before Ram&oacute;n y Cajal&rsquo;s discovery, was very different from it. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>In 1873, Spanish scientist Santiago Ram&oacute;n y Cajal observed that brain fibers have distinct boundaries with clear end points, a finding that went against earlier assumptions about the brain. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> scientists had assumed that the brain was a continuous web of fused fibers, not a vast network of distinct, individual cells.&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>However,</p>"
+      },
+      {
+        "content": "<p>Previously,</p>"
+      },
+      {
+        "content": "<p>As a result,</p>"
+      },
+      {
+        "content": "<p>Likewise,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "a819d8b6",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 4,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

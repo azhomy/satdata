@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is correct. It&rsquo;s given that in a group,&nbsp;<math alttext=\"40 percent sign\"><mn>40</mn><mo>%</mo></math> of the items are red. It follows that the number of red items in the group can be represented by&nbsp;<math alttext=\"0 period 4 x\"><mn>0</mn><mo>.</mo><mn>4</mn><mi>x</mi></math>, where <math alttext=\"x\"><mi>x</mi>\n</math> represents the total number of items in the group. It&rsquo;s also given that of all the red items in the group, <math alttext=\"30 percent sign\"><mn>30</mn><mo>%</mo></math> also have stripes. It follows that the number of items in the group that are red and have stripes can be represented by&nbsp;<math alttext=\"0 period 3 left parenthesis 0 period 4 x right parenthesis\"><mn>0</mn><mo>.</mo><mn>3</mn><mfenced><mrow><mn>0</mn><mo>.</mo><mn>4</mn><mi>x</mi></mrow></mfenced></math>, or&nbsp;<math alttext=\"0 period 12 x\"><mn>0</mn><mo>.</mo><mn>12</mn><mi>x</mi></math>. The expression <math alttext=\"0 period 12 x\"><mn>0</mn><mo>.</mo><mn>12</mn><mi>x</mi></math> represents&nbsp;<math alttext=\"12 percent sign\"><mn>12</mn><mo>%</mo></math> of <math alttext=\"x\"><mi>x</mi>\n</math>. Since <math alttext=\"x\"><mi>x</mi>\n</math> represents the total number of items in the group, it follows that&nbsp;<math alttext=\"12 percent sign\"><mn>12</mn><mo>%</mo></math> of the items in the group are red and have stripes.</p>\n<p>Choice A is incorrect and may result from subtracting&nbsp;<math alttext=\"30 percent sign\"><mn>30</mn><mo>%</mo></math> from&nbsp;<math alttext=\"40 percent sign\"><mn>40</mn><mo>%</mo></math> rather than calculating&nbsp;<math alttext=\"30 percent sign\"><mn>30</mn><mo>%</mo></math> of <math alttext=\"40 percent sign\"><mn>40</mn><mo>%</mo></math>.</p>\n<p>Choice C is incorrect and may result from adding&nbsp;<math alttext=\"30 percent sign\"><mn>30</mn><mo>%</mo></math> and&nbsp;<math alttext=\"40 percent sign\"><mn>40</mn><mo>%</mo></math> rather than calculating&nbsp;<math alttext=\"30 percent sign\"><mn>30</mn><mo>%</mo></math> of <math alttext=\"40 percent sign\"><mn>40</mn><mo>%</mo></math>.</p>\n<p>Choice D is incorrect and may result from calculating the percentage that&nbsp;<math alttext=\"30 percent sign\"><mn>30</mn><mo>%</mo></math> is of&nbsp;<math alttext=\"40 percent sign\"><mn>40</mn><mo>%</mo></math> rather than calculating&nbsp;<math alttext=\"30 percent sign\"><mn>30</mn><mo>%</mo></math> of <math alttext=\"40 percent sign\"><mn>40</mn><mo>%</mo></math>.</p>",
+    "stem": "<p>In a group, <math><mn>40</mn>\n</math>% of the items are red. Of all the red items in the group, <math><mn>30</mn>\n</math>% also have stripes. What percentage of the items in the group are red with stripes?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math><mn>10</mn>\n</math>%</p>"
+      },
+      {
+        "content": "<p><math><mn>12</mn>\n</math>%</p>"
+      },
+      {
+        "content": "<p><math><mn>70</mn>\n</math>%</p>"
+      },
+      {
+        "content": "<p><math><mn>75</mn>\n</math>%</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "8cbf1415",
+  "skill_cd": "Q.B.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Percentages",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": false
+}

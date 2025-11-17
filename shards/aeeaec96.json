@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. It&rsquo;s given that <math alttext=\"1 yard  equals 36 inches\"><mn>1</mn><mo>&#160;</mo><mtext>yard</mtext><mo>=</mo><mn>36</mn><mo>&#160;</mo><mtext>inches</mtext></math>. Therefore, <math alttext=\"612\"><mn>612</mn>\n</math> inches&nbsp;is equivalent to <math alttext=\"612 inches left parenthesis StartFraction 1 yard Over 36 inches EndFraction right parenthesis\"><mn>612</mn><mo>&#160;</mo><mtext>inches</mtext><mfenced><mfrac><mrow><mn>1</mn><mo>&#160;</mo><mtext>yard</mtext></mrow><mrow><mn>36</mn><mo>&#160;</mo><mtext>inches</mtext></mrow></mfrac></mfenced></math>, which can be rewritten as <math alttext=\"StartFraction 612 yards Over 36 EndFraction\"><mfrac><mrow><mn>612</mn><mo>&#160;</mo><mtext>yards</mtext></mrow><mn>36</mn></mfrac></math>, or <math alttext=\"17\"><mn>17</mn>\n</math> yards.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This is the number of yards that are equivalent to <math alttext=\"2.124\"><mn>2.124</mn>\n</math> inches.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the number of yards that are equivalent to <math alttext=\"20,736\"><mn>20,736</mn>\n</math> inches.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is the number of yards that are equivalent to <math alttext=\"793,152\"><mn>793,152</mn>\n</math> inches.</p>",
+    "stem": "<p style=\"text-align: left;\">How many <span style=\"text-decoration: underline;\">yards</span> are equivalent to <math alttext=\"612\"><mn>612</mn>\n</math> inches? <math alttext=\"left parenthesis 1 yard  equals 36 inches right parenthesis\"><mfenced><mrow><mn>1</mn><mtext>&#160;yard</mtext><mo>=</mo><mn>36</mn><mo>&#160;</mo><mtext>inches</mtext></mrow></mfenced></math></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"0.059\"><mn>0.059</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"17\"><mn>17</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"576\"><mn>576</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"22,032\"><mn>22,032</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "aeeaec96",
+  "skill_cd": "Q.A.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Ratios, rates, proportional relationships, and units",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

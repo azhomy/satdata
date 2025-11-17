@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. This choice correctly uses commas to set off the nonessential relative clause \"which is known as Brownian motion\" that provides extra information about the \"random, continuous movement\" that isn&rsquo;t necessary for the function of the sentence.</p><p>Choice A is incorrect. This choice results in a punctuation error. The relative clause \"which is known as Brownian motion\" is a nonessential supplement. Nonessential supplements need to be set apart from the rest of the sentence with a pair of commas, dashes, or parentheses, so we can&rsquo;t use a colon here. Also, notice that colons can only come after an independent clause, which isn&rsquo;t the case here. Choice C is incorrect. This choice results in a punctuation error. The relative clause \"which is known as Brownian motion\" is a nonessential supplement, so it should be separated from the rest of the sentence by a pair of matching punctuation marks. We already have a comma after \"motion,\" so we need to add a comma before \"which.\" This choice is missing that comma. Choice D is incorrect. This choice results in a sentence fragment. \"This type of random, continuous movement\" is not an independent clause and can&rsquo;t stand alone as a full sentence, so we can&rsquo;t put a period here.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>When particles are suspended in liquid (like pollen in a water glass), they will zigzag randomly through the liquid and collide with one another in perpetuity. This type of random, continuous <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> is known as Brownian motion, can be observed throughout the natural world.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>movement: which</p>"
+      },
+      {
+        "content": "<p>movement, which</p>"
+      },
+      {
+        "content": "<p>movement which</p>"
+      },
+      {
+        "content": "<p>movement. Which</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "ea8f4658",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 3,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of Hegel&rsquo;s works. In this context, \"opaque\" means difficult to understand or unclear. The text creates a contrast between the initial impression given by Hegel&rsquo;s works and their influence and insight, noting that readers must \"penetrate Hegel&rsquo;s frustratingly dense prose\" to access his important ideas. This context clearly establishes that Hegel&rsquo;s writing is initially challenging to comprehend, or opaque.</p><p>Choice A is incorrect because \"authoritative\" means influential or clearly accurate. Hegel&rsquo;s works may be authoritative, but it wouldn&rsquo;t make logical sense in context to say that although his works seem authoritative, they have been influential. Instead, the text focuses on the fact that Hegel&rsquo;s works are challenging to read, but that working through the dense prose can be rewarding. Choice C is incorrect because referring to Hegel&rsquo;s works as \"empirical,\" which means factual or verifiable, would suggest that they are based on observation or experience rather than theory. The text, however, doesn&rsquo;t address this aspect of Hegel&rsquo;s philosophy. Instead, it focuses on the difficulty of understanding his writing. Choice D is incorrect because describing Hegel&rsquo;s works as \"facile,\" which means superficial or simplistic, would directly contradict the text&rsquo;s characterization of his writing as \"frustratingly dense\" and requiring effort to understand.</p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Despite how <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> they may seem on first glance, the works of the philosopher Georg Hegel have proven to be quite influential. Readers who manage to penetrate Hegel&rsquo;s frustratingly dense prose often find that his thrillingly original and profound ideas wind up shaping their own thinking.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>authoritative</p>"
+      },
+      {
+        "content": "<p>opaque</p>"
+      },
+      {
+        "content": "<p>empirical</p>"
+      },
+      {
+        "content": "<p>facile</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "a5e747f0",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 7,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

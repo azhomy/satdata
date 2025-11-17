@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is correct. Since each term of the given expression has a factor of <math alttext=\"5 x\"><mrow>\n\t<mn>5</mn>\n\t<mi>x</mi>\n</mrow>\n</math>, it can be rewritten as <math alttext=\"5 x left parenthesis x right parenthesis minus 5 x left parenthesis 10 y squared right parenthesis\"><mn>5</mn><mi>x</mi><mfenced><mi>x</mi></mfenced><mo>-</mo><mn>5</mn><mi>x</mi><mfenced><mrow><mn>10</mn><msup><mi>y</mi><mn>2</mn></msup></mrow></mfenced></math>, or <math alttext=\"5 x left parenthesis x minus 10 y squared right parenthesis\"><mn>5</mn><mi>x</mi><mfenced><mrow><mi>x</mi><mo>-</mo><mn>10</mn><msup><mi>y</mi><mn>2</mn></msup></mrow></mfenced></math>.</p>\n<p>Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p>Which expression is equivalent to <math alttext=\"5 x squared minus 50 x y squared\"><mrow>\n\t<mrow>\n\t\t<mn>5</mn>\n\t\t<msup>\n\t\t\t<mi>x</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t</mrow>\n\t<mo>-</mo>\n\t<mrow>\n\t\t<mn>50</mn>\n\t\t<mi>x</mi>\n\t\t<msup>\n\t\t\t<mi>y</mi>\n\t\t\t<mn>2</mn>\n\t\t</msup>\n\t</mrow>\n</mrow>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"5 x left parenthesis x minus 10 y squared right parenthesis\"><mrow><mn>5</mn></mrow><mi>x</mi><mfenced><mrow><mi>x</mi><mo>-</mo><mrow><mn>10</mn></mrow><msup><mi>y</mi><mn>2</mn></msup></mrow></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"5 x left parenthesis x minus 50 y squared right parenthesis\"><mrow><mn>5</mn></mrow><mi>x</mi><mfenced><mrow><mi>x</mi><mo>-</mo><mrow><mn>50</mn></mrow><msup><mi>y</mi><mn>2</mn></msup></mrow></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"5 x squared left parenthesis 10 x y squared right parenthesis\"><mrow><mn>5</mn></mrow><msup><mi>x</mi><mn>2</mn></msup><mfenced><mrow><mrow><mn>10</mn></mrow><mi>x</mi><msup><mi>y</mi><mn>2</mn></msup></mrow></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"5 x squared left parenthesis 50 x y squared right parenthesis\"><mrow><mn>5</mn></mrow><msup><mi>x</mi><mn>2</mn></msup><mfenced><mrow><mrow><mn>50</mn></mrow><mi>x</mi><msup><mi>y</mi><mn>2</mn></msup></mrow></mfenced></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "499cb491",
+  "skill_cd": "P.A.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Equivalent expressions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

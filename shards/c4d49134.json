@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is correct. In the given equation, <math alttext=\"s\"><mi>s</mi>\n</math> is the speed, in miles per hour, of a certain car <math alttext=\"t\"><mi>t</mi>\n</math> seconds after it began to accelerate. Therefore, the speed of the car, in miles per hour, <math alttext=\"5\"><mn>5</mn>\n</math> seconds after it began to accelerate can be found by substituting <math alttext=\"5\"><mn>5</mn>\n</math> for <math alttext=\"t\"><mi>t</mi>\n</math> in the given equation, which yields&nbsp;<math alttext=\"s equals 40 plus 3 left parenthesis 5 right parenthesis\"><mi>s</mi><mo>=</mo><mn>40</mn><mo>+</mo><mn>3</mn><mfenced><mn>5</mn></mfenced></math>, or <math alttext=\"s equals 55\"><mi>s</mi><mo>=</mo><mn>55</mn></math>. Thus, the speed of the car <math alttext=\"5\"><mn>5</mn>\n</math> seconds after it began to accelerate is <math alttext=\"55\"><mn>55</mn>\n</math> miles per hour.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"s equals 40 plus 3 t\"><mi>s</mi><mo>=</mo><mrow><mn>40</mn></mrow><mo>+</mo><mrow><mn>3</mn></mrow><mi>t</mi></math></p>\n<p style=\"text-align: left;\">The equation gives the speed <math alttext=\"s\"><mi>s</mi>\n</math>, in miles per hour, of a certain car <math alttext=\"t\"><mi>t</mi>\n</math> seconds after it began to accelerate. What is the speed, in miles per hour, of the car <math alttext=\"5\"><mn>5</mn>\n</math> seconds after it began to accelerate?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"40\"><mn>40</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"43\"><mn>43</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"45\"><mn>45</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"55\"><mn>55</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "c4d49134",
+  "skill_cd": "H.B.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Linear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

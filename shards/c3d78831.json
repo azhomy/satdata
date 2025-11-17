@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. It&rsquo;s given that at a particular track meet, the ratio of coaches to athletes is <math alttext=\"1\"><mn>1</mn>\n</math> to <math alttext=\"26\"><mn>26</mn>\n</math>. If one number in a ratio is multiplied by a value, the other number must be multiplied by the same value in order to maintain the same ratio. If there are <math alttext=\"x\"><mi>x</mi>\n</math> coaches at the track meet, multiplying both numbers in the ratio by <math alttext=\"x\"><mi>x</mi>\n</math> yields <math alttext=\"1 left parenthesis x right parenthesis\"><mn>1</mn><mfenced><mi>x</mi></mfenced></math> to <math alttext=\"26 left parenthesis x right parenthesis\"><mn>26</mn><mfenced><mi>x</mi></mfenced></math>, or <math alttext=\"x\"><mi>x</mi>\n</math> to <math alttext=\"26 x\"><mrow>\n\t<mn>26</mn>\n\t<mi>x</mi>\n</mrow>\n</math>. Therefore, the expression <math alttext=\"26 x\"><mrow>\n\t<mn>26</mn>\n\t<mi>x</mi>\n</mrow>\n</math> represents the number of athletes at the track meet.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p>At a particular track meet, the ratio of coaches to athletes is <math alttext=\"1\"><mn>1</mn>\n</math> to <math alttext=\"26\"><mn>26</mn>\n</math>. If there are <math alttext=\"x\"><mi>x</mi>\n</math> coaches at the track meet, which of the following expressions represents the number of athletes at the track meet?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"StartFraction x Over 26 EndFraction\"><mfrac><mi>x</mi><mn>26</mn></mfrac></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"26 x\"><mn>26</mn><mi>x</mi></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"x plus 26\"><mi>x</mi><mo>+</mo><mn>26</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"StartFraction 26 Over x EndFraction\"><mfrac><mn>26</mn><mi>x</mi></mfrac></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "c3d78831",
+  "skill_cd": "Q.A.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Ratios, rates, proportional relationships, and units",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+  "primary_class_cd": "Q",
+  "isActive": true
+}

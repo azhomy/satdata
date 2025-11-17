@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer because it presents the conclusion that most logically follows from the text&rsquo;s discussion of how participants considered messages from former trial volunteers and doctors. The text first establishes that information coming from credentialed experts typically increases the credibility of that information. However, the text goes on to describe a situation that goes against this expectation: the messages from previous trial volunteers were judged as more credible than the messages from licensed doctors when recruiting clinic trial participants. The text then goes on to speculate as to why this may have been the case, stating that participants likely considered the messages from the former trial volunteers to be more convincing than the messages from the doctors because the former trial volunteers were perceived as having undergone the same experience that the participants were considering. It is reasonable to infer, then, that participants regarded the former trial volunteers&rsquo; direct experience as more important to their decision-making than the doctors&rsquo; status as credentialed experts.</p><p>Choice A is incorrect because the text does not provide any indication as to the content or the tone of the messages provided by either the doctors or the former trial volunteers regarding the clinical trials. Choice B is incorrect. Since the study participants had not themselves participated in the clinical trial, they could not rely on their experience to evaluate the credibility of either the former trial volunteers or the doctors. Choice D is incorrect. While the text does establish that the participants likely considered the messages from both the doctors and the former trial volunteers, it does not suggest that the participants doubted the doctors&rsquo; credentials. Rather, the text speculates that participants may have given the experiences of the former trial volunteers more importance than the doctors&rsquo; credentials when considering the recruitment messages.</p>",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>Conventional theories of rhetoric hold that presenting information as coming from credentialed experts increases that information&rsquo;s credibility. When communications researcher Sungkyoung Lee and her colleagues tested messages seeking volunteers for clinical trials, however, they found that participants in their study judged recruitment messages from former trial volunteers as significantly more credible than messages from doctors (i.e., credentialed experts). One reason for this may be that the doctors&rsquo; status as credentialed experts wasn&rsquo;t ignored but rather was outweighed by participants&rsquo; views of the experiential relevance of the two types of messengers; that is, participants may have reacted the way they did because <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>messages from former trial volunteers depicted clinical trials as being more positive experiences than did messages from doctors.&nbsp;</p>"
+      },
+      {
+        "content": "<p>participants did not have enough experience to evaluate the credibility of the doctors&rsquo; messages but did have enough experience to evaluate the credibility of former trial volunteers&rsquo; messages.&nbsp;</p>"
+      },
+      {
+        "content": "<p>the fact that former trial volunteers went through the same experience that participants were contemplating while doctors did not was more important to participants than the doctors&rsquo; status as credentialed experts was.&nbsp;</p>"
+      },
+      {
+        "content": "<p>participants regarded the experiences of both the doctors and former trial volunteers as relevant to the subject of clinical trials but were skeptical of the doctors&rsquo; status as credentialed experts.&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "5d20f560",
+  "skill_cd": "INF",
+  "score_band_range_cd": 6,
+  "skill_desc": "Inferences",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

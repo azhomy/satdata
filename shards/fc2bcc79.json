@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. &ldquo;In fact&rdquo; logically signals that the claim in this sentence&mdash;Phoenicia being named after the color purple&mdash;emphasizes and supports the previous claim that Phoenicians were famous for using purple dye. </p><p>Choice B is incorrect because &ldquo;regardless&rdquo; illogically signals that the claim about Phoenicia&rsquo;s name contrasts with the previous claim that Phoenicians were famous for using purple dye. Instead, the naming emphasizes and supports this claim. Choice C is incorrect because &ldquo;lastly&rdquo; illogically signals that the claim about Phoenicia&rsquo;s name is the final step in a process or sequence. Instead, the naming emphasizes and supports the previous claim that Phoenicians were famous for using purple dye. Choice D is incorrect because &ldquo;on the contrary&rdquo; illogically signals that the claim about Phoenicia&rsquo;s name directly opposes the previous claim that Phoenicians were famous for using purple dye. Instead, the naming emphasizes and supports this claim. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Tyrian purple was a highly prized dye among the Phoenicians (an ancient civilization located in present-day Lebanon). The Phoenicians were famous for using this natural dye to color their clothes a distinctive purple. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the name &ldquo;Phoenicia&rdquo; itself, some historians claim, may have originally meant &ldquo;land of purple.&rdquo;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>In fact,</p>"
+      },
+      {
+        "content": "<p>Regardless,</p>"
+      },
+      {
+        "content": "<p>Lastly,</p>"
+      },
+      {
+        "content": "<p>On the contrary,</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "fc2bcc79",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 1,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The text describes a study about how reef-building corals capture microplastics from ocean waters, which found that these corals are storing 20 million kilograms of microplastics in their skeletons and tissues. </p><p>Choice A is incorrect. While the researchers are studying &ldquo;reef-building corals,&rdquo; the focus of their study isn&rsquo;t how the corals build the reefs. Rather, they&rsquo;re studying how corals may be storing microplastics from ocean waters. Choice B is incorrect. The text doesn&rsquo;t mention any unanswered questions about the impact of corals on ocean ecosystems&mdash;rather, the study assesses one interaction between corals and microplastics. Choice C is incorrect. The text does say this, but it&rsquo;s a detail&mdash;not the main idea. The main idea of the text is about the study that found that corals may be storing microplastics from ocean waters in their skeletons and tissues. </p>",
+    "stem": "<p>Which choice best states the main idea of the text?</p>",
+    "stimulus": "<p>Microplastics are pieces of plastic that are smaller than a grain of rice. These small plastics can be found in large quantities in ocean waters. Ecologist Jessica Reichert and her team are studying the role reef-building corals have in capturing microplastics from ocean waters. Through research, her team has found that these corals may be storing up to 20 million kilograms of microplastics each year in their skeletons and tissues. &nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Ecologists are interested in learning more about how certain corals build large reefs.</p>"
+      },
+      {
+        "content": "<p>Questions remain around the impact certain corals have on ocean ecosystems. &nbsp;&nbsp;</p>"
+      },
+      {
+        "content": "<p>Microplastics are small pieces of plastic that can be found in ocean waters.</p>"
+      },
+      {
+        "content": "<p>Ecologists predict that corals store large amounts of microplastics from ocean waters.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "dc5edbf6",
+  "skill_cd": "CID",
+  "score_band_range_cd": 1,
+  "skill_desc": "Central Ideas and Details",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

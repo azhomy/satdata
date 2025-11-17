@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The convention being tested is the use of a colon within a sentence. In this choice, the colon is used in a conventional way to introduce the following description of how the number of jams available varied.&nbsp;</p><p>Choice B is incorrect because it creates a comma splice. A comma can&rsquo;t be used in this way to join two main clauses (&ldquo;the number&hellip;varied&rdquo; and &ldquo;some&hellip;six&rdquo;). Choice C is incorrect because it results in an illogical and confusing sentence. Using the conjunction &ldquo;while&rdquo; to join the main clause (&ldquo;the number&hellip;varied&rdquo;) with the following clause&rsquo;s description of the number of jams available suggests that the variation in the number of jams is in contrast to some shoppers having twenty-four options. Choice D is incorrect because it results in an illogical and confusing sentence. Using &ldquo;while&rdquo; in this way suggests that the number of jams available varied during the time in which some shoppers had twenty-four options and others had six. The sentence makes clear, however, that what follows &ldquo;varied&rdquo; is a description of the variation, not a separate, simultaneous occurrence. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Over twenty years ago, in a landmark experiment in the psychology of choice, professor Sheena Iyengar set up a jam-tasting booth at a grocery store. The number of jams available for tasting <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> some shoppers had twenty-four different options, others only six. Interestingly, the shoppers with fewer jams to choose from purchased more jam.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>varied:</p>"
+      },
+      {
+        "content": "<p>varied,&nbsp;</p>"
+      },
+      {
+        "content": "<p>varied, while</p>"
+      },
+      {
+        "content": "<p>varied while</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "e76e74e8",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 6,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

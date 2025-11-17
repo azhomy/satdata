@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer because it most logically completes the text&rsquo;s discussion of the artistic styles that have influenced Cannon&rsquo;s work. As used in this context, &ldquo;disparate&rdquo; means distinct or dissimilar. The text indicates that a tension exists among the styles that have influenced Cannon&rsquo;s work and goes on to describe how those styles differ: classic European portraiture favors realism, American pop art uses vivid colors, and intertribal flatstyle rejects the use of shading and perspective to achieve depth. This context suggests that the styles that have influenced Cannon&rsquo;s work are disparate.&nbsp;</p><p>Choice A is incorrect because the text indicates that there is a tension among the influences on Cannon&rsquo;s artwork, so it wouldn&rsquo;t make sense to say that the influences are &ldquo;complementary,&rdquo; or that they complete one another or make up for one another&rsquo;s deficiencies. Choice B is incorrect because it wouldn&rsquo;t make sense to characterize Cannon&rsquo;s influences as &ldquo;unknown,&rdquo; or not familiar; it&rsquo;s clear that the influences are known because the text goes on to list them. Choice D is incorrect because the text indicates that there is a tension among the influences on Cannon&rsquo;s work, not that they are&nbsp; &ldquo;interchangeable,&rdquo; or capable of being used in one another&rsquo;s place. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>The work of Kiowa painter T.C. Cannon derives its power in part from the tension among his <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> influences: classic European portraiture, with its realistic treatment of faces; the American pop art movement, with its vivid colors; and flatstyle, the intertribal painting style that rejects the effect of depth typically achieved through shading and perspective.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>complementary</p>"
+      },
+      {
+        "content": "<p>unknown</p>"
+      },
+      {
+        "content": "<p>disparate</p>"
+      },
+      {
+        "content": "<p>interchangeable</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "a06c434d",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 7,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

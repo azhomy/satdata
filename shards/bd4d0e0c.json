@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. The value of&nbsp;<math alttext=\"f left parenthesis 0 right parenthesis\"><mi>f</mi><mfenced><mn>0</mn></mfenced></math> is the value of&nbsp;<math alttext=\"f left parenthesis x right parenthesis\"><mi>f</mi><mfenced><mi>x</mi></mfenced></math> when <math alttext=\"x equals 0\"><mrow>\n\t<mi>x</mi>\n\t<mo>=</mo>\n\t<mn>0</mn>\n</mrow>\n</math>. The function <math alttext=\"f\"><mi>f</mi>\n</math> is defined by <math alttext=\"f left parenthesis x right parenthesis equals 10 x squared minus 32 x minus 152\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>10</mn><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mn>32</mn><mi>x</mi><mo>-</mo><mn>152</mn></math>. Substituting <math alttext=\"0\"><mn>0</mn>\n</math> for <math alttext=\"x\"><mi>x</mi>\n</math> in this equation yields <math alttext=\"f left parenthesis 0 right parenthesis equals 10 left parenthesis 0 right parenthesis squared minus 32 left parenthesis 0 right parenthesis minus 152\"><mi>f</mi><mfenced><mn>0</mn></mfenced><mo>=</mo><mn>10</mn><msup><mfenced><mn>0</mn></mfenced><mn>2</mn></msup><mo>-</mo><mn>32</mn><mfenced><mn>0</mn></mfenced><mo>-</mo><mn>152</mn></math>. This equation can be rewritten as&nbsp;<math alttext=\"f left parenthesis 0 right parenthesis equals 10 left parenthesis 0 right parenthesis minus 0 minus 152\"><mi>f</mi><mfenced><mn>0</mn></mfenced><mo>=</mo><mn>10</mn><mfenced><mn>0</mn></mfenced><mo>-</mo><mn>0</mn><mo>-</mo><mn>152</mn></math>,&nbsp;or <math alttext=\"f left parenthesis 0 right parenthesis equals negative 152\"><mi>f</mi><mfenced><mn>0</mn></mfenced><mo>=</mo><mo>-</mo><mn>152</mn></math>. Therefore, the value of&nbsp;<math alttext=\"f left parenthesis 0 right parenthesis\"><mi>f</mi><mfenced><mn>0</mn></mfenced></math> is <math alttext=\"negative 152\"><mrow>\n\t<mo>-</mo>\n\t<mn>152</mn>\n</mrow>\n</math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">The function <math alttext=\"f\"><mi>f</mi>\n</math> is defined by <math alttext=\"f left parenthesis x right parenthesis equals 10 x squared minus 32 x minus 152\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mrow><mn>10</mn></mrow><msup><mi>x</mi><mn>2</mn></msup><mo>-</mo><mrow><mn>32</mn></mrow><mi>x</mi><mo>-</mo><mrow><mn>152</mn></mrow></math>. What is the value of <math alttext=\"f left parenthesis 0 right parenthesis\"><mi>f</mi><mfenced><mn>0</mn></mfenced></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"negative 152\"><mo>-</mo><mn>152</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"negative 32\"><mo>-</mo><mn>32</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"0\"><mn>0</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"10\"><mn>10</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "bd4d0e0c",
+  "skill_cd": "P.C.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Nonlinear functions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The conventions being tested are the use of plural and possessive nouns. The singular possessive noun \"author&rsquo;s\" correctly indicates that the political writings are those of Thomas Paine, and the plural noun \"writings\" correctly indicates that multiple works by Paine are being discussed.</p><p>Choice A is incorrect because the context requires the singular possessive noun \"author&rsquo;s,\" not the plural noun \"authors.\" Choice C is incorrect because the context requires the plural noun \"writings,\" not the singular possessive noun \"writing&rsquo;s.\" Choice D is incorrect because the context requires the singular possessive noun \"author&rsquo;s\" and the plural noun \"writings,\" not the plural possessive nouns \"authors&rsquo;\" and \"writings&rsquo;.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In January <span data-ssml-say-as=\"date\">1776</span>, Thomas Paine published <em>Common Sense</em>, an appeal for freedom from the British monarchy that famously helped ignite the desire for independence among the American colonists. After the colonies achieved their independence, Paine moved to Paris, where the provocative <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> would contribute to another revolution&mdash;the French Revolution.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>authors political writings</p>"
+      },
+      {
+        "content": "<p>author&rsquo;s political writings</p>"
+      },
+      {
+        "content": "<p>author&rsquo;s political writing&rsquo;s</p>"
+      },
+      {
+        "content": "<p>authors&rsquo; political writings&rsquo;</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "819c443d",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 4,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

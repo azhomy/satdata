@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is end-of-sentence punctuation. This choice correctly uses a period to punctuate a declarative sentence that asks an indirect question (\"Researchers Amit Kumar and Nicholas Epley investigated how people perceive acts of kindness\").</p><p>Choice A is incorrect. The structure of the sentence requires a declarative clause at the end of the sentence that states what Kumar and Epley did, not an interrogative clause that asks a direct question, such as \"how do people perceive acts of kindness.\" Choice B is incorrect. The structure of the sentence requires a declarative clause at the end of the sentence that states what Kumar and Epley did, not an interrogative clause that asks a direct question, such as \"how do people perceive acts of kindness?\" Choice C is incorrect. It&rsquo;s unconventional to use a question mark in this way to punctuate a declarative sentence that asks an indirect question, such as \"Researchers&hellip;kindness.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Researchers Amit Kumar and Nicholas Epley investigated how <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> In a series of experiments conducted in <span data-ssml-say-as=\"date\">2022</span>, they found that people performing small acts of kindness underestimated the positive effect their actions had on others. &nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>do people perceive acts of kindness<span data-ssml-say-as=\"characters\">.</span></p>"
+      },
+      {
+        "content": "<p>do people perceive acts of kindness<span data-ssml-say-as=\"characters\">?</span> &nbsp;</p>"
+      },
+      {
+        "content": "<p>people perceive acts of kindness<span data-ssml-say-as=\"characters\">?</span></p>"
+      },
+      {
+        "content": "<p>people perceive acts of kindness<span data-ssml-say-as=\"characters\">.</span></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "a7c85001",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 3,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

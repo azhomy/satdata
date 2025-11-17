@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. This sentence is arguing that new evidence contradicting popular beliefs about &ldquo;tulip mania&rdquo; should cast doubt on those beliefs. &ldquo;Therefore&rdquo; is a cause-and-effect transition, which fits perfectly in this context. </p><p>Choice A is incorrect. This choice uses an exemplification transition, which doesn&rsquo;t make sense here. Skepticism about the popular beliefs is not an example of recent evidence contradicting those beliefs&mdash;rather, skepticism is an effect of that recent evidence. Choice B is incorrect. This choice uses a disagreement transition. But this sentence doesn&rsquo;t disagree with the previous sentence. Instead, it connects a cause from the previous sentence (new evidence that tulip mania was not as disastrous as thought) to an effect (that we should look with skepticism upon the myth about its disastrousness). Choice C is incorrect. This choice uses a disagreement transition. But this sentence doesn&rsquo;t disagree with the previous sentence. Instead, it connects a cause from the previous sentence (new evidence that tulip mania was not as disastrous as thought) to an effect (that we should look with skepticism upon the myth about its disastrousness). </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>&ldquo;Tulip mania&rdquo;&mdash;the rapid rise and sudden fall of the price of tulip bulbs in seventeenth-century Amsterdam&mdash;is often cited as an example of the perils of rampant market speculation. However, recent research has demonstrated that the episode was neither as frenzied nor as disastrous as has been thought. The popular myth surrounding it, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> should be regarded with some skepticism.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>for example,</p>"
+      },
+      {
+        "content": "<p>by contrast,</p>"
+      },
+      {
+        "content": "<p>nevertheless,</p>"
+      },
+      {
+        "content": "<p>therefore,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "9f1a0d91",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 7,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

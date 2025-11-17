@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it best states the main purpose of the text, which is to make a case for the importance of Scott Joplin&rsquo;s less famous works. The text begins by introducing Joplin&rsquo;s most popular works and then goes on to assert that gaining a full understanding of Joplin&rsquo;s creativity requires a consideration of his lesser-known pieces as well. The text concludes by characterizing the lesser-known works \"Pleasant Moments\" and <em>Treemonisha</em> as masterpieces that deserve to be famous. These details indicate that the text&rsquo;s main purpose is to argue that more attention should be given to Joplin&rsquo;s lesser-known works.</p><p>Choice A is incorrect. Although the text discusses some of the ragtime music and an opera that Joplin composed, it does not compare the two types of music in general. Instead, the text argues that Joplin&rsquo;s lesser-known works, including his opera, deserve as much attention as his more famous ragtime pieces receive. Choice C is incorrect because the text discusses only Joplin&rsquo;s music and does not ask music lovers to listen to a variety of composers. Instead, the text encourages listeners to pay attention to Joplin&rsquo;s lesser-known works in order to gain a full understanding of his creativity. Choice D is incorrect because the text does not discuss how Joplin learned to compose and perform ragtime music. Instead, the text focuses on Joplin&rsquo;s less famous works and makes a case for their importance.</p>",
+    "stem": "<p>Which choice best states the main purpose of the text?</p>",
+    "stimulus": "<p>Today composer Scott Joplin is mainly celebrated for his catchy ragtime pieces &ldquo;Maple Leaf Rag&rdquo; and &ldquo;The Entertainer.&rdquo; However, by overlooking his less famous works, listeners will miss the full range of Joplin&rsquo;s creativity. For instance, his waltz &ldquo;Pleasant Moments&rdquo; and his opera <em>Treemonisha</em> skillfully blend ragtime and classical music. These masterpieces deserve as much fame as Joplin&rsquo;s biggest hits.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>To describe the similarities and differences between ragtime music and opera</p>"
+      },
+      {
+        "content": "<p>To argue that more attention should be given to Joplin&rsquo;s lesser-known works</p>"
+      },
+      {
+        "content": "<p>To encourage music lovers to listen to music by many different composers</p>"
+      },
+      {
+        "content": "<p>To explain how Joplin learned to compose and perform ragtime music</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "1090b367",
+  "skill_cd": "TSP",
+  "score_band_range_cd": 4,
+  "skill_desc": "Text Structure and Purpose",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

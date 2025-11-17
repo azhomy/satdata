@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. &ldquo;Additionally&rdquo; logically signals that the painting analysis discussed in this sentence is an additional part of the botany research discussed in the previous sentence. That is, to research which fruits Umbrians grew in the past, the botanist analyzes old paintings in addition to looking at old lists of ingredients.&nbsp;</p><p>Choice A is incorrect because &ldquo;in sum&rdquo; illogically signals that the painting analysis discussed in this sentence is a concluding summary of the botany research discussed in the previous sentence. Instead, the painting analysis is an additional part of that research. Choice B is incorrect because &ldquo;instead&rdquo; illogically signals that the painting analysis discussed in this sentence is an alternative to the botany research discussed in the previous sentence. Rather, the painting analysis is an additional part of that research. Choice C is incorrect because &ldquo;thus&rdquo; illogically signals that the painting analysis discussed in this sentence is a result of the botany research discussed in the previous sentence. Instead, the painting analysis is an additional part of that research. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>To discover which fruit varieties were grown in Italy&rsquo;s Umbria region before the introduction of industrial farming, botanist Isabella Dalla Ragione often turns to centuries-old lists of cooking ingredients. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> she analyzes Renaissance paintings of Umbria, as they can provide accurate representations of fruits that were grown there long ago. </p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>In sum,</p>"
+      },
+      {
+        "content": "<p>Instead,</p>"
+      },
+      {
+        "content": "<p>Thus,</p>"
+      },
+      {
+        "content": "<p>Additionally,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "39d1a519",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 5,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. \"As a result\" logically signals that the information in this sentence&mdash;that many people in Switzerland gained a new opportunity to participate in their country&rsquo;s political process&mdash;is a result or consequence of the previous information about the Swiss government lowering the voting age.</p><p>Choice A is incorrect because \"nevertheless\" illogically signals that the information that follows is despite the information in the previous sentence about the Swiss government lowering the voting age. Instead, people gained a new opportunity to participate in Switzerland&rsquo;s political process as a result or consequence of that change. Choice C is incorrect because \"by contrast\" illogically signals that the information in this sentence contrasts with the information in the previous sentence about the Swiss government lowering the voting age. Instead, people gained a new opportunity to participate in Switzerland&rsquo;s political process as a result or consequence of that change. Choice D is incorrect because \"similarly\" illogically signals that the information in this sentence is similar to the information about the Swiss government lowering the voting age in the previous sentence. Instead, people gained a new opportunity to participate in Switzerland&rsquo;s political process as a result or consequence of that change.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>On March 3, 1991, Switzerland&rsquo;s government lowered the minimum voting age for its citizens from 20 to 18 years old. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> many people in Switzerland gained a new opportunity to participate in their country&rsquo;s political process.&nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Nevertheless,</p>"
+      },
+      {
+        "content": "<p>As a result,</p>"
+      },
+      {
+        "content": "<p>By contrast,</p>"
+      },
+      {
+        "content": "<p>Similarly,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "49ecf985",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 1,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2025,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

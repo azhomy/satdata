@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It's given that the equation <math alttext=\"b equals 42 c f\"><mi>b</mi><mo>=</mo><mn>42</mn><mi>c</mi><mi>f</mi></math> relates the positive numbers <math alttext=\"b\"><mi>b</mi>\n</math>, <math alttext=\"c\"><mi>c</mi>\n</math>, and <math alttext=\"f\"><mi>f</mi>\n</math>. Dividing each side of the given equation by <math alttext=\"42 f\"><mrow>\n\t<mn>42</mn>\n\t<mi>f</mi>\n</mrow>\n</math> yields <math alttext=\"StartFraction b Over 42 f EndFraction equals c\"><mfrac><mi>b</mi><mrow><mn>42</mn><mi>f</mi></mrow></mfrac><mo>=</mo><mi>c</mi></math>, or <math alttext=\"c equals StartFraction b Over 42 f EndFraction\"><mi>c</mi><mo>=</mo><mfrac><mi>b</mi><mrow><mn>42</mn><mi>f</mi></mrow></mfrac></math>. Thus, the equation&nbsp;<math alttext=\"c equals StartFraction b Over 42 f EndFraction\"><mi>c</mi><mo>=</mo><mfrac><mi>b</mi><mrow><mn>42</mn><mi>f</mi></mrow></mfrac></math> correctly expresses <math alttext=\"c\"><mi>c</mi>\n</math> in terms of <math alttext=\"b\"><mi>b</mi>\n</math> and <math alttext=\"f\"><mi>f</mi>\n</math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This equation can be rewritten as&nbsp;<math alttext=\"b equals c f plus 42\"><mi>b</mi><mo>=</mo><mi>c</mi><mi>f</mi><mo>+</mo><mn>42</mn></math>.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This equation can be rewritten as&nbsp;<math alttext=\"b equals StartFraction c Over 42 f EndFraction\"><mi>b</mi><mo>=</mo><mfrac><mi>c</mi><mrow><mn>42</mn><mi>f</mi></mrow></mfrac></math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This equation can be rewritten as&nbsp;<math alttext=\"b equals 42 minus c minus f\"><mi>b</mi><mo>=</mo><mn>42</mn><mo>-</mo><mi>c</mi><mo>-</mo><mi>f</mi></math>.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"b equals 42 c f\"><mrow>\n\t<mi>b</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>42</mn>\n\t\t<mi>c</mi>\n\t\t<mi>f</mi>\n\t</mrow>\n</mrow>\n</math></p>\n<p style=\"text-align: left;\">The given equation relates the positive numbers <math alttext=\"b\"><mi>b</mi>\n</math>, <math alttext=\"c\"><mi>c</mi>\n</math>, and <math alttext=\"f\"><mi>f</mi>\n</math>. Which equation correctly expresses <math alttext=\"c\"><mi>c</mi>\n</math> in terms of <math alttext=\"b\"><mi>b</mi>\n</math> and <math alttext=\"f\"><mi>f</mi>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"c equals StartFraction b Over 42 f EndFraction\"><mrow>\n\t<mi>c</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mfrac>\n\t\t\t<mi>b</mi>\n\t\t\t<mrow>\n\t\t\t\t<mn>42</mn>\n\t\t\t\t<mi>f</mi>\n\t\t\t</mrow>\n\t\t</mfrac>\n\t</mrow>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"c equals StartFraction b minus 42 Over f EndFraction\"><mrow>\n\t<mi>c</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mfrac>\n\t\t\t<mrow>\n\t\t\t\t<mi>b</mi>\n\t\t\t\t<mo>-</mo>\n\t\t\t\t<mn>42</mn>\n\t\t\t</mrow>\n\t\t\t<mi>f</mi>\n\t\t</mfrac>\n\t</mrow>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"c equals 42 b f\"><mrow>\n\t<mi>c</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>42</mn>\n\t\t<mi>b</mi>\n\t\t<mi>f</mi>\n\t</mrow>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"c equals 42 minus b minus f\"><mi>c</mi><mo>=</mo><mrow><mn>42</mn></mrow><mo>-</mo><mi>b</mi><mo>-</mo><mi>f</mi></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "fcb78856",
+  "skill_cd": "P.B.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Nonlinear equations in one variable and systems of equations in two variables ",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. &ldquo;Specifically&rdquo; logically signals that the information in this sentence about Sauer&rsquo;s argument&mdash;that, according to Sauer, cultures play a role in their own development, as opposed to being shaped solely by natural surroundings&mdash;provides specific, precise details elaborating on the more general information in the previous sentence about how Sauer challenged prevailing views about how natural landscapes influence human cultures. </p><p>Choice A is incorrect because &ldquo;similarly&rdquo; illogically signals that the information in this sentence about Sauer&rsquo;s argument is similar to, but separate from, the more general information in the previous sentence. Instead, it provides specific, precise details elaborating on that information. Choice B is incorrect because &ldquo;finally&rdquo; illogically signals that the information in this sentence about Sauer&rsquo;s argument indicates a last step in a process or a concluding summary. Instead, it provides specific, precise details elaborating on the general information in the previous sentence. Choice C is incorrect because &ldquo;therefore&rdquo; illogically signals that the information in this sentence about Sauer&rsquo;s argument is a result of the more general information in the previous sentence. Instead, it provides specific, precise details elaborating on that information. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>In his 1925 book <em>The Morphology of Landscape</em>,<em> </em>US geographer<em> </em>Carl Sauer challenged prevailing views about how natural landscapes influence human cultures. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Sauer argued that instead of being shaped entirely by their natural surroundings, cultures play an active role in their own development by virtue of their interactions with the environment.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Similarly,</p>"
+      },
+      {
+        "content": "<p>Finally,</p>"
+      },
+      {
+        "content": "<p>Therefore,</p>"
+      },
+      {
+        "content": "<p>Specifically,</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "08be6347",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 4,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

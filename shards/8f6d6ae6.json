@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The phrase &ldquo;making&hellip;at the time&rdquo; provides additional information about Cahokia that&rsquo;s not required for the sentence to make sense or function grammatically. As a nonessential supplement, this phrase should be separated from the rest of the sentence with a comma. </p><p>Choice A is incorrect. This choice results in a run-on sentence. The nonessential descriptive aside &ldquo;making&hellip;at the time&rdquo; needs to be separated from the rest of the sentence with a comma. Choice B is incorrect. This choice results in a sentence fragment. &ldquo;Making&hellip;at the time&rdquo; doesn&rsquo;t have a subject and can&rsquo;t stand on its own as a sentence. Thus, it can&rsquo;t be separated from the rest of the sentence with a period. Choice D is incorrect. This choice results in a punctuation error. &ldquo;Making&hellip;at the time&rdquo; doesn&rsquo;t have a subject and can&rsquo;t stand on its own as an independent clause. Since a semicolon can only link two independent clauses, using one here creates an error. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Archaeologists have estimated that the pre-Columbian Native American city of Cahokia, located across the Mississippi River from modern-day St. Louis, Missouri, had as many as 20,000 inhabitants in the year 1150 <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> it one of the largest cities in North America at the time.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>CE making</p>"
+      },
+      {
+        "content": "<p>CE. Making</p>"
+      },
+      {
+        "content": "<p>CE, making</p>"
+      },
+      {
+        "content": "<p>CE; making</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "8f6d6ae6",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 5,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

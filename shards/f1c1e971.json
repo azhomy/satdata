@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice C is correct. It&rsquo;s given that the measure of angle <math alttext=\"upper R\"><mi>R</mi>\n</math> is <math alttext=\"StartFraction 2 pi Over 3 EndFraction\"><mfrac><mrow><mn>2</mn><mi>π</mi></mrow><mn>3</mn></mfrac></math> radians, and the measure of angle <math alttext=\"upper T\"><mi>T</mi>\n</math> is <math alttext=\"StartFraction 5 pi Over 12 EndFraction\"><mfrac><mrow><mn>5</mn><mi>π</mi></mrow><mn>12</mn></mfrac></math> radians greater than the measure of angle <math alttext=\"upper R\"><mi>R</mi>\n</math>. Therefore, the measure of angle <math alttext=\"upper T\"><mi>T</mi>\n</math> is equal to <math alttext=\"StartFraction 2 pi Over 3 EndFraction plus StartFraction 5 pi Over 12 EndFraction\"><mfrac><mrow><mn>2</mn><mi>π</mi></mrow><mn>3</mn></mfrac><mo>+</mo><mfrac><mrow><mn>5</mn><mi>π</mi></mrow><mn>12</mn></mfrac></math> radians. Multiplying <math alttext=\"StartFraction 2 pi Over 3 EndFraction\"><mfrac><mrow><mn>2</mn><mi>π</mi></mrow><mn>3</mn></mfrac></math> by <math alttext=\"four fourths\"><mfrac><mn>4</mn><mn>4</mn></mfrac></math> to get a common denominator with <math alttext=\"StartFraction 5 pi Over 12 EndFraction\"><mfrac><mrow><mn>5</mn><mi>π</mi></mrow><mn>12</mn></mfrac></math> yields <math alttext=\"StartFraction 8 pi Over 12 EndFraction\"><mfrac><mrow><mn>8</mn><mi>π</mi></mrow><mn>12</mn></mfrac></math>. Therefore, <math alttext=\"StartFraction 2 pi Over 3 EndFraction plus StartFraction 5 pi Over 12 EndFraction\"><mfrac><mrow><mn>2</mn><mi>π</mi></mrow><mn>3</mn></mfrac><mo>+</mo><mfrac><mrow><mn>5</mn><mi>π</mi></mrow><mn>12</mn></mfrac></math> is equivalent to <math alttext=\"StartFraction 8 pi Over 12 EndFraction plus StartFraction 5 pi Over 12 EndFraction\"><mfrac><mrow><mn>8</mn><mi>π</mi></mrow><mn>12</mn></mfrac><mo>+</mo><mfrac><mrow><mn>5</mn><mi>π</mi></mrow><mn>12</mn></mfrac></math>, or <math alttext=\"StartFraction 13 pi Over 12 EndFraction\"><mfrac><mrow><mn>13</mn><mi>π</mi></mrow><mn>12</mn></mfrac></math>. Therefore, the measure of angle <math alttext=\"upper T\"><mi>T</mi>\n</math> is <math alttext=\"StartFraction 13 pi Over 12 EndFraction\"><mfrac><mrow><mn>13</mn><mi>π</mi></mrow><mn>12</mn></mfrac></math> radians. The measure of angle <math alttext=\"upper T\"><mi>T</mi>\n</math>, in degrees, can be found by multiplying its measure, in radians, by <math alttext=\"StartFraction 180 Over pi EndFraction\"><mfrac><mn>180</mn><mi>π</mi></mfrac></math>. This yields <math alttext=\"StartFraction 13 pi Over 12 EndFraction times StartFraction 180 Over pi EndFraction\"><mfrac><mrow><mn>13</mn><mi>π</mi></mrow><mn>12</mn></mfrac><mo>×</mo><mfrac><mn>180</mn><mi>π</mi></mfrac></math>, which is equivalent to <math alttext=\"195\"><mn>195</mn>\n</math> degrees. Therefore, the measure of angle <math alttext=\"upper T\"><mi>T</mi>\n</math> is <math alttext=\"195\"><mn>195</mn>\n</math> degrees.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This is the number of degrees that the measure of angle <math alttext=\"upper T\"><mi>T</mi>\n</math> is greater than the measure of angle <math alttext=\"upper R\"><mi>R</mi>\n</math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is the measure of angle <math alttext=\"upper R\"><mi>R</mi>\n</math>, in degrees.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">The measure of angle <math alttext=\"upper R\"><mi>R</mi>\n</math> is <math alttext=\"StartFraction 2 pi Over 3 EndFraction\"><mrow>\n\t<mfrac>\n\t\t<mrow>\n\t\t\t<mn>2</mn>\n\t\t\t<mi>&pi;</mi>\n\t\t</mrow>\n\t\t<mn>3</mn>\n\t</mfrac>\n</mrow>\n</math> radians. The measure of angle <math alttext=\"upper T\"><mi>T</mi>\n</math> is <math alttext=\"StartFraction 5 pi Over 12 EndFraction\"><mrow>\n\t<mfrac>\n\t\t<mrow>\n\t\t\t<mn>5</mn>\n\t\t\t<mi>&pi;</mi>\n\t\t</mrow>\n\t\t<mn>12</mn>\n\t</mfrac>\n</mrow>\n</math> radians greater than the measure of angle <math alttext=\"upper R\"><mi>R</mi>\n</math>. What is the measure of angle <math alttext=\"upper T\"><mi>T</mi>\n</math>, in&nbsp;<span style=\"text-decoration: underline;\">degrees</span>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"75\"><mn>75</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"120\"><mn>120</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"195\"><mn>195</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"390\"><mn>390</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "f1c1e971",
+  "skill_cd": "S.D.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Circles",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": true
+}

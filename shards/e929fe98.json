@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The text provides an overview of Florence Price&rsquo;s importance by describing her success at the 1932 Wanamaker Foundation Awards, her blending of Black spirituals and classical European Romantic musical traditions, and the recent performances and recordings of her concertos and symphonies by major orchestras. </p><p>Choice B is incorrect. The text does mention that Price&rsquo;s compositions have been performed and recorded by major orchestras, but it doesn&rsquo;t argue that more orchestras should do so. Choice C is incorrect. The text does mention the blending of Black spirituals and classical European Romantic musical traditions, but only briefly, as part of a broader overview of Price&rsquo;s career. Choice D is incorrect. The text mentions Price&rsquo;s blending of Black spirituals with classical European Romantic musical traditions, but it doesn&rsquo;t directly compare Price&rsquo;s scores with those of classical European composers. </p>",
+    "stem": "<p>Which choice best states the main purpose of the text?</p>",
+    "stimulus": "<p>Composer Florence Price won first place for her score Symphony in E Minor at the 1932 Wanamaker Foundation Awards. The piece was performed the following year by the Chicago Symphony Orchestra, a significant recognition of its quality. Price continued to compose many musical pieces throughout her career, blending traditional Black spirituals with classical European Romantic musical traditions. In recent years, Price&rsquo;s concertos and symphonies have been performed and recorded by several major orchestras, further preserving her work for others to enjoy.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>To provide examples of Price&rsquo;s importance as a composer</p>"
+      },
+      {
+        "content": "<p>To argue that more major orchestras should perform Price&rsquo;s compositions</p>"
+      },
+      {
+        "content": "<p>To describe the musical styles that inspired many of Price&rsquo;s symphonies</p>"
+      },
+      {
+        "content": "<p>To compare Price&rsquo;s scores with those of classical European composers</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "e929fe98",
+  "skill_cd": "TSP",
+  "score_band_range_cd": 3,
+  "skill_desc": "Text Structure and Purpose",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use of punctuation in a sentence. In this choice, a colon is correctly used to mark the boundary between one main clause (\"Along with...photosynthesis\") and another main clause (\"as light...oxygen\") and to introduce the following explanation of how light intensity affects photosynthesis.</p><p>Choice A is incorrect because when coordinating two longer main clauses such as these, it&rsquo;s conventional to use a comma before the coordinating conjunction (\"and\"). Choice B is incorrect because it results in a comma splice. Without a coordinating conjunction following it, a comma can&rsquo;t be used in this way to join two main clauses (\"Along with...photosynthesis\" and \"as light...oxygen\"). Choice D is incorrect because it results in a run-on sentence. The two main clauses (\"Along with...photosynthesis\" and \"as light...oxygen\") are fused without punctuation and/or a conjunction.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Along with carbon dioxide concentration and temperature, light intensity affects the chemical reaction rate of <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> as light intensity increases, so does the rate at which the reactants (water and carbon dioxide) are converted into their products (glucose and oxygen).</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>photosynthesis and</p>"
+      },
+      {
+        "content": "<p>photosynthesis<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "content": "<p>photosynthesis<span data-ssml-say-as=\"characters\">:</span></p>"
+      },
+      {
+        "content": "<p>photosynthesis</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "9d4a701b",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 6,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

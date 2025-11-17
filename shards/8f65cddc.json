@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is correct. Multiplying each side of the given equation by <math alttext=\"y\"><mi>y</mi>\n</math> yields the equivalent equation <math alttext=\"StartFraction y Over 7 b EndFraction equals 11 x\"><mfrac><mi>y</mi><mrow><mn>7</mn><mi>b</mi></mrow></mfrac><mo>=</mo><mn>11</mn><mi>x</mi></math>. Dividing each side of this equation by <math alttext=\"11\"><mn>11</mn>\n</math> yields <math alttext=\"StartFraction y Over 77 b EndFraction equals x\"><mfrac><mi>y</mi><mrow><mn>77</mn><mi>b</mi></mrow></mfrac><mo>=</mo><mi>x</mi></math>, or&nbsp;<math alttext=\"x equals StartFraction y Over 77 b EndFraction\"><mi>x</mi><mo>=</mo><mfrac><mi>y</mi><mrow><mn>77</mn><mi>b</mi></mrow></mfrac></math>.</p>\n<p>Choice A is incorrect. This equation is not equivalent to the given equation.&nbsp;</p>\n<p>Choice B is incorrect. This equation is not equivalent to the given equation.&nbsp;</p>\n<p>Choice D is incorrect. This equation is not equivalent to the given equation.&nbsp;</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"StartFraction 1 Over 7 b EndFraction equals StartFraction 11 x Over y EndFraction\"><mfrac><mn>1</mn><mrow><mrow><mn>7</mn></mrow><mi>b</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mrow><mn>11</mn></mrow><mi>x</mi></mrow><mi>y</mi></mfrac></math></p>\n<p>The given equation relates the positive numbers <math alttext=\"b\"><mi>b</mi>\n</math>, <math alttext=\"x\"><mi>x</mi>\n</math>, and <math alttext=\"y\"><mi>y</mi>\n</math>. Which equation correctly expresses <math alttext=\"x\"><mi>x</mi>\n</math> in terms of <math alttext=\"b\"><mi>b</mi>\n</math> and <math alttext=\"y\"><mi>y</mi>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"x equals StartFraction 7 b y Over 11 EndFraction\"><mi>x</mi><mo>=</mo><mfrac><mrow><mrow><mn>7</mn></mrow><mi>b</mi><mi>y</mi></mrow><mrow><mn>11</mn></mrow></mfrac></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"x equals y minus 77 b\"><mrow>\n\t<mi>x</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mi>y</mi>\n\t\t<mo>-</mo>\n\t\t<mrow>\n\t\t\t<mn>77</mn>\n\t\t\t<mi>b</mi>\n\t\t</mrow>\n\t</mrow>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"x equals StartFraction y Over 77 b EndFraction\"><mrow>\n\t<mi>x</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mfrac>\n\t\t\t<mi>y</mi>\n\t\t\t<mrow>\n\t\t\t\t<mn>77</mn>\n\t\t\t\t<mi>b</mi>\n\t\t\t</mrow>\n\t\t</mfrac>\n\t</mrow>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"x equals 77 b y\"><mrow>\n\t<mi>x</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mn>77</mn>\n\t\t<mi>b</mi>\n\t\t<mi>y</mi>\n\t</mrow>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "8f65cddc",
+  "skill_cd": "P.B.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Nonlinear equations in one variable and systems of equations in two variables ",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

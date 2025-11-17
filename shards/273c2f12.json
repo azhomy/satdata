@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. \"In so doing\" logically signals that the information in this sentence about Gibson&rsquo;s piece&mdash;that it blurs the distinction between contemporary art and traditional crafts&mdash;is a result or consequence of the piece&rsquo;s blending of particular Native and non-Native cultural symbols.</p><p>Choice A is incorrect. \"Conversely\" illogically signals that the information in this sentence contrasts with the previous information about the blending of particular cultural symbols in Gibson&rsquo;s piece. Instead, it presents a result or consequence of that information. Choice C is incorrect. \"For instance\" illogically signals that this sentence provides an example supporting the previous information about the blending of particular cultural symbols in Gibson&rsquo;s piece. Instead, it presents a result or consequence of that information. Choice D is incorrect. \"In particular\" illogically signals that this sentence provides specific details elaborating on the previous information about the blending of particular cultural symbols in Gibson&rsquo;s piece. Instead, it presents a result or consequence of that information.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Jeffrey Gibson&rsquo;s sculptural object <em>KNOW YOUR MAGIC, BABY,</em> an Everlast-brand exercise bag embroidered with multicolored beads and a fringe associated with the dances of the Ojibwe people, stitches together&mdash;literally and figuratively&mdash;recognizable symbols from both Native and non-Native cultures. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Gibson&rsquo;s piece also blurs the distinction between contemporary art and traditional crafts.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Conversely,</p>"
+      },
+      {
+        "content": "<p>In so doing,</p>"
+      },
+      {
+        "content": "<p>For instance,</p>"
+      },
+      {
+        "content": "<p>In particular,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "273c2f12",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 5,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

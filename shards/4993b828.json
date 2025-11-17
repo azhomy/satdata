@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is correct. It's given that the expression <math alttext=\"w left parenthesis w plus 9 right parenthesis\"><mi>w</mi><mfenced><mrow><mi>w</mi><mo>+</mo><mn>9</mn></mrow></mfenced></math> represents the area, in square centimeters, of a rectangular cutting board, where <math alttext=\"w\"><mi>w</mi>\n</math> is the width, in centimeters, of the cutting board. The area of a rectangle can be calculated by multiplying its length by its width. It follows that the length, in centimeters, of the cutting board is represented by the expression <math alttext=\"left parenthesis w plus 9 right parenthesis\"><mfenced><mrow><mi>w</mi><mo>+</mo><mn>9</mn></mrow></mfenced></math>.&nbsp;</p>\n<p>Choice A is incorrect. This expression represents the area, in square centimeters, of the cutting board, not its length, in centimeters.</p>\n<p>Choice B is incorrect. This expression represents the width, in centimeters, of the cutting board, not its length.</p>\n<p>Choice C is incorrect. This is the difference between the length, in centimeters, and the width, in centimeters, of the cutting board, not its length, in centimeters.</p>",
+    "stem": "<p style=\"text-align: left;\">The area <math alttext=\"upper A\"><mi>A</mi>\n</math>, in square centimeters, of a rectangular cutting board can be represented by the expression <math alttext=\"w left parenthesis w plus 9 right parenthesis\"><mi>w</mi><mfenced><mrow><mi>w</mi><mo>+</mo><mn>9</mn></mrow></mfenced></math>, where <math alttext=\"w\"><mi>w</mi>\n</math> is the width, in centimeters, of the cutting board. Which expression represents the length, in centimeters, of the cutting board?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"w left parenthesis w plus 9 right parenthesis\"><mi>w</mi><mfenced><mrow><mi>w</mi><mo>+</mo><mn>9</mn></mrow></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"w\"><mi>w</mi>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"9\"><mn>9</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"left parenthesis w plus 9 right parenthesis\"><mfenced><mrow><mi>w</mi><mo>+</mo><mn>9</mn></mrow></mfenced></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "4993b828",
+  "skill_cd": "P.C.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Nonlinear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

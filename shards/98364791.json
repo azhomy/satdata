@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of Ward and colleagues&rsquo; findings. As used in this context, &ldquo;innocuous&rdquo; means mild or unharmful. The text describes the vibration and warming that Ward and colleagues used to alleviate itching as &ldquo;harmless applications&rdquo; and goes on to contrast these applications with another stimulus that actually offers more relief even though it seems to be stronger and &ldquo;less benign.&rdquo; This context conveys the idea that vibration and warming were innocuous stimuli.&nbsp;</p><p>Choice A is incorrect because the text focuses on a distinction between harmless stimuli and those that seem to be less benign. Nothing in the text suggests that any of the treatments are &ldquo;deceptive,&rdquo; or misleading; indeed, even the less effective ones are described as offering some relief.&nbsp;Choice C is incorrect because the text focuses on the amount of relief from itching offered by harmless stimuli and those that seem to be less benign. The text doesn&rsquo;t suggest that any of these stimuli are &ldquo;novel,&rdquo; or original and new; heat, vibration, and electricity aren&rsquo;t new inventions. Choice D is incorrect because it wouldn&rsquo;t make sense to describe an application of vibration or warming as &ldquo;impractical,&rdquo; or not suitable for use. The text indicates that these harmless applications are useful in that they offer at least some temporary relief. </p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>In studying the use of external stimuli to reduce the itching sensation caused by an allergic histamine response, Louise Ward and colleagues found that while harmless applications of vibration or warming can provide a temporary distraction, such <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> stimuli actually offer less relief than a stimulus that seems less benign, like a mild electric shock.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>deceptive</p>"
+      },
+      {
+        "content": "<p>innocuous</p>"
+      },
+      {
+        "content": "<p>novel</p>"
+      },
+      {
+        "content": "<p>impractical</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "98364791",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 6,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": true
+}

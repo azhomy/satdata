@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The HST will operate until at least 2030, but it&rsquo;s only observing stuff inside our solar system 6% of the time. If we could get a different telescope to observe stuff inside our solar system 100% of the time and take more extensive images of certain things, then the HST could continue to be used mainly for observing stuff outside the solar system. </p><p>Choice B is incorrect. This inference is too strong to be supported by the text. Even if the new telescope is deployed, the HST might still be used as it&rsquo;s being used now. Based on the text, the new telescope would just be used for more extensive and long-term imaging of solar system bodies, which doesn&rsquo;t necessarily overlap with the HST. Choice C is incorrect. This inference isn&rsquo;t supported. The text never mentions the possibility of modifying the HST, so there is no basis to make this inference. Rather, the researchers suggest using a different telescope to more closely observe certain objects. Choice D is incorrect. This inference is too strong to be supported. The text doesn&rsquo;t give us enough info to assume that the HST lacks any particular sensors. </p>",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>The Hubble Space Telescope (HST) is projected to maintain operation until at least 2030, but it has already revolutionized high-resolution imaging of solar-system bodies in visible and ultraviolet (UV) light wavelengths, notwithstanding that only about 6% of the bodies imaged by the HST are within the solar system. NASA researcher Cindy L. Young and colleagues assert that a new space telescope dedicated exclusively to solar-system observations would permit an extensive survey of minor solar-system bodies and long-term UV observation to discern how solar-system bodies change over time. Young and colleagues&rsquo; recommendation therefore implies that the HST <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>will likely continue to be used primarily to observe objects outside the solar system.&nbsp;</p>"
+      },
+      {
+        "content": "<p>will no longer be used to observe solar system objects if the telescope recommended by Young and colleagues is deployed.&nbsp;</p>"
+      },
+      {
+        "content": "<p>can be modified to observe the features of solar system objects that are of interest to Young and colleagues.</p>"
+      },
+      {
+        "content": "<p>lacks the sensors to observe the wavelengths of light needed to discern how solar system bodies change over time.</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "08395130",
+  "skill_cd": "INF",
+  "score_band_range_cd": 7,
+  "skill_desc": "Inferences",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

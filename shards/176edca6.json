@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. &ldquo;Granted&rdquo; logically signals that the following information&mdash;that iconicity is not as highly correlated with acquisition as sign frequency&mdash;is true in spite of the information about the correlation between iconicity and acquisition in the previous sentence. </p><p>Choice A is incorrect because &ldquo;in fact&rdquo; illogically signals that the sentence that follows either emphasizes or refutes the information in the previous sentence regarding the correlation between iconicity and acquisition. Instead, the sentence that follows provides additional information that is true in spite of the preceding information; it neither emphasizes nor refutes that information. Choice B is incorrect because &ldquo;in other words&rdquo; illogically signals that the sentence that follows is a restatement of the information in the previous sentence; instead, the sentence that follows provides additional information that is true in spite of the preceding information. Choice D is incorrect because &ldquo;as a result&rdquo; illogically signals that the sentence that follows is a result of the information in the previous sentence regarding the correlation between iconicity and acquisition; instead, the sentence that follows is true in spite of the preceding information. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>A 2017 study of sign language learners tested the role of iconicity&mdash;the similarity of a sign to the thing it represents&mdash;in language acquisition. The study found that the<strong> </strong>greater the iconicity of a sign, the more likely it was to have been learned. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the correlation between acquisition and iconicity was lower than that between acquisition and another factor studied: sign frequency.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>In fact,</p>"
+      },
+      {
+        "content": "<p>In other words,</p>"
+      },
+      {
+        "content": "<p>Granted,</p>"
+      },
+      {
+        "content": "<p>As a result,</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "176edca6",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 6,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

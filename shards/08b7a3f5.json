@@ -1,0 +1,23 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"27\"><mn>27</mn>\n</math>. It's given that a triangular prism has a volume of <math alttext=\"216 cubic centimeters left parenthesis cm cubed right parenthesis\"><mn>216</mn><mo>&#160;</mo><mtext>cubic&#160;centimeters</mtext><mo>&#160;</mo><mfenced><msup><mtext>cm</mtext><mn>3</mn></msup></mfenced></math> and the volume of a triangular prism is equal to <math alttext=\"upper B h\"><mrow>\n\t<mi>B</mi>\n\t<mi>h</mi>\n</mrow>\n</math>, where <math alttext=\"upper B\"><mi>B</mi>\n</math> is the area of the base and <math alttext=\"h\"><mi>h</mi>\n</math> is the height of the prism. Therefore, <math alttext=\"216 equals upper B h\"><mn>216</mn><mo>=</mo><mi>B</mi><mi>h</mi></math>. It's also given that the triangular prism has a height of <math alttext=\"8 cm\"><mn>8</mn><mo>&#160;</mo><mtext>cm</mtext></math>. Therefore, <math alttext=\"h equals 8\"><mi>h</mi><mo>=</mo><mn>8</mn></math>. Substituting <math alttext=\"8\"><mn>8</mn>\n</math> for <math alttext=\"h\"><mi>h</mi>\n</math> in the equation&nbsp;<math alttext=\"216 equals upper B h\"><mn>216</mn><mo>=</mo><mi>B</mi><mi>h</mi></math> yields <math alttext=\"216 equals upper B left parenthesis 8 right parenthesis\"><mn>216</mn><mo>=</mo><mi>B</mi><mfenced><mn>8</mn></mfenced></math>. Dividing both sides of this equation by <math alttext=\"8\"><mn>8</mn>\n</math> yields <math alttext=\"27 equals upper B\"><mn>27</mn><mo>=</mo><mi>B</mi></math>. Therefore, the area, <math alttext=\"in cm squared\"><mtext>in</mtext><mo>&#160;</mo><msup><mtext>cm</mtext><mn>2</mn></msup></math>, of the base of the prism is <math alttext=\"27\"><mn>27</mn>\n</math>.</p>",
+    "stem": "<p>A triangular prism has a height of <math alttext=\"8 centimeters left parenthesis cm right parenthesis\"><mrow><mn>8</mn></mrow><mo>&#160;</mo><mtext>centimeters</mtext><mo>&#160;</mo><mfenced><mtext>cm</mtext></mfenced></math> and a volume of&nbsp;<math alttext=\"216 cm cubed\"><mrow><mn>216</mn></mrow><mo>&#160;</mo><msup><mtext>cm</mtext><mn>3</mn></msup></math>. What is the area, <math alttext=\"in cm squared\"><mtext>in</mtext><mo>&#160;</mo><msup><mtext>cm</mtext><mi mathvariant=\"normal\">2</mi></msup></math>, of the base of the prism? (The volume of a triangular prism is equal to <math alttext=\"upper B h\"><mrow>\n\t<mi>B</mi>\n\t<mi>h</mi>\n</mrow>\n</math>, where <math alttext=\"upper B\"><mi>B</mi>\n</math> is the area of the base and <math alttext=\"h\"><mi>h</mi>\n</math> is the height of the prism.)</p>",
+    "type": "spr",
+    "answerOptions": [],
+    "correct_answer": [
+      "27"
+    ]
+  },
+  "questionId": "08b7a3f5",
+  "skill_cd": "S.A.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Area and volume",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. The previous sentence tells us how economists in India \"use\" a certain tool, while this sentence describes general facts about that tool. To express general facts (and also to match the simple present tense of \"use\"), we should use the simple present tense form \"measures.\"</p><p>Choice B is incorrect. This choice uses the past perfect tense, but the previous sentence tells us that the tool is currently used to measure things, so the past tense doesn&rsquo;t make sense for this verb. Choice C is incorrect. This choice uses the future perfect conditional tense, but the previous sentence tells us that the tool is currently used to measure things, so the future tense doesn&rsquo;t make sense for this verb. Choice D is incorrect. This choice uses the future perfect continuous tense, but the previous sentence tells us that the tool is currently used to measure things, so the future tense doesn&rsquo;t make sense for this verb.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In recent years, economists around the world have created new tools that quantify the overall well-being of a country&rsquo;s citizens. Economists in India, for example, use an Ease of Living Index. This tool <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> economic potential, sustainability, and citizens&rsquo; quality of life.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>measures</p>"
+      },
+      {
+        "content": "<p>had measured</p>"
+      },
+      {
+        "content": "<p>would have measured</p>"
+      },
+      {
+        "content": "<p>will have been measuring</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "3580533b",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 1,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

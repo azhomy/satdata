@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the punctuation of a supplementary element within a sentence. The comma after &ldquo;nutrients&rdquo; pairs with the comma after &ldquo;photosynthesis&rdquo; to separate the supplementary element &ldquo;the mechanism by which plants use sunlight to turn carbon dioxide and water into nutrients&rdquo; from the rest of the sentence. This supplementary element functions to define the term &ldquo;photosynthesis,&rdquo; and the pair of commas indicates that this element could be removed without affecting the grammatical coherence of the sentence. </p><p>Choice A is incorrect because it fails to use appropriate punctuation to separate the supplementary element from the rest of the sentence. Choice B is incorrect because a conjunction can&rsquo;t be paired with a comma in this way to separate the supplementary element from the rest of the sentence. Choice D is incorrect because a dash can&rsquo;t be paired with a comma in this way to separate the supplementary element from the rest of the sentence. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Photosynthesis, the mechanism by which plants use sunlight to turn carbon dioxide and water into <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> is fueled in part by an enzyme called Photosystem II that harvests energy-giving electrons from water molecules.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>nutrients</p>"
+      },
+      {
+        "content": "<p>nutrients and</p>"
+      },
+      {
+        "content": "<p>nutrients,</p>"
+      },
+      {
+        "content": "<p>nutrients&mdash;</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "7f48b098",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 5,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

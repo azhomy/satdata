@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is pronoun&ndash;antecedent agreement. The plural pronoun &ldquo;they&rdquo; agrees in number with the plural antecedent &ldquo;woodcuts&rdquo; and clearly identifies what was exhibited at the Smithsonian American Art Museum. </p><p>Choice A is incorrect because the singular pronoun &ldquo;it&rdquo; doesn&rsquo;t agree in number with the plural antecedent &ldquo;woodcuts.&rdquo; Choice C is incorrect because the singular pronoun &ldquo;this&rdquo; doesn&rsquo;t agree in number with the plural antecedent &ldquo;woodcuts.&rdquo; Choice D is incorrect because the plural pronoun &ldquo;some&rdquo; is illogical in this context (referring to &ldquo;some&rdquo; of two woodcuts). </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In 1930, Japanese American artist Chiura Obata depicted the natural beauty of Yosemite National Park in two memorable woodcuts: <em>Evening at Carl Inn </em>and <em>Lake Basin in the High Sierra</em>. In 2019, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> exhibited alongside 150 of Obata&rsquo;s other works in a single-artist show at the Smithsonian American Art Museum.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>it was</p>"
+      },
+      {
+        "content": "<p>they were</p>"
+      },
+      {
+        "content": "<p>this was</p>"
+      },
+      {
+        "content": "<p>some were</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "3595a991",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 4,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

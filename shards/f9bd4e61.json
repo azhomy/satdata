@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. Churchill&rsquo;s play was influenced by Brecht&rsquo;s belief that theater should elicit an intellectual rather than an emotional response from audiences, making them think about social and political issues that also exist outside of the play. Therefore, it makes sense that Churchill would strive to have audiences think dispassionately (i.e., without emotion) and critically about the social and political questions raised by the play. </p><p>Choice A is incorrect. The passage mentions that Churchill was influenced by Brecht&rsquo;s belief that plays should provoke audience members &ldquo;to consider social and political realities that extend beyond the characters and events depicted onstage,&rdquo; so there&rsquo;s no basis for an inference about audience members deeply engaging with characters&rsquo; beliefs and actions. Choice B is incorrect. Reflecting on things that aren&rsquo;t related to patriarchy and colonialism wouldn&rsquo;t &ldquo;engage audiences in an interrogation of patriarchy and colonialism.&rdquo; That creates a confusing contradiction. Choice C is incorrect. No mention is made of social and political issues in Germany during Brecht&rsquo;s time, so there&rsquo;s no basis for this inference. </p>",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>German theater practitioner Bertolt Brecht (1898&ndash;1956) believed that theater should elicit an intellectual rather than an emotional response from audiences, provoking them to consider social and political realities that extend beyond the characters and events depicted onstage. Brecht&rsquo;s influence can be seen in English playwright Caryl Churchill&rsquo;s 1979 play <em>Cloud 9</em>: although the play sometimes invites empathetic reactions, it primarily works to engage audiences in an interrogation of patriarchy and colonialism, which it does by placing audiences at a distance, thereby encouraging them to <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>focus on the characters&rsquo; beliefs about social and political issues as revealed by the characters&rsquo; actions.</p>"
+      },
+      {
+        "content": "<p>reflect on social and political phenomena not directly related to patriarchy and colonialism.</p>"
+      },
+      {
+        "content": "<p>recognize pertinent social and political parallels between Germany during Brecht&rsquo;s time and England at the time when Churchill was writing <em>Cloud 9</em>.</p>"
+      },
+      {
+        "content": "<p>be dispassionate as they think critically about the social and political questions raised by the play.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "f9bd4e61",
+  "skill_cd": "INF",
+  "score_band_range_cd": 7,
+  "skill_desc": "Inferences",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

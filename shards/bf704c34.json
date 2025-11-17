@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. Adding <math alttext=\"7\"><mn>7</mn>\n</math> to each side of the given equation yields <math alttext=\"c equals 25 p plus k plus 7\"><mi>c</mi><mo>=</mo><mn>25</mn><mi>p</mi><mo>+</mo><mi>k</mi><mo>+</mo><mn>7</mn></math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This equation is equivalent to <math alttext=\"c plus 7 equals 25 p plus k\"><mi>c</mi><mo>+</mo><mn>7</mn><mo>=</mo><mn>25</mn><mi>p</mi><mo>+</mo><mi>k</mi></math>, not <math alttext=\"c minus 7 equals 25 p plus k\"><mi>c</mi><mo>-</mo><mn>7</mn><mo>=</mo><mn>25</mn><mi>p</mi><mo>+</mo><mi>k</mi></math>.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This equation is equivalent to <math alttext=\"StartFraction c Over 7 EndFraction equals 25 p plus k\"><mfrac><mi>c</mi><mn>7</mn></mfrac><mo>=</mo><mn>25</mn><mi>p</mi><mo>+</mo><mi>k</mi></math>, not <math alttext=\"c minus 7 equals 25 p plus k\"><mi>c</mi><mo>-</mo><mn>7</mn><mo>=</mo><mn>25</mn><mi>p</mi><mo>+</mo><mi>k</mi></math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This equation is equivalent to <math alttext=\"7 c equals 25 p plus k\"><mn>7</mn><mi>c</mi><mo>=</mo><mn>25</mn><mi>p</mi><mo>+</mo><mi>k</mi></math>, not <math alttext=\"c minus 7 equals 25 p plus k\"><mi>c</mi><mo>-</mo><mn>7</mn><mo>=</mo><mn>25</mn><mi>p</mi><mo>+</mo><mi>k</mi></math>.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"c minus 7 equals 25 p plus k\"><mi>c</mi><mo>-</mo><mrow><mn>7</mn></mrow><mo>=</mo><mrow><mn>25</mn></mrow><mi>p</mi><mo>+</mo><mi>k</mi></math></p>\n<p style=\"text-align: left;\">The given equation relates the positive numbers <math alttext=\"c\"><mi>c</mi>\n</math>, <math alttext=\"p\"><mi>p</mi>\n</math>, and <math alttext=\"k\"><mi>k</mi>\n</math>. Which equation correctly expresses <math alttext=\"c\"><mi>c</mi>\n</math> in terms of <math alttext=\"p\"><mi>p</mi>\n</math> and <math alttext=\"k\"><mi>k</mi>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"c equals 25 p plus k plus 7\"><mi>c</mi><mo>=</mo><mrow><mn>25</mn></mrow><mi>p</mi><mo>+</mo><mi>k</mi><mo>+</mo><mrow><mn>7</mn></mrow></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"c equals 25 p plus k minus 7\"><mi>c</mi><mo>=</mo><mrow><mn>25</mn></mrow><mi>p</mi><mo>+</mo><mi>k</mi><mo>-</mo><mrow><mn>7</mn></mrow></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"c equals 7 left parenthesis 25 p plus k right parenthesis\"><mi>c</mi><mo>=</mo><mrow><mn>7</mn></mrow><mfenced><mrow><mrow><mn>25</mn></mrow><mi>p</mi><mo>+</mo><mi>k</mi></mrow></mfenced></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"c equals StartFraction 25 p plus k Over 7 EndFraction\"><mi>c</mi><mo>=</mo><mfrac><mrow><mrow><mn>25</mn></mrow><mi>p</mi><mo>+</mo><mi>k</mi></mrow><mrow><mn>7</mn></mrow></mfrac></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "bf704c34",
+  "skill_cd": "P.B.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Nonlinear equations in one variable and systems of equations in two variables ",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is subject-modifier placement. This choice makes the noun phrase &ldquo;Anna Behrensmeyer&rdquo; the subject of the sentence and places it immediately after the modifying phrase &ldquo;a pioneer&hellip;fossils.&rdquo; In doing so, this choice clearly establishes that Anna Behrensmeyer&mdash;and not another noun in the sentence&mdash;is a pioneer in the field of taphonomy. </p><p>Choice A is incorrect because it results in a dangling modifier. The placement of the noun phrase &ldquo;fossils of thin-shelled organisms&rdquo; immediately after the modifying phrase illogically suggests that the &ldquo;fossils&rdquo; are a pioneer in the field of taphonomy.&nbsp;Choice C is incorrect because it results in a dangling modifier. The placement of the pronoun &ldquo;it&rdquo; immediately after the modifying phrase illogically suggests that &ldquo;it&rdquo; is a pioneer in the field of taphonomy. Choice D is incorrect because it results in a dangling modifier. The placement of the noun phrase &ldquo;a 2005 analysis&rdquo; immediately after the modifying phrase illogically suggests that &ldquo;a 2005 analysis&rdquo; is a pioneer in the field of taphonomy.&nbsp;</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>A pioneer in the field of taphonomy (the study of how organic remains become fossils), <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> may be just as prevalent in the fossil record as those of thick-shelled organisms.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>fossils of thin-shelled organisms, Anna Behrensmeyer demonstrated in a 2005 analysis,</p>"
+      },
+      {
+        "content": "<p>Anna Behrensmeyer demonstrated in a 2005 analysis that fossils of thin-shelled organisms</p>"
+      },
+      {
+        "content": "<p>it was demonstrated in a 2005 analysis by Anna Behrensmeyer that fossils of thin-shelled organisms</p>"
+      },
+      {
+        "content": "<p>a 2005 analysis&mdash;by Anna Behrensmeyer&mdash;demonstrated that fossils of thin-shelled organisms</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "cd2443c0",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 4,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

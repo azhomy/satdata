@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is subject-verb agreement. The plural verb \"were\" agrees in number with the plural subject \"ayllus,\" which are described as plural \"family clans.\"</p><p>Choice A is incorrect because the singular verb \"is\" doesn&rsquo;t agree in number with the plural subject \"ayllus.\" Choice B is incorrect because the singular verb \"was\" doesn&rsquo;t agree in number with the plural subject \"ayllus.\" Choice C is incorrect because the singular verb \"has been\" doesn&rsquo;t agree in number with the plural subject \"ayllus.\"</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In the Inca Empire (1438&ndash;1533), ayllus <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> family clans that ranged in size from small groups to thousands of people.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>is</p>"
+      },
+      {
+        "content": "<p>was</p>"
+      },
+      {
+        "content": "<p>has been</p>"
+      },
+      {
+        "content": "<p>were</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "e92a7ad3",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 2,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

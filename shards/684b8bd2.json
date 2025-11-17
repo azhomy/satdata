@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. Modifiers and their subjects must go next to each other. The modifier &ldquo;far from being modern inventions&rdquo; must be describing &ldquo;drinking straws,&rdquo; because those are the only possible inventions in this sentence. </p><p>Choice A is incorrect. Modifiers and their subjects must go next to each other. The modifier &ldquo;far from being modern inventions&rdquo; can&rsquo;t be describing &ldquo;Sumerians,&rdquo; because they are a group of people, not an invention. Choice C is incorrect. Modifiers and their subjects must go next to each other. The modifier &ldquo;far from being modern inventions&rdquo; can&rsquo;t be describing &ldquo;the use of drinking straws,&rdquo; because it is not &ldquo;the use&rdquo; of drinking straws that is an invention&mdash;it is the drinking straws themselves. Choice D is incorrect. Modifiers and their subjects must go next to each other. The modifier &ldquo;far from being modern inventions&rdquo; can&rsquo;t be describing &ldquo;Ancient Mesopotamia,&rdquo; because that is a place, not an invention. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Far from being modern inventions, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> more than 5,000 years ago.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Sumerians in ancient Mesopotamia used drinking straws</p>"
+      },
+      {
+        "content": "<p>drinking straws were used by Sumerians in ancient Mesopotamia</p>"
+      },
+      {
+        "content": "<p>the use of drinking straws by Sumerians in ancient Mesopotamia happened</p>"
+      },
+      {
+        "content": "<p>ancient Mesopotamia was home to Sumerians who used drinking straws</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "684b8bd2",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 4,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

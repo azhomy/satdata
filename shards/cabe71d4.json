@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is the use and punctuation of an integrated relative clause. This choice correctly uses the relative pronoun &ldquo;that&rdquo; and no punctuation to create an integrated relative clause that provides essential information about the noun phrase (&ldquo;a book packaging company&rdquo;) that it modifies. </p><p>Choice A is incorrect because it doesn&rsquo;t use a relative pronoun to link the verb phrase beginning with &ldquo;specializes&rdquo; to the noun phrase that it modifies (&ldquo;a book packaging company&rdquo;). Choice C is incorrect because it doesn&rsquo;t use a relative pronoun to link the verb phrase beginning with &ldquo;specializes&rdquo; to the noun phrase that it modifies (&ldquo;a book packaging company&rdquo;). Choice D is incorrect because no punctuation is needed between the integrated relative clause beginning with &ldquo;that specializes&rdquo; and the noun phrase that it modifies (&ldquo;a book packaging company&rdquo;). </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Both Sona Charaipotra, an Indian American, and Dhonielle Clayton, an African American, grew up frustrated by the lack of diverse characters in books for young people. In 2011, these two writers joined forces to found CAKE Literary, a book packaging <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> specializes in the creation and promotion of stories told from diverse perspectives for children and young adults.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>company,</p>"
+      },
+      {
+        "content": "<p>company that</p>"
+      },
+      {
+        "content": "<p>company</p>"
+      },
+      {
+        "content": "<p>company, that</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "cabe71d4",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 3,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

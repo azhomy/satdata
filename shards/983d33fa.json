@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is the use of finite and nonfinite verb forms within a sentence. A main clause requires a finite verb to perform the action of the subject (in this case, &ldquo;some historians&rdquo;), and this choice supplies the finite present tense verb &ldquo;claim&rdquo; to indicate what some historians do.&nbsp;</p><p>Choice A is incorrect because the nonfinite participle &ldquo;claiming&rdquo; doesn&rsquo;t supply the main clause with a finite verb. Choice C is incorrect because the nonfinite participle &ldquo;having claimed&rdquo; doesn&rsquo;t supply the main clause with a finite verb. Choice D is incorrect because the nonfinite to-infinitive &ldquo;to claim&rdquo; doesn&rsquo;t supply the main clause with a finite verb. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In 1637, the price of tulips skyrocketed in Amsterdam, with single bulbs of rare varieties selling for up to the equivalent of $200,000 in today&rsquo;s US dollars. Some historians <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> that this &ldquo;tulip mania&rdquo; was the first historical instance of an asset bubble, which occurs when investors drive prices to highs not supported by actual demand.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>claiming</p>"
+      },
+      {
+        "content": "<p>claim</p>"
+      },
+      {
+        "content": "<p>having claimed</p>"
+      },
+      {
+        "content": "<p>to claim</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "983d33fa",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 2,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

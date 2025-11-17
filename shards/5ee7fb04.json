@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. The convention being tested is punctuation use between sentences. In this choice, the period is used correctly to mark the boundary between one sentence (\"In modern&hellip;audience\") and another (\"To do&hellip;performance\").</p><p>Choice A is incorrect because it results in a rhetorically unacceptable sentence fragment beginning with \"as.\" Choice B is incorrect because it results in a run-on sentence. The sentences (\"In modern&hellip;audience\" and \"To do&hellip;performance\") are fused without punctuation and/or a conjunction. Choice D is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to mark the boundary between sentences.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In modern plays, actors typically won&rsquo;t acknowledge the <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> do so breaks the fourth wall, a metaphorical barrier between actors and audiences that allows viewers to suspend the knowledge that they&rsquo;re watching a staged performance.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>audience. As to</p>"
+      },
+      {
+        "content": "<p>audience to</p>"
+      },
+      {
+        "content": "<p>audience. To</p>"
+      },
+      {
+        "content": "<p>audience, to</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "5ee7fb04",
+  "skill_cd": "BOU",
+  "score_band_range_cd": 6,
+  "skill_desc": "Boundaries",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

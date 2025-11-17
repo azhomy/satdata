@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The author of Text 2 directly contradicts Bremner&rsquo;s claim that Appia lacked technical expertise by stating that Appia was &ldquo;not an amateur in the practice of lighting.&rdquo; His experience as a lighting specialist&rsquo;s apprentice would have, the author of Text 2 argues, allowed Appia to &ldquo;[develop] his understanding of what was possible&rdquo; with the elements of theatrical design. </p><p>Choice A is incorrect. Neither text describes how other lighting technicians responded to Appia&rsquo;s ideas. Furthermore, this claim isn&rsquo;t relevant to Bremner&rsquo;s evaluation of Appia&rsquo;s technical expertise. Choice C is incorrect. Neither text mentions anything about the opinions of theater practitioners who worked with Appia, so this answer choice does not relate to the claim about Appia&rsquo;s level of technical expertise made by Bremner in Text 1. Choice D is incorrect. Neither text mentions anything about Appia&rsquo;s familiarity with or ignorance of the use of music and sound in theater. Both focus on his expertise (or lack thereof) in lighting. </p>",
+    "stem": "<p>Based on the texts, how would the author of Text 2 most likely respond to the claim about Appia&rsquo;s level of technical expertise made by Bremner in Text 1?</p>",
+    "stimulus": "<p><strong>Text 1</strong></p>\n<p>Stage lighting theorist Adolphe Appia was perhaps the first to argue that light must be considered alongside all the various elements of a stage to create a single, unified performance. Researcher Kelly Bremner, however, has noted that Appia lacked technical expertise in the use of light in the theater. As a result of Appia&rsquo;s inexperience, Bremner argues, Appia&rsquo;s theory of light called for lighting practices that weren&rsquo;t possible until after the advent of electricity around 1881.&nbsp;</p>\n<p>&nbsp;</p>\n<p><strong>Text 2</strong></p>\n<p>Adolphe Appia was not an amateur in the practice of lighting. Instead, it is precisely his exposure to lighting techniques at the time that contributed to his theory on the importance of light. When working as an apprentice for a lighting specialist in his youth, Appia observed the use of portable lighting devices that could be operated by hand. This experience developed his understanding of what was possible in the coordination of elements on the stage.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Many lighting technicians dismissed Appia&rsquo;s ideas about light on the stage.</p>"
+      },
+      {
+        "content": "<p>Appia likely gained a level of technical expertise during his time as an apprentice.</p>"
+      },
+      {
+        "content": "<p>Theater practitioners who worked with Appia greatly admired his work.</p>"
+      },
+      {
+        "content": "<p>Appia was unfamiliar with the use of music and sound in theater.</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "f1c9d2c1",
+  "skill_cd": "CTC",
+  "score_band_range_cd": 4,
+  "skill_desc": "Cross-Text Connections",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

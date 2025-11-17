@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. &ldquo;Fittingly&rdquo; is a transition that means &ldquo;appropriately&rdquo; or &ldquo;suitably,&rdquo; and it is appropriate that writers who adopted their style from Okot p&rsquo;Bitek would be known as the Okot School poets. </p><p>Choice A is incorrect. This choice uses a disagreement transition. But this sentence is not disagreeing with anything&mdash;rather, it&rsquo;s discussing how it makes sense for those writers who adopted Okot&rsquo;s style to be known as the Okot School poets. Choice C is incorrect. This choice uses a transition that compares two ideas. But this sentence is not comparing the Okot School poets and their style to Okot&rsquo;s style. Choice D is incorrect. This choice uses a disagreement transition. But this sentence is not disagreeing with anything&mdash;rather, it&rsquo;s discussing how it makes sense for those writers who adopted Okot&rsquo;s style to be known as the Okot School poets. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Okot p&rsquo;Bitek&rsquo;s poem <em>Song of Lawino</em> (1966) explores postcolonial Ugandan life through the eyes of a woman living in a rural village. With its vibrant imagery, bitingly satiric tone, and dexterous use of traditional Acholi song and phraseology, the poem inspired a generation of East African writers. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> those who adopted its style are often referred to as Okot School poets. &nbsp;</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Nevertheless,</p>"
+      },
+      {
+        "content": "<p>Fittingly,</p>"
+      },
+      {
+        "content": "<p>By comparison,&nbsp;</p>"
+      },
+      {
+        "content": "<p>Instead,</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "97e2e364",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 5,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

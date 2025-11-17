@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. The convention being tested is subject-modifier placement. This choice makes the noun phrase &ldquo;the bioswales&rdquo; the subject of the sentence and places it immediately after the modifying phrase &ldquo;By reducing&hellip;sewers.&rdquo; In doing so, this choice clearly establishes that the bioswales&mdash;and not another noun in the sentence&mdash;are reducing runoff flowing into city sewers. </p><p>Choice A is incorrect because it results in a dangling modifier. The placement of the noun phrase &ldquo;the mitigation&hellip;waterways&rdquo; immediately after the modifying phrase results in unclear modification. The resulting sentence makes it hard to determine what is responsible for &ldquo;reducing the runoff&rdquo;: the bioswales or some other noun in the sentence. Choice C is incorrect because it results in a dangling modifier. The placement of the noun phrase &ldquo;the bioswales&rsquo; mitigation&hellip;waterways&rdquo; &nbsp;immediately after the modifying phrase results in unclear modification. The resulting sentence makes it hard to determine what is responsible for &ldquo;reducing the runoff&rdquo;: the bioswales or some other noun in the sentence. Choice D is incorrect because it results in a dangling modifier. The placement of the noun phrase &ldquo;street flooding and the resulting pollution&rdquo; immediately after the modifying phrase illogically suggests that the &ldquo;flooding and pollution&rdquo; are reducing runoff flowing into city sewers. </p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In 2016, engineer Vanessa Galvez oversaw the installation of 164 bioswales, vegetated channels designed to absorb and divert stormwater, along the streets of Queens, New York. By reducing the runoff flowing into city sewers, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>the mitigation of both street flooding and the resulting pollution of nearby waterways has been achieved by bioswales.</p>"
+      },
+      {
+        "content": "<p>the bioswales have mitigated both street flooding and the resulting pollution of nearby waterways.</p>"
+      },
+      {
+        "content": "<p>the bioswales&rsquo; mitigation of both street flooding and the resulting pollution of nearby waterways has been achieved.</p>"
+      },
+      {
+        "content": "<p>both street flooding and the resulting pollution of nearby waterways have been mitigated by bioswales.</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "188f7e3c",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 6,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

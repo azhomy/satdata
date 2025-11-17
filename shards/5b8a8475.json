@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It's given that line <math alttext=\"j\"><mi>j</mi>\n</math> is perpendicular to line <math alttext=\"k\"><mi>k</mi>\n</math> in the <em>xy</em>-plane. It follows that the slope of line <math alttext=\"j\"><mi>j</mi>\n</math> is the opposite reciprocal of the slope of line <math alttext=\"k\"><mi>k</mi>\n</math>. The equation for line <math alttext=\"k\"><mi>k</mi>\n</math> is written in slope-intercept form <math alttext=\"y equals m x plus b\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mi>m</mi>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mi>b</mi>\n\t</mrow>\n</mrow>\n</math>, where <math alttext=\"m\"><mi>m</mi>\n</math> is the slope of the line and&nbsp;<math alttext=\"b\"><mi>b</mi>\n</math> is the <em>y</em>-coordinate of the <em>y</em>-intercept of the line. It follows that the slope of line <math alttext=\"k\"><mi>k</mi>\n</math> is <math alttext=\"3\"><mn>3</mn>\n</math>. The opposite reciprocal of a number is <math alttext=\"negative 1\"><mo>-</mo><mn>1</mn>\n</math> divided by the number. Thus, the opposite reciprocal of <math alttext=\"3\"><mn>3</mn>\n</math> is <math alttext=\"negative one third\"><mo>-</mo><mfrac><mn>1</mn><mn>3</mn></mfrac></math>. Therefore, the slope of line <math alttext=\"j\"><mi>j</mi>\n</math> is <math alttext=\"negative one third\"><mrow>\n\t<mo>-</mo>\n\t<mfrac>\n\t\t<mn>1</mn>\n\t\t<mn>3</mn>\n\t</mfrac>\n</mrow>\n</math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: left;\">Line <math alttext=\"k\"><mi>k</mi>\n</math> is defined by <math alttext=\"y equals 3 x plus 15\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>3</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>15</mn>\n\t</mrow>\n</mrow>\n</math>. Line <math alttext=\"j\"><mi>j</mi>\n</math> is perpendicular to line <math alttext=\"k\"><mi>k</mi>\n</math> in the <em>xy</em>-plane. What is the slope of line <math alttext=\"j\"><mi>j</mi>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"negative one third\"><mrow>\n\t<mo>-</mo>\n\t<mfrac>\n\t\t<mn>1</mn>\n\t\t<mn>3</mn>\n\t</mfrac>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"negative one twelfth\"><mrow>\n\t<mo>-</mo>\n\t<mfrac>\n\t\t<mn>1</mn>\n\t\t<mn>12</mn>\n\t</mfrac>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"negative one eighteenth\"><mrow>\n\t<mo>-</mo>\n\t<mfrac>\n\t\t<mn>1</mn>\n\t\t<mn>18</mn>\n\t</mfrac>\n</mrow>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"negative one forty fifth\"><mrow>\n\t<mo>-</mo>\n\t<mfrac>\n\t\t<mn>1</mn>\n\t\t<mn>45</mn>\n\t</mfrac>\n</mrow>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "5b8a8475",
+  "skill_cd": "H.C.",
+  "score_band_range_cd": 2,
+  "skill_desc": "Linear equations in two variables",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

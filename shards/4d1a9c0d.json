@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because it most logically completes the text&rsquo;s discussion of the collaboration between the Crow Tribe and Montana State University. As used in this context, &ldquo;exemplifies&rdquo; means demonstrates. The text conveys how the Crow Tribe&ndash;Montana State University collaboration serves to illustrate the model of community-based participatory research introduced earlier in the text and expanded on later in the text.&nbsp;</p><p>Choice A is incorrect because referring to &ldquo;circumvents,&rdquo; or avoids, wouldn&rsquo;t make sense in context. The text suggests that the Crow Tribe&ndash;Montana State University collaboration serves as an example of the principles of community-based participatory research, not that the collaboration evades this model.&nbsp;Choice B is incorrect because referring to &ldquo;eclipses,&rdquo; or overshadows, wouldn&rsquo;t make sense in context. The text describes the Crow Tribe&ndash;Montana State University collaboration as an equal partnership, which indicates that it&rsquo;s an example of the community-based participatory research model, not that it overshadows the model.&nbsp;Choice C is incorrect because saying that the collaboration &ldquo;fabricates,&rdquo; or creates, the model wouldn&rsquo;t make sense in context. The text indicates that the Crow Tribe&ndash;Montana State University collaboration serves as an example of the model, not that it created the model.&nbsp;</p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Following the principles of community-based participatory research, tribal nations and research institutions are equal partners in health studies conducted on reservations. A collaboration between the Crow Tribe and Montana State University &shy;&shy;&shy;&shy;<span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> this model: tribal citizens worked alongside scientists to design the methodology and continue to assist in data collection.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>circumvents</p>"
+      },
+      {
+        "content": "<p>eclipses</p>"
+      },
+      {
+        "content": "<p>fabricates</p>"
+      },
+      {
+        "content": "<p>exemplifies</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "4d1a9c0d",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 3,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

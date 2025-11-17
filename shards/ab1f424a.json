@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. \"On the other hand\" logically signals that the information in the sentence&mdash;that the snowpack at higher elevations in the Chuska Mountains was deepest in mid-March&mdash;contrasts with the previous information about the snowpack at lower elevations being deepest in early March.</p><p>Choice A is incorrect because \"in other words\" illogically signals that information in the sentence is merely a paraphrase or restatement of the previous information about the snowpack at lower elevations. Instead, the information about the snowpack at higher elevations contrasts with that information. Choice B is incorrect because \"for instance\" illogically signals that the information in the sentence exemplifies the previous information about the snowpack at lower elevations. Instead, the information about the snowpack at higher elevations contrasts with that information. Choice D is incorrect because \"in summary\" illogically signals that the information in the sentence summarizes the previous information about the snowpack at lower elevations. Instead, the information about the snowpack at higher elevations contrasts with that information.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Working together with the Navajo Nation Department of Water Resources, Dr. Lani Tsinnajinnie analyzed data about snowpack levels in the Chuska Mountains. She found that the snowpack (the amount of snow on the ground) was deepest in early March at lower elevations. At higher elevations, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the snowpack was deepest in mid-March.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>in other words,</p>"
+      },
+      {
+        "content": "<p>for instance,</p>"
+      },
+      {
+        "content": "<p>on the other hand,</p>"
+      },
+      {
+        "content": "<p>in summary,</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "ab1f424a",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 4,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": true
+}

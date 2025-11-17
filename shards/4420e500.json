@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. The area of a rectangle with length <math alttext=\"script l\"><mi mathvariant=\"script\">l</mi></math> and width <math alttext=\"w\"><mi>w</mi>\n</math> can be found using the formula <math alttext=\"upper A equals script l w\"><mi>A</mi><mo>=</mo><mi mathvariant=\"script\">l</mi><mi>w</mi></math>. It&rsquo;s given that the rectangle has a length of <math alttext=\"4 cm\"><mn>4</mn><mo>&#160;</mo><mtext>cm</mtext></math>&nbsp;and a width of&nbsp;<math alttext=\"2 cm\"><mn>2</mn><mo>&#160;</mo><mtext>cm</mtext></math>. Therefore, the area of this rectangle is <math alttext=\"left parenthesis 4 cm right parenthesis left parenthesis 2 cm right parenthesis\"><mfenced><mrow><mn>4</mn><mo>&#160;</mo><mtext>cm</mtext></mrow></mfenced><mo>(</mo><mn>2</mn><mo>&#160;</mo><mtext>cm</mtext><mo>)</mo></math>, or&nbsp;<math alttext=\"8 cm squared\"><mn>8</mn><mo>&#160;</mo><msup><mtext>cm</mtext><mn>2</mn></msup></math>.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. This is the sum, <math alttext=\"in cm\"><mtext>in</mtext><mo>&#160;</mo><mtext>cm</mtext></math>, of the length and width of the rectangle, not the area, <math alttext=\"in cm squared\"><mtext>in</mtext><mo>&#160;</mo><msup><mtext>cm</mtext><mn>2</mn></msup></math>.</p>\n<p style=\"text-align: left;\">Choice C is incorrect. This is the perimeter, <math alttext=\"in cm\"><mtext>in</mtext><mo>&#160;</mo><mtext>cm</mtext></math>, of the rectangle, not the area, <math alttext=\"in cm squared\"><mtext>in</mtext><mo>&#160;</mo><msup><mtext>cm</mtext><mn>2</mn></msup></math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is the sum of the length and width of the rectangle squared, not the area.</p>",
+    "stem": "<p>What is the area of a rectangle with a length of <math alttext=\"4 centimeters left parenthesis cm right parenthesis\"><mrow><mn>4</mn></mrow><mo>&#160;</mo><mtext>centimeters</mtext><mo>&#160;</mo><mfenced><mtext>cm</mtext></mfenced></math> and a width of <math alttext=\"2 cm\"><mrow><mn>2</mn></mrow><mo>&#160;</mo><mtext>cm</mtext></math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"6 cm squared\"><mn>6</mn>\n<mo>&#160;</mo><msup><mtext>cm</mtext><mtext>2</mtext></msup></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"8 cm squared\"><mn>8</mn>\n<mo>&#160;</mo><msup><mtext>cm</mtext><mtext>2</mtext></msup></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"12 cm squared\"><mn>12</mn>\n<mo>&#160;</mo><msup><mtext>cm</mtext><mtext>2</mtext></msup></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"36 cm squared\"><mn>36</mn>\n<mo>&#160;</mo><msup><mtext>cm</mtext><mtext>2</mtext></msup></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "4420e500",
+  "skill_cd": "S.A.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Area and volume",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Geometry and Trigonometry",
+  "primary_class_cd": "S",
+  "isActive": false
+}

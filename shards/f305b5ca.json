@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It's given that <math alttext=\"p\"><mi>p</mi>\n</math> represents the number of pounds of strawberries Lorenzo purchased and Lorenzo paid <math alttext=\"dollar sign 1.90\"><mo>$</mo><mn>1.90</mn></math> per pound for the strawberries. It follows that the total amount, in dollars, Lorenzo paid for strawberries can be represented by <math alttext=\"1.90 p\"><mn>1.90</mn><mi>p</mi></math>. It&rsquo;s given that Lorenzo paid <math alttext=\"dollar sign 2\"><mo>$</mo><mn>2</mn></math> for the box of cereal. If Lorenzo paid a total of <math alttext=\"dollar sign 9.60\"><mo>$</mo><mn>9.60</mn></math> for the box of cereal and strawberries, it follows that the equation <math alttext=\"1.90 p plus 2 equals 9.60\"><mn>1.90</mn><mi>p</mi><mo>+</mo><mn>2</mn><mo>=</mo><mn>9.60</mn></math> can be used to find <math alttext=\"p\"><mi>p</mi>\n</math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual errors.</p>",
+    "stem": "<p style=\"text-align: left;\">Lorenzo purchased a box of cereal and some strawberries at the grocery store. Lorenzo paid <math alttext=\"dollar sign 2\"><mo>$</mo><mn>2</mn></math> for the box of cereal and <math alttext=\"dollar sign 1.90\"><mo>$</mo><mn>1.90</mn></math> per pound for the strawberries. If Lorenzo paid a total of <math alttext=\"dollar sign 9.60\"><mo>$</mo><mn>9.60</mn></math> for the box of cereal and the strawberries, which of the following equations can be used to find <math alttext=\"p\"><mi>p</mi>\n</math>, the number of pounds of strawberries Lorenzo purchased? (Assume there is no sales tax.)</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"1.90 p plus 2 equals 9.60\"><mn>1.90</mn><mi>p</mi><mo>+</mo><mn>2</mn><mo>=</mo><mn>9.60</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"1.90 p minus 2 equals 9.60\"><mn>1.90</mn><mi>p</mi><mo>-</mo><mn>2</mn><mo>=</mo><mn>9.60</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"1.90 plus 2 p equals 9.60\"><mn>1.90</mn><mo>+</mo><mn>2</mn><mi>p</mi><mo>=</mo><mn>9.60</mn></math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"1.90 minus 2 p equals 9.60\"><mn>1.90</mn><mo>-</mo><mn>2</mn><mi>p</mi><mo>=</mo><mn>9.60</mn></math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "f305b5ca",
+  "skill_cd": "H.A.",
+  "score_band_range_cd": 1,
+  "skill_desc": "Linear equations in one variable",
+  "createDate": [
+    2025,
+    3
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice C is the best answer. \"Likewise\" is a transition that indicates the addition of a new but related idea. In this sentence, the author is providing another similar example to that discussed in the previous sentence. Therefore, \"likewise\" works best in this context.</p><p>Choice A is incorrect. This choice uses a transition that means \"admittedly.\" But the text isn&rsquo;t admitting or conceding anything here. Instead, these two examples work together to support the claim made in the first sentence. Choice B is incorrect. This choice uses an exemplification transition, which doesn&rsquo;t make sense here. The second story is not an example of the story in the previous sentence&mdash;it&rsquo;s another, similar story. And while both stories exemplify the first sentence in the text, the transition we&rsquo;re looking for isn&rsquo;t actually connected to that sentence. Choice D is incorrect. This choice uses a cause-and-effect transition, which doesn&rsquo;t make sense here. The first story didn&rsquo;t result in the events of the second story.</p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Jhumpa Lahiri&rsquo;s story collection <em>Interpreter of Maladies</em> features multiple stories about romantic relationships. In &ldquo;This Blessed House,&rdquo; newlyweds argue over whether to replace items left by the previous owners of their new home. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> in &ldquo;A Temporary Matter,&rdquo; a husband and wife attempt to rekindle their relationship during a four-night blackout.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Granted,</p>"
+      },
+      {
+        "content": "<p>For example,</p>"
+      },
+      {
+        "content": "<p>Likewise,</p>"
+      },
+      {
+        "content": "<p>Hence,</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "questionId": "30438650",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 4,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. \"Ascended\" is in the simple past tense. Since Kamehameha became king in the past, this makes the most sense.</p><p>Choice B is incorrect. \"Will ascend\" is in the future tense, but we wouldn&rsquo;t know about Kamehameha III&rsquo;s ascent if it hadn&rsquo;t happened yet. The information in the sentence, as well as the tense of other verbs, tells us that the events described happened in the past. Choice C is incorrect. \"Ascends\" is in the simple present tense. However, the information in the sentence, as well as the tense of other verbs, tells us that the events described happened in the past. Choice D is incorrect. \"Is ascending\" is in the continuous present tense, which we use to show that something is ongoing, but this doesn&rsquo;t make sense here&mdash;the information in the sentence, as well as the tense of other verbs, tells us that the events described happened in the past.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>By the time Hawaiian king Kamehameha III <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the throne, the number of longhorn cattle, first introduced to the islands in 1793, had drastically increased, and so too had the need for <em>paniolo</em> (Hawaiian cowboys) to manage the wild herds that then roamed throughout the volcanic terrain.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>ascended</p>"
+      },
+      {
+        "content": "<p>will ascend</p>"
+      },
+      {
+        "content": "<p>ascends</p>"
+      },
+      {
+        "content": "<p>is ascending</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "db2e480a",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 4,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": false
+}

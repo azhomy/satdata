@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. Adding the first equation to the second equation in the given system yields <math alttext=\"left parenthesis x plus 2 y right parenthesis plus left parenthesis x minus 2 y right parenthesis equals 6 plus 4\"><mfenced><mrow><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi></mrow></mfenced><mo>+</mo><mfenced><mrow><mi>x</mi><mo>-</mo><mn>2</mn><mi>y</mi></mrow></mfenced><mo>=</mo><mn>6</mn><mo>+</mo><mn>4</mn></math>, or&nbsp;<math alttext=\"left parenthesis x plus x right parenthesis plus left parenthesis 2 y minus 2 y right parenthesis equals 10\"><mfenced><mrow><mi>x</mi><mo>+</mo><mi>x</mi></mrow></mfenced><mo>+</mo><mfenced><mrow><mn>2</mn><mi>y</mi><mo>-</mo><mn>2</mn><mi>y</mi></mrow></mfenced><mo>=</mo><mn>10</mn></math>. Combining like terms in this equation yields <math alttext=\"2 x equals 10\"><mn>2</mn><mi>x</mi><mo>=</mo><mn>10</mn></math>. Dividing both sides of this equation by <math alttext=\"2\"><mn>2</mn>\n</math> yields <math alttext=\"x equals 5\"><mrow>\n\t<mi>x</mi>\n\t<mo>=</mo>\n\t<mn>5</mn>\n</mrow>\n</math>. Thus, the value of <math alttext=\"x\"><mi>x</mi>\n</math> is <math alttext=\"5\"><mn>5</mn>\n</math>.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice D is incorrect. This is the value of <math alttext=\"2 x\"><mrow>\n\t<mn>2</mn>\n\t<mi>x</mi>\n</mrow>\n</math>, not <math alttext=\"x\"><mi>x</mi>\n</math>.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"x plus 2 y equals 6\"><mrow>\n\t<mrow>\n\t\t<mi>x</mi>\n\t\t<mo>+</mo>\n\t\t<mrow>\n\t\t\t<mn>2</mn>\n\t\t\t<mi>y</mi>\n\t\t</mrow>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>6</mn>\n</mrow>\n</math></p>\n<p style=\"text-align: center;\"><math alttext=\"x minus 2 y equals 4\"><mrow>\n\t<mrow>\n\t\t<mi>x</mi>\n\t\t<mo>-</mo>\n\t\t<mrow>\n\t\t\t<mn>2</mn>\n\t\t\t<mi>y</mi>\n\t\t</mrow>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>4</mn>\n</mrow>\n</math></p>\n<p style=\"text-align: left;\">The solution to the given system of equations is <math alttext=\"left parenthesis x comma y right parenthesis\"><mfenced><mrow><mi>x</mi><mo>,</mo><mi>y</mi></mrow></mfenced></math>. What is the value of <math alttext=\"x\"><mi>x</mi>\n</math>?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"2.5\"><mn>2.5</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"5\"><mn>5</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"6\"><mn>6</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"10\"><mn>10</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "092ad67d",
+  "skill_cd": "H.D.",
+  "score_band_range_cd": 5,
+  "skill_desc": "Systems of two linear equations in two variables",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}

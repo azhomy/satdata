@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. The function <math alttext=\"upper P\"><mi>P</mi>\n</math> gives the estimated number of marine mammals in a certain area, where <math alttext=\"t\"><mi>t</mi>\n</math> is the number of years since a study began. Since the value of <math alttext=\"upper P left parenthesis 0 right parenthesis\"><mi>P</mi><mfenced><mn>0</mn></mfenced></math> is the value of&nbsp;<math alttext=\"upper P left parenthesis t right parenthesis\"><mi>P</mi><mfenced><mi>t</mi></mfenced></math> when <math alttext=\"t equals 0\"><mrow>\n\t<mi>t</mi>\n\t<mo>=</mo>\n\t<mn>0</mn>\n</mrow>\n</math>, it follows that <math alttext=\"upper P left parenthesis 0 right parenthesis equals 1,800\"><mi>P</mi><mfenced><mn>0</mn></mfenced><mo>=</mo><mn>1,800</mn></math> means that the value of&nbsp;<math alttext=\"upper P left parenthesis t right parenthesis\"><mi>P</mi><mfenced><mi>t</mi></mfenced></math> is <math alttext=\"1,800\"><mn>1,800</mn>\n</math> when <math alttext=\"t equals 0\"><mrow>\n\t<mi>t</mi>\n\t<mo>=</mo>\n\t<mn>0</mn>\n</mrow>\n</math>. Since <math alttext=\"t\"><mi>t</mi>\n</math> is the number of years since the study began, it follows that <math alttext=\"t equals 0\"><mrow>\n\t<mi>t</mi>\n\t<mo>=</mo>\n\t<mn>0</mn>\n</mrow>\n</math> is <math alttext=\"0\"><mn>0</mn>\n</math> years since the study began, or when the study began. Therefore, the best interpretation of <math alttext=\"upper P left parenthesis 0 right parenthesis equals 1,800\"><mi>P</mi><mfenced><mn>0</mn></mfenced><mo>=</mo><mn>1,800</mn></math> in this context is the estimated number of marine mammals in the area was <math alttext=\"1,800\"><mn>1,800</mn>\n</math> when the study began.</p>\n<p style=\"text-align: left;\">Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"upper P left parenthesis t right parenthesis equals 1,800 left parenthesis 1.02 right parenthesis Superscript t\"><mi>P</mi><mfenced><mi>t</mi></mfenced><mo>=</mo><mn>1,800</mn><msup><mfenced><mn>1.02</mn></mfenced><mi>t</mi></msup></math></p>\n<p style=\"text-align: left;\">The function <math alttext=\"upper P\"><mi>P</mi>\n</math> gives the estimated number of marine mammals in a certain area, where <math alttext=\"t\"><mi>t</mi>\n</math> is the number of years since a study began. What is the best interpretation of <math alttext=\"upper P left parenthesis 0 right parenthesis equals 1,800\"><mi>P</mi><mfenced><mn>0</mn></mfenced><mo>=</mo><mn>1,800</mn></math> in this context?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p style=\"text-align: left;\">The estimated number of marine mammals in the area was <math alttext=\"102\"><mn>102</mn>\n</math> when the study began.</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The estimated number of marine mammals in the area was <math alttext=\"1,800\"><mn>1,800</mn>\n</math> when the study began.</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The estimated number of marine mammals in the area increased by <math alttext=\"102\"><mn>102</mn>\n</math> each year during the study.</p>"
+      },
+      {
+        "content": "<p style=\"text-align: left;\">The estimated number of marine mammals in the area increased by <math alttext=\"1,800\"><mn>1,800</mn>\n</math> each year during the study.</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "2fec8bf4",
+  "skill_cd": "P.C.",
+  "score_band_range_cd": 3,
+  "skill_desc": "Nonlinear functions",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Advanced Math",
+  "primary_class_cd": "P",
+  "isActive": true
+}

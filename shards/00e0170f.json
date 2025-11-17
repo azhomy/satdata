@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is the best answer. This sentence emphasizes just how far maglev advocates&rsquo; dreams are from coming true. &ldquo;In fact&rdquo; is a transition used to emphasize the truth of a statement that modifies the previous statement and therefore fits perfectly in this context. </p><p>Choice B is incorrect. This choice uses a cause-and-effect transition, which doesn&rsquo;t make sense here. Maglev advocates&rsquo; dream remaining unrealized would not cause there to be only a few maglev trains, all located in Asia. Choice C is incorrect. This choice uses a disagreement transition, which doesn&rsquo;t make sense here. In fact, this sentence agrees with the previous sentence&mdash;both talk about how maglev trains are far from becoming common in the US. Choice D is incorrect. This choice uses a disagreement transition, which doesn&rsquo;t make sense here. In fact, this sentence agrees with the previous sentence&mdash;both talk about how maglev trains are far from becoming common in the US. </p>",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Magnetic levitation (maglev) trains are suspended above a track by powerful electromagnets, reducing friction and thus allowing for much faster speeds. Though maglev advocates in the US have long imagined these trains crisscrossing the country, their dream remains unrealized. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> of the handful of maglev trains currently in operation, all are in Asia.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>In fact,</p>"
+      },
+      {
+        "content": "<p>To that end,</p>"
+      },
+      {
+        "content": "<p>Nevertheless,</p>"
+      },
+      {
+        "content": "<p>That said,</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "00e0170f",
+  "skill_cd": "TRA",
+  "score_band_range_cd": 7,
+  "skill_desc": "Transitions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Expression of Ideas",
+  "primary_class_cd": "EOI",
+  "isActive": false
+}

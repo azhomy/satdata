@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer. The convention being tested is pronoun-antecedent agreement. The singular pronoun \"it\" agrees in number with the singular antecedent \"water\" and clearly indicates that the water swirls into a whirlpool.</p><p>Choice A is incorrect. The plural pronoun \"these\" neither agrees in number with the singular antecedent \"water\" nor clearly indicates that the water&mdash;not another plural noun in the sentence, such as \"landmasses\" or \"winds\"&mdash;swirls into a whirlpool. Choice B is incorrect. The plural pronoun \"those\" neither agrees in number with the singular antecedent \"water\" nor clearly indicates that the water&mdash;not another plural noun in the sentence, such as \"landmasses\" or \"winds\"&mdash;swirls into a whirlpool. Choice C is incorrect. The plural pronoun \"them\" neither agrees in number with the singular antecedent \"water\" nor clearly indicates that the water&mdash;not another plural noun in the sentence, such as \"landmasses\" or \"winds\"&mdash;swirls into a whirlpool.</p>",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Water in the North Atlantic Ocean is pushed eastward by powerful winds, but the rotation of Earth and interference from nearby landmasses together cause <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> to swirl into a massive, churning whirlpool&mdash;also called the North Atlantic Gyre&mdash;that spins clockwise.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>these</p>"
+      },
+      {
+        "content": "<p>those</p>"
+      },
+      {
+        "content": "<p>them</p>"
+      },
+      {
+        "content": "<p>it</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "9eb43963",
+  "skill_cd": "FSS",
+  "score_band_range_cd": 5,
+  "skill_desc": "Form, Structure, and Sense",
+  "createDate": [
+    2024,
+    10
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Standard English Conventions",
+  "primary_class_cd": "SEC",
+  "isActive": true
+}

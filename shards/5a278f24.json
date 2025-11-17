@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice B is the best answer. Based on the text, we&rsquo;re looking for a word that means something similar to \"mak[ing] use of insights and techniques from all those fields.\" \"Transcending\" means \"going beyond,\" so \"transcending traditional boundaries\" would mean crossing into all those various fields of research, which is exactly the meaning we want.</p><p>Choice A is incorrect. This isn&rsquo;t a logical word choice. Based on the text, we&rsquo;re looking for a word that means something similar to \"mak[ing] use of insights and techniques from all those fields.\" To \"epitomize\" means to \"be a perfect example of,\" so \"epitomizing traditional boundaries\" would mean the opposite of what we want: keeping the fields of research separate. Choice C is incorrect. This isn&rsquo;t a logical word choice. Based on the text, we&rsquo;re looking for a word that means something similar to \"mak[ing] use of insights and techniques from all those fields.\" \"Anticipating\" means \"expecting\" or \"waiting for,\" and would result in a confusing sentence with an unclear meaning. Choice D is incorrect. This isn&rsquo;t a logical word choice. Based on the text, we&rsquo;re looking for a word that means something similar to \"mak[ing] use of insights and techniques from all those fields.\" \"Reinforcing traditional boundaries\" would mean the opposite: keeping the fields of research separate.</p>",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>The work of molecular biophysicist Enrique M. De La Cruz is known for <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> traditional boundaries between academic disciplines. The university laboratory that De La Cruz runs includes engineers, biologists, chemists, and physicists, and the research the lab produces makes use of insights and techniques from all those fields.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>epitomizing</p>"
+      },
+      {
+        "content": "<p>transcending</p>"
+      },
+      {
+        "content": "<p>anticipating</p>"
+      },
+      {
+        "content": "<p>reinforcing</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "questionId": "5a278f24",
+  "skill_cd": "WIC",
+  "score_band_range_cd": 5,
+  "skill_desc": "Words in Context",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Craft and Structure",
+  "primary_class_cd": "CAS",
+  "isActive": false
+}

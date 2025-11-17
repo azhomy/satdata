@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because it presents the conclusion that most logically follows from the text&rsquo;s discussion of how digital technologies affected the process of book creation. The text explains that in the late 20th and early 21st centuries digital technologies lowered book production costs most significantly in manufacturing and distribution. The text goes on to point out that authoring, editing, and book design are distinct steps in the process that occur before manufacturing and distribution. Because the savings connected to digital technologies have been most significant in manufacturing and distribution, it&rsquo;s reasonable to infer that those technologies had less of an effect on writing, editing, and designing books.&nbsp;</p><p>Choice A is incorrect because the text focuses on lowered book production costs that occur after authoring has taken place; there&rsquo;s no indication in the text whether digital technologies made writing and publishing lengthy books easier.&nbsp;Choice B is incorrect. Although it&rsquo;s logical to conclude that customers would expect the cost of books to decline if production costs have declined, the text doesn&rsquo;t address customer expectations for the cost of books or any other consumer goods.&nbsp;Choice C is incorrect because the text focuses broadly on how digital technologies have affected the cost of the publishing process; it doesn&rsquo;t address the kinds of books being published or how many copies are printed. </p>",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>The increased integration of digital technologies throughout the process of book creation in the late 20th and early 21st centuries lowered the costs of book production, but those decreased costs have been most significant in the manufacturing and distribution process, which occurs after the authoring, editing, and design of the book are complete. This suggests that in the late 20th and early 21st centuries, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>digital technologies made it easier than it had been previously for authors to write very long works and get them published.</p>"
+      },
+      {
+        "content": "<p>customers generally expected the cost of books to decline relative to the cost of other consumer goods.</p>"
+      },
+      {
+        "content": "<p>publishers increased the variety of their offerings by printing more unique titles but also printed fewer copies of each title.</p>"
+      },
+      {
+        "content": "<p>the costs of writing, editing, and designing a book were less affected by the technologies used than were the costs of manufacturing and distributing a book.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "0dba14e6",
+  "skill_cd": "INF",
+  "score_band_range_cd": 6,
+  "skill_desc": "Inferences",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": false
+}

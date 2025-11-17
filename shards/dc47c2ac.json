@@ -1,0 +1,37 @@
+{
+  "content": {
+    "rationale": "<p>Choice D is the best answer because it presents a finding that, if true, would challenge the assumption that many ecologists have made about the connection between the building of domed nests and geographic range in songbirds. The text says that many ecologists have assumed that since domed nests provide protection from weather conditions, songbird species that build such nests should be able to have larger geographic ranges than songbird species that build open nests do. If Medina and her colleagues found that species that build open nests tend to have larger geographic ranges than species that build domed nests do, their finding would show the opposite of what the ecologists have assumed. It would therefore challenge the ecologists&rsquo; assumption. </p><p>Choice A is incorrect because nothing in the text suggests that there&rsquo;s a relationship between songbird species&rsquo; extinction rates and their geographic ranges. The finding that species that build open nests tend to have higher extinction rates than species that build domed nests do would therefore have no clear bearing on the ecologists&rsquo; assumption that domed nests allow species that build them to have larger geographic ranges than those of species that build open nests. Choice B is incorrect because nothing in the text suggests that there&rsquo;s a relationship between songbird species&rsquo; sizes and their geographic ranges. The finding that species that build open nests tend to be smaller in size than species that build domed nests are would therefore have no clear bearing on the ecologists&rsquo; assumption that domed nests allow species that build them to have larger geographic ranges than those of species that build open nests. Choice C is incorrect because although the text indicates that many ecologists have assumed that there&rsquo;s a connection between how songbird species build their nests and the species&rsquo; geographic ranges, the text says that this assumption is based on the shape of the nests&mdash;that is, whether the nests are domed or open&mdash;not the number of materials used. The finding that species that build open nests tend to use fewer materials to build their nests than species that build domed nests do would therefore have no clear bearing on the ecologists&rsquo; assumption that domed nests allow species that build them to have larger geographic ranges than those of species that build open nests. </p>",
+    "stem": "<p>Which finding from Medina and her colleagues&rsquo; study, if true, would most directly challenge the assumption in the underlined sentence?</p>",
+    "stimulus": "<p>Although most songbirds build open, cupped nests, some species build domed nests with roofs that provide much more protection. <span role=\"region\" aria-label=\"Referenced Content\"><u>Many ecologists have assumed that domed nests would provide protection from weather conditions and thus would allow species that build them to have larger geographic ranges than species that build open nests do.</u></span> To evaluate this assumption, a research team led by evolutionary biologist Iliana Medina analyzed data for over 3,000 species of songbirds.</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p>Species that build open nests tend to have higher extinction rates than species that build domed nests.</p>"
+      },
+      {
+        "content": "<p>Species that build open nests tend to be smaller in size than species that build domed nests.</p>"
+      },
+      {
+        "content": "<p>Species that build open nests tend to use fewer materials to build their nests than species that build domed nests do.</p>"
+      },
+      {
+        "content": "<p>Species that build open nests tend to have larger ranges than species that build domed nests.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "questionId": "dc47c2ac",
+  "skill_cd": "COE",
+  "score_band_range_cd": 5,
+  "skill_desc": "Command of Evidence",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Information and Ideas",
+  "primary_class_cd": "INI",
+  "isActive": true
+}

@@ -1,0 +1,36 @@
+{
+  "content": {
+    "rationale": "<p>Choice A is correct. It's given that the function <math alttext=\"g\"><mi>g</mi>\n</math> models the number of gallons that remain from a full gas tank in a car after driving <math alttext=\"m\"><mi>m</mi>\n</math> miles. In the given function <math alttext=\"g left parenthesis m right parenthesis equals minus 0.05 m plus 12.1\"><mi>g</mi><mfenced><mi>m</mi></mfenced><mo>=</mo><mo>-</mo><mn>0.05</mn><mi>m</mi><mo>+</mo><mn>12.1</mn></math>, the coefficient of <math alttext=\"m\"><mi>m</mi>\n</math> is <math alttext=\"negative 0.05\"><mo>-</mo><mn>0.05</mn>\n</math>. This means that for every increase in the value of <math alttext=\"m\"><mi>m</mi>\n</math> by <math alttext=\"1\"><mn>1</mn>\n</math>, the value of <math alttext=\"g left parenthesis m right parenthesis\"><mi>g</mi><mfenced><mi>m</mi></mfenced></math> decreases by <math alttext=\"0.05\"><mn>0.05</mn>\n</math>. It follows that for each mile driven, there is a decrease of <math alttext=\"0.05\"><mn>0.05</mn>\n</math> gallons of gasoline. Therefore, <math alttext=\"0.05\"><mn>0.05</mn>\n</math> gallons of gasoline are used to drive each mile.</p>\n<p>Choice B is incorrect and represents the number of gallons of gasoline in a full gas tank.</p>\n<p>Choice C is incorrect and may result from conceptual errors.</p>\n<p>Choice D is incorrect and may result from conceptual errors.</p>",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"g left parenthesis m right parenthesis equals negative 0.05 m plus 12.1\"><mi>g</mi><mfenced><mi>m</mi></mfenced><mo>=</mo><mrow><mo>-</mo><mn>0.05</mn></mrow><mi>m</mi><mo>+</mo><mrow><mn>12.1</mn></mrow></math></p>\n<p style=\"text-align: left;\">The given function <math alttext=\"g\"><mi>g</mi>\n</math> models the number of gallons of gasoline that remains from a full gas tank in a car after driving <math alttext=\"m\"><mi>m</mi>\n</math> miles. According to the model, about how many gallons of gasoline are used to drive each mile?</p>",
+    "type": "mcq",
+    "answerOptions": [
+      {
+        "content": "<p><math alttext=\"0.05\"><mn>0.05</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"12.1\"><mn>12.1</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"20\"><mn>20</mn>\n</math></p>"
+      },
+      {
+        "content": "<p><math alttext=\"242.0\"><mn>242.0</mn>\n</math></p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "questionId": "1bc11c4e",
+  "skill_cd": "H.B.",
+  "score_band_range_cd": 4,
+  "skill_desc": "Linear functions",
+  "createDate": [
+    2023,
+    8
+  ],
+  "program": "SAT",
+  "primary_class_cd_desc": "Algebra",
+  "primary_class_cd": "H",
+  "isActive": true
+}
