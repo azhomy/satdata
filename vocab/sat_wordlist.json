@@ -1,0 +1,5002 @@
+[
+  {
+    "word": "abundant",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "adapt",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "adjacent",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "agile",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "audible",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "benign",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "candid",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "cease",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "clarity",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "coherent",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "crucial",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "decline",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "denote",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "derive",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "detect",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "diminish",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "discreet",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "distinct",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "diverse",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "dominant",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "eager",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "elevate",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "emerge",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "enable",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "endure",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "ensure",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "establish",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "evident",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "expand",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "fleeting",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "focus",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "frequent",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "fundamental",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "generate",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "genuine",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "grasp",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "humble",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "illustrate",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "impact",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "impose",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "aberrant",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "acquiesce",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "aesthetic",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "allocate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "alleviate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "ambiguous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "amenable",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "ample",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "amplify",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "analogy",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "analytical",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "anecdote",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "animate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "annihilate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "anomaly",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "antagonize",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "anticipate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "apathetic",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "apparatus",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "appease",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "apprehend",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "arbitrary",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "ardent",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "articulate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "ascertain",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "aspiring",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "assuage",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "benevolent",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "bland",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "bolster",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "brandish",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "brevity",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "candidacy",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "capricious",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "catalytic",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "caustic",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "chronic",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "clandestine",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "cohesive",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "collate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "commemorate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "compelling",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "complicit",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "comprehensive",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "concise",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "concur",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "condone",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "conducive",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "confirm",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "conform",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "conjecture",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "connote",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "consensus",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "conspicuous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "constitute",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "construe",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "contingent",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "contrive",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "converge",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "conversant",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "convey",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "corroborate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "credence",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "credulous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "cryptic",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "cultivate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "cursory",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "daunt",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "dearth",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "debilitate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "decipher",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "deem",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "deferential",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "definitive",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "delineate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "denounce",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "depict",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "deplete",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "derivative",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "desolate",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "deter",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "detrimental",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "deviate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "devoid",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "didactic",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "diligent",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "disparage",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "disparate",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "disseminate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "dissent",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "dissolution",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "distill",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "divergent",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "divulge",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "docile",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "dogmatic",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "dormant",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "eclectic",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "elucidate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "elusive",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "abjure",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "abnegation",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "abrogate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "abstruse",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "accede",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "acerbic",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "accost",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "acumen",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "adulation",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "adumbrate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "aesthete",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "alacrity",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "ambivalent",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "anachronism",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "anathema",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "antipathy",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "apocryphal",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "apostate",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "archetype",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "ardor",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "arraign",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "ascetic",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "asperity",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "assiduous",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "asunder",
+    "difficulty": "hard",
+    "part_of_speech": "adverb"
+  },
+  {
+    "word": "attenuate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "audacious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "augury",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "avuncular",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "baleful",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "beatific",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "beleaguer",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "bemused",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "bevy",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "bilk",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "blase",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "broach",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "bucolic",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "cabal",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "cacophony",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "cadre",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "calumny",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "canny",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "capitulate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "caprice",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "castigate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "censure",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "chimera",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "circumscribe",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "circumspect",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "clemency",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "coalesce",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "cognizant",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "commensurate",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "compendium",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "complaisant",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "conflagration",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "confluent",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "connoisseur",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "consanguineous",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "obvious",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "premise",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "factor",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "contrast",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "assess",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "benefit",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "emphasize",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "explore",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "feature",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "imply",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "interpret",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "notion",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "outcome",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "perspective",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "predict",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "primary",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "priority",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "propose",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "range",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "reflect",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "region",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "relevant",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "require",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "resources",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "sequence",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "significant",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "similar",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "source",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "strategy",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "structure",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "theory",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "trend",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "ultimate",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "utilize",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "variable",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "visible",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "widespread",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "mitigate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "plausible",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "pervasive",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "pragmatic",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "resilient",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "sporadic",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "stringent",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "surmise",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "tenet",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "transient",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "ubiquitous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "vindicate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "volatile",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "circumvent",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "empirical",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "endorse",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "entreat",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "equilibrium",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "equivocal",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "exacerbate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "exemplar",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "explicit",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "extricate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "fervent",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "foment",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "futile",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "galvanize",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "haphazard",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "heed",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "holistic",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "ideology",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "idiosyncratic",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "imperative",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "impede",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "implicit",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "inaugural",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "incipient",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "incongruous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "indispensable",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "induce",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "inference",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "inherent",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "initiate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "innate",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "insinuate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "integral",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "intercede",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "interim",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "interrogate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "intrinsic",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "invoke",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "lavish",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "lucid",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "magnitude",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "marginal",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "mediate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "mentor",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "methodical",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "modicum",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "multifaceted",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "negate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "novice",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "notify",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "nuance",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "obliterate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "obstinate",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "obsolete",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "obscure",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "offset",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "onerous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "opportune",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "ornate",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "orthodox",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "paradoxical",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "passive",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "patronize",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "peculiar",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "perceive",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "perforate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "persevere",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "pertinent",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "pensive",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "plethora",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "predilection",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "predispose",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "preface",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "proficient",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "proliferate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "promulgate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "propensity",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "provisional",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "prudent",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "proximity",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "qualitative",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "quantitative",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "quell",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "rationale",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "rational",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "rectify",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "relegate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "relinquish",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "reluctant",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "remnant",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "replenish",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "requisite",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "residual",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "reticent",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "reverberate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "scrutinize",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "sedentary",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "sequester",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "sparse",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "speculate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "ameliorate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "abeyance",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "aspersion",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "bellwether",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "boorish",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "callow",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "chary",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "coterie",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "decimate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "decorum",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "defunct",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "deleterious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "demur",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "denigrate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "deride",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "despot",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "dichotomy",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "dilatory",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "dilettante",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "dissonant",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "duplicity",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "egregious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "encumber",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "enervate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "ephemeral",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "epitome",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "equanimity",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "erudite",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "esoteric",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "exculpate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "exigent",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "extenuate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "gainsay",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "garrulous",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "grandiose",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "harangue",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "harbinger",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "iconoclast",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "ignominious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "impugn",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "inchoate",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "incisive",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "indigent",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "inexorable",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "ingenuous",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "intransigent",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "inundate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "jejune",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "jettison",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "laconic",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "mendacious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "munificent",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "nefarious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "obfuscate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "obsequious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "parsimonious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "perfunctory",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "abrupt",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "absorb",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "acclaim",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "accurate",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "adept",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "adversary",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "adverse",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "advocate",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "affluent",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "allow",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "alter",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "amiable",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "amend",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "anchor",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "anxiety",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "appeal",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "applaud",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "argue",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "arid",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "arrange",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "ascend",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "aspire",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "assure",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "attentive",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "augment",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "average",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "award",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "awkward",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "balanced",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "barrier",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "bestow",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "betray",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "bewilder",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "bizarre",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "blunt",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "boast",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "boundary",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "broker",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "brisk",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "budget",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "build",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "burden",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "abate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "absolve",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "acclimate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "accolade",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "acuity",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "adjunct",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "admonish",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "adorn",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "adroit",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "affable",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "affirm",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "afford",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "aggrandize",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "aggregate",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "alibi",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "alienate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "allege",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "allude",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "allure",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "altruism",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "amity",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "annotate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "antecedent",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "antidote",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "antiquated",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "aphorism",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "aplomb",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "apprise",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "approbation",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "appropriate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "aptitude",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "arduous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "arrest",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "artisan",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "ascribe",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "assail",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "assent",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "assert",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "asset",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "astute",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "asylum",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "atrophy",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "audacity",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "audit",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "auspicious",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "austere",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "authenticate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "autonomous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "avarice",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "aver",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "averse",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "avid",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "badger",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "baffle",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "balmy",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "banal",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "barter",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "bastion",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "beguile",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "belittle",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "bequeath",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "berate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "bereft",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "beseech",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "besmirch",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "biased",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "bicker",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "blatant",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "bleak",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "blight",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "bounteous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "boycott",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "brash",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "breach",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "bristle",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "brittle",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "brusque",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "bureaucracy",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "burgeon",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "cajole",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "calamity",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "candor",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "capacious",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "cardinal",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "careen",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "cautious",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "chide",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "chronicle",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "citadel",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "clarify",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "clasp",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "coerce",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "cohort",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "commence",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "commiserate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "commodity",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "compatible",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "abscond",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "abstemious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "adulterate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "aegis",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "anodyne",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "antediluvian",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "apogee",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "arcane",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "artifice",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "artless",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "ascendancy",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "assay",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "atavistic",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "august",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "avaricious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "baneful",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "behemoth",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "bellicose",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "benighted",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "bifurcate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "bombastic",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "bonhomie",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "camaraderie",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "captious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "celerity",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "chicanery",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "choleric",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "circumlocution",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "cloying",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "cogent",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "colossus",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "collusion",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "confabulate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "congenital",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "conjectural",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "consecrate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "conscientious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "contentious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "contravene",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "contumacious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "conundrum",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "corpulent",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "cupidity",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "demagogue",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "denouement",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "derelict",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "desiccate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "desuetude",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "desultory",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "diaphanous",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "dictum",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "diffident",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "disaffected",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "credible",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "curious",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "defer",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "deft",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "deliberate",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "discrete",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "dubious",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "elicit",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "emancipate",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "endeavor",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "enhance",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "entail",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "escalate",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "esteem",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "evasive",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "evolve",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "fluctuate",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "frugal",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "generic",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "hamper",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "impartial",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "incentive",
+    "difficulty": "easy",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "acquit",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "aftermath",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "affinity",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "agnostic",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "ailment",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "allay",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "aloof",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "annals",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "antagonism",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "apathy",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "atone",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "attest",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "belligerent",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "compel",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "comply",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "comprise",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "concede",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "condense",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "congenial",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "consolidate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "constrain",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "consummate",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "converse",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "copious",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "counsel",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "covet",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "craven",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "debunk",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "decry",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "deflect",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "depravity",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "deprecate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "diffuse",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "diminutive",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "discord",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "discrepancy",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "disdain",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "dispel",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "elaborate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "eloquent",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "embellish",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "embolden",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "emulate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "enigma",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "enumerate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "ephemeralize",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "eradicate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "erratic",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "espouse",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "estrange",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "ethereal",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "exhort",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "expedite",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "explicitness",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "expunge",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "extol",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "fabricate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "facetious",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "fallacious",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "fathom",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "feasible",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "flagrant",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "forbear",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "forgo",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "formidable",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "fortuitous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "fractious",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "frivolous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "garner",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "gregarious",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "guile",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "hackneyed",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "hallowed",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "hegemony",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "heresy",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "idiosyncrasy",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "impasse",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "impeccable",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "impart",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "implacable",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "implicitness",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "improvise",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "inane",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "inclination",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "incumbent",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "indolent",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "indulgent",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "inept",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "inert",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "infamous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "infer",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "infinite",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "inhibit",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "innoceous",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "inscrutable",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "insidious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "insipid",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "instigate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "insular",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "intrepid",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "invert",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "inveterate",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "irate",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "ironic",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "irrational",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "itinerant",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "jurisprudence",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "juxtapose",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "lament",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "latent",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "laudable",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "lethargic",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "levity",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "lucrative",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "ludicrous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "magnanimous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "malevolent",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "malleable",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "manifest",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "martinet",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "maudlin",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "meander",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "melancholy",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "metamorphose",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "mollify",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "mores",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "nebulous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "negligent",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "nominal",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "obdurate",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "oblivious",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "occlude",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "odious",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "offspring",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "olist",
+    "difficulty": "hard",
+    "part_of_speech": "other"
+  },
+  {
+    "word": "ostensible",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "ostentatious",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "pacify",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "palatable",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "paragon",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "pariah",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "partisan",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "pathos",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "penchant",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "penitent",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "perennial",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "perfidy",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "permeate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "pernicious",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "peruse",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "pioneer",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "pithy",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "placate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "polarize",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "polemical",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "ponderous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "precarious",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "precocious",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "predicament",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "prelude",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "prescient",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "pretext",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "proclivity",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "prodigal",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "prodigy",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "prolific",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "prosaic",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "proscribe",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "protean",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "provincial",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "puerile",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "pulchritude",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "punctilious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "querulous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "quintessential",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "quixotic",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "rancor",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "rapacious",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "ration",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "rebuke",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "reconcile",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "refute",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "rejuvenate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "relish",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "remiss",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "remonstrate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "renounce",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "replete",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "reprisal",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "reprove",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "rescind",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "resolute",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "respite",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "restive",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "retract",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "reverent",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "ripe",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "riveting",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "rudimentary",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "sagacious",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "salient",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "sanguine",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "satiate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "scintillating",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "scrupulous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "seclude",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "sedulous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "serendipity",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "servile",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "skeptical",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "slander",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "solicitous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "solitary",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "spurious",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "staid",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "static",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "stoic",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "strident",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "substantiate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "succinct",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "sublime",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "substantive",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "subvert",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "succor",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "superfluous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "supplicate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "surfeit",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "sycophant",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "tacit",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "taciturn",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "tangible",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "tantamount",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "tenable",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "tenacious",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "trepidation",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "truncate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "turpitude",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "tyro",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "umbrage",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "unanimous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "unconscionable",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "undermine",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "unequivocal",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "unwitting",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "utilitarian",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "vacillate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "venerate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "veracity",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "verbose",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "virulent",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "visceral",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "vitiate",
+    "difficulty": "medium",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "vociferous",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "voluble",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "wane",
+    "difficulty": "easy",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "wary",
+    "difficulty": "easy",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "whimsical",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "wistful",
+    "difficulty": "medium",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "zenith",
+    "difficulty": "medium",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "aberration",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "accoutrements",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "acerbity",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "accretion",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "asseverate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "austereness",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "behoove",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "bilious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "blandishment",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "calculus",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "cloister",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "concomitant",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "convalesce",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "coruscate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "credulity",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "cursoryness",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "effrontery",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "elide",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "emollient",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "ennui",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "eschatology",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "etymology",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "execrable",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "expatiate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "extemporize",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "fastidious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "feckless",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "fecund",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "feral",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "fervid",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "flagitious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "fulsome",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "grandiloquent",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "grovel",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "heterodox",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "heuristic",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "ignoble",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "imbroglio",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "imbue",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "impecunious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "imprecation",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "indefatigable",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "indigentness",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "indolence",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "ineffable",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "inimitable",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "insouciant",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "intimation",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "invective",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "irresolute",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "lacuna",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "lachrymose",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "lambaste",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "legerdemain",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "levigate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "licentious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "lissome",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "mellifluous",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "meretricious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "minutiae",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "munificence",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "neophyte",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "noisome",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "obstreperous",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "obviate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "odyssey",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "oleaginous",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "onuses",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "opprobrium",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "oscillate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "ossify",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "palimpsest",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "panacea",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "parsimony",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "parsimoniousness",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "pellucid",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "penurious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "peremptory",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "peregrinate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "perfidious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "peroration",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "perspicacious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "petulant",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "phlegmatic",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "platitude",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "pleonasm",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "ponderable",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "precipitate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "prevaricate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "probity",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "propinquity",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "prosaicism",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "proteanism",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "pulverize",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "pusillanimous",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "querulousness",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "rarefied",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "recalcitrant",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "recondite",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "redolent",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "remonstrance",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "reprobate",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "sagacity",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "salubrious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "sanguinary",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "sartorial",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "scurrilous",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "sententious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "serpentine",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "solipsism",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "soporific",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "sordid",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "specious",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "splenetic",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "stentorian",
+    "difficulty": "hard",
+    "part_of_speech": "adjective"
+  },
+  {
+    "word": "stratagem",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "stultify",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "subterfuge",
+    "difficulty": "hard",
+    "part_of_speech": "noun"
+  },
+  {
+    "word": "sublimate",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  },
+  {
+    "word": "succumb",
+    "difficulty": "hard",
+    "part_of_speech": "verb"
+  }
+]
